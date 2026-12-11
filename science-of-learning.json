@@ -1,0 +1,1076 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentPackId": "science-of-learning-v1",
+  "domainId": "science",
+  "domain": {
+    "title": {
+      "fa": "علم یادگیری و مغز",
+      "en": "Science of Learning"
+    },
+    "subtitle": {
+      "fa": "شناخت علمی مغز، حافظه، توجه و فرایندهای یادگیری",
+      "en": "The science of the brain, memory, attention, and the processes of learning"
+    },
+    "icon": "🧠",
+    "level": "Foundational to Advanced",
+    "languageSupport": [
+      "fa",
+      "en"
+    ]
+  },
+  "editorialStandard": {
+    "chapterUnitsPerLanguage": 100,
+    "topicUnitsPerLanguage": {
+      "minimum": 10,
+      "maximum": 15
+    },
+    "note": {
+      "fa": "هر عضو آرایه یک واحد محتوایی مستقل است؛ تعداد خطوط نمایشی به عرض صفحه و اندازه قلم وابسته است.",
+      "en": "Each array item is one independent editorial content unit; rendered line wrapping depends on screen width and font size."
+    }
+  },
+  "chapter": {
+    "fa": {
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "تعریف و قلمرو علم یادگیری",
+          "content": [
+            "علم یادگیری حوزه‌ای میان‌رشته‌ای است که بررسی می‌کند انسان‌ها چگونه دانش، مهارت، نگرش و الگوهای فکری را به دست می‌آورند.",
+            "این حوزه از روان‌شناسی شناختی، علوم اعصاب، علوم تربیتی، زبان‌شناسی، علوم رایانه و جامعه‌شناسی بهره می‌گیرد.",
+            "موضوع اصلی آن فقط افزایش نمره نیست؛ فهم، یادسپاری، حل مسئله، انتقال آموخته‌ها و رشد مهارت نیز اهمیت دارند.",
+            "یادگیری را باید از عملکرد لحظه‌ای جدا کرد؛ عملکرد امروز همیشه نشان‌دهنده مقدار دانشی نیست که در آینده قابل استفاده خواهد بود.",
+            "یادگیری می‌تواند آشکار و عمدی باشد، مانند مطالعه یک فصل، یا تدریجی و ضمنی باشد، مانند کسب برخی الگوهای حرکتی.",
+            "دانش تازه معمولاً مستقل از تجربه‌های گذشته ساخته نمی‌شود و با دانسته‌ها و برداشت‌های قبلی فرد تعامل دارد.",
+            "موقعیت یادگیری، نوع تکلیف، هدف، انگیزه، زبان، فرهنگ و امکانات محیطی بر فرایند یادگیری اثر می‌گذارند.",
+            "هیچ روش واحدی برای همه افراد، همه درس‌ها و همه هدف‌ها بهترین روش نیست.",
+            "علم یادگیری میان یافته پژوهشی، نظریه توضیحی و توصیه عملی تمایز می‌گذارد.",
+            "هدف کاربردی این حوزه تبدیل شواهد معتبر به تصمیم‌های آموزشی سنجیده و قابل ارزیابی است."
+          ],
+          "sourceIds": [
+            "national-academies-hpl2-overview"
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "پیشینه و تحول علمی",
+          "content": [
+            "پرسش درباره چگونگی یادگیری از فلسفه و آموزش آغاز شد، اما در دوره جدید به موضوع پژوهش تجربی تبدیل شد.",
+            "رفتارگرایی بر رابطه میان محرک، پاسخ، تمرین و پیامدهای رفتاری تمرکز داشت.",
+            "پژوهش‌های شناختی توجه را به فرایندهای درونی مانند ادراک، توجه، حافظه و حل مسئله گسترش دادند.",
+            "علوم اعصاب شناختی امکان بررسی ارتباط میان فرایندهای ذهنی و فعالیت شبکه‌های عصبی را فراهم کرد.",
+            "پژوهش‌های رشد نشان دادند توانایی‌های شناختی در طول عمر تغییر می‌کنند و با تجربه و محیط تعامل دارند.",
+            "پژوهش‌های آموزشی بررسی کردند که یافته‌های آزمایشگاهی تا چه اندازه در کلاس درس و موقعیت‌های واقعی کاربرد دارند.",
+            "امروزه علم یادگیری از روش‌های متنوعی مانند آزمایش کنترل‌شده، مطالعه طولی، مشاهده کلاسی و فراتحلیل استفاده می‌کند.",
+            "تغییر روش‌های پژوهش باعث شده است ادعاهای ساده درباره مغز و یادگیری با احتیاط بیشتری ارزیابی شوند.",
+            "یک نظریه علمی باید تعریف روشن، شواهد پشتیبان و امکان بررسی یا نقد داشته باشد.",
+            "تاریخ این حوزه نشان می‌دهد فهم یادگیری حاصل همکاری چند رشته است، نه کشف یک عامل منفرد."
+          ],
+          "sourceIds": [
+            "national-academies-hpl2-overview"
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "مغز، تجربه و انعطاف‌پذیری عصبی",
+          "content": [
+            "یادگیری با تغییر در شبکه‌های عصبی و نحوه ارتباط و همکاری بخش‌های مختلف مغز همراه است.",
+            "انعطاف‌پذیری عصبی به توانایی دستگاه عصبی برای تغییر در پاسخ به تجربه، تمرین، رشد و شرایط محیطی گفته می‌شود.",
+            "این تغییرها می‌توانند در قدرت ارتباط‌های عصبی، سازمان‌دهی شبکه‌ها و کارآمدی الگوهای پردازش رخ دهند.",
+            "مغز در سراسر زندگی توان سازگاری دارد، هرچند نوع و سرعت تغییرها در سنین و افراد مختلف یکسان نیست.",
+            "تمرین هدفمند می‌تواند به تثبیت مهارت کمک کند، اما تغییر عصبی نتیجه یک جلسه کوتاه یا یک ترفند جادویی نیست.",
+            "یادگیری و رشد مغز رابطه‌ای دوسویه دارند؛ رشد بر یادگیری اثر می‌گذارد و تجربه‌های یادگیری نیز در رشد نقش دارند.",
+            "تغییرات عصبی به‌تنهایی نشان نمی‌دهند که فرد یک مفهوم را عمیق فهمیده یا می‌تواند آن را در موقعیت تازه به کار ببرد.",
+            "تجربه‌های اجتماعی، هیجانی، جسمانی و فرهنگی بخشی از زمینه‌ای هستند که در آن رشد و یادگیری رخ می‌دهد.",
+            "مغز را نباید به چند ناحیه مستقل با وظایف کاملاً جداگانه تقلیل داد؛ بسیاری از کارکردها به شبکه‌های هماهنگ وابسته‌اند.",
+            "نتیجه عملی این است که فرصت تمرین، بازخورد، استراحت و محیط حمایتی باید در کنار هم دیده شوند."
+          ],
+          "sourceIds": [
+            "national-academies-hpl2-overview"
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "توجه و حافظه کاری",
+          "content": [
+            "توجه به انتخاب و اولویت‌دادن به بخشی از اطلاعات در میان محرک‌های متعدد کمک می‌کند.",
+            "توجه محدود است و جابه‌جایی مکرر میان کارها می‌تواند پیوستگی پردازش را مختل کند.",
+            "حافظه کاری اطلاعات را برای مدت کوتاه در دسترس نگه می‌دارد و هم‌زمان امکان دست‌کاری ذهنی آن‌ها را فراهم می‌کند.",
+            "ظرفیت حافظه کاری محدود است، اما مقدار دقیق اطلاعات قابل نگهداری به نوع ماده، دانش قبلی و پیچیدگی تکلیف بستگی دارد.",
+            "هنگامی که چند عنصر تازه و مرتبط باید هم‌زمان پردازش شوند، تکلیف معمولاً دشوارتر می‌شود.",
+            "دانش قبلی و دسته‌بندی معنادار می‌توانند چند جزء جدا را به یک واحد قابل فهم تبدیل کنند.",
+            "نوشتن مراحل حل مسئله، رسم نمودار و تقسیم تکلیف به گام‌های روشن می‌تواند فشار حافظه کاری را کاهش دهد.",
+            "چندوظیفگی واقعی در کارهای نیازمند تفکر عمیق معمولاً محدود است؛ آنچه چندوظیفگی نامیده می‌شود اغلب جابه‌جایی سریع توجه است.",
+            "کاهش اعلان‌ها و آماده‌کردن ابزار مورد نیاز پیش از شروع، وقفه‌های قابل پیشگیری را کمتر می‌کند.",
+            "طراحی آموزشی خوب اطلاعات را مرحله‌بندی می‌کند و توجه را به رابطه‌های مهم هدایت می‌کند."
+          ],
+          "sourceIds": [
+            "national-academies-processes"
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "حافظه و ساخت دانش",
+          "content": [
+            "حافظه یک مخزن واحد نیست؛ فرایندها و سامانه‌های گوناگونی در نگهداری و استفاده از تجربه‌ها مشارکت دارند.",
+            "رمزگذاری به فرایند تبدیل تجربه و اطلاعات به بازنمایی‌هایی گفته می‌شود که بعداً بتوان از آن‌ها استفاده کرد.",
+            "کیفیت رمزگذاری به توجه، فهم، دانش قبلی، معنا و نوع پردازش وابسته است.",
+            "حافظه بلندمدت شامل دانش معنایی، تجربه‌های رویدادی و مهارت‌های رویه‌ای است که کارکردهای متفاوتی دارند.",
+            "تثبیت حافظه به پایدارترشدن بازنمایی‌های تازه در طول زمان اشاره دارد و می‌تواند با خواب و فاصله زمانی تعامل داشته باشد.",
+            "بازیابی بازسازی دوباره اطلاعات با کمک سرنخ‌هاست و معمولاً کپی دقیق و بی‌تغییر تجربه اولیه نیست.",
+            "هر بار یادآوری می‌تواند به تقویت دسترسی کمک کند، اما یادآوری ممکن است تحت تأثیر زمینه و دانش بعدی نیز قرار گیرد.",
+            "دانش منظم و مرتبط، یادگیری مطالب تازه را آسان‌تر می‌کند زیرا اطلاعات جدید به ساختارهای موجود متصل می‌شوند.",
+            "تصور آشنایی با متن با توانایی توضیح یا بازیابی آن یکسان نیست.",
+            "برای سنجش حافظه باید از فرد خواست اطلاعات را بدون تکیه بر نشانه‌های کامل منبع به کار گیرد."
+          ],
+          "sourceIds": [
+            "national-academies-processes"
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "نظریه‌ها و مدل‌های بنیادی",
+          "content": [
+            "مدل پردازش اطلاعات، یادگیری را با فرایندهایی مانند توجه، رمزگذاری، نگهداری و بازیابی توضیح می‌دهد.",
+            "نظریه بار شناختی بر محدودیت حافظه کاری و نقش طراحی آموزش در مدیریت تقاضاهای ذهنی تأکید دارد.",
+            "رویکرد سازنده‌گرایانه توضیح می‌دهد که یادگیرنده دانش تازه را با تفسیر و سازمان‌دهی تجربه‌ها می‌سازد.",
+            "دیدگاه اجتماعی‌فرهنگی نقش تعامل، زبان، ابزارها و زمینه فرهنگی را در یادگیری برجسته می‌کند.",
+            "نظریه‌های یادگیری خودتنظیم، برنامه‌ریزی، پایش و ارزیابی راهبردها را بخشی از یادگیری می‌دانند.",
+            "مدل‌های انگیزشی به ارزش هدف، باور فرد درباره توانایی خود و احساس تعلق در محیط یادگیری توجه می‌کنند.",
+            "این نظریه‌ها لزوماً رقیب یکدیگر نیستند؛ هرکدام ممکن است بخش متفاوتی از فرایند یادگیری را توضیح دهد.",
+            "مدل نظری ساده‌سازی واقعیت است و نباید با خود واقعیت یا قانون بدون استثنا اشتباه گرفته شود.",
+            "کاربرد یک مدل باید با نوع موضوع، سطح پیش‌دانسته و هدف آموزشی هماهنگ باشد.",
+            "یادگیرنده آگاه از نظریه‌ها برای انتخاب راهبرد استفاده می‌کند، نه برای پیروی کورکورانه از یک نسخه ثابت."
+          ],
+          "sourceIds": [
+            "skulmowski-xu-2022"
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "اصول پشتیبانی‌شده با شواهد",
+          "content": [
+            "تمرین بازیابی، یعنی تلاش برای به‌یادآوردن بدون دیدن پاسخ، می‌تواند ماندگاری مطالب را تقویت کند.",
+            "مرور فاصله‌دار معمولاً در مقایسه با فشرده‌کردن همه مرورها در یک جلسه، به یادداری بلندمدت کمک می‌کند.",
+            "بازخورد مشخص و به‌موقع به یادگیرنده نشان می‌دهد کدام بخش درست است و کجا باید اصلاح شود.",
+            "توضیح‌دادن رابطه‌ها و چرایی مفاهیم می‌تواند فهم را عمیق‌تر کند، به‌ویژه وقتی با بررسی درستی توضیح همراه باشد.",
+            "تمرین ترکیبی مسئله‌ها می‌تواند تشخیص نوع مسئله و انتخاب روش مناسب را تقویت کند، اما زمان‌بندی آن اهمیت دارد.",
+            "مثال حل‌شده برای مبتدیان می‌تواند بار جست‌وجوی بی‌هدف را کم کند و توجه را به مراحل اصلی معطوف سازد.",
+            "تمرین باید با سطح دشواری مناسب انجام شود؛ تکلیف بسیار آسان یادگیری تازه کمی ایجاد می‌کند و تکلیف بیش از حد دشوار می‌تواند گیج‌کننده باشد.",
+            "سنجش کم‌خطر و تمرینی می‌تواند هم میزان یادگیری را آشکار کند و هم فرصتی برای تقویت یادآوری فراهم آورد.",
+            "روش‌های مفید باید با هدف درس تطبیق داده شوند؛ حفظ واقعیت، فهم رابطه و انتقال مهارت به تمرین‌های متفاوت نیاز دارند.",
+            "پژوهش‌ها از ترکیب راهبردها و ارزیابی نتایج واقعی پشتیبانی می‌کنند، نه از اتکا به احساس خوب یا ظاهر جذاب یک روش."
+          ],
+          "sourceIds": [
+            "dunlosky-2013",
+            "roediger-karpicke-2006",
+            "cepeda-2006",
+            "donoghue-hattie-2021"
+          ]
+        },
+        {
+          "id": "section-8",
+          "title": "فراشناخت و خودتنظیمی",
+          "content": [
+            "فراشناخت به آگاهی فرد از فرایندهای فکری و توانایی پایش و تنظیم آن‌ها گفته می‌شود.",
+            "برنامه‌ریزی شامل تعیین هدف، برآورد زمان، انتخاب منابع و پیش‌بینی دشواری‌های احتمالی است.",
+            "پایش هنگام مطالعه یعنی بررسی مستمر اینکه آیا مفهوم واقعاً فهمیده شده یا فقط آشنا به نظر می‌رسد.",
+            "ارزیابی پس از تمرین به مقایسه نتیجه با هدف و تشخیص راهبردهای مؤثر یا نامؤثر کمک می‌کند.",
+            "خودارزیابی دقیق بهتر است بر آزمون، توضیح از حافظه و حل مسئله تکیه کند، نه صرفاً اعتمادبه‌نفس.",
+            "یادگیرنده خودتنظیم در صورت ناکارآمدبودن روش، آن را تغییر می‌دهد و از اشتباه به‌عنوان اطلاعات استفاده می‌کند.",
+            "بازخورد بیرونی، مانند پاسخ تشریحی معلم، می‌تواند قضاوت فرد درباره عملکرد خودش را دقیق‌تر کند.",
+            "مهارت‌های خودتنظیمی در طول رشد شکل می‌گیرند و با آموزش و تمرین قابل بهبود هستند.",
+            "ثبت کوتاه اینکه چه خوانده شد، چه چیزی دشوار بود و گام بعدی چیست، به تنظیم مسیر کمک می‌کند.",
+            "هدف فراشناخت ایجاد نظارت واقع‌بینانه است، نه کنترل کامل یا سرزنش خود بابت هر اشتباه."
+          ],
+          "sourceIds": [
+            "national-academies-processes"
+          ]
+        },
+        {
+          "id": "section-9",
+          "title": "تفاوت‌های فردی، زمینه و محدودیت‌ها",
+          "content": [
+            "یادگیرندگان از نظر دانش پیشین، تجربه، زبان، علایق، نیازها و شرایط زندگی با یکدیگر تفاوت دارند.",
+            "فرهنگ و محیط اجتماعی می‌توانند بر معنا، فرصت مشارکت و شیوه تعامل با دانش اثر بگذارند.",
+            "انگیزه با هدف، ارزش ادراک‌شده، احساس توانمندی و کیفیت محیط یادگیری ارتباط دارد.",
+            "هیجان و فشار روانی می‌توانند توجه و تصمیم‌گیری را تحت تأثیر قرار دهند؛ اثر آن‌ها بسته به فرد و موقعیت متفاوت است.",
+            "یک راهبرد مؤثر در یک درس ممکن است برای تکلیف دیگر به همان اندازه مناسب نباشد.",
+            "نتایج پژوهش گروهی تضمین نمی‌کنند که هر فرد دقیقاً همان اندازه سود ببرد.",
+            "مطالعات آزمایشگاهی کنترل بیشتری دارند، اما ممکن است تمام پیچیدگی کلاس یا زندگی روزمره را بازنمایی نکنند.",
+            "مطالعات کلاسی از نظر واقع‌گرایی ارزشمندند، ولی کنترل همه عوامل در آن‌ها دشوارتر است.",
+            "ادعاهای مربوط به سبک‌های یادگیری ثابت، نیمکره غالب یا ترفندهای سریع مغزی باید با شواهد دقیق سنجیده شوند.",
+            "علم یادگیری پاسخ نهایی برای همه شرایط ارائه نمی‌کند؛ بلکه چارچوبی برای تصمیم‌گیری مبتنی بر شواهد فراهم می‌سازد."
+          ],
+          "sourceIds": [
+            "national-academies-hpl2-overview"
+          ]
+        },
+        {
+          "id": "section-10",
+          "title": "کاربرد عملی و جمع‌بندی",
+          "content": [
+            "پیش از شروع، هدف یادگیری را به رفتاری قابل مشاهده تبدیل کن؛ مانند توضیح‌دادن، مقایسه‌کردن یا حل‌کردن.",
+            "دانسته‌های قبلی را فعال کن و شکاف‌های پایه‌ای را پیش از ورود به مطالب پیچیده شناسایی کن.",
+            "مطالب تازه را به بخش‌های معنادار تقسیم کن و رابطه میان بخش‌ها را روشن ساز.",
+            "پس از مطالعه، منبع را ببند و اطلاعات مهم را با زبان خودت بازیابی یا بازسازی کن.",
+            "پاسخ خود را با منبع معتبر مقایسه کن و خطاها را به شکل مشخص اصلاح کن.",
+            "مرورهای بعدی را در چند نوبت پخش کن و فاصله آن‌ها را بر اساس دشواری و میزان تسلط تنظیم کن.",
+            "برای یادگیری عمیق، آموخته‌ها را در مثال‌ها و موقعیت‌های تازه به کار ببر.",
+            "پیشرفت را با شواهدی مانند کیفیت پاسخ، دقت حل مسئله و توانایی توضیح بسنج.",
+            "خواب، استراحت، روابط حمایتی و محیط مناسب را بخشی از شرایط یادگیری بدان، نه موضوعاتی جدا از آن.",
+            "اصل محوری علم یادگیری این است: هدف روشن، تمرین معنادار، بازیابی، بازخورد و اصلاح پیوسته را در یک چرخه قرار بده."
+          ],
+          "sourceIds": [
+            "national-academies-knowledge",
+            "dunlosky-2013"
+          ]
+        }
+      ]
+    },
+    "en": {
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Definition and Scope of the Science of Learning",
+          "content": [
+            "The science of learning is an interdisciplinary field that studies how people acquire knowledge, skills, attitudes, and patterns of thought.",
+            "It draws on cognitive psychology, neuroscience, education, linguistics, computer science, and sociology.",
+            "Its central concern is not simply higher test scores; understanding, retention, problem solving, transfer, and skill development also matter.",
+            "Learning should be distinguished from immediate performance because today's performance does not always reveal what will be usable later.",
+            "Learning can be deliberate and explicit, such as studying a chapter, or gradual and implicit, such as acquiring some movement patterns.",
+            "New knowledge is rarely built independently of experience; it interacts with what a learner already knows and believes.",
+            "The task, goal, motivation, language, culture, and available learning environment all influence the process.",
+            "There is no single method that is best for every learner, subject, and learning objective.",
+            "The science of learning distinguishes empirical findings, explanatory theories, and practical recommendations.",
+            "Its practical aim is to translate reliable evidence into thoughtful educational decisions that can be evaluated."
+          ],
+          "sourceIds": [
+            "national-academies-hpl2-overview"
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Historical Development",
+          "content": [
+            "Questions about learning began in philosophy and education, but in the modern era they increasingly became subjects of empirical research.",
+            "Behaviorism focused on relationships among stimuli, responses, practice, and behavioral consequences.",
+            "Cognitive research expanded attention to internal processes such as perception, attention, memory, and problem solving.",
+            "Cognitive neuroscience made it possible to investigate relationships between mental processes and activity across neural networks.",
+            "Developmental research showed that cognitive abilities change across the lifespan and interact with experience and environment.",
+            "Educational research examined whether laboratory findings apply to classrooms and other real-world settings.",
+            "Today, learning science uses varied methods, including controlled experiments, longitudinal studies, classroom observations, and meta-analyses.",
+            "Changes in research methods have encouraged more careful evaluation of simple claims about the brain and learning.",
+            "A scientific theory needs clear definitions, supporting evidence, and the possibility of testing and criticism.",
+            "The history of the field shows that understanding learning requires collaboration across disciplines, not a single-factor explanation."
+          ],
+          "sourceIds": [
+            "national-academies-hpl2-overview"
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "The Brain, Experience, and Neural Plasticity",
+          "content": [
+            "Learning is associated with changes in neural networks and in the ways different brain systems communicate and coordinate.",
+            "Neural plasticity is the nervous system's capacity to change in response to experience, practice, development, and environmental conditions.",
+            "Such changes may involve the strength of neural connections, network organization, and the efficiency of processing patterns.",
+            "The brain remains adaptable throughout life, although the type and pace of change vary across people and stages of development.",
+            "Purposeful practice can support skill development, but neural change is not the result of one short session or a magical trick.",
+            "Brain development and learning have a reciprocal relationship: development influences learning, and learning experiences also contribute to development.",
+            "A neural change alone does not prove that someone deeply understands a concept or can apply it in a new situation.",
+            "Social, emotional, physical, and cultural experiences form part of the context in which development and learning occur.",
+            "The brain should not be reduced to isolated areas with completely separate jobs; many functions depend on coordinated networks.",
+            "The practical implication is to consider opportunities for practice, feedback, rest, and a supportive environment together."
+          ],
+          "sourceIds": [
+            "national-academies-hpl2-overview"
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Attention and Working Memory",
+          "content": [
+            "Attention helps select and prioritize some information among many competing signals.",
+            "Attention is limited, and frequent switching between tasks can disrupt continuous processing.",
+            "Working memory temporarily keeps information available and allows it to be mentally manipulated.",
+            "Working-memory capacity is limited, but the amount that can be handled depends on the material, prior knowledge, and task complexity.",
+            "Tasks become more demanding when several new, interdependent elements must be processed at the same time.",
+            "Prior knowledge and meaningful grouping can turn separate elements into a more manageable unit.",
+            "Writing intermediate steps, drawing diagrams, and dividing a task into clear stages can reduce working-memory demands.",
+            "True multitasking is limited during demanding thinking; what is called multitasking often involves rapid switching of attention.",
+            "Reducing notifications and preparing needed materials before starting can prevent avoidable interruptions.",
+            "Good instructional design segments information and directs attention toward important relationships."
+          ],
+          "sourceIds": [
+            "national-academies-processes"
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Memory and Knowledge Construction",
+          "content": [
+            "Memory is not a single storage container; different processes and systems contribute to retaining and using experience.",
+            "Encoding is the process through which experience and information are transformed into representations that may be used later.",
+            "Encoding quality depends on attention, understanding, prior knowledge, meaning, and the kind of processing involved.",
+            "Long-term memory includes semantic knowledge, episodic experiences, and procedural skills, which serve different functions.",
+            "Memory consolidation refers to the stabilization of new representations over time and can interact with sleep and the passage of time.",
+            "Retrieval reconstructs information with the help of cues; it is not usually a perfect, unchanged copy of the original experience.",
+            "Each act of remembering may improve access, but recall can also be influenced by context and later knowledge.",
+            "Organized, connected knowledge can make new learning easier because new information can attach to existing structures.",
+            "Feeling familiar with a text is not the same as being able to explain or retrieve it.",
+            "Memory should be assessed by asking learners to use information without relying on all the cues in the original source."
+          ],
+          "sourceIds": [
+            "national-academies-processes"
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "Foundational Theories and Models",
+          "content": [
+            "Information-processing models explain learning through processes such as attention, encoding, maintenance, and retrieval.",
+            "Cognitive Load Theory emphasizes working-memory limitations and the role of instructional design in managing mental demands.",
+            "Constructivist approaches explain how learners build knowledge by interpreting and organizing experience.",
+            "Sociocultural perspectives highlight the roles of interaction, language, tools, and cultural context in learning.",
+            "Self-regulated learning models treat planning, monitoring, and evaluating strategies as parts of the learning process.",
+            "Motivational models consider goal value, beliefs about capability, and a sense of belonging in the learning environment.",
+            "These theories are not necessarily competitors; each may explain a different part of learning.",
+            "A theoretical model is a simplification of reality and should not be mistaken for an exception-free law.",
+            "The use of a model should fit the subject, the learner's prior knowledge, and the educational objective.",
+            "An informed learner uses theories to choose strategies rather than following one fixed prescription blindly."
+          ],
+          "sourceIds": [
+            "skulmowski-xu-2022"
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "Evidence-Informed Principles",
+          "content": [
+            "Retrieval practice, or trying to recall information without seeing the answer, can strengthen retention.",
+            "Spaced review generally supports long-term retention better than concentrating all review into one session.",
+            "Specific and timely feedback shows learners what is correct and what needs revision.",
+            "Explaining relationships and the reasons behind concepts can deepen understanding, especially when explanations are checked for accuracy.",
+            "Interleaving different problem types can support problem identification and strategy selection, but timing matters.",
+            "Worked examples can help beginners by reducing aimless search and directing attention to essential steps.",
+            "Practice should have an appropriate level of difficulty; work that is too easy adds little new learning, while excessive difficulty can be confusing.",
+            "Low-stakes practice assessment can reveal the state of learning and provide opportunities to strengthen retrieval.",
+            "Useful methods should match the learning goal: remembering facts, understanding relationships, and transferring skills call for different forms of practice.",
+            "Research supports combining strategies and evaluating real outcomes, not relying on a method's pleasant feeling or attractive appearance."
+          ],
+          "sourceIds": [
+            "dunlosky-2013",
+            "roediger-karpicke-2006",
+            "cepeda-2006",
+            "donoghue-hattie-2021"
+          ]
+        },
+        {
+          "id": "section-8",
+          "title": "Metacognition and Self-Regulation",
+          "content": [
+            "Metacognition is awareness of one's thinking processes and the ability to monitor and regulate them.",
+            "Planning includes setting goals, estimating time, selecting resources, and anticipating possible difficulties.",
+            "Monitoring during study means checking whether an idea is truly understood or merely feels familiar.",
+            "Evaluation after practice involves comparing results with goals and identifying effective or ineffective strategies.",
+            "Accurate self-assessment should rely on tests, explanations from memory, and problem solving rather than confidence alone.",
+            "A self-regulated learner changes an ineffective approach and treats errors as information.",
+            "External feedback, such as a teacher's worked explanation, can make self-judgments more accurate.",
+            "Self-regulation skills develop over time and can be improved through instruction and practice.",
+            "A brief record of what was studied, what was difficult, and what comes next can help guide the process.",
+            "The goal of metacognition is realistic monitoring, not perfect control or self-blame for every mistake."
+          ],
+          "sourceIds": [
+            "national-academies-processes"
+          ]
+        },
+        {
+          "id": "section-9",
+          "title": "Individual Differences, Context, and Limitations",
+          "content": [
+            "Learners differ in prior knowledge, experience, language, interests, needs, and life circumstances.",
+            "Culture and social context can shape meaning, opportunities to participate, and ways of engaging with knowledge.",
+            "Motivation is related to goals, perceived value, a sense of capability, and the quality of the learning environment.",
+            "Emotion and stress can influence attention and decision making, but their effects vary by person and situation.",
+            "A strategy that works for one subject may not be equally suitable for a different task.",
+            "Group-level research findings do not guarantee that every individual will benefit to the same extent.",
+            "Laboratory studies allow greater control but may not represent all the complexity of classrooms or everyday life.",
+            "Classroom studies are valuable for their realism, although controlling every factor is more difficult.",
+            "Claims about fixed learning styles, a dominant brain hemisphere, or quick brain hacks should be evaluated against careful evidence.",
+            "The science of learning does not provide a final answer for every situation; it offers a framework for evidence-informed decisions."
+          ],
+          "sourceIds": [
+            "national-academies-hpl2-overview"
+          ]
+        },
+        {
+          "id": "section-10",
+          "title": "Practical Application and Synthesis",
+          "content": [
+            "Before starting, turn the learning goal into an observable action, such as explaining, comparing, or solving.",
+            "Activate relevant prior knowledge and identify foundational gaps before moving into complex material.",
+            "Divide new material into meaningful sections and make the relationships among those sections explicit.",
+            "After studying, close the source and retrieve or reconstruct important information in your own words.",
+            "Compare your response with a reliable source and correct errors specifically.",
+            "Spread later reviews across several sessions and adjust the intervals to difficulty and current mastery.",
+            "For deeper learning, apply what you have learned to new examples and situations.",
+            "Measure progress using evidence such as answer quality, problem-solving accuracy, and the ability to explain.",
+            "Treat sleep, rest, supportive relationships, and a suitable environment as part of learning conditions, not as separate concerns.",
+            "The central principle is to connect a clear goal, meaningful practice, retrieval, feedback, and continuous revision in one cycle."
+          ],
+          "sourceIds": [
+            "national-academies-knowledge",
+            "dunlosky-2013"
+          ]
+        }
+      ]
+    }
+  },
+  "topics": [
+    {
+      "id": "memory",
+      "title": {
+        "fa": "حافظه و فرایندهای آن",
+        "en": "Memory and Its Processes"
+      },
+      "description": {
+        "fa": "چگونگی رمزگذاری، تثبیت، نگهداری و بازیابی اطلاعات در حافظه.",
+        "en": "How information is encoded, consolidated, retained, and retrieved."
+      },
+      "level": "Beginner",
+      "content": {
+        "fa": [
+          "حافظه مجموعه‌ای از فرایندهاست که تجربه‌های گذشته را برای استفاده در موقعیت‌های بعدی در دسترس قرار می‌دهد.",
+          "رمزگذاری زمانی رخ می‌دهد که اطلاعات ادراک‌شده به بازنمایی ذهنی تبدیل شوند.",
+          "توجه و فهم معنا معمولاً به رمزگذاری بهتر از مواجهه سطحی با اطلاعات کمک می‌کنند.",
+          "حافظه کوتاه‌مدت و حافظه کاری به نگهداری موقت اطلاعات مربوط‌اند، اما حافظه کاری علاوه بر نگهداری، پردازش فعال را نیز در بر می‌گیرد.",
+          "حافظه بلندمدت شامل دانش معنایی، رویدادهای تجربه‌شده و مهارت‌های رویه‌ای است.",
+          "تثبیت حافظه به پایدارترشدن بازنمایی‌ها در طول زمان اشاره دارد و فرایندی یک‌مرحله‌ای نیست.",
+          "خواب می‌تواند در تثبیت برخی انواع حافظه نقش داشته باشد، اما خواب جایگزین مطالعه و تمرین نمی‌شود.",
+          "بازیابی با سرنخ‌های محیطی یا ذهنی آغاز می‌شود و ممکن است بازسازی‌گر باشد، نه بازپخش دقیق.",
+          "تمرین بازیابی و مرور فاصله‌دار می‌توانند دسترسی بلندمدت به اطلاعات را تقویت کنند.",
+          "برای سنجش واقعی حافظه، مطلب را بدون نگاه به منبع توضیح بده یا در مسئله‌ای تازه به کار ببر."
+        ],
+        "en": [
+          "Memory is a set of processes that makes past experience available for use in later situations.",
+          "Encoding occurs when perceived information is transformed into a mental representation.",
+          "Attention and meaningful understanding generally support encoding better than superficial exposure.",
+          "Short-term memory and working memory concern temporary information maintenance, but working memory also includes active processing.",
+          "Long-term memory includes semantic knowledge, experienced events, and procedural skills.",
+          "Consolidation refers to the increasing stability of representations over time; it is not a single-step event.",
+          "Sleep can contribute to the consolidation of some forms of memory, but it does not replace study or practice.",
+          "Retrieval is prompted by environmental or mental cues and can be reconstructive rather than an exact replay.",
+          "Retrieval practice and spaced review can strengthen long-term access to information.",
+          "To check memory meaningfully, explain the material without the source or apply it to a new problem."
+        ]
+      },
+      "sourceIds": [
+        "national-academies-processes"
+      ]
+    },
+    {
+      "id": "working-memory",
+      "title": {
+        "fa": "حافظه کاری",
+        "en": "Working Memory"
+      },
+      "description": {
+        "fa": "سامانه محدود نگهداری و پردازش موقت اطلاعات هنگام فکرکردن و حل مسئله.",
+        "en": "The limited system for temporarily holding and processing information during thinking and problem solving."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "حافظه کاری اطلاعات را برای مدتی کوتاه در دسترس نگه می‌دارد تا فرد بتواند روی آن‌ها فکر کند.",
+          "این سامانه هنگام محاسبه ذهنی، خواندن جمله پیچیده، دنبال‌کردن دستورالعمل و حل مسئله فعال است.",
+          "ظرفیت آن محدود است و با پیچیدگی تکلیف، میزان آشنایی و دانش قبلی تغییر می‌کند.",
+          "نباید ظرفیت حافظه کاری را به یک عدد ثابت و یکسان برای همه افراد فروکاست.",
+          "وقتی چند عنصر تازه و به‌هم‌وابسته هم‌زمان مطرح می‌شوند، احتمال فشار شناختی بیشتر می‌شود.",
+          "گروه‌بندی معنادار اطلاعات می‌تواند چند جزء را به یک واحد آشنا تبدیل کند.",
+          "نوشتن مراحل میانی، رسم شکل و استفاده از مثال می‌تواند نیاز به نگهداری هم‌زمان اطلاعات را کم کند.",
+          "وقفه و جابه‌جایی توجه ممکن است بخشی از منابع لازم برای ادامه فعالیت را مصرف کند.",
+          "آموزش مرحله‌ای و حذف جزئیات نامرتبط می‌تواند پردازش را قابل مدیریت‌تر سازد.",
+          "هنگام مطالعه دشوار، مسئله را به گام‌های کوچک تقسیم کن و هر گام را پیش از ادامه بررسی کن."
+        ],
+        "en": [
+          "Working memory keeps information available briefly so that a person can think and operate on it.",
+          "It is engaged in mental arithmetic, reading complex sentences, following instructions, and solving problems.",
+          "Its capacity is limited and varies with task complexity, familiarity, and prior knowledge.",
+          "Working-memory capacity should not be reduced to one fixed number that applies equally to everyone.",
+          "When several new and interdependent elements must be handled at once, cognitive demands are likely to increase.",
+          "Meaningful grouping can turn several separate elements into one familiar unit.",
+          "Writing intermediate steps, drawing diagrams, and using examples can reduce the need to hold everything simultaneously.",
+          "Interruptions and attention switching may consume resources needed to continue the task.",
+          "Stepwise instruction and removal of irrelevant details can make processing more manageable.",
+          "During difficult study, divide a problem into small steps and check each step before moving on."
+        ]
+      },
+      "sourceIds": [
+        "national-academies-processes",
+        "skulmowski-xu-2022"
+      ]
+    },
+    {
+      "id": "metacognition",
+      "title": {
+        "fa": "فراشناخت و پایش یادگیری",
+        "en": "Metacognition and Learning Monitoring"
+      },
+      "description": {
+        "fa": "آگاهی از شیوه فکرکردن و تنظیم آگاهانه مسیر یادگیری.",
+        "en": "Awareness of thinking processes and deliberate regulation of learning."
+      },
+      "level": "Advanced",
+      "content": {
+        "fa": [
+          "فراشناخت یعنی آگاهی از فرایندهای شناختی خود و توانایی نظارت و تنظیم آن‌ها.",
+          "برنامه‌ریزی، پایش و ارزیابی سه فعالیت مهم در یادگیری خودتنظیم هستند.",
+          "برنامه‌ریزی با تعیین هدف و انتخاب راهبرد مناسب آغاز می‌شود.",
+          "پایش یعنی در طول کار بررسی کنی که آیا واقعاً مفهوم را می‌فهمی یا فقط آن را آشنا می‌بینی.",
+          "ارزیابی پس از تمرین کمک می‌کند راهبردهای مؤثر را حفظ و راهبردهای ناکارآمد را تغییر دهی.",
+          "احساس روان‌بودن هنگام دوباره‌خوانی، به‌تنهایی نشانه تسلط نیست.",
+          "آزمون از خود، توضیح بدون متن و حل نمونه تازه شواهد معتبرتری از فهم فراهم می‌کنند.",
+          "بازخورد دقیق می‌تواند تفاوت میان خطای مفهومی و خطای بی‌دقتی را روشن کند.",
+          "فراشناخت با تمرین و آموزش قابل بهبود است و در طول رشد تغییر می‌کند.",
+          "پس از هر جلسه سه مورد را ثبت کن: چه آموختی، چه چیزی هنوز مبهم است و قدم بعدی چیست."
+        ],
+        "en": [
+          "Metacognition is awareness of one's cognitive processes and the ability to monitor and regulate them.",
+          "Planning, monitoring, and evaluation are important activities in self-regulated learning.",
+          "Planning begins by setting a goal and choosing an appropriate strategy.",
+          "Monitoring means checking during a task whether you truly understand an idea or merely find it familiar.",
+          "Evaluation after practice helps retain effective strategies and revise ineffective ones.",
+          "Feeling fluent while rereading is not, by itself, evidence of mastery.",
+          "Self-testing, explaining without notes, and solving a new example provide stronger evidence of understanding.",
+          "Specific feedback can help distinguish a conceptual error from a careless mistake.",
+          "Metacognition can improve through instruction and practice and changes during development.",
+          "After each session, record three things: what you learned, what remains unclear, and the next step."
+        ]
+      },
+      "sourceIds": [
+        "national-academies-processes"
+      ]
+    },
+    {
+      "id": "cognitive-load",
+      "title": {
+        "fa": "بار شناختی",
+        "en": "Cognitive Load"
+      },
+      "description": {
+        "fa": "تقاضاهای پردازشی تکلیف و نقش آن‌ها در طراحی آموزش قابل فهم.",
+        "en": "The processing demands of a task and their implications for understandable instruction."
+      },
+      "level": "Advanced",
+      "content": {
+        "fa": [
+          "بار شناختی به میزان منابع ذهنی موردنیاز برای پردازش یک تکلیف اشاره دارد.",
+          "نظریه بار شناختی بر محدودیت حافظه کاری در پردازش اطلاعات تازه و پیچیده تأکید می‌کند.",
+          "پیچیدگی ذاتی موضوع به تعداد و تعامل عناصر ضروری برای فهم آن وابسته است.",
+          "ارائه نامنظم، اطلاعات تکراری یا جزئیات غیرضروری می‌تواند بار نامرتبط ایجاد کند.",
+          "دانش قبلی می‌تواند بار پردازش را کاهش دهد، زیرا برخی رابطه‌ها از پیش برای فرد آشنا هستند.",
+          "تقسیم موضوع پیچیده به بخش‌های منسجم به پردازش مرحله‌ای کمک می‌کند.",
+          "مثال حل‌شده می‌تواند برای تازه‌کاران مفید باشد، چون نیاز به حدس‌زدن مسیر حل را کم می‌کند.",
+          "حذف همه دشواری‌ها هدف نیست؛ یادگیرنده باید برای پردازش و تمرین اصلی تلاش کند.",
+          "طراحی مناسب به سطح دانش مخاطب وابسته است و یک توضیح واحد برای همه سطح‌ها کافی نیست.",
+          "هنگام ساخت جزوه، مراحل را روشن کن، عناصر مهم را کنار هم نشان بده و تزئینات حواس‌پرت‌کن را محدود کن."
+        ],
+        "en": [
+          "Cognitive load refers to the mental processing demands required by a task.",
+          "Cognitive Load Theory emphasizes working-memory limitations when processing new and complex information.",
+          "The intrinsic complexity of a topic depends on the number and interaction of elements needed for understanding.",
+          "Disorganized presentation, redundant information, or unnecessary details can create extraneous processing demands.",
+          "Prior knowledge can reduce processing demands because some relationships are already familiar.",
+          "Dividing a complex topic into coherent sections supports stepwise processing.",
+          "Worked examples can help beginners because they reduce the need to guess the solution path.",
+          "The goal is not to remove all challenge; learners still need to engage in the essential thinking and practice.",
+          "Good design depends on the audience's level of knowledge; one explanation may not fit every level.",
+          "When creating notes, clarify the steps, place related elements together, and limit distracting decoration."
+        ]
+      },
+      "sourceIds": [
+        "skulmowski-xu-2022"
+      ]
+    },
+    {
+      "id": "attention",
+      "title": {
+        "fa": "توجه و توجه انتخابی",
+        "en": "Attention and Selective Attention"
+      },
+      "description": {
+        "fa": "چگونگی انتخاب اطلاعات مهم و مدیریت حواس‌پرتی در جریان یادگیری.",
+        "en": "How relevant information is selected and distractions are managed during learning."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "توجه به فرد کمک می‌کند برخی اطلاعات را برای پردازش اولویت‌بندی کند.",
+          "در محیط شلوغ، محرک‌های مختلف برای جلب توجه با یکدیگر رقابت می‌کنند.",
+          "توجه انتخابی یعنی تمرکز بر اطلاعات مرتبط و کنارگذاشتن محرک‌های کم‌اهمیت.",
+          "توجه پایدار برای انجام تکالیف طولانی به نگهداری هدف و بازگشت پس از وقفه نیاز دارد.",
+          "تغییر مکرر میان چند کار می‌تواند پیوستگی مطالعه و دقت را کاهش دهد.",
+          "اعلان‌ها و پیام‌ها حتی وقتی پاسخ داده نمی‌شوند ممکن است توجه را از هدف اصلی منحرف کنند.",
+          "داشتن هدف مشخص به مغز کمک می‌کند اطلاعات مرتبط را بهتر تشخیص دهد.",
+          "وقفه‌های برنامه‌ریزی‌شده با وقفه‌های ناخواسته و پی‌درپی یکسان نیستند.",
+          "محیط آرام برای همه ضروری نیست، اما کاهش محرک‌های نامرتبط معمولاً تصمیم‌گیری را آسان‌تر می‌کند.",
+          "پیش از مطالعه، یک هدف روشن تعیین کن و عوامل مزاحم قابل کنترل را دور از دسترس قرار بده."
+        ],
+        "en": [
+          "Attention helps a person prioritize some information for processing.",
+          "In a busy environment, different stimuli compete to capture attention.",
+          "Selective attention means focusing on relevant information while filtering less relevant signals.",
+          "Sustained attention during long tasks requires maintaining a goal and returning to it after interruptions.",
+          "Frequent switching among tasks can reduce continuity and accuracy during study.",
+          "Notifications and messages may divert attention even when they are not answered.",
+          "A clear goal helps the learner identify which information is relevant.",
+          "Planned breaks are not the same as repeated, unplanned interruptions.",
+          "A quiet environment is not essential for everyone, but reducing irrelevant stimuli often makes focus easier.",
+          "Before studying, set one clear goal and move controllable distractions out of reach."
+        ]
+      },
+      "sourceIds": [
+        "national-academies-processes"
+      ]
+    },
+    {
+      "id": "neuroplasticity",
+      "title": {
+        "fa": "انعطاف‌پذیری عصبی و یادگیری",
+        "en": "Neural Plasticity and Learning"
+      },
+      "description": {
+        "fa": "چگونگی تغییر و سازگاری دستگاه عصبی در پاسخ به تجربه و تمرین.",
+        "en": "How the nervous system changes and adapts in response to experience and practice."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "انعطاف‌پذیری عصبی به توان دستگاه عصبی برای تغییر ساختاری یا کارکردی در پاسخ به تجربه گفته می‌شود.",
+          "یادگیری مهارت‌ها با تغییر در الگوهای فعالیت و ارتباط شبکه‌های عصبی همراه است.",
+          "این تغییرها در سطح سلولی و شبکه‌ای رخ می‌دهند و همیشه به شکل یکسان قابل مشاهده نیستند.",
+          "انعطاف‌پذیری در سراسر زندگی ادامه دارد، اما روند رشد و سازگاری با سن و تجربه تفاوت می‌کند.",
+          "تمرین تکرارشونده و هدفمند می‌تواند به پایدارشدن مهارت کمک کند.",
+          "فقط تعداد تکرار کافی نیست؛ کیفیت تمرین، دشواری مناسب و بازخورد نیز اهمیت دارند.",
+          "اشتباه‌کردن بخشی از یادگیری است، به شرط آنکه خطا شناسایی و اصلاح شود.",
+          "ادعای اینکه یک تمرین خاص فوراً مغز را متحول می‌کند، اغراق‌آمیز است.",
+          "تغییر مغزی با هوش، موفقیت یا تسلط کامل یکسان نیست و نباید بیش از حد تفسیر شود.",
+          "برای رشد مهارت، تمرین منظم، هدف روشن و فرصت استراحت را در یک برنامه پایدار ترکیب کن."
+        ],
+        "en": [
+          "Neural plasticity is the nervous system's capacity for structural or functional change in response to experience.",
+          "Skill learning is associated with changes in activity patterns and connections across neural networks.",
+          "These changes occur at cellular and network levels and are not always visible in the same way.",
+          "Plasticity continues across life, although development and adaptation vary with age and experience.",
+          "Repeated, purposeful practice can contribute to the stabilization of a skill.",
+          "Repetition alone is not enough; practice quality, suitable challenge, and feedback also matter.",
+          "Errors are part of learning when they are identified and corrected.",
+          "Claims that one specific exercise immediately transforms the brain are exaggerated.",
+          "Brain change is not the same as intelligence, success, or complete mastery and should not be overinterpreted.",
+          "To develop a skill, combine regular practice, a clear goal, and opportunities for rest in a sustainable plan."
+        ]
+      },
+      "sourceIds": [
+        "national-academies-hpl2-overview"
+      ]
+    },
+    {
+      "id": "learning-vs-performance",
+      "title": {
+        "fa": "تفاوت یادگیری و عملکرد",
+        "en": "Learning Versus Performance"
+      },
+      "description": {
+        "fa": "چرا موفقیت فوری هنگام تمرین همیشه به معنی یادگیری پایدار نیست.",
+        "en": "Why immediate success during practice does not always indicate durable learning."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "عملکرد نشان می‌دهد فرد در یک زمان و موقعیت مشخص چگونه عمل می‌کند.",
+          "یادگیری به تغییر نسبتاً پایدارتری در دانش یا توانایی اشاره دارد که بعداً قابل استفاده باشد.",
+          "راهنمایی زیاد می‌تواند عملکرد تمرین را بهتر نشان دهد، بدون آنکه یادگیری مستقل را تضمین کند.",
+          "تمرین سخت‌تر ممکن است در لحظه خطاهای بیشتری ایجاد کند، اما گاهی برای یادداری یا انتقال مفیدتر است.",
+          "برای تشخیص یادگیری، فقط به نتیجه همان جلسه نگاه نکن؛ عملکرد با تأخیر را هم بررسی کن.",
+          "آزمون بدون جزوه نشان می‌دهد فرد تا چه اندازه می‌تواند مستقل بازیابی کند.",
+          "کاربرد مفهوم در مسئله‌ای تازه نشانه‌ای از فهم فراتر از تقلید مثال قبلی است.",
+          "اعتمادبه‌نفس و احساس روانی در زمان مطالعه ممکن است با تسلط واقعی هم‌خوان نباشند.",
+          "سنجش باید با هدف هماهنگ باشد؛ حفظ واقعیت و حل مسئله معیارهای یکسانی ندارند.",
+          "پس از تمرین، یک آزمون با فاصله زمانی و یک مسئله متفاوت برای بررسی یادگیری در نظر بگیر."
+        ],
+        "en": [
+          "Performance describes how a person acts at a particular time and in a particular situation.",
+          "Learning refers to a relatively lasting change in knowledge or capability that can be used later.",
+          "Extensive guidance can make practice performance look strong without guaranteeing independent learning.",
+          "More challenging practice may produce more errors in the moment yet sometimes support retention or transfer.",
+          "To judge learning, do not look only at the same session; examine delayed performance as well.",
+          "A test without notes shows how independently a learner can retrieve information.",
+          "Applying an idea to a new problem can indicate understanding beyond copying a previous example.",
+          "Confidence and a feeling of fluency during study may not match actual mastery.",
+          "Assessment should match the goal; factual recall and problem solving are not identical measures.",
+          "After practice, include a delayed test and a different problem to examine learning."
+        ]
+      },
+      "sourceIds": [
+        "dunlosky-2013",
+        "roediger-karpicke-2006"
+      ]
+    },
+    {
+      "id": "prior-knowledge",
+      "title": {
+        "fa": "دانش پیشین و طرح‌واره‌ها",
+        "en": "Prior Knowledge and Schemas"
+      },
+      "description": {
+        "fa": "چگونگی کمک یا مانع‌شدن دانسته‌های قبلی در فهم اطلاعات تازه.",
+        "en": "How existing knowledge can support or interfere with understanding new information."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "دانش پیشین شامل مفاهیم، تجربه‌ها و مهارت‌هایی است که فرد پیش از یادگیری تازه در اختیار دارد.",
+          "اطلاعات جدید زمانی بهتر فهمیده می‌شوند که به دانسته‌های مرتبط پیوند بخورند.",
+          "طرح‌واره‌ها ساختارهای سازمان‌یافته دانش هستند که به تفسیر و دسته‌بندی اطلاعات کمک می‌کنند.",
+          "دانش قبلی می‌تواند توجه را به ویژگی‌های مهم هدایت و پردازش را کارآمدتر کند.",
+          "پیش‌دانسته نادرست نیز ممکن است باعث برداشت غلط یا مقاومت در برابر توضیح تازه شود.",
+          "معلم یا یادگیرنده باید پیش‌فرض‌ها و تصورهای اولیه را آشکار کند.",
+          "پرسش‌هایی مانند «از این موضوع چه می‌دانم؟» می‌توانند دانش قبلی را فعال کنند.",
+          "مثال‌های متعدد کمک می‌کنند مفهوم از یک نمونه خاص جدا و رابطه اصلی آن روشن شود.",
+          "مقایسه دو مفهوم مشابه می‌تواند تفاوت‌های پنهان را آشکار کند.",
+          "پیش از فصل جدید، چند مفهوم پایه را مرور کن و تصورهای نادرست را با شواهد اصلاح کن."
+        ],
+        "en": [
+          "Prior knowledge includes concepts, experiences, and skills that a learner already has before new learning.",
+          "New information is often understood more easily when it connects to relevant existing knowledge.",
+          "Schemas are organized knowledge structures that support the interpretation and categorization of information.",
+          "Prior knowledge can direct attention to important features and make processing more efficient.",
+          "Incorrect prior beliefs can also produce misunderstandings or resistance to new explanations.",
+          "Teachers and learners should make assumptions and initial conceptions visible.",
+          "Questions such as “What do I already know about this?” can activate relevant knowledge.",
+          "Multiple examples help separate a concept from one specific case and clarify its underlying relationship.",
+          "Comparing similar concepts can reveal differences that are otherwise easy to miss.",
+          "Before a new chapter, review its foundations and use evidence to correct misconceptions."
+        ]
+      },
+      "sourceIds": [
+        "national-academies-knowledge"
+      ]
+    },
+    {
+      "id": "encoding-consolidation-retrieval",
+      "title": {
+        "fa": "رمزگذاری، تثبیت و بازیابی",
+        "en": "Encoding, Consolidation, and Retrieval"
+      },
+      "description": {
+        "fa": "سه فرایند کلیدی در تبدیل تجربه به دانشی که بعداً قابل استفاده باشد.",
+        "en": "Three key processes involved in turning experience into knowledge that can be used later."
+      },
+      "level": "Advanced",
+      "content": {
+        "fa": [
+          "رمزگذاری اطلاعات را به بازنمایی ذهنی تبدیل می‌کند که امکان نگهداری و استفاده بعدی را دارد.",
+          "رمزگذاری سطحی ممکن است به ویژگی ظاهری واژه توجه کند، درحالی‌که پردازش عمیق‌تر معنا و رابطه‌ها را بررسی می‌کند.",
+          "توجه، دانش قبلی و هدف یادگیری بر نوع رمزگذاری اثر می‌گذارند.",
+          "تثبیت به فرایندهایی گفته می‌شود که بازنمایی‌های تازه را در طول زمان پایدارتر می‌کنند.",
+          "تثبیت با تمرین و فاصله زمانی تعامل دارد و در برخی انواع حافظه با خواب پیوند دارد.",
+          "بازیابی زمانی رخ می‌دهد که فرد اطلاعات را با کمک سرنخ‌ها از حافظه بازسازی کند.",
+          "سؤال، مثال و مسئله می‌توانند سرنخ بازیابی باشند.",
+          "بازیابی موفق می‌تواند دسترسی آینده را تقویت کند، به‌ویژه وقتی در چند نوبت انجام شود.",
+          "بازخورد پس از بازیابی کمک می‌کند پاسخ ناقص یا نادرست اصلاح شود.",
+          "چرخه‌ای از فهم، بازیابی، بازخورد و مرور فاصله‌دار برای یادگیری پایدار مفید است."
+        ],
+        "en": [
+          "Encoding transforms information into a mental representation that can be retained and used later.",
+          "Shallow encoding may focus on the surface features of a word, while deeper processing examines meaning and relationships.",
+          "Attention, prior knowledge, and the learning goal influence how information is encoded.",
+          "Consolidation refers to processes that make new representations more stable over time.",
+          "Consolidation interacts with practice and time and is linked with sleep for some forms of memory.",
+          "Retrieval occurs when a person reconstructs information from memory with the help of cues.",
+          "A question, example, or problem can serve as a retrieval cue.",
+          "Successful retrieval can strengthen future access, especially when repeated across separate sessions.",
+          "Feedback after retrieval helps correct incomplete or inaccurate responses.",
+          "A cycle of understanding, retrieval, feedback, and spaced review can support durable learning."
+        ]
+      },
+      "sourceIds": [
+        "national-academies-processes",
+        "roediger-karpicke-2006"
+      ]
+    },
+    {
+      "id": "feedback-and-error",
+      "title": {
+        "fa": "بازخورد، خطا و اصلاح",
+        "en": "Feedback, Errors, and Correction"
+      },
+      "description": {
+        "fa": "نقش اطلاعات اصلاحی در تشخیص فاصله میان پاسخ فعلی و هدف یادگیری.",
+        "en": "How corrective information helps identify the gap between current performance and a learning goal."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "خطا نشان می‌دهد پاسخ یا روش فعلی با هدف موردنظر چه تفاوتی دارد.",
+          "بازخورد زمانی مفیدتر است که مشخص، مرتبط با هدف و قابل استفاده برای گام بعدی باشد.",
+          "گفتن صرفِ «درست» یا «غلط» همیشه برای فهم دلیل خطا کافی نیست.",
+          "بازخورد می‌تواند به پاسخ، راهبرد حل، فهم مفهوم یا مدیریت فرایند یادگیری مربوط باشد.",
+          "اصلاح باید پس از بررسی دلیل خطا انجام شود، نه فقط با حفظ پاسخ صحیح.",
+          "خطاهای مفهومی با خطاهای محاسباتی یا بی‌دقتی به تمرین یکسان نیاز ندارند.",
+          "یادگیرنده باید فرصت داشته باشد پس از دریافت بازخورد دوباره تلاش کند.",
+          "پاسخ‌نامه تشریحی می‌تواند راه رسیدن به پاسخ را روشن کند، نه فقط نتیجه نهایی را.",
+          "بازخورد بیش از حد کلی یا دیرهنگام ممکن است اثر کمتری داشته باشد.",
+          "دفتر خطاها را با سه ستون بساز: نوع خطا، علت احتمالی و اقدام اصلاحی."
+        ],
+        "en": [
+          "An error shows how the current answer or strategy differs from the intended goal.",
+          "Feedback is more useful when it is specific, goal-related, and actionable for the next step.",
+          "Simply saying “right” or “wrong” is not always enough to explain why an error occurred.",
+          "Feedback can address an answer, a problem-solving strategy, conceptual understanding, or learning management.",
+          "Correction should follow an examination of the error's cause rather than memorizing the correct answer alone.",
+          "Conceptual errors, calculation errors, and careless mistakes do not require identical practice.",
+          "Learners need an opportunity to try again after receiving feedback.",
+          "A worked solution can clarify the path to an answer, not merely reveal the final result.",
+          "Feedback that is too general or delayed may have less impact.",
+          "Create an error log with three columns: error type, likely cause, and corrective action."
+        ]
+      },
+      "sourceIds": [
+        "dunlosky-2013",
+        "roediger-karpicke-2006"
+      ]
+    },
+    {
+      "id": "forgetting",
+      "title": {
+        "fa": "فراموشی و ماندگاری حافظه",
+        "en": "Forgetting and Memory Retention"
+      },
+      "description": {
+        "fa": "چرا دسترسی به اطلاعات با گذشت زمان تغییر می‌کند و چگونه می‌توان آن را تقویت کرد.",
+        "en": "Why access to information changes over time and how it can be strengthened."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "فراموشی به کاهش دسترسی یا ناتوانی در بازیابی اطلاعاتی گفته می‌شود که پیش‌تر آموخته شده‌اند.",
+          "فراموشی همیشه به معنی پاک‌شدن کامل رد حافظه نیست؛ گاهی سرنخ مناسب در دسترس نیست.",
+          "تداخل اطلاعات مشابه می‌تواند یادآوری را دشوار کند.",
+          "مرور فشرده ممکن است احساس تسلط کوتاه‌مدت ایجاد کند، اما ماندگاری بلندمدت را تضمین نمی‌کند.",
+          "مرور فاصله‌دار فرصت بازیابی را در زمان‌های جدا فراهم می‌کند.",
+          "تمرین بازیابی به جای نگاه مکرر به پاسخ، فرد را وادار می‌کند مسیر دسترسی به اطلاعات را تمرین کند.",
+          "میزان فاصله مناسب میان مرورها به زمان هدف، دشواری مطلب و میزان موفقیت قبلی بستگی دارد.",
+          "مفاهیم مهم را در زمینه‌ها و مثال‌های گوناگون تمرین کن تا پیوندهای بیشتری شکل بگیرد.",
+          "همه فراموشی‌ها زیان‌آور نیستند؛ یادگیری همچنین به تشخیص اطلاعات مرتبط از نامرتبط نیاز دارد.",
+          "برای مرور، مطالب را در بازه‌های جداگانه بازیابی کن و زمان مرور بعدی را بر اساس خطاها تنظیم کن."
+        ],
+        "en": [
+          "Forgetting is a reduction in access to, or inability to retrieve, information learned earlier.",
+          "Forgetting does not always mean that a memory trace has been completely erased; an appropriate cue may be unavailable.",
+          "Interference from similar information can make recall more difficult.",
+          "Cramming may create a short-term feeling of mastery but does not guarantee long-term retention.",
+          "Spaced review provides retrieval opportunities at separate points in time.",
+          "Retrieval practice makes learners exercise access to information instead of repeatedly looking at the answer.",
+          "Useful intervals depend on the retention goal, material difficulty, and previous retrieval success.",
+          "Practise important concepts with varied contexts and examples to build more connections.",
+          "Not all forgetting is harmful; learning also requires distinguishing relevant from irrelevant information.",
+          "Retrieve material across separate sessions and adjust the next review based on errors."
+        ]
+      },
+      "sourceIds": [
+        "cepeda-2006",
+        "dunlosky-2013"
+      ]
+    },
+    {
+      "id": "transfer-learning",
+      "title": {
+        "fa": "انتقال یادگیری به موقعیت تازه",
+        "en": "Transfer of Learning to New Situations"
+      },
+      "description": {
+        "fa": "توانایی استفاده از دانش و مهارت آموخته‌شده در مسئله یا زمینه‌ای متفاوت.",
+        "en": "The ability to use acquired knowledge and skills in a different problem or context."
+      },
+      "level": "Advanced",
+      "content": {
+        "fa": [
+          "انتقال یادگیری یعنی استفاده از دانش یا مهارتی که در یک موقعیت آموخته شده، در موقعیت دیگر.",
+          "انتقال نزدیک میان موقعیت‌های مشابه رخ می‌دهد و انتقال دور به تفاوت‌های بیشتری میان زمینه‌ها نیاز دارد.",
+          "یادگیری یک قاعده در یک نمونه، به‌تنهایی تضمین نمی‌کند که فرد آن را در مسئله تازه تشخیص دهد.",
+          "فهم اصول زیرین به کاربرد مفهوم در شرایط متفاوت کمک می‌کند.",
+          "مقایسه مثال‌های متنوع می‌تواند ویژگی مشترک و تفاوت‌های مهم را آشکار کند.",
+          "دانش قبلی گاهی انتقال مثبت ایجاد می‌کند و گاهی با فعال‌کردن تصور نادرست مانع یادگیری می‌شود.",
+          "برای انتقال، یادگیرنده باید تشخیص دهد چه زمانی و چرا یک اصل قابل استفاده است.",
+          "تمرین در بیش از یک زمینه می‌تواند انعطاف‌پذیری کاربرد دانش را افزایش دهد.",
+          "حل مسئله تازه معیار کامل و یگانه‌ای نیست، اما شواهد مهمی از فهم قابل انتقال فراهم می‌کند.",
+          "پس از یادگیری هر مفهوم، یک مثال متفاوت بساز و توضیح بده چرا همان اصل در آن کاربرد دارد."
+        ],
+        "en": [
+          "Transfer of learning is the use of knowledge or a skill acquired in one situation in another situation.",
+          "Near transfer occurs between similar situations, while far transfer involves greater differences between contexts.",
+          "Learning a rule in one example does not by itself guarantee that a learner will recognize it in a new problem.",
+          "Understanding underlying principles helps a concept be applied under different conditions.",
+          "Comparing varied examples can reveal shared features and important differences.",
+          "Prior knowledge can support positive transfer or hinder learning when it activates a misconception.",
+          "For transfer, learners must recognize when and why a principle applies.",
+          "Practice across more than one context can increase flexibility in using knowledge.",
+          "A new problem is not the only measure of transfer, but it provides important evidence of flexible understanding.",
+          "After learning a concept, create a different example and explain why the same principle applies."
+        ]
+      },
+      "sourceIds": [
+        "national-academies-knowledge"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "national-academies-hpl2-overview",
+      "authors": "National Academies of Sciences, Engineering, and Medicine",
+      "year": 2018,
+      "title": "How People Learn II: Learners, Contexts, and Cultures",
+      "type": "Research synthesis / consensus report",
+      "url": "https://www.nationalacademies.org/projects/DBASSE-BBCSS-13-06/publication/24783",
+      "doi": "10.17226/24783",
+      "supports": [
+        "lifelong learning and brain development",
+        "individual and cultural contexts",
+        "memory and cognition",
+        "metacognition and self-regulation"
+      ]
+    },
+    {
+      "id": "national-academies-processes",
+      "authors": "National Academies of Sciences, Engineering, and Medicine",
+      "year": 2018,
+      "title": "How People Learn II — Chapter 4: Processes That Support Learning",
+      "type": "Research synthesis chapter",
+      "url": "https://www.nationalacademies.org/read/24783/chapter/6",
+      "doi": "10.17226/24783",
+      "supports": [
+        "attention",
+        "working memory",
+        "memory encoding consolidation and retrieval",
+        "metacognition"
+      ]
+    },
+    {
+      "id": "national-academies-knowledge",
+      "authors": "National Academies of Sciences, Engineering, and Medicine",
+      "year": 2018,
+      "title": "How People Learn II — Chapter 5: Knowledge and Reasoning",
+      "type": "Research synthesis chapter",
+      "url": "https://www.nationalacademies.org/read/24783/chapter/7",
+      "doi": "10.17226/24783",
+      "supports": [
+        "prior knowledge",
+        "knowledge integration",
+        "reasoning",
+        "transfer"
+      ]
+    },
+    {
+      "id": "dunlosky-2013",
+      "authors": "John Dunlosky, Katherine A. Rawson, Elizabeth J. Marsh, Mitchell J. Nathan, and Daniel T. Willingham",
+      "year": 2013,
+      "title": "Improving Students’ Learning With Effective Learning Techniques",
+      "type": "Research review",
+      "journal": "Psychological Science in the Public Interest",
+      "volume": "14",
+      "issue": "1",
+      "pages": "4–58",
+      "url": "https://www.psychologicalscience.org/journals/pspi/1529100612453266/",
+      "doi": "10.1177/1529100612453266",
+      "supports": [
+        "practice testing",
+        "distributed practice",
+        "interleaving",
+        "limits of rereading and highlighting"
+      ]
+    },
+    {
+      "id": "roediger-karpicke-2006",
+      "authors": "Henry L. Roediger and Jeffrey D. Karpicke",
+      "year": 2006,
+      "title": "Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention",
+      "type": "Experimental research",
+      "journal": "Psychological Science",
+      "volume": "17",
+      "issue": "3",
+      "pages": "249–255",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+      "doi": "10.1111/j.1467-9280.2006.01693.x",
+      "supports": [
+        "retrieval practice",
+        "testing effect",
+        "long-term retention"
+      ]
+    },
+    {
+      "id": "cepeda-2006",
+      "authors": "Nicholas J. Cepeda, Harold Pashler, Edward Vul, John T. Wixted, and Doug Rohrer",
+      "year": 2006,
+      "title": "Distributed Practice in Verbal Recall Tasks: A Review and Quantitative Synthesis",
+      "type": "Meta-analysis",
+      "journal": "Psychological Bulletin",
+      "volume": "132",
+      "issue": "3",
+      "pages": "354–380",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+      "doi": "10.1037/0033-2909.132.3.354",
+      "supports": [
+        "spacing effect",
+        "review intervals",
+        "long-term retention"
+      ]
+    },
+    {
+      "id": "donoghue-hattie-2021",
+      "authors": "G. M. Donoghue and John A. C. Hattie",
+      "year": 2021,
+      "title": "A Meta-Analysis of Ten Learning Techniques",
+      "type": "Meta-analysis",
+      "journal": "Frontiers in Education",
+      "volume": "6",
+      "url": "https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2021.581216/full",
+      "doi": "10.3389/feduc.2021.581216",
+      "supports": [
+        "comparative evidence on learning techniques"
+      ]
+    },
+    {
+      "id": "skulmowski-xu-2022",
+      "authors": "Alexander Skulmowski and Kate Man Xu",
+      "year": 2022,
+      "title": "Understanding Cognitive Load in Digital and Online Learning: A New Perspective on Extraneous Cognitive Load",
+      "type": "Review article",
+      "journal": "Educational Psychology Review",
+      "volume": "34",
+      "pages": "171–196",
+      "url": "https://link.springer.com/article/10.1007/s10648-021-09624-7",
+      "doi": "10.1007/s10648-021-09624-7",
+      "supports": [
+        "cognitive load",
+        "instructional design",
+        "digital learning"
+      ]
+    }
+  ],
+  "editorialNotes": {
+    "fa": [
+      "این بسته محتوای قلمرو اول است و جایگزین فایل نقشه راه ۱۲ حوزه‌ای knowledge-base.json نیست.",
+      "چهار شناسه memory، working-memory، metacognition و cognitive-load با مقاله‌های موجود سایت هم‌خوان هستند؛ برای جلوگیری از تکرار باید نسخه‌های کوتاه فعلی آن‌ها با این محتوای توسعه‌یافته جایگزین شوند.",
+      "زیرموضوع‌های active recall و spaced repetition در حال حاضر در قلمرو Learning Methods قرار دارند؛ در این فصل فقط ارتباط علمی آن‌ها توضیح داده شده است تا ساختار ده قلمرو حفظ شود.",
+      "محتوا بر پایه منابع فهرست‌شده نوشته شده است؛ این بسته متن آموزشی است و نقل‌قول مستقیم از منابع نیست."
+    ],
+    "en": [
+      "This is the content pack for the first of the original ten domains; it does not replace the separate 12-category knowledge-base.json roadmap.",
+      "The IDs memory, working-memory, metacognition, and cognitive-load correspond to existing site articles; their shorter versions should be replaced rather than duplicated.",
+      "Active recall and spaced repetition currently belong to the Learning Methods domain; this chapter explains their scientific connections without moving those topics or changing the ten-domain structure.",
+      "The educational content is based on the listed references and is paraphrased rather than reproduced as direct quotations."
+    ]
+  }
+}
