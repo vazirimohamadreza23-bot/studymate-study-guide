@@ -714,7 +714,7 @@ function filterCategory(id,scroll=true){
  const filtered=articles.filter(a=>a.cat===id);
  renderArticles(filtered);
  showPage("explore");
- document.getElementById("allArticles").scrollIntoView({behavior:"smooth",block:"start"});
+ document.getElementById("allArticles
 }
 function searchArticles(query){
  const q=query.trim().toLowerCase();
