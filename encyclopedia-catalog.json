@@ -1,0 +1,189 @@
+
+{
+  "schemaVersion": "1.0.0",
+  "title": {
+    "fa": "دانشنامه جامع StudyMate",
+    "en": "StudyMate Knowledge Encyclopedia"
+  },
+  "defaultLanguage": "fa",
+  "contentLanguages": ["fa", "en"],
+  "architecture": "static-json-content-catalog",
+  "categories": [
+    {"id":"natural-sciences","title":{"fa":"علوم طبیعی و فیزیکی","en":"Natural & Physical Sciences"},"icon":"⚛️"},
+    {"id":"mathematics","title":{"fa":"ریاضیات و آمار","en":"Mathematics & Statistics"},"icon":"📐"},
+    {"id":"life-health","title":{"fa":"علوم زیستی و سلامت","en":"Life Sciences & Health"},"icon":"🧬"},
+    {"id":"brain-cognition","title":{"fa":"علوم مغز و شناخت","en":"Brain & Cognitive Sciences"},"icon":"🧠"},
+    {"id":"computing-engineering","title":{"fa":"رایانه، مهندسی و فناوری","en":"Computing, Engineering & Technology"},"icon":"💻"},
+    {"id":"astronomy-space","title":{"fa":"نجوم و علوم فضایی","en":"Astronomy & Space Science"},"icon":"🌌"},
+    {"id":"history-civilizations","title":{"fa":"تاریخ و تمدن‌ها","en":"History & Civilizations"},"icon":"🏛️"},
+    {"id":"geography-environment","title":{"fa":"جغرافیا و محیط زیست","en":"Geography & Environment"},"icon":"🌍"},
+    {"id":"humanities-philosophy","title":{"fa":"فلسفه و علوم انسانی","en":"Philosophy & Humanities"},"icon":"📖"},
+    {"id":"economics-management","title":{"fa":"اقتصاد و مدیریت","en":"Economics & Management"},"icon":"📊"},
+    {"id":"language-literature","title":{"fa":"زبان‌ها و ادبیات","en":"Languages & Literature"},"icon":"🗣️"},
+    {"id":"arts-education","title":{"fa":"هنر، آموزش و مهارت‌های یادگیری","en":"Arts, Education & Learning Skills"},"icon":"🎨"}
+  ],
+  "topicRoadmap": [
+    {
+      "categoryId":"natural-sciences",
+      "topics":[
+        {"id":"scientific-method","title":{"fa":"روش علمی","en":"Scientific Method"}},
+        {"id":"atoms-elements","title":{"fa":"اتم‌ها و عنصرها","en":"Atoms and Elements"}},
+        {"id":"chemical-bonding","title":{"fa":"پیوندهای شیمیایی","en":"Chemical Bonding"}},
+        {"id":"motion-forces","title":{"fa":"حرکت و نیروها","en":"Motion and Forces"}},
+        {"id":"energy-thermodynamics","title":{"fa":"انرژی و ترمودینامیک","en":"Energy and Thermodynamics"}},
+        {"id":"cells-cell-theory","title":{"fa":"سلول‌ها و نظریه سلولی","en":"Cells and Cell Theory"}},
+        {"id":"evolution-natural-selection","title":{"fa":"تکامل و انتخاب طبیعی","en":"Evolution and Natural Selection"}},
+        {"id":"ecosystems","title":{"fa":"بوم‌سازگان‌ها","en":"Ecosystems"}}
+      ]
+    },
+    {
+      "categoryId":"mathematics",
+      "topics":[
+        {"id":"number-systems","title":{"fa":"دستگاه‌های عددی","en":"Number Systems"}},
+        {"id":"algebraic-expressions","title":{"fa":"عبارت‌های جبری","en":"Algebraic Expressions"}},
+        {"id":"functions-graphs","title":{"fa":"تابع‌ها و نمودارها","en":"Functions and Graphs"}},
+        {"id":"geometry-proof","title":{"fa":"هندسه و اثبات","en":"Geometry and Proof"}},
+        {"id":"trigonometry","title":{"fa":"مثلثات","en":"Trigonometry"}},
+        {"id":"limits-continuity","title":{"fa":"حد و پیوستگی","en":"Limits and Continuity"}},
+        {"id":"differentiation","title":{"fa":"مشتق‌گیری","en":"Differentiation"}},
+        {"id":"probability-statistics","title":{"fa":"احتمال و آمار","en":"Probability and Statistics"}}
+      ]
+    },
+    {
+      "categoryId":"life-health",
+      "topics":[
+        {"id":"human-cell-biology","title":{"fa":"زیست‌شناسی سلول انسانی","en":"Human Cell Biology"}},
+        {"id":"dna-gene-expression","title":{"fa":"DNA و بیان ژن","en":"DNA and Gene Expression"}},
+        {"id":"human-body-systems","title":{"fa":"دستگاه‌های بدن انسان","en":"Human Body Systems"}},
+        {"id":"immune-system","title":{"fa":"دستگاه ایمنی","en":"Immune System"}},
+        {"id":"microorganisms","title":{"fa":"ریزاندامگان","en":"Microorganisms"}},
+        {"id":"nutrition-science","title":{"fa":"علم تغذیه","en":"Nutrition Science"}},
+        {"id":"sleep-health","title":{"fa":"خواب و سلامت","en":"Sleep and Health"}},
+        {"id":"public-health","title":{"fa":"مبانی سلامت عمومی","en":"Public Health Fundamentals"}}
+      ]
+    },
+    {
+      "categoryId":"brain-cognition",
+      "topics":[
+        {"id":"neuron-signaling","title":{"fa":"ساختار نورون و پیام‌رسانی عصبی","en":"Neuron Structure and Signaling"}},
+        {"id":"brain-networks","title":{"fa":"ناحیه‌ها و شبکه‌های مغز","en":"Brain Regions and Networks"}},
+        {"id":"working-memory","title":{"fa":"حافظه کاری","en":"Working Memory"}},
+        {"id":"long-term-memory","title":{"fa":"حافظه بلندمدت","en":"Long-Term Memory"}},
+        {"id":"attention-executive-control","title":{"fa":"توجه و کنترل اجرایی","en":"Attention and Executive Control"}},
+        {"id":"perception","title":{"fa":"ادراک","en":"Perception"}},
+        {"id":"decision-making","title":{"fa":"تصمیم‌گیری","en":"Decision-Making"}},
+        {"id":"learning-neuroplasticity","title":{"fa":"یادگیری و انعطاف‌پذیری عصبی","en":"Learning and Neuroplasticity"}}
+      ]
+    },
+    {
+      "categoryId":"computing-engineering",
+      "topics":[
+        {"id":"algorithms-complexity","title":{"fa":"الگوریتم‌ها و پیچیدگی","en":"Algorithms and Complexity"}},
+        {"id":"programming-fundamentals","title":{"fa":"مبانی برنامه‌نویسی","en":"Programming Fundamentals"}},
+        {"id":"data-structures","title":{"fa":"ساختارهای داده","en":"Data Structures"}},
+        {"id":"computer-networks","title":{"fa":"شبکه‌های کامپیوتری","en":"Computer Networks"}},
+        {"id":"ai-fundamentals","title":{"fa":"مبانی هوش مصنوعی","en":"Artificial Intelligence Fundamentals"}},
+        {"id":"machine-learning","title":{"fa":"یادگیری ماشین","en":"Machine Learning"}},
+        {"id":"cybersecurity-basics","title":{"fa":"مبانی امنیت سایبری","en":"Cybersecurity Basics"}},
+        {"id":"engineering-design","title":{"fa":"فرایند طراحی مهندسی","en":"Engineering Design Process"}}
+      ]
+    },
+    {
+      "categoryId":"astronomy-space",
+      "topics":[
+        {"id":"solar-system-scale","title":{"fa":"مقیاس منظومه شمسی","en":"Scale of the Solar System"}},
+        {"id":"planet-formation","title":{"fa":"شکل‌گیری سیاره‌ها","en":"Planet Formation"}},
+        {"id":"stellar-life-cycle","title":{"fa":"چرخه زندگی ستارگان","en":"The Life Cycle of Stars"}},
+        {"id":"black-holes","title":{"fa":"سیاه‌چاله‌ها","en":"Black Holes"}},
+        {"id":"milky-way","title":{"fa":"کهکشان راه شیری","en":"The Milky Way"}},
+        {"id":"galaxies-universe","title":{"fa":"کهکشان‌ها و انبساط جهان","en":"Galaxies and the Expanding Universe"}},
+        {"id":"gravity-orbits","title":{"fa":"گرانش و مدارها","en":"Gravity and Orbits"}},
+        {"id":"space-exploration","title":{"fa":"اکتشاف فضا","en":"Space Exploration"}}
+      ]
+    },
+    {
+      "categoryId":"history-civilizations",
+      "topics":[
+        {"id":"historical-evidence","title":{"fa":"چگونگی استفاده تاریخ‌نگاران از شواهد","en":"How Historians Use Evidence"}},
+        {"id":"ancient-mesopotamia","title":{"fa":"میان‌رودان باستان","en":"Ancient Mesopotamia"}},
+        {"id":"ancient-egypt","title":{"fa":"مصر باستان","en":"Ancient Egypt"}},
+        {"id":"classical-greece","title":{"fa":"یونان کلاسیک","en":"Classical Greece"}},
+        {"id":"roman-world","title":{"fa":"جهان روم","en":"The Roman World"}},
+        {"id":"history-of-iran","title":{"fa":"تاریخ ایران","en":"History of Iran"}},
+        {"id":"scientific-revolution","title":{"fa":"انقلاب علمی","en":"The Scientific Revolution"}},
+        {"id":"archaeology-dating","title":{"fa":"باستان‌شناسی و تاریخ‌گذاری","en":"Archaeology and Dating"}}
+      ]
+    },
+    {
+      "categoryId":"geography-environment",
+      "topics":[
+        {"id":"earth-structure","title":{"fa":"ساختار زمین","en":"Earth's Structure"}},
+        {"id":"plate-tectonics","title":{"fa":"زمین‌ساخت صفحه‌ای","en":"Plate Tectonics"}},
+        {"id":"weather-climate","title":{"fa":"هوا و اقلیم","en":"Weather and Climate"}},
+        {"id":"water-cycle","title":{"fa":"چرخه آب","en":"The Water Cycle"}},
+        {"id":"population-geography","title":{"fa":"جغرافیای جمعیت","en":"Population Geography"}},
+        {"id":"urbanization","title":{"fa":"شهرنشینی","en":"Urbanization"}},
+        {"id":"biodiversity","title":{"fa":"تنوع زیستی","en":"Biodiversity"}},
+        {"id":"climate-change-evidence","title":{"fa":"تغییر اقلیم و شواهد آن","en":"Climate Change and Evidence"}}
+      ]
+    },
+    {
+      "categoryId":"humanities-philosophy",
+      "topics":[
+        {"id":"what-is-philosophy","title":{"fa":"فلسفه چیست؟","en":"What Is Philosophy?"}},
+        {"id":"formal-informal-logic","title":{"fa":"منطق صوری و غیرصوری","en":"Formal and Informal Logic"}},
+        {"id":"ethical-theories","title":{"fa":"نظریه‌های اخلاقی","en":"Ethical Theories"}},
+        {"id":"critical-thinking","title":{"fa":"تفکر انتقادی","en":"Critical Thinking"}},
+        {"id":"social-institutions","title":{"fa":"نهادهای اجتماعی","en":"Social Institutions"}},
+        {"id":"culture-identity","title":{"fa":"فرهنگ و هویت","en":"Culture and Identity"}},
+        {"id":"psychology-research-methods","title":{"fa":"روش‌های پژوهش در روان‌شناسی","en":"Research Methods in Psychology"}},
+        {"id":"political-systems","title":{"fa":"مقدمه‌ای بر نظام‌های سیاسی","en":"Introduction to Political Systems"}}
+      ]
+    },
+    {
+      "categoryId":"economics-management",
+      "topics":[
+        {"id":"scarcity-opportunity-cost","title":{"fa":"کمیابی و هزینه فرصت","en":"Scarcity and Opportunity Cost"}},
+        {"id":"supply-demand","title":{"fa":"عرضه و تقاضا","en":"Supply and Demand"}},
+        {"id":"markets-competition","title":{"fa":"بازارها و رقابت","en":"Markets and Competition"}},
+        {"id":"inflation","title":{"fa":"تورم","en":"Inflation"}},
+        {"id":"gdp-growth","title":{"fa":"تولید ناخالص داخلی و رشد اقتصادی","en":"GDP and Economic Growth"}},
+        {"id":"personal-budgeting","title":{"fa":"بودجه‌بندی شخصی","en":"Personal Budgeting"}},
+        {"id":"business-models","title":{"fa":"مدل‌های کسب‌وکار","en":"Business Models"}},
+        {"id":"project-management","title":{"fa":"مدیریت پروژه","en":"Project Management"}}
+      ]
+    },
+    {
+      "categoryId":"language-literature",
+      "topics":[
+        {"id":"how-languages-work","title":{"fa":"زبان‌ها چگونه کار می‌کنند؟","en":"How Languages Work"}},
+        {"id":"phonetics-phonology","title":{"fa":"آواشناسی و واج‌شناسی","en":"Phonetics and Phonology"}},
+        {"id":"grammar-syntax","title":{"fa":"دستور زبان و نحو","en":"Grammar and Syntax"}},
+        {"id":"vocabulary-acquisition","title":{"fa":"یادگیری واژگان","en":"Vocabulary Acquisition"}},
+        {"id":"reading-comprehension","title":{"fa":"درک مطلب","en":"Reading Comprehension"}},
+        {"id":"academic-writing","title":{"fa":"نگارش دانشگاهی","en":"Academic Writing"}},
+        {"id":"persian-literature","title":{"fa":"سنت‌های ادبی فارسی","en":"Persian Literary Traditions"}},
+        {"id":"world-literature","title":{"fa":"ادبیات جهان","en":"World Literature"}}
+      ]
+    },
+    {
+      "categoryId":"arts-education",
+      "topics":[
+        {"id":"visual-design-elements","title":{"fa":"عناصر طراحی بصری","en":"Elements of Visual Design"}},
+        {"id":"color-theory","title":{"fa":"نظریه رنگ","en":"Color Theory"}},
+        {"id":"music-rhythm","title":{"fa":"موسیقی و ریتم","en":"Music and Rhythm"}},
+        {"id":"film-storytelling","title":{"fa":"سینما چگونه داستان می‌گوید؟","en":"How Film Tells Stories"}},
+        {"id":"design-principles","title":{"fa":"اصول طراحی","en":"Principles of Design"}},
+        {"id":"active-recall","title":{"fa":"بازیابی فعال","en":"Active Recall"}},
+        {"id":"spaced-practice","title":{"fa":"تمرین فاصله‌دار","en":"Spaced Practice"}},
+        {"id":"assessment-feedback","title":{"fa":"ارزشیابی و بازخورد","en":"Assessment and Feedback"}}
+      ]
+    }
+  ],
+  "notes": [
+    "این فهرست نقشه راه تدوین دانشنامه است و موضوعات آن مقاله منتشرشده محسوب نمی‌شوند.",
+    "هر مقاله باید به زبان فارسی و انگلیسی نوشته شود.",
+    "هر مقاله باید شامل توضیح علمی، مثال، اهداف یادگیری، پرسش‌های مرور و منابع معتبر باشد.",
+    "مقاله‌ها پیش از انتشار باید از نظر علمی و زبانی بازبینی شوند."
+  ]
+}
