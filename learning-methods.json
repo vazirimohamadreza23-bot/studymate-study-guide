@@ -1,0 +1,800 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentPackId": "learning-methods-v1",
+  "domainId": "methods",
+  "domain": {
+    "title": {
+      "fa": "روش‌های یادگیری",
+      "en": "Learning Methods"
+    },
+    "subtitle": {
+      "fa": "راهنمای علمی و کاربردی برای انتخاب، ترکیب و ارزیابی روش‌های مطالعه و تمرین",
+      "en": "An evidence-informed guide to selecting, combining, and evaluating study and practice methods"
+    },
+    "icon": "🎓",
+    "level": "Foundational to Advanced",
+    "languageSupport": [
+      "fa",
+      "en"
+    ]
+  },
+  "editorialStandard": {
+    "chapterUnitsPerLanguage": 100,
+    "topicUnitsPerLanguage": {
+      "minimum": 10,
+      "maximum": 15
+    },
+    "note": {
+      "fa": "این نسخه شامل فصل اصلی ۱۰۰ واحدی در هر زبان و نقشه ۱۶ شاخه است. مقاله‌های تفصیلی شاخه‌ها در مرحله بعد تکمیل می‌شوند. هر آرایه content شامل واحدهای مستقل است؛ تعداد خطوط نمایشی به عرض صفحه و قلم بستگی دارد.",
+      "en": "This release contains a 100-unit main chapter in each language and a 16-branch roadmap. Detailed branch articles will be developed in the next stage. Each content array contains independent units; rendered line count depends on viewport and typography."
+    }
+  },
+  "chapter": {
+    "fa": {
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "۱. فهم روش‌های یادگیری و انتخاب آگاهانه",
+          "content": [
+            "روش یادگیری مجموعه‌ای از تصمیم‌ها و فعالیت‌های هدفمند است که یادگیرنده برای فهمیدن، تمرین‌کردن، به‌خاطر سپردن یا به‌کاربردن یک مطلب انتخاب می‌کند؛ یک ترفند منفرد تمام فرایند یادگیری را تشکیل نمی‌دهد.",
+            "روش مؤثر باید با هدف آموزشی هماهنگ باشد؛ حفظ اصطلاحات، توضیح یک سازوکار، حل مسئله تازه و اجرای یک مهارت عملی به تمرین‌های یکسان نیاز ندارند.",
+            "پیش از انتخاب روش، نتیجه مورد انتظار را به رفتاری قابل مشاهده تبدیل کن؛ برای نمونه به‌جای «زیست را بخوانم»، بگو «بتوانم مسیر یک فرایند را بدون کتاب توضیح بدهم».",
+            "نوع دانش را مشخص کن: دانستن واقعیت‌ها، فهم روابط مفهومی، اجرای مراحل، تشخیص الگوها و انتقال آموخته‌ها به موقعیت تازه، نیازهای متفاوتی دارند.",
+            "سطح آشنایی قبلی نیز مهم است؛ فرد تازه‌کار معمولاً از توضیح روشن، راهنمایی و مثال حل‌شده سود می‌برد، در حالی که فرد باتجربه‌تر می‌تواند مستقل‌تر تمرین کند.",
+            "زمان در دسترس، دشواری محتوا، کیفیت منبع، زبان آموزش و شرایط محیطی را در انتخاب روش در نظر بگیر؛ هیچ نسخه ثابتی برای همه موقعیت‌ها وجود ندارد.",
+            "روش مطالعه را با معیار نتیجه بسنج، نه فقط احساس راحتی؛ روان و آشنا به‌نظررسیدن متن ممکن است با توانایی یادآوری یا استفاده مستقل از آن یکسان نباشد.",
+            "یک برنامه ساده می‌تواند چند فعالیت مکمل داشته باشد: آشنایی اولیه، پردازش معنا، بازیابی از حافظه، دریافت بازخورد و کاربرد در مسئله‌ای تازه.",
+            "به‌جای تغییر مداوم ابزارها، یک روش را برای یک هدف مشخص و چند نوبت اجرا کن؛ سپس با شواهدی مانند کیفیت پاسخ، دقت حل مسئله و ماندگاری یادگیری آن را ارزیابی کن.",
+            "انتخاب هوشمندانه یعنی روش را با نیاز واقعی تنظیم کنی، محدودیت‌های آن را بشناسی و هرگاه شواهد عملکرد نشان دادند لازم است، برنامه را اصلاح کنی."
+          ],
+          "sourceIds": [
+            "dunlosky-2013",
+            "national-academies-2018",
+            "ruitenburg-2026"
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "۲. چرخه مطالعه و انواع فعالیت‌های یادگیری",
+          "content": [
+            "یادگیری معمولاً از چند فعالیت به‌هم‌پیوسته تشکیل می‌شود: آشنایی با مطلب، ساختن معنا، تمرین، دریافت بازخورد، بازیابی و استفاده از دانش در موقعیت‌های متفاوت.",
+            "خواندن یا شنیدن می‌تواند نقطه شروع باشد، اما مواجهه با اطلاعات به‌تنهایی نشان نمی‌دهد که یادگیرنده قادر است آن را مستقل توضیح دهد یا به کار ببرد.",
+            "در فعالیت‌های مولد، یادگیرنده با اطلاعات کاری انجام می‌دهد؛ مانند بازگویی با زبان خود، رسم نمودار، پاسخ‌دادن به پرسش یا مقایسه دو مفهوم.",
+            "تمرین می‌تواند بر دانش بیانی متمرکز باشد، مانند تعریف یک اصطلاح، یا بر دانش رویه‌ای، مانند اجرای مراحل حل یک معادله.",
+            "تمرین تشخیصی به یادگیرنده کمک می‌کند بفهمد کدام مفهوم یا مرحله هنوز روشن نیست؛ هدف آن فقط گرفتن نمره نیست، بلکه آشکارکردن نیازهای بعدی است.",
+            "بازخورد زمانی مفیدتر است که مشخص کند چه چیزی درست بوده، کجا خطا رخ داده و گام بعدی برای اصلاح چیست؛ تحسین کلی به‌تنهایی راهنمای کافی نیست.",
+            "بازیابی اطلاعات از حافظه با دوباره‌دیدن پاسخ فرق دارد؛ در بازیابی، فرد پیش از مراجعه به منبع تلاش می‌کند پاسخ را تولید کند.",
+            "کاربرد دانش در مثال‌های گوناگون نشان می‌دهد یادگیرنده فقط جمله‌ای آشنا را تکرار نمی‌کند و می‌تواند اصل مفهوم را در شرایط تازه تشخیص دهد.",
+            "چرخه مطالعه باید به دشواری محتوا حساس باشد؛ اگر پایه‌های مفهوم نامشخص‌اند، لازم است دوباره توضیح یا مثال بررسی شود، نه اینکه صرفاً آزمون دشوارتر شود.",
+            "پس از هر جلسه، یک خروجی قابل بررسی ثبت کن؛ مانند پاسخ به سه پرسش، حل یک مسئله، توضیح شفاهی یا اصلاح یک نقشه مفهومی."
+          ],
+          "sourceIds": [
+            "national-academies-2018",
+            "ies-2007",
+            "carpenter-2022"
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "۳. انتخاب روش متناسب با نوع درس و هدف",
+          "content": [
+            "برای یادگیری واقعیت‌ها و اصطلاحات، پرسش‌های کوتاه، فلش‌کارت دقیق و مرور فاصله‌دار می‌توانند مفید باشند؛ کارت باید یک پاسخ روشن و قابل بررسی داشته باشد.",
+            "برای فهم مفاهیم، تنها حفظ تعریف کافی نیست؛ مفهوم را با زبان خود توضیح بده، نمونه و ضدنمونه بساز و ارتباط آن را با دانسته‌های قبلی نشان بده.",
+            "برای فرایندهای زیستی یا علمی، رسم مسیر، برچسب‌گذاری اجزا و توضیح ترتیب رخدادها می‌تواند فهم رابطه میان بخش‌ها را آشکار کند.",
+            "برای ریاضی و فیزیک، دیدن یک مثال حل‌شده همراه با توضیح دلیل هر گام می‌تواند شروع مناسبی باشد؛ پس از آن باید به‌تدریج مسئله‌های مستقل حل شوند.",
+            "برای تاریخ و علوم اجتماعی، خط زمان، مقایسه دیدگاه‌ها، علت و پیامد و بررسی شواهد به سازمان‌دهی اطلاعات کمک می‌کنند؛ حفظ فهرست تاریخ‌ها به‌تنهایی کافی نیست.",
+            "برای متن‌های طولانی، پرسش‌محور خواندن، یادداشت ساختاریافته و خلاصه‌سازی پس از بستن متن می‌تواند فهم و تشخیص نکات اصلی را تقویت کند.",
+            "برای زبان‌آموزی، واژه را در جمله و موقعیت یاد بگیر، ورودی قابل فهم دریافت کن و فرصت تولید زبان در نوشتن یا گفت‌وگو داشته باش.",
+            "برای مهارت‌های عملی، توضیح مرحله‌ها باید با اجرای واقعی، مشاهده بازخورد و تکرار هدفمند همراه شود؛ فقط خواندن دستورالعمل به معنی تسلط عملی نیست.",
+            "برای انتقال یادگیری، نمونه‌های تمرین را از نظر ظاهر و زمینه متنوع کن تا بتوانی اصل مشترک را تشخیص دهی، نه اینکه فقط یک الگوی آشنا را دنبال کنی.",
+            "اگر یک درس چند نوع دانش دارد، روش‌ها را ترکیب کن؛ مثلاً اصطلاحات را بازیابی کن، سازوکار را توضیح بده و سپس یک مسئله کاربردی حل کن."
+          ],
+          "sourceIds": [
+            "dunlosky-2013",
+            "ies-2007",
+            "national-academies-2018"
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "۴. یادآوری فعال، آزمون‌گیری و بازخورد",
+          "content": [
+            "یادآوری فعال یعنی تلاش برای تولید اطلاعات از حافظه بدون نگاه‌کردن به پاسخ؛ پرسیدن سؤال از خود، نوشتن آنچه به یاد داری یا توضیح شفاهی نمونه‌هایی از آن هستند.",
+            "پس از مطالعه یک بخش کوتاه، منبع را ببند و نکته‌های اصلی را از حافظه بنویس؛ سپس نوشته را با منبع مقایسه کن و جاافتادگی‌ها را مشخص ساز.",
+            "فلش‌کارت زمانی مفید است که سؤال مشخص، پاسخ کوتاه و معنای مستقل داشته باشد؛ کارت‌های طولانی با چند پاسخ نامرتبط، ارزیابی را مبهم می‌کنند.",
+            "برای مفاهیم پیچیده، کارت‌های «چرا؟»، «چگونه؟» و «چه تفاوتی دارد؟» می‌توانند فهم رابطه‌ها را بسنجند، نه فقط بازشناسی یک واژه را.",
+            "آزمون تمرینی را به‌عنوان ابزار یادگیری به کار ببر؛ پاسخ‌دادن، بررسی نتیجه و اصلاح برداشت نادرست، بخشی از یک چرخه آموزشی است.",
+            "بازخورد را پس از تلاش بازیابی دریافت کن؛ اگر پاسخ نادرست بود، پاسخ درست و دلیل آن را بررسی کن و سپس کمی بعد دوباره همان مفهوم را بازیابی کن.",
+            "خطاها را دسته‌بندی کن: ندانستن مفهوم، اشتباه در تشخیص روش، خطای محاسباتی، بی‌دقتی در خواندن سؤال یا ناتوانی در توضیح استدلال، هرکدام اصلاح متفاوتی می‌خواهند.",
+            "برای پاسخ‌های تشریحی، فقط درست یا غلط بودن را بررسی نکن؛ کامل‌بودن استدلال، ترتیب مراحل، استفاده از شواهد و دقت اصطلاحات را نیز بسنج.",
+            "اگر پاسخ را فوراً به خاطر نمی‌آوری، تلاش کوتاه و جدی انجام بده و سپس سرنخ یا توضیح لازم را ببین؛ گیرکردن طولانی بدون بازخورد همیشه مفید نیست.",
+            "موفقیت را با توانایی بازیابی در زمان‌های بعد و استفاده در سؤال‌های متفاوت بررسی کن؛ نتیجه یک آزمون فوری به‌تنهایی نشان‌دهنده تسلط پایدار نیست."
+          ],
+          "sourceIds": [
+            "ruitenburg-2026",
+            "carpenter-2022",
+            "ies-2007",
+            "dunlosky-2013"
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "۵. مرور فاصله‌دار و تمرین درهم‌آمیخته",
+          "content": [
+            "مرور فاصله‌دار یعنی تمرین یا بازبینی یک مطلب در چند نوبت جداشده در طول زمان، به‌جای فشرده‌کردن همه مطالعه در یک جلسه طولانی.",
+            "فاصله مناسب مرور برای همه مطالب و افراد یکسان نیست؛ دشواری موضوع، میزان تسلط، فاصله تا زمان استفاده و کیفیت بازیابی در تنظیم برنامه نقش دارند.",
+            "یک الگوی آغازین ساده می‌تواند مرور در روز یادگیری، روز بعد، چند روز بعد و سپس با فاصله بیشتر باشد؛ این فقط نقطه شروع است، نه فرمول قطعی برای همه.",
+            "در هر نوبت مرور، ابتدا تلاش کن پاسخ را بدون منبع بازیابی کنی؛ اگر فقط متن را دوباره بخوانی، ممکن است آشنایی را با یادآوری واقعی اشتباه بگیری.",
+            "مرور تجمعی به معنی بازگشت برنامه‌ریزی‌شده به مفاهیم قبلی در کنار مطالب جدید است؛ این کار از محدودشدن تمرین به آخرین فصل جلوگیری می‌کند.",
+            "تمرین دسته‌ای یعنی چند مسئله هم‌نوع را پشت سر هم حل کنی؛ این روش می‌تواند برای آشنایی اولیه با یک رویه یا یادگیری گام‌های پایه مفید باشد.",
+            "تمرین درهم‌آمیخته انواع متفاوت مسئله را در یک مجموعه ترکیب می‌کند تا یادگیرنده ناچار شود پیش از حل، نوع مسئله و روش مناسب را تشخیص دهد.",
+            "درهم‌آمیختن زمانی معنادار است که تفاوت میان انواع تمرین قابل مقایسه باشد؛ مخلوط‌کردن تصادفی موضوعات نامرتبط الزاماً یادگیری را بهتر نمی‌کند.",
+            "برای یادگیرنده تازه‌کار، ابتدا آموزش روشن و چند تمرین هدایت‌شده فراهم کن؛ سپس با افزایش آشنایی، انواع مسئله را به‌تدریج درهم‌آمیز.",
+            "شواهد جدید کلاس‌های مدرسه نشان می‌دهد بازیابی، فاصله‌گذاری و درهم‌آمیزی می‌توانند مفید باشند، اما اندازه اثر آن‌ها به نوع دانش، آزمون و به‌ویژه زمان و کیفیت بازخورد وابسته است."
+          ],
+          "sourceIds": [
+            "ruitenburg-2026",
+            "carpenter-2022",
+            "ies-2007",
+            "dunlosky-2013"
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "۶. بسط‌دهی، خودتوضیحی و مثال‌های حل‌شده",
+          "content": [
+            "بسط‌دهی یعنی فراتررفتن از تکرار جمله و ساختن پیوندهای معنادار میان ایده جدید، دانسته‌های قبلی، مثال‌ها و پیامدهای آن مفهوم.",
+            "پرسش «چرا این موضوع درست است؟» می‌تواند توجه را به دلیل‌ها و روابط جلب کند؛ بااین‌حال پاسخ باید با شواهد و توضیح معتبر کنترل شود.",
+            "خودتوضیحی زمانی رخ می‌دهد که یادگیرنده توضیح دهد یک مرحله چرا انجام شده یا اطلاعات تازه چگونه با مفهوم قبلی ارتباط دارد.",
+            "هنگام حل مثال، هر گام را نام‌گذاری کن و دلیل انتخاب آن را بگو؛ اگر فقط فرمول یا پاسخ را رونویسی کنی، منطق روش ممکن است پنهان بماند.",
+            "برای هر مفهوم یک نمونه روشن و در صورت امکان یک نمونه مرزی یا ضدنمونه بساز؛ مقایسه آن‌ها کمک می‌کند محدوده کاربرد مفهوم را دقیق‌تر تشخیص دهی.",
+            "تشبیه می‌تواند موضوع دشوار را قابل فهم کند، اما باید محدودیت تشبیه را نیز مشخص کنی؛ شباهت در یک ویژگی به معنی یکسان‌بودن همه ویژگی‌ها نیست.",
+            "مثال حل‌شده برای فرد تازه‌کار می‌تواند بار جست‌وجوی بی‌هدف را کاهش دهد و توجه را به ساختار راه‌حل هدایت کند.",
+            "با افزایش مهارت، راهنمایی مثال را کم کن: ابتدا راه‌حل کامل، سپس بخش‌های ناقص، بعد حل مستقل؛ این روند از وابستگی دائمی به پاسخ آماده جلوگیری می‌کند.",
+            "اگر در خودتوضیحی متوجه شدی نمی‌توانی دلیل یک مرحله را بیان کنی، آن نقطه را به‌عنوان سؤال مشخص ثبت کن و به منبع یا مدرس مراجعه کن.",
+            "بسط‌دهی و خودتوضیحی باید به فهم دقیق منجر شوند، نه ساختن داستانی قانع‌کننده اما نادرست؛ توضیح شخصی را با تعریف‌ها، داده‌ها و مثال‌های معتبر تطبیق بده."
+          ],
+          "sourceIds": [
+            "dunlosky-2013",
+            "wittwer-renkl-2010",
+            "national-academies-2018"
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "۷. خواندن هدفمند، یادداشت‌برداری و خلاصه‌سازی",
+          "content": [
+            "پیش از خواندن، عنوان‌ها، شکل‌ها و پرسش‌های پایان فصل را مرور کن تا بدانی دنبال چه مفاهیمی هستی؛ این پیش‌نگری جای مطالعه دقیق را نمی‌گیرد.",
+            "در خواندن پرسش‌محور، هر عنوان را به یک یا چند سؤال تبدیل کن و هنگام مطالعه به دنبال پاسخی باش که بتوانی با زبان خود بیان کنی.",
+            "روش‌هایی مانند SQ3R می‌توانند چارچوبی برای مرور اولیه، پرسش‌سازی، خواندن، بازگویی و بازبینی فراهم کنند؛ مراحل آن را متناسب با متن تنظیم کن.",
+            "هنگام مطالعه، همه جمله‌ها را برجسته نکن؛ فقط واژه‌ها، رابطه‌ها یا شواهد کلیدی را علامت بزن و برای هر علامت دلیل مشخصی داشته باش.",
+            "یادداشت خوب رونویسی متن نیست؛ باید ساختار مطلب را روشن کند، اصطلاحات مهم را دقیق ثبت کند و روابط علت‌ومعلولی یا مقایسه‌ای را نشان دهد.",
+            "در روش کرنل، صفحه را به بخش یادداشت، سرنخ یا پرسش و خلاصه پایانی تقسیم می‌کنی؛ بخش پرسش‌ها بعداً برای بازیابی فعال به کار می‌آید.",
+            "خلاصه‌نویسی را پس از فهم اولیه و ترجیحاً با نگاه‌نکردن مداوم به متن انجام بده؛ هدف بازسازی ایده‌های اصلی است، نه کوتاه‌کردن مکانیکی جمله‌ها.",
+            "برای خلاصه دقیق، ایده مرکزی را از جزئیات پشتیبان جدا کن، اصطلاحات علمی ضروری را حفظ کن و از افزودن برداشت‌هایی که در منبع پشتیبانی نشده‌اند بپرهیز.",
+            "اگر چند متن درباره یک موضوع می‌خوانی، نکات مشترک، اختلاف دیدگاه‌ها و نوع شواهد هر منبع را جداگانه ثبت کن؛ ترکیب منابع باید بر پایه بررسی باشد.",
+            "یادداشت‌ها را به فعالیت تبدیل کن: از آن‌ها سؤال بساز، نمودار را از حافظه دوباره رسم کن یا خلاصه را با پاسخ به پرسش‌های مفهومی آزمایش کن."
+          ],
+          "sourceIds": [
+            "dunlosky-2013",
+            "ies-2007",
+            "national-academies-2018"
+          ]
+        },
+        {
+          "id": "section-8",
+          "title": "۸. نقشه‌های مفهومی، نمودارها و یادگیری چندرسانه‌ای",
+          "content": [
+            "نقشه مفهومی مفاهیم را به شکل گره‌ها و رابطه‌های دارای معنا نمایش می‌دهد؛ عبارت‌های پیونددهنده باید نشان دهند دو مفهوم چگونه با هم مرتبط‌اند.",
+            "نقشه ذهنی معمولاً از یک ایده مرکزی به شاخه‌های شعاعی گسترش پیدا می‌کند؛ این قالب برای طوفان فکری و مرور کلی مفید است، اما جای هر نوع مدل علمی را نمی‌گیرد.",
+            "نمودار جریان برای نمایش ترتیب مراحل، جدول برای مقایسه ویژگی‌ها و خط زمان برای ترتیب رویدادها مناسب است؛ قالب بصری را با ساختار اطلاعات هماهنگ کن.",
+            "ترکیب متن و تصویر می‌تواند در توضیح روابط فضایی یا فرایندهای پیچیده کمک‌کننده باشد، به شرط آنکه هر دو دقیقاً به یک هدف آموزشی مربوط باشند.",
+            "تصویر تزئینی، رنگ‌های فراوان و انیمیشن نامرتبط ممکن است توجه را از نکته اصلی دور کنند؛ هر عنصر بصری باید کارکرد آموزشی روشن داشته باشد.",
+            "برچسب‌ها را نزدیک بخش مربوط در نمودار قرار بده و از راهنمایی بصری مانند شماره‌گذاری یا برجسته‌کردن محدود برای نشان‌دادن ترتیب و ارتباط استفاده کن.",
+            "برای یادگیری یک شکل کتاب، فقط به نگاه‌کردن اکتفا نکن؛ اجزا را نام ببر، رابطه‌ها را توضیح بده و سپس شکل را بدون دیدن منبع بازسازی کن.",
+            "اصطلاح «سبک یادگیری بصری» را به‌عنوان نسخه‌ای علمی برای تقسیم افراد به گروه‌های ثابت به کار نبر؛ مفیدبودن تصویر بیشتر به نوع محتوا و کیفیت طراحی وابسته است.",
+            "در ویدئوهای آموزشی، بخش‌های کوتاه، نشانه‌گذاری نکات کلیدی و هماهنگی میان گفتار و تصویر می‌توانند پردازش مطلب را آسان‌تر کنند.",
+            "برای دسترس‌پذیری، تصویر را با متن جایگزین توصیف کن، تضاد رنگی کافی فراهم کن و اطلاعات ضروری را فقط با رنگ منتقل نکن."
+          ],
+          "sourceIds": [
+            "mayer-2021",
+            "ies-2007",
+            "dunlosky-2013"
+          ]
+        },
+        {
+          "id": "section-9",
+          "title": "۹. یادگیری مشارکتی، پروژه‌ای و زبان‌آموزی",
+          "content": [
+            "یادگیری مشارکتی زمانی هدفمند است که اعضا هدف مشترک، مسئولیت روشن و فرصتی برای توضیح‌دادن و بررسی ایده‌های یکدیگر داشته باشند.",
+            "در گروه مطالعه، نقش‌ها را مشخص کن؛ یک نفر پرسش طراحی کند، دیگری پاسخ‌ها را ارزیابی کند و عضو دیگر نکات نامشخص را برای بررسی ثبت کند.",
+            "تدریس همتا به همتا زمانی مفید است که فرد توضیح‌دهنده دقت علمی را حفظ کند و شنونده نیز با پرسش و بازگویی، فهم خود را بیازماید.",
+            "بحث گروهی نباید به توافق سریع تبدیل شود؛ اعضا باید دلیل، مثال و منبع ارائه دهند و میان نظر شخصی و یافته مستند تفاوت بگذارند.",
+            "پروژه‌محوری یادگیری را حول تولید یک محصول یا پاسخ به یک مسئله سازمان می‌دهد؛ پرسش پژوهشی، برنامه کار، منابع، معیار ارزیابی و بازنگری باید روشن باشند.",
+            "در یادگیری پژوهش‌محور، پرسش دقیق را به شواهد قابل بررسی تبدیل کن؛ نتیجه‌گیری باید متناسب با کیفیت داده‌ها باشد و عدم قطعیت پنهان نشود.",
+            "در زبان‌آموزی، ورودی قابل فهم مانند متن و گفتار مناسب سطح، پایه آشنایی با واژه و ساختار است؛ یادداشت‌کردن واژه بدون بافت محدودیت دارد.",
+            "تمرین بازیابی واژگان را با کاربرد در جمله، شنیدن، خواندن و تولید گفتار یا نوشتار ترکیب کن تا شناخت واژه به استفاده واقعی نزدیک شود.",
+            "برای دستور زبان، الگو را در چند مثال بررسی کن، نمونه تازه بساز و در نوشتن یا گفتار از آن استفاده کن؛ صرفاً حفظ‌کردن نام قاعده کافی نیست.",
+            "بازخورد زبانی را مشخص و قابل اجرا کن؛ ابتدا خطاهایی را اصلاح کن که بیشترین اثر را بر معنا یا هدف ارتباطی دارند و سپس به جزئیات بپرداز."
+          ],
+          "sourceIds": [
+            "national-academies-2018",
+            "dunlosky-2013",
+            "ies-2007"
+          ]
+        },
+        {
+          "id": "section-10",
+          "title": "۱۰. طراحی برنامه شخصی، سنجش پیشرفت و اصلاح روش",
+          "content": [
+            "یک برنامه یادگیری با مشخص‌کردن هدف آغاز می‌شود؛ هدف باید روشن کند چه چیزی را، در چه سطحی و تا چه زمانی می‌خواهی توضیح دهی یا انجام دهی.",
+            "محتوا را به واحدهای قابل مدیریت تقسیم کن و برای هر واحد فعالیت مشخصی تعیین کن؛ برای نمونه مطالعه کوتاه، بازیابی، تمرین کاربردی و مرور بعدی.",
+            "تقویم مرور را بر اساس زمان‌های واقعی در دسترس تنظیم کن و برای بازگشت به مطالب قدیمی زمان بگذار؛ برنامه‌ای که اجرا نمی‌شود به بازنگری نیاز دارد.",
+            "در آغاز یک مبحث، با چند پرسش ساده سطح فعلی خود را بسنج؛ این کار کمک می‌کند میان دانسته‌های قبلی و بخش‌هایی که نیاز به آموزش دارند تفاوت بگذاری.",
+            "هنگام یادگیری، کیفیت پاسخ، نوع خطا و میزان کمک موردنیاز را ثبت کن؛ فقط مدت‌زمان نشستن پشت میز معیار مناسبی برای پیشرفت نیست.",
+            "در پایان هفته، یک نمونه سؤال یا مسئله تازه را حل کن تا ببینی آیا دانش را خارج از مثال‌های تمرین‌شده نیز به کار می‌بری.",
+            "اگر روش انتخابی نتیجه نمی‌دهد، ابتدا علت را مشخص کن؛ شاید هدف مبهم باشد، تمرین بیش از حد آسان یا دشوار باشد، بازخورد کافی نباشد یا منبع نامعتبر باشد.",
+            "از چند روش به‌صورت هدفمند استفاده کن، نه اینکه همه فنون را هم‌زمان وارد برنامه کنی؛ پیچیدگی اضافی می‌تواند اجرای منظم را دشوار کند.",
+            "مراقب خطاهای رایج باش: بازخوانی مکرر بدون آزمون، برجسته‌کردن بیش از حد، خلاصه‌نویسی طولانی بدون کاربرد، و سنجش تسلط فقط با احساس اطمینان.",
+            "برنامه خوب قابل اصلاح است؛ شواهد یادگیری، بازخورد معلم، نیازهای فردی و هدف درس را کنار هم قرار بده و روشی را نگه دار که به فهم و عملکرد بهتر منجر می‌شود."
+          ],
+          "sourceIds": [
+            "ruitenburg-2026",
+            "national-academies-2018",
+            "dunlosky-2013"
+          ]
+        }
+      ]
+    },
+    "en": {
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "1. Understanding and Selecting Learning Methods",
+          "content": [
+            "A learning method is a purposeful set of decisions and activities used to understand, practise, remember, or apply material; no single trick represents the whole learning process.",
+            "An effective method should match the learning goal: memorizing terms, explaining a mechanism, solving a new problem, and performing a practical skill require different kinds of practice.",
+            "Before choosing a method, translate the desired outcome into an observable action; instead of “study biology,” aim to “explain the pathway of a process without the textbook.”",
+            "Identify the kind of knowledge involved: facts, conceptual relationships, procedures, pattern recognition, and transfer to unfamiliar situations place different demands on practice.",
+            "Prior knowledge matters too; beginners often benefit from clear explanations, guidance, and worked examples, whereas more experienced learners can practise more independently.",
+            "Consider available time, content difficulty, source quality, language, and study conditions; there is no fixed prescription that works equally well in every situation.",
+            "Evaluate a method by outcomes rather than comfort; a text that feels fluent and familiar may not produce independent recall or successful application.",
+            "A simple learning plan can combine complementary activities: initial orientation, meaning-making, retrieval from memory, feedback, and application to a new problem.",
+            "Rather than switching tools constantly, use one method for a clearly defined goal over several sessions; then evaluate it through answer quality, problem-solving accuracy, and retention.",
+            "Informed selection means matching a method to a real need, understanding its limitations, and revising the plan when performance evidence shows that a change is needed."
+          ],
+          "sourceIds": [
+            "dunlosky-2013",
+            "national-academies-2018",
+            "ruitenburg-2026"
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "2. The Study Cycle and Types of Learning Activity",
+          "content": [
+            "Learning usually involves connected activities: becoming familiar with material, making meaning, practising, receiving feedback, retrieving information, and using knowledge in varied situations.",
+            "Reading or listening can provide an entry point, but exposure alone does not show whether a learner can explain or apply the material independently.",
+            "Generative activities require learners to do something with information, such as restating it, drawing a diagram, answering a question, or comparing two concepts.",
+            "Practice may target declarative knowledge, such as defining a term, or procedural knowledge, such as carrying out the steps of an equation-solving method.",
+            "Diagnostic practice helps learners identify which concept or step remains unclear; its purpose is not merely to assign a score but to reveal what should happen next.",
+            "Feedback is most useful when it identifies what was correct, where an error occurred, and what action could improve the next attempt; general praise alone is insufficient guidance.",
+            "Retrieving information from memory differs from looking at the answer again; retrieval requires an attempt to produce the answer before consulting the source.",
+            "Applying knowledge to varied examples shows whether a learner can recognize the underlying principle rather than merely repeat a familiar sentence.",
+            "The study cycle should respond to content difficulty; when foundational ideas are unclear, another explanation or example may be needed before attempting harder tests.",
+            "After each session, record an observable output, such as answers to three questions, a solved problem, an oral explanation, or a revised concept map."
+          ],
+          "sourceIds": [
+            "national-academies-2018",
+            "ies-2007",
+            "carpenter-2022"
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "3. Matching Methods to Subjects and Goals",
+          "content": [
+            "For facts and terminology, brief questions, precise flashcards, and spaced review can be useful; each card should have a clear answer that can be checked.",
+            "For conceptual understanding, memorizing a definition is not enough; explain the idea in your own words, create examples and non-examples, and connect it to prior knowledge.",
+            "For biological or scientific processes, drawing a pathway, labelling its parts, and explaining the sequence of events can reveal relationships among components.",
+            "For mathematics and physics, studying a worked example with the reasoning behind each step can be a useful starting point; learners should then move gradually to independent problems.",
+            "For history and social sciences, timelines, comparisons of viewpoints, cause-and-effect analysis, and examination of evidence can organize information more meaningfully than memorizing dates alone.",
+            "For long texts, question-guided reading, structured notes, and summarizing after closing the text can support comprehension and identification of central ideas.",
+            "For language learning, study vocabulary in sentences and situations, receive comprehensible input, and create opportunities to produce language in writing or conversation.",
+            "For practical skills, explanations of steps should be paired with actual performance, feedback, and deliberate repetition; reading instructions alone does not demonstrate practical mastery.",
+            "To support transfer, vary the surface features and contexts of practice so that you learn to recognize the shared principle rather than follow one familiar pattern.",
+            "When a subject contains several kinds of knowledge, combine methods; for example, retrieve key terms, explain a mechanism, and then solve an applied problem."
+          ],
+          "sourceIds": [
+            "dunlosky-2013",
+            "ies-2007",
+            "national-academies-2018"
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "4. Active Retrieval, Self-Testing, and Feedback",
+          "content": [
+            "Active retrieval means trying to produce information from memory without looking at the answer; self-questioning, writing what you remember, and oral explanation are examples.",
+            "After studying a short section, close the source and write the main points from memory; then compare your account with the source and identify omissions.",
+            "Flashcards work best when a prompt is specific, the answer is concise, and the card tests one clear idea; long cards with several unrelated answers make evaluation ambiguous.",
+            "For complex concepts, prompts such as “why,” “how,” and “how does it differ?” can assess relationships rather than simple recognition of a term.",
+            "Use a practice quiz as a learning tool; attempting answers, checking the result, and correcting misunderstandings are parts of one instructional cycle.",
+            "Obtain feedback after attempting retrieval; when an answer is incorrect, study the correct answer and its reasoning, then retrieve the concept again after a delay.",
+            "Classify errors: missing conceptual knowledge, choosing the wrong method, calculation mistakes, misreading a question, and weak reasoning require different forms of correction.",
+            "For constructed responses, evaluate more than correctness; check the completeness of reasoning, sequence of steps, use of evidence, and precision of terminology.",
+            "If an answer does not come immediately, make a brief and serious attempt, then consult a clue or explanation; prolonged struggle without feedback is not always productive.",
+            "Judge success by later retrieval and use on varied questions; a single immediate quiz does not by itself demonstrate durable mastery."
+          ],
+          "sourceIds": [
+            "ruitenburg-2026",
+            "carpenter-2022",
+            "ies-2007",
+            "dunlosky-2013"
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "5. Spaced Review and Interleaved Practice",
+          "content": [
+            "Spaced review means practising or revisiting material in separate sessions over time instead of concentrating all study in one long session.",
+            "The appropriate interval is not identical for every learner or topic; difficulty, current mastery, time until use, and retrieval quality all matter.",
+            "A simple starting pattern might include review on the learning day, the next day, a few days later, and then at longer intervals; it is a starting point, not a universal formula.",
+            "At each review, first try to retrieve the answer without the source; rereading alone can make familiarity look like genuine recall.",
+            "Cumulative review means deliberately returning to earlier concepts alongside new material; this prevents practice from becoming limited to the most recent chapter.",
+            "Blocked practice means solving several similar problems in a row; it can help with initial familiarity or learning the basic steps of a procedure.",
+            "Interleaved practice mixes different problem types in one set, requiring learners to identify the problem type and select an appropriate method before solving it.",
+            "Interleaving is meaningful when the practice types can be compared; randomly mixing unrelated topics does not necessarily improve learning.",
+            "For a novice, provide clear instruction and several guided attempts first; as familiarity grows, gradually mix problem types.",
+            "Recent evidence from school classrooms suggests retrieval, spacing, and interleaving can be beneficial, but effect sizes depend on knowledge type, assessment, and especially the timing and quality of feedback."
+          ],
+          "sourceIds": [
+            "ruitenburg-2026",
+            "carpenter-2022",
+            "ies-2007",
+            "dunlosky-2013"
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "6. Elaboration, Self-Explanation, and Worked Examples",
+          "content": [
+            "Elaboration means going beyond repetition to build meaningful connections between a new idea, prior knowledge, examples, and the implications of the concept.",
+            "The question “Why is this true?” can direct attention to reasons and relationships; however, the answer must be checked against reliable evidence and explanations.",
+            "Self-explanation occurs when a learner explains why a step was taken or how new information connects with an earlier concept.",
+            "While studying a worked solution, name each step and state why it was chosen; copying a formula or answer can leave the reasoning hidden.",
+            "Create one clear example and, when possible, a boundary case or non-example for each concept; comparing them helps clarify where the concept applies.",
+            "An analogy can make a difficult topic easier to approach, but its limits should also be stated; similarity in one feature does not make two things identical in every respect.",
+            "A worked example can reduce unproductive search for a novice and direct attention toward the structure of a solution.",
+            "As skill increases, reduce the guidance: begin with a complete solution, move to partially completed examples, and then solve independently to avoid permanent dependence on ready-made answers.",
+            "When self-explanation reveals that you cannot justify a step, record that point as a specific question and consult a source or teacher.",
+            "Elaboration and self-explanation should produce accurate understanding, not a convincing but incorrect story; compare personal explanations with definitions, data, and sound examples."
+          ],
+          "sourceIds": [
+            "dunlosky-2013",
+            "wittwer-renkl-2010",
+            "national-academies-2018"
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "7. Purposeful Reading, Note-Taking, and Summarizing",
+          "content": [
+            "Before reading, preview headings, figures, and end-of-chapter questions to identify the concepts you are looking for; previewing does not replace careful study.",
+            "In question-guided reading, turn each heading into one or more questions and look for answers that you can later express in your own words.",
+            "Frameworks such as SQ3R can organize previewing, question generation, reading, recitation, and review; adapt the steps to the text rather than following them mechanically.",
+            "Do not highlight every sentence; mark only key terms, relationships, or evidence, and have a clear reason for each mark.",
+            "Good notes are not a transcript; they clarify the structure of the material, record essential terminology accurately, and show causal or comparative relationships.",
+            "In the Cornell system, a page is divided into notes, cues or questions, and a brief summary; the cue section can later support active retrieval.",
+            "Write a summary after gaining an initial understanding and, where possible, without continually looking at the text; the goal is to reconstruct central ideas, not mechanically shorten sentences.",
+            "For an accurate summary, distinguish the central idea from supporting details, preserve necessary technical terms, and avoid adding interpretations unsupported by the source.",
+            "When reading several texts on one topic, separately record shared points, disagreements, and the type of evidence each source provides; synthesis requires comparison.",
+            "Turn notes into activity: create questions from them, redraw a diagram from memory, or test a summary by answering conceptual questions."
+          ],
+          "sourceIds": [
+            "dunlosky-2013",
+            "ies-2007",
+            "national-academies-2018"
+          ]
+        },
+        {
+          "id": "section-8",
+          "title": "8. Concept Maps, Diagrams, and Multimedia Learning",
+          "content": [
+            "A concept map represents concepts as nodes connected by meaningful relationships; linking phrases should explain how two concepts relate.",
+            "A mind map usually expands from a central idea into radial branches; it can support brainstorming and overview, but it does not replace every scientific model.",
+            "Use a flowchart for ordered steps, a table for comparing features, and a timeline for chronological events; match the visual format to the structure of the information.",
+            "Combining words and pictures can help explain spatial relationships or complex processes when both representations serve the same learning goal.",
+            "Decorative images, excessive colours, and irrelevant animation can distract from the main point; every visual element should have a clear instructional purpose.",
+            "Place labels close to the relevant parts of a diagram and use limited visual cues, such as numbering or highlighting, to show sequence and relationships.",
+            "Do more than look at a textbook figure: name its components, explain their relationships, and then reconstruct the figure without viewing the source.",
+            "Do not treat “visual learning style” as a scientific prescription for sorting people into fixed groups; the value of an image depends more on the content and the quality of its design.",
+            "In instructional videos, short segments, cues for key ideas, and coordination between narration and visuals can make processing easier.",
+            "For accessibility, provide descriptive alternative text, sufficient colour contrast, and avoid communicating essential information through colour alone."
+          ],
+          "sourceIds": [
+            "mayer-2021",
+            "ies-2007",
+            "dunlosky-2013"
+          ]
+        },
+        {
+          "id": "section-9",
+          "title": "9. Collaborative, Project-Based, and Language Learning",
+          "content": [
+            "Collaborative learning is purposeful when members share a goal, have clear responsibilities, and get opportunities to explain and examine one another’s ideas.",
+            "Assign roles in a study group: one member creates questions, another evaluates responses, and a third records unclear points for further investigation.",
+            "Peer teaching is useful when the explainer maintains accuracy and the listener tests understanding through questions and restatement.",
+            "Group discussion should not become rapid agreement; members should provide reasons, examples, and sources, distinguishing personal opinion from documented findings.",
+            "Project-based learning organizes activity around producing an artefact or addressing a problem; the research question, work plan, sources, assessment criteria, and revision process should be clear.",
+            "In inquiry-based learning, turn a precise question into evidence that can be examined; conclusions should match the quality of the data, and uncertainty should not be hidden.",
+            "In language learning, comprehensible input such as level-appropriate texts and speech provides a basis for becoming familiar with vocabulary and structures; isolated word lists have limitations.",
+            "Combine vocabulary retrieval with sentence use, listening, reading, and spoken or written production so that recognition moves closer to real use.",
+            "For grammar, examine a pattern across examples, create new examples, and use it in writing or speech; memorizing the rule’s name is not enough.",
+            "Make language feedback specific and actionable; first address errors that most affect meaning or communicative goals, then refine details."
+          ],
+          "sourceIds": [
+            "national-academies-2018",
+            "dunlosky-2013",
+            "ies-2007"
+          ]
+        },
+        {
+          "id": "section-10",
+          "title": "10. Planning, Monitoring Progress, and Improving Your Method",
+          "content": [
+            "A learning plan begins with a defined goal; it should specify what you want to explain or perform, at what level, and by when.",
+            "Divide material into manageable units and assign a clear activity to each one, such as brief study, retrieval, applied practice, and later review.",
+            "Build a review calendar around the time you actually have and reserve opportunities to revisit earlier material; a plan that cannot be followed needs revision.",
+            "At the beginning of a topic, use a few simple questions to check your current level; this helps distinguish prior knowledge from areas that need instruction.",
+            "During study, record answer quality, error types, and the amount of help required; time spent sitting at a desk is not a sufficient measure of progress.",
+            "At the end of the week, solve a new question or problem to check whether you can use knowledge beyond the examples you have already practised.",
+            "When a chosen method is not working, identify the cause first; the goal may be vague, practice may be too easy or too difficult, feedback may be missing, or the source may be unreliable.",
+            "Use several methods deliberately rather than adding every technique at once; unnecessary complexity can make consistent practice harder.",
+            "Watch for common mistakes: repeated rereading without testing, excessive highlighting, lengthy summaries with no application, and judging mastery only by confidence.",
+            "A good plan can be revised; combine learning evidence, teacher feedback, individual needs, and the subject goal, and retain methods that improve understanding and performance."
+          ],
+          "sourceIds": [
+            "ruitenburg-2026",
+            "national-academies-2018",
+            "dunlosky-2013"
+          ]
+        }
+      ]
+    }
+  },
+  "branches": [
+    {
+      "id": "selecting-methods",
+      "title": {
+        "fa": "انتخاب روش یادگیری",
+        "en": "Selecting Learning Methods"
+      },
+      "description": {
+        "fa": "انتخاب روش بر اساس هدف، نوع دانش، سطح آشنایی و شرایط مطالعه.",
+        "en": "Choosing methods based on goals, knowledge type, prior familiarity, and study conditions."
+      },
+      "status": "planned"
+    },
+    {
+      "id": "active-recall",
+      "title": {
+        "fa": "یادآوری فعال",
+        "en": "Active Recall"
+      },
+      "description": {
+        "fa": "بازیابی اطلاعات بدون نگاه به منبع، پرسش‌سازی و فلش‌کارت‌های دقیق.",
+        "en": "Retrieving information without the source, generating questions, and designing precise flashcards."
+      },
+      "status": "planned"
+    },
+    {
+      "id": "spaced-repetition",
+      "title": {
+        "fa": "مرور فاصله‌دار",
+        "en": "Spaced Repetition"
+      },
+      "description": {
+        "fa": "طراحی مرورهای زمان‌بندی‌شده برای حفظ و بازیابی بلندمدت.",
+        "en": "Scheduling review sessions to support long-term retention and retrieval."
+      },
+      "status": "planned"
+    },
+    {
+      "id": "interleaved-practice",
+      "title": {
+        "fa": "تمرین درهم‌آمیخته",
+        "en": "Interleaved Practice"
+      },
+      "description": {
+        "fa": "ترکیب هدفمند انواع مسئله برای تمرین تشخیص و انتخاب روش مناسب.",
+        "en": "Purposefully mixing problem types to practise discrimination and method selection."
+      },
+      "status": "planned"
+    },
+    {
+      "id": "elaboration-self-explanation",
+      "title": {
+        "fa": "بسط‌دهی و خودتوضیحی",
+        "en": "Elaboration and Self-Explanation"
+      },
+      "description": {
+        "fa": "ساخت ارتباط میان مفاهیم و توضیح منطق مراحل با زبان خود.",
+        "en": "Connecting concepts and explaining the reasoning behind steps in your own words."
+      },
+      "status": "planned"
+    },
+    {
+      "id": "worked-examples",
+      "title": {
+        "fa": "مثال‌های حل‌شده و حل مسئله",
+        "en": "Worked Examples and Problem Solving"
+      },
+      "description": {
+        "fa": "یادگیری از مثال کامل و حرکت تدریجی به حل مستقل.",
+        "en": "Learning from complete examples and gradually moving toward independent problem solving."
+      },
+      "status": "planned"
+    },
+    {
+      "id": "effective-reading",
+      "title": {
+        "fa": "خواندن مؤثر",
+        "en": "Effective Reading"
+      },
+      "description": {
+        "fa": "خواندن پرسش‌محور، SQ3R و راهبردهای فهم متن‌های دشوار.",
+        "en": "Question-guided reading, SQ3R, and strategies for understanding demanding texts."
+      },
+      "status": "planned"
+    },
+    {
+      "id": "note-taking",
+      "title": {
+        "fa": "یادداشت‌برداری",
+        "en": "Note-Taking Systems"
+      },
+      "description": {
+        "fa": "یادداشت‌برداری کرنل، ساختاریافته، نقشه‌ای و دیجیتال.",
+        "en": "Cornell, structured, mapping-based, and digital note-taking systems."
+      },
+      "status": "planned"
+    },
+    {
+      "id": "summarization",
+      "title": {
+        "fa": "خلاصه‌نویسی و ترکیب اطلاعات",
+        "en": "Summarization and Synthesis"
+      },
+      "description": {
+        "fa": "استخراج ایده اصلی، خلاصه دقیق و مقایسه چند منبع.",
+        "en": "Identifying main ideas, writing accurate summaries, and comparing multiple sources."
+      },
+      "status": "planned"
+    },
+    {
+      "id": "memory-techniques",
+      "title": {
+        "fa": "فن‌های یادسپاری",
+        "en": "Memory Techniques"
+      },
+      "description": {
+        "fa": "سرواژه‌ها، کلیدواژه‌ها، گروه‌بندی و قصر حافظه با شناخت محدودیت‌ها.",
+        "en": "Acronyms, keyword methods, chunking, and the memory palace—with their limitations."
+      },
+      "status": "planned"
+    },
+    {
+      "id": "visual-learning",
+      "title": {
+        "fa": "ابزارهای بصری یادگیری",
+        "en": "Visual Learning Tools"
+      },
+      "description": {
+        "fa": "نقشه مفهومی، نقشه ذهنی، نمودار جریان و جدول‌های مقایسه‌ای.",
+        "en": "Concept maps, mind maps, flowcharts, and comparison tables."
+      },
+      "status": "planned"
+    },
+    {
+      "id": "writing-to-learn",
+      "title": {
+        "fa": "یادگیری از طریق نوشتن",
+        "en": "Writing to Learn"
+      },
+      "description": {
+        "fa": "نوشتن توضیح علمی، پرسش، یادداشت تأملی و پاسخ تشریحی.",
+        "en": "Writing scientific explanations, questions, reflective notes, and constructed responses."
+      },
+      "status": "planned"
+    },
+    {
+      "id": "language-learning",
+      "title": {
+        "fa": "روش‌های یادگیری زبان",
+        "en": "Language Learning Methods"
+      },
+      "description": {
+        "fa": "یادگیری واژگان در بافت، شنیدن، خواندن، دستور و تولید زبان.",
+        "en": "Learning vocabulary in context, listening, reading, grammar, and language production."
+      },
+      "status": "planned"
+    },
+    {
+      "id": "collaborative-learning",
+      "title": {
+        "fa": "یادگیری مشارکتی",
+        "en": "Collaborative Learning"
+      },
+      "description": {
+        "fa": "یادگیری دونفره، تدریس همتا، بحث و بازخورد گروهی.",
+        "en": "Pair learning, peer teaching, discussion, and group feedback."
+      },
+      "status": "planned"
+    },
+    {
+      "id": "inquiry-projects",
+      "title": {
+        "fa": "پژوهش و یادگیری پروژه‌ای",
+        "en": "Inquiry and Project-Based Learning"
+      },
+      "description": {
+        "fa": "یادگیری با پرسش، آزمایش، پروژه، شواهد و ارائه نتایج.",
+        "en": "Learning through questions, experiments, projects, evidence, and presentation."
+      },
+      "status": "planned"
+    },
+    {
+      "id": "digital-multimedia",
+      "title": {
+        "fa": "یادگیری دیجیتال و چندرسانه‌ای",
+        "en": "Digital and Multimedia Learning"
+      },
+      "description": {
+        "fa": "استفاده سنجیده از ویدئو، دوره آنلاین و تمرین تعاملی.",
+        "en": "Purposeful use of video, online courses, and interactive practice."
+      },
+      "status": "planned"
+    }
+  ],
+  "visuals": [
+    {
+      "id": "learning-methods-visual-guide",
+      "src": "learning-methods-visual-guide.svg",
+      "title": {
+        "fa": "چهار الگوی کلیدی برای مطالعه مؤثر",
+        "en": "Four Core Patterns for Effective Study"
+      },
+      "alt": {
+        "fa": "اینفوگرافیک چهار بخشی: چرخه یادآوری فعال، خط زمان مرور فاصله‌دار، مقایسه تمرین دسته‌ای و درهم‌آمیخته، و ساختار یادداشت‌برداری کرنل.",
+        "en": "Four-panel infographic showing an active-retrieval loop, a spaced-review timeline, blocked versus interleaved practice, and the Cornell note layout."
+      },
+      "caption": {
+        "fa": "این نمودارها نمونه‌های آموزشی‌اند؛ زمان‌بندی و ترکیب روش‌ها باید با نوع درس و میزان تسلط تنظیم شود.",
+        "en": "These diagrams are instructional examples; timing and method combinations should be adapted to the subject and current mastery."
+      }
+    }
+  ],
+  "references": [
+    {
+      "id": "ruitenburg-2026",
+      "authors": "Sterre K. Ruitenburg, Mieke Goos, Guus Lambert, Paul A. Kirschner, Halszka Jarodzka, Gino Camp et al.",
+      "year": 2026,
+      "title": "A Meta-Analysis of the Effectiveness and Boundary Conditions of Retrieval Practice, Distributed Practice, and Interleaved Practice in Authentic School Classrooms",
+      "type": "Meta-analysis",
+      "url": "https://doi.org/10.1007/s10648-026-10225-5",
+      "doi": "10.1007/s10648-026-10225-5",
+      "supports": [
+        "retrieval practice",
+        "distributed practice",
+        "interleaved practice",
+        "context-dependent effects and feedback"
+      ]
+    },
+    {
+      "id": "carpenter-2022",
+      "authors": "Shana K. Carpenter, Steven C. Pan, and Andrew C. Butler",
+      "year": 2022,
+      "title": "The Science of Effective Learning with Spacing and Retrieval Practice",
+      "type": "Review article",
+      "url": "https://doi.org/10.1038/s44159-022-00089-1",
+      "doi": "10.1038/s44159-022-00089-1",
+      "supports": [
+        "spacing",
+        "retrieval practice",
+        "application in educational settings"
+      ]
+    },
+    {
+      "id": "dunlosky-2013",
+      "authors": "John Dunlosky, Katherine A. Rawson, Elizabeth J. Marsh, Mitchell J. Nathan, and Daniel T. Willingham",
+      "year": 2013,
+      "title": "Improving Students’ Learning with Effective Learning Techniques",
+      "type": "Research review",
+      "url": "https://doi.org/10.1177/1529100612453266",
+      "doi": "10.1177/1529100612453266",
+      "supports": [
+        "practice testing",
+        "distributed practice",
+        "self-explanation",
+        "summarization and highlighting limitations"
+      ]
+    },
+    {
+      "id": "donoghue-hattie-2021",
+      "authors": "Gregory M. Donoghue and John A. C. Hattie",
+      "year": 2021,
+      "title": "A Meta-Analysis of Ten Learning Techniques",
+      "type": "Meta-analysis",
+      "url": "https://doi.org/10.3389/feduc.2021.581216",
+      "doi": "10.3389/feduc.2021.581216",
+      "supports": [
+        "comparison of ten learning techniques",
+        "distributed practice",
+        "practice testing"
+      ]
+    },
+    {
+      "id": "ies-2007",
+      "authors": "Institute of Education Sciences, What Works Clearinghouse",
+      "year": 2007,
+      "title": "Organizing Instruction and Study to Improve Student Learning",
+      "type": "Practice guide",
+      "url": "https://ies.ed.gov/ncee/WWC/PracticeGuide/1",
+      "supports": [
+        "spacing",
+        "worked examples",
+        "graphics with verbal descriptions",
+        "quizzing and explanatory questions"
+      ]
+    },
+    {
+      "id": "national-academies-2018",
+      "authors": "National Academies of Sciences, Engineering, and Medicine",
+      "year": 2018,
+      "title": "How People Learn II: Learners, Contexts, and Cultures",
+      "type": "Consensus research report",
+      "url": "https://doi.org/10.17226/24783",
+      "doi": "10.17226/24783",
+      "supports": [
+        "retrieval practice",
+        "spaced practice",
+        "interleaved and varied practice",
+        "summarizing and drawing",
+        "explanations and teaching"
+      ]
+    },
+    {
+      "id": "mayer-2021",
+      "authors": "Richard E. Mayer",
+      "year": 2021,
+      "title": "The Multimedia Principle",
+      "type": "Research handbook chapter",
+      "url": "https://doi.org/10.1017/9781108894333.015",
+      "supports": [
+        "learning with words and pictures",
+        "purposeful visual design"
+      ]
+    },
+    {
+      "id": "wittwer-renkl-2010",
+      "authors": "Jörg Wittwer and Alexander Renkl",
+      "year": 2010,
+      "title": "How Effective Are Instructional Explanations in Example-Based Learning? A Meta-Analytic Review",
+      "type": "Meta-analytic review",
+      "url": "https://doi.org/10.1007/s10648-010-9136-5",
+      "doi": "10.1007/s10648-010-9136-5",
+      "supports": [
+        "worked examples",
+        "instructional explanations",
+        "conditions for example-based learning"
+      ]
+    }
+  ],
+  "editorialNotes": [
+    "Claims about retrieval, spacing, and interleaving are stated with contextual limitations rather than as universal guarantees.",
+    "The 2026 classroom meta-analysis is newer than the 2013 review and examines primary and secondary school classrooms; its moderators are retained in the instructional wording.",
+    "Visual learning-style matching is not presented as an evidence-based rule for assigning learners to fixed visual, auditory, or kinesthetic categories.",
+    "Summaries, highlights, mind maps, mnemonics, and digital tools are presented as supporting techniques, not substitutes for retrieval, feedback, and application."
+  ]
+}

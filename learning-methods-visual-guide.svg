@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">Four Core Patterns for Effective Study</title><desc id="desc">Active retrieval, spaced review, interleaved practice, and Cornell notes.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101a32"/><stop offset="1" stop-color="#202b4a"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#83a8ff"/><stop offset="1" stop-color="#b59cff"/></linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#000" flood-opacity=".22"/></filter>
+  <style>
+    .h{font:700 33px Arial,sans-serif;fill:#f4f6ff}.sub{font:400 18px Arial,sans-serif;fill:#aebbd8}.panel{fill:#182440;stroke:#43527a;stroke-width:2}.lbl{font:600 19px Arial,sans-serif;fill:#eef2ff}.small{font:500 15px Arial,sans-serif;fill:#c4cce1}.tiny{font:500 13px Arial,sans-serif;fill:#aebbd8}.node{fill:#28385d;stroke:#7187c3;stroke-width:1.6}.node2{fill:#263f4c;stroke:#70b9ae;stroke-width:1.6}.node3{fill:#3a315a;stroke:#a694df;stroke-width:1.6}.arrow{stroke:#98b4ff;stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}.green{fill:#78d0b1}.purple{fill:#baa5ff}.blue{fill:#8bb3ff}.yellow{fill:#f1ce7b}
+  </style>
+</defs>
+<rect width="1600" height="1120" rx="34" fill="url(#bg)"/>
+<circle cx="1450" cy="100" r="180" fill="#6b7cd0" opacity=".08"/><circle cx="90" cy="1030" r="210" fill="#72bca7" opacity=".06"/>
+<text x="800" y="72" text-anchor="middle" class="h">FOUR CORE PATTERNS FOR EFFECTIVE STUDY</text>
+<text x="800" y="106" text-anchor="middle" class="sub">A visual guide • Learn with purpose, retrieve, revisit, and apply</text>
+<!-- Panel 1 -->
+<g filter="url(#shadow)"><rect x="55" y="145" width="720" height="420" rx="26" class="panel"/></g>
+<text x="90" y="195" class="h">01  ACTIVE RETRIEVAL</text><text x="90" y="225" class="sub">Try to produce the answer before checking the source.</text>
+<rect x="105" y="285" width="210" height="92" rx="16" class="node"/><text x="210" y="323" text-anchor="middle" class="lbl">Study a small part</text><text x="210" y="349" text-anchor="middle" class="tiny">Understand the idea</text>
+<path d="M320 331 H385" class="arrow"/><path d="M373 319 L387 331 L373 343" class="arrow"/>
+<rect x="395" y="285" width="245" height="92" rx="16" class="node2"/><text x="517" y="323" text-anchor="middle" class="lbl">Close the material</text><text x="517" y="349" text-anchor="middle" class="tiny">Recall from memory</text>
+<path d="M517 384 V428" class="arrow"/><path d="M505 416 L517 430 L529 416" class="arrow"/>
+<rect x="395" y="440" width="245" height="82" rx="16" class="node3"/><text x="517" y="475" text-anchor="middle" class="lbl">Check and correct</text><text x="517" y="499" text-anchor="middle" class="tiny">Use feedback</text>
+<path d="M385 480 H260 V390" class="arrow" stroke-dasharray="8 8"/><path d="M248 402 L260 388 L272 402" class="arrow"/>
+<text x="115" y="468" class="small">Repeat later</text><text x="115" y="492" class="tiny">not just immediately</text>
+<!-- Panel 2 -->
+<g filter="url(#shadow)"><rect x="825" y="145" width="720" height="420" rx="26" class="panel"/></g>
+<text x="860" y="195" class="h">02  SPACED REVIEW</text><text x="860" y="225" class="sub">Return to important ideas across separate sessions.</text>
+<path d="M920 365 H1450" stroke="#7187c3" stroke-width="5" stroke-linecap="round"/>
+<g><circle cx="945" cy="365" r="17" class="blue"/><circle cx="1070" cy="365" r="17" class="green"/><circle cx="1215" cy="365" r="17" class="purple"/><circle cx="1385" cy="365" r="17" class="yellow"/></g>
+<g class="lbl" text-anchor="middle"><text x="945" y="315">DAY 0</text><text x="1070" y="315">DAY 1</text><text x="1215" y="315">DAY 4</text><text x="1385" y="315">DAY 10+</text></g>
+<g class="small" text-anchor="middle"><text x="945" y="420">Learn</text><text x="1070" y="420">Retrieve</text><text x="1215" y="420">Retrieve</text><text x="1385" y="420">Check again</text></g>
+<path d="M945 390 V450 M1070 390 V450 M1215 390 V450 M1385 390 V450" stroke="#6479ab" stroke-width="2" stroke-dasharray="4 6"/>
+<text x="1185" y="505" text-anchor="middle" class="tiny">Illustrative timing only • Adjust intervals to difficulty, retention, and progress</text>
+<!-- Panel 3 -->
+<g filter="url(#shadow)"><rect x="55" y="600" width="720" height="455" rx="26" class="panel"/></g>
+<text x="90" y="650" class="h">03  MIXED PRACTICE</text><text x="90" y="680" class="sub">Learn to identify which method fits each problem.</text>
+<text x="105" y="740" class="lbl">BLOCKED</text><text x="430" y="740" class="lbl">INTERLEAVED</text>
+<g transform="translate(95 775)">
+<rect width="42" height="58" rx="8" fill="#83a8ff"/><rect x="48" width="42" height="58" rx="8" fill="#83a8ff"/><rect x="96" width="42" height="58" rx="8" fill="#83a8ff"/><rect x="144" width="42" height="58" rx="8" fill="#78d0b1"/><rect x="192" width="42" height="58" rx="8" fill="#78d0b1"/><rect x="240" width="42" height="58" rx="8" fill="#78d0b1"/>
+<rect x="0" y="70" width="42" height="58" rx="8" fill="#baa5ff"/><rect x="48" y="70" width="42" height="58" rx="8" fill="#baa5ff"/><rect x="96" y="70" width="42" height="58" rx="8" fill="#baa5ff"/><g class="small" text-anchor="middle"><text x="21" y="36">A</text><text x="69" y="36">A</text><text x="117" y="36">A</text><text x="165" y="36">B</text><text x="213" y="36">B</text><text x="261" y="36">B</text><text x="21" y="106">C</text><text x="69" y="106">C</text><text x="117" y="106">C</text></g>
+</g>
+<g transform="translate(425 775)"><rect width="42" height="58" rx="8" fill="#83a8ff"/><rect x="48" width="42" height="58" rx="8" fill="#78d0b1"/><rect x="96" width="42" height="58" rx="8" fill="#baa5ff"/><rect x="144" width="42" height="58" rx="8" fill="#78d0b1"/><rect x="192" width="42" height="58" rx="8" fill="#baa5ff"/><rect x="240" width="42" height="58" rx="8" fill="#83a8ff"/><rect x="0" y="70" width="42" height="58" rx="8" fill="#baa5ff"/><rect x="48" y="70" width="42" height="58" rx="8" fill="#83a8ff"/><rect x="96" y="70" width="42" height="58" rx="8" fill="#78d0b1"/><g class="small" text-anchor="middle"><text x="21" y="36">A</text><text x="69" y="36">B</text><text x="117" y="36">C</text><text x="165" y="36">B</text><text x="213" y="36">C</text><text x="261" y="36">A</text><text x="21" y="106">C</text><text x="69" y="106">A</text><text x="117" y="106">B</text></g></g>
+<text x="420" y="965" text-anchor="middle" class="tiny">Mix comparable problems after basic instruction and use feedback.</text>
+<!-- Panel 4 -->
+<g filter="url(#shadow)"><rect x="825" y="600" width="720" height="455" rx="26" class="panel"/></g>
+<text x="860" y="650" class="h">04  CORNELL NOTES</text><text x="860" y="680" class="sub">Turn notes into prompts for later retrieval.</text>
+<rect x="935" y="725" width="500" height="260" rx="12" fill="#f2f5fc"/>
+<path d="M1085 725 V900 M935 900 H1435" stroke="#9aa8c2" stroke-width="2"/>
+<text x="1010" y="765" text-anchor="middle" class="lbl" style="fill:#24324c">CUES</text>
+<text x="1260" y="765" text-anchor="middle" class="lbl" style="fill:#24324c">NOTES</text>
+<g stroke="#aab7ca" stroke-width="2"><path d="M965 800 H1055 M965 830 H1055 M965 860 H1055"/><path d="M1115 800 H1405 M1115 830 H1405 M1115 860 H1405"/></g>
+<text x="1185" y="940" text-anchor="middle" class="lbl" style="fill:#24324c">SUMMARY</text>
+<path d="M985 960 H1385" stroke="#aab7ca" stroke-width="2"/>
+<text x="1185" y="1020" text-anchor="middle" class="tiny">Cover the notes column and answer the cues from memory.</text>
+</svg>
