@@ -1,0 +1,1376 @@
+{
+  "schemaVersion": "1.1.0",
+  "contentPackId": "planning-productivity-v1",
+  "domainId": "productivity",
+  "domain": {
+    "title": {
+      "fa": "برنامه‌ریزی و بهره‌وری",
+      "en": "Planning & Productivity"
+    },
+    "subtitle": {
+      "fa": "هدف‌گذاری، مدیریت زمان، اولویت‌بندی و ساخت برنامه‌های واقع‌بینانه",
+      "en": "Goal setting, time management, prioritization, and realistic planning"
+    },
+    "icon": "📅",
+    "level": "Foundational to Advanced",
+    "languageSupport": [
+      "fa",
+      "en"
+    ]
+  },
+  "editorialStandard": {
+    "chapterUnitsPerLanguage": 100,
+    "topicUnitsPerLanguage": {
+      "minimum": 10,
+      "maximum": 15
+    },
+    "note": {
+      "fa": "هر عضو آرایه یک واحد محتوایی مستقل است. تعداد خطوط نمایشی با اندازه صفحه تغییر می‌کند.",
+      "en": "Each array item is an independent content unit. Rendered line count varies with screen size."
+    }
+  },
+  "chapter": {
+    "fa": {
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "تعریف برنامه‌ریزی و بهره‌وری",
+          "content": [
+            "برنامه‌ریزی فرایند تبدیل یک هدف کلی به مجموعه‌ای از تصمیم‌ها، زمان‌ها و اقدام‌های قابل اجراست.",
+            "بهره‌وری در یادگیری به معنای بیشترین ساعت کار نیست؛ مهم این است که زمان و انرژی به فعالیت‌های واقعاً مفید اختصاص یابد.",
+            "یک برنامه خوب میان هدف، منابع در دسترس، محدودیت زمانی و ظرفیت واقعی فرد ارتباط برقرار می‌کند.",
+            "برنامه‌ریزی عدم‌قطعیت را حذف نمی‌کند؛ کمک می‌کند در برابر تغییرها تصمیم‌های روشن‌تری بگیریم.",
+            "باید میان «مشغول بودن» و «پیشرفت کردن» تفاوت گذاشت؛ انجام کارهای متعدد لزوماً به هدف اصلی نزدیکمان نمی‌کند.",
+            "برنامه می‌تواند روزانه، هفتگی، ماهانه یا بلندمدت باشد و هر سطح باید با سطح دیگر هماهنگ شود.",
+            "بهره‌وری آموزشی علاوه بر سرعت، کیفیت فهم، ماندگاری آموخته‌ها و امکان استفاده از دانش را در نظر می‌گیرد.",
+            "زمان، توجه، انرژی، اطلاعات و ابزارها منابع محدودی هستند که باید آگاهانه تخصیص داده شوند.",
+            "برنامه‌ریزی مؤثر یک چرخه است: هدف‌گذاری، اجرا، مشاهده نتیجه و اصلاح برنامه.",
+            "هیچ روش مدیریتی برای همه افراد و همه درس‌ها بهترین نیست؛ روش مناسب باید با تجربه و داده شخصی ارزیابی شود."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "هدف‌گذاری و تبدیل هدف به اقدام",
+          "content": [
+            "هدف روشن مشخص می‌کند در پایان یک بازه چه تغییری در دانش، مهارت یا خروجی مورد انتظار است.",
+            "هدف‌های فرایندی رفتارهای قابل انجام را توصیف می‌کنند؛ مانند حل مجموعه‌ای از مسئله‌ها یا مرور یک مبحث.",
+            "هدف‌های نتیجه‌ای به دستاورد نهایی اشاره دارند؛ مانند تکمیل پروژه یا رسیدن به سطح مشخصی از تسلط.",
+            "هدف‌های نزدیک و قابل سنجش، مسیر حرکت به سوی هدف‌های بزرگ‌تر را قابل مشاهده می‌کنند.",
+            "هدف دشوار باید همچنان واقع‌بینانه و متناسب با پیش‌نیازها و منابع فرد باشد.",
+            "چارچوب SMART می‌تواند به روشن‌کردن هدف کمک کند، اما جایگزین قضاوت، بازخورد و انعطاف نیست.",
+            "بهتر است برای هر هدف، نشانه‌ای تعریف شود که نشان دهد پیشرفت واقعاً رخ داده است.",
+            "تبدیل هدف به اقدام یعنی تعیین اینکه چه کاری، در چه موقعیتی و با چه منبعی انجام خواهد شد.",
+            "هدف‌ها باید هنگام تغییر شرایط یا آشکارشدن اطلاعات تازه بازبینی شوند؛ تغییر برنامه الزاماً شکست نیست.",
+            "نوشتن دلیل اهمیت هدف می‌تواند کمک کند هنگام دشواری، ارتباط کار روزانه با نتیجه مطلوب فراموش نشود."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "افق‌های برنامه‌ریزی و برنامه‌ریزی معکوس",
+          "content": [
+            "برنامه بلندمدت جهت کلی را نشان می‌دهد، اما برای اجرا باید به گام‌های کوتاه‌تر تبدیل شود.",
+            "برنامه میان‌مدت معمولاً واحدهایی مانند ماه یا چند هفته را پوشش می‌دهد و نقاط عطف را مشخص می‌کند.",
+            "برنامه هفتگی میان تعهدهای ثابت، تکالیف و زمان‌های مطالعه تعادل برقرار می‌کند.",
+            "برنامه روزانه باید به اندازه‌ای مشخص باشد که شروع کار آسان شود و به اندازه‌ای انعطاف داشته باشد که تغییرها را تحمل کند.",
+            "در برنامه‌ریزی معکوس، ابتدا موعد نهایی و خروجی مورد انتظار مشخص می‌شود و سپس مراحل لازم به عقب چیده می‌شوند.",
+            "تقسیم یک پروژه به نقاط عطف، پیشرفت را قابل مشاهده می‌کند و خطر انباشته‌شدن همه کارها در پایان را کاهش می‌دهد.",
+            "پیش‌نیازها باید پیش از فعالیت‌هایی قرار گیرند که به آن‌ها وابسته‌اند.",
+            "برنامه باید زمان تحویل، آزمون، فعالیت‌های مدرسه و تعهدهای خانوادگی را نیز در نظر بگیرد.",
+            "برای رویدادهای غیرمنتظره، حاشیه زمانی در نظر بگیر؛ پرکردن تمام ساعات آزاد، برنامه را شکننده می‌کند.",
+            "هرچه افق برنامه‌ریزی طولانی‌تر باشد، بهتر است جزئیات دوردست کمتر و بازبینی‌ها منظم‌تر باشند."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "اولویت‌بندی و تصمیم‌گیری",
+          "content": [
+            "اولویت‌بندی یعنی انتخاب اینکه کدام کار باید زودتر یا با منابع بیشتری انجام شود.",
+            "اهمیت یک کار به سهم آن در هدف‌ها وابسته است، در حالی که فوریت معمولاً به نزدیک‌بودن موعد مربوط می‌شود.",
+            "ماتریس اهمیت و فوریت می‌تواند گفت‌وگو درباره ترتیب کارها را آسان کند، اما نباید بدون بررسی زمینه به‌صورت مکانیکی اجرا شود.",
+            "اثر احتمالی، زمان لازم، دشواری، وابستگی‌ها و پیامد تأخیر از معیارهای تصمیم‌گیری هستند.",
+            "کارهای کوچک و فوری ممکن است توجه زیادی بگیرند و فرصت کارهای مهم و بلندمدت را کم کنند.",
+            "تعیین سه اولویت اصلی روز می‌تواند دامنه انتخاب‌های لحظه‌ای را محدود کند.",
+            "گاهی بهترین تصمیم، حذف یا به تعویق انداختن کاری است که با هدف فعلی ارتباط کمی دارد.",
+            "هنگام چند موعد هم‌زمان، ابتدا پیامدها و وابستگی‌ها را بررسی کن و در صورت نیاز از معلم یا مسئول مربوطه کمک بگیر.",
+            "اولویت‌ها ثابت نیستند؛ با نزدیک‌شدن موعدها یا تغییر اهمیت تکلیف‌ها باید دوباره مرتب شوند.",
+            "فهرست بلند کارها به‌تنهایی برنامه نیست؛ ترتیب، زمان تقریبی و نخستین اقدام هر کار نیز باید روشن باشد."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "زمان‌بندی و برآورد زمان",
+          "content": [
+            "زمان‌بندی یعنی تعیین جایگاه تقریبی فعالیت‌ها در تقویم، نه فقط نوشتن آن‌ها در یک فهرست.",
+            "بلوک زمانی یک بازه مشخص برای یک نوع فعالیت یا هدف معین است.",
+            "بلوک‌های مطالعه باید با طول و دشواری کار هماهنگ باشند و میان آن‌ها زمان انتقال و استراحت وجود داشته باشد.",
+            "برآورد زمان در آغاز معمولاً دقیق نیست؛ ثبت زمان واقعی می‌تواند برآوردهای بعدی را بهتر کند.",
+            "برای کارهای تازه یا پیچیده، به‌جای یک برآورد قطعی از بازه زمانی استفاده کن.",
+            "زمان شروع و پایان باید با تعهدهای ثابت و رفت‌وآمد هماهنگ باشد.",
+            "قرار دادن چند کار سنگین پشت سر هم ممکن است باعث افت کیفیت یا عقب‌افتادن برنامه شود.",
+            "زمان‌های خالی کوتاه را می‌توان برای کارهای کوچک به کار برد، اما هر وقفه‌ای نیازمند پرشدن نیست.",
+            "برای فعالیت‌هایی که به تمرکز عمیق نیاز دارند، تعداد جابه‌جایی میان کارها را کاهش بده.",
+            "تقویم زمانی مفید است که واقعیت را نشان دهد؛ ثبت برنامه غیرواقعی فقط احساس عقب‌ماندگی ایجاد می‌کند."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "طراحی وظایف و اجرای کار",
+          "content": [
+            "یک وظیفه خوب با فعل روشن آغاز می‌شود و نتیجه قابل مشاهده‌ای دارد.",
+            "عبارت‌هایی مانند «زیست بخوان» مبهم‌اند؛ «شکل‌های گفتار فصل را بدون کتاب بازطراحی کن» اقدام روشن‌تری است.",
+            "تقسیم کار بزرگ به بخش‌های کوچک، تشخیص نقطه شروع و برآورد زمان را آسان‌تر می‌کند.",
+            "هر وظیفه باید تا حد امکان یک خروجی یا معیار پایان مشخص داشته باشد.",
+            "ترتیب مراحل را بر اساس پیش‌نیازها، نه صرفاً علاقه لحظه‌ای، تعیین کن.",
+            "گروه‌بندی کارهای مشابه می‌تواند هزینه جابه‌جایی ذهنی و آماده‌سازی را کاهش دهد.",
+            "فهرست واحدی برای ثبت کارهای آینده داشته باش تا وظایف در پیام‌ها، دفترها و ذهن پراکنده نشوند.",
+            "هنگام شروع، فقط اقدام بعدی را انتخاب کن؛ لازم نیست تمام پروژه را در همان لحظه حل کنی.",
+            "پس از پایان هر مرحله، خروجی را بررسی کن و در صورت نیاز مرحله بعد را اصلاح کن.",
+            "اگر وظیفه‌ای بارها عقب می‌افتد، اندازه، وضوح، پیش‌نیاز یا زمان‌بندی آن را دوباره بررسی کن."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "عادت‌ها، روال‌ها و نشانه‌های رفتاری",
+          "content": [
+            "عادت رفتاری است که با تکرار در موقعیت‌های نسبتاً پایدار، به‌تدریج آسان‌تر و خودکارتر می‌شود.",
+            "یک روال مطالعه می‌تواند زمان، مکان و ترتیب شروع فعالیت‌ها را تا حدی قابل پیش‌بینی کند.",
+            "شروع با رفتار کوچک و روشن، مانع بزرگی را که از پیچیدگی برنامه ناشی می‌شود کاهش می‌دهد.",
+            "نشانه محیطی مانند قرار دادن کتاب روی میز می‌تواند یادآور اقدام برنامه‌ریزی‌شده باشد.",
+            "تکرار در زمینه نسبتاً ثابت به شکل‌گیری روال کمک می‌کند، اما سرعت شکل‌گیری عادت میان افراد و رفتارها متفاوت است.",
+            "پیگیری ساده رفتار، مانند علامت‌زدن روزهای انجام، اطلاعاتی درباره ثبات روال فراهم می‌کند.",
+            "از دست‌رفتن یک نوبت به معنی ازبین‌رفتن همه پیشرفت نیست؛ بازگشت به برنامه مهم‌تر از بی‌نقص‌بودن است.",
+            "عادت‌ها باید با تغییر برنامه مدرسه، شرایط خانه و نیازهای استراحت قابل تنظیم باشند.",
+            "تغییر محیط و کاهش موانع شروع گاهی از تکیه صرف بر اراده مفیدتر است.",
+            "روال خوب از زندگی پشتیبانی می‌کند؛ نباید به قاعده‌ای سخت تبدیل شود که انعطاف و سلامت را کنار بزند."
+          ]
+        },
+        {
+          "id": "section-8",
+          "title": "به‌تعویق‌انداختن و آغاز وظیفه",
+          "content": [
+            "به‌تعویق‌انداختن کار می‌تواند با ابهام، دشواری، نگرانی از نتیجه یا جذابیت بیشتر فعالیت‌های دیگر همراه باشد.",
+            "این رفتار را نباید به‌سادگی با تنبلی یا نقص شخصیت یکسان دانست.",
+            "روشن‌کردن نخستین اقدام، ابهام وظیفه را کاهش می‌دهد و شروع را آسان‌تر می‌کند.",
+            "تعیین زمان و موقعیت شروع، مانند «پس از ناهار پشت میز، سؤال اول را حل می‌کنم»، نمونه‌ای از قصد اجرایی است.",
+            "شروع کوتاه برای عبور از مانع آغاز مفید است، اما جایگزین زمان لازم برای تکمیل کار نیست.",
+            "اگر کار بیش از حد دشوار است، پیش‌نیاز یا نمونه حل‌شده را پیدا کن و سپس به تمرین مستقل برس.",
+            "اگر کار بیش از حد بزرگ به نظر می‌رسد، آن را به مرحله‌ای تقسیم کن که بتوان در یک نشست کوتاه آغازش کرد.",
+            "کاهش مزاحمت‌های محیطی، آماده‌کردن ابزار و بستن برگه‌های غیرمرتبط می‌تواند اصطکاک شروع را کمتر کند.",
+            "پس از شروع، پیشرفت را بر اساس اقدام انجام‌شده بسنج، نه فقط مدت زمانی که پشت میز بوده‌ای.",
+            "اگر تعویق مداوم با فشار جدی در درس یا زندگی همراه است، گفت‌وگو با یک بزرگسال مورد اعتماد یا مشاور مدرسه می‌تواند کمک‌کننده باشد."
+          ]
+        },
+        {
+          "id": "section-9",
+          "title": "پایش پیشرفت و بازبینی برنامه",
+          "content": [
+            "پایش پیشرفت یعنی مقایسه آنچه انجام شده با نشانه‌هایی که از قبل برای هدف تعیین شده‌اند.",
+            "تعداد ساعت مطالعه به‌تنهایی شاخص کاملی نیست؛ کیفیت پاسخ، حل مستقل مسئله و خروجی پروژه نیز اهمیت دارند.",
+            "ثبت کوتاه برنامه‌ریزی‌شده و زمان واقعی، خطای برآورد را آشکار می‌کند.",
+            "بازبینی روزانه می‌تواند مشخص کند چه کاری تمام شده و نخستین قدم فردا چیست.",
+            "بازبینی هفتگی فرصتی برای مشاهده بار کاری، اولویت‌های تازه و موعدهای نزدیک فراهم می‌کند.",
+            "در بازبینی، میان مانع قابل کنترل و اتفاق پیش‌بینی‌ناپذیر تفاوت بگذار.",
+            "اگر پیشرفت کمتر از انتظار است، ابتدا فرض‌های برنامه را بررسی کن؛ سرزنش خود اطلاعات اجرایی فراهم نمی‌کند.",
+            "بازخورد معلم، نتیجه آزمون و کیفیت تکلیف می‌توانند نشانه‌هایی برای اصلاح هدف باشند.",
+            "یک برنامه منعطف باید امکان انتقال، کوچک‌سازی یا حذف وظایف کم‌اولویت را داشته باشد.",
+            "چرخه برنامه‌ریزی، اجرا، بررسی و اصلاح به‌تدریج شناخت دقیق‌تری از روش کاری فرد می‌سازد."
+          ]
+        },
+        {
+          "id": "section-10",
+          "title": "بهره‌وری پایدار و سازمان‌دهی دیجیتال",
+          "content": [
+            "بهره‌وری پایدار کیفیت یادگیری را همراه با استراحت، روابط، خواب و تعهدهای دیگر در نظر می‌گیرد.",
+            "پرکردن همه زمان‌های آزاد با کار، حاشیه امن لازم برای اتفاق‌های غیرمنتظره را از بین می‌برد.",
+            "وقفه‌های کوتاه و تغییر فعالیت می‌توانند به مدیریت خستگی کمک کنند؛ زمان مناسب به نوع کار و فرد بستگی دارد.",
+            "ابزار دیجیتال باید اصطکاک سازمان‌دهی را کمتر کند، نه اینکه خودش به منبع دائمی حواس‌پرتی تبدیل شود.",
+            "یک تقویم برای زمان‌ها و یک فهرست برای وظایف معمولاً از چند سیستم موازی ساده‌تر است.",
+            "نام‌گذاری روشن فایل‌ها و پوشه‌ها، پیدا کردن نسخه درست یادداشت یا پروژه را آسان‌تر می‌کند.",
+            "اعلان‌های غیرضروری را محدود کن و زمان‌های مشخصی برای بررسی پیام‌ها در نظر بگیر.",
+            "پیش از استفاده از ابزار جدید، مشخص کن کدام مشکل واقعی را حل خواهد کرد.",
+            "اطلاعات شخصی و برنامه‌های درسی را در سرویس‌های دیجیتال با توجه به حریم خصوصی و تنظیمات اشتراک‌گذاری نگهداری کن.",
+            "موفقیت برنامه را با پیشرفت قابل مشاهده و تعادل قابل حفظ بسنج، نه با بیشترین تعداد کار یا طولانی‌ترین روز کاری."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "Defining Planning and Productivity",
+          "content": [
+            "Planning is the process of turning a broad intention into decisions, time frames, and actions that can actually be carried out.",
+            "Productivity in learning does not mean maximizing study hours; it means directing time and energy toward activities that matter.",
+            "A useful plan connects a goal with available resources, time constraints, and realistic capacity.",
+            "Planning does not remove uncertainty; it makes decisions easier when circumstances change.",
+            "Being busy is not the same as making progress: completing many small tasks may not advance the main objective.",
+            "Plans can operate across daily, weekly, monthly, and longer horizons, and these levels should fit together.",
+            "Educational productivity includes understanding, retention, transfer, and the quality of work—not speed alone.",
+            "Time, attention, energy, information, and tools are limited resources that require deliberate allocation.",
+            "Effective planning is a cycle of setting goals, acting, observing results, and revising the next plan.",
+            "No single management method is best for every person or subject; a method should be evaluated against real results."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "Goal Setting and Turning Goals into Action",
+          "content": [
+            "A clear goal describes the expected change in knowledge, skill, or output by the end of a defined period.",
+            "Process goals describe controllable actions, such as solving a set of problems or reviewing a topic.",
+            "Outcome goals describe a final result, such as completing a project or reaching a defined level of mastery.",
+            "Near-term, measurable goals make progress toward larger aims easier to observe.",
+            "A challenging goal should remain realistic in light of prerequisites and available resources.",
+            "The SMART framework can clarify a goal, but it does not replace judgment, feedback, or flexibility.",
+            "For each goal, define evidence that would show whether meaningful progress has occurred.",
+            "Turning a goal into action means deciding what to do, in which situation, and with which resources.",
+            "Goals should be reviewed when conditions change or new information appears; revising a plan is not automatically failure.",
+            "Writing down why a goal matters can help connect everyday actions with the intended outcome."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "Planning Horizons and Backward Planning",
+          "content": [
+            "A long-range plan provides direction, but it must be translated into shorter steps before it can guide daily action.",
+            "A medium-range plan often covers a month or several weeks and identifies important milestones.",
+            "A weekly plan balances fixed commitments, assignments, and available study periods.",
+            "A daily plan should be specific enough to make starting easy and flexible enough to tolerate change.",
+            "Backward planning begins with the deadline and required outcome, then places necessary steps in reverse order.",
+            "Breaking a project into milestones makes progress visible and reduces the risk of leaving everything until the end.",
+            "Prerequisites should be scheduled before activities that depend on them.",
+            "A realistic plan includes classes, assessments, travel, family commitments, and other responsibilities.",
+            "Leave buffer time for unexpected events; filling every free hour makes a plan fragile.",
+            "The longer the planning horizon, the less detailed distant tasks should be and the more important regular review becomes."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "Prioritization and Decision-Making",
+          "content": [
+            "Prioritization is the process of deciding which task should receive attention or resources first.",
+            "Importance reflects a task's contribution to a goal, while urgency often reflects how near its deadline is.",
+            "An importance–urgency matrix can structure a discussion, but it should not be applied mechanically without context.",
+            "Potential impact, time required, difficulty, dependencies, and the cost of delay are useful decision criteria.",
+            "Small urgent tasks can absorb attention and crowd out important long-term work.",
+            "Choosing three main priorities for a day can reduce repeated moment-to-moment decisions.",
+            "Sometimes the best decision is to remove or postpone a task that contributes little to the current goal.",
+            "When deadlines conflict, examine consequences and dependencies, and ask a teacher or relevant adult for help when needed.",
+            "Priorities are not permanent; they should be reordered as deadlines approach or task importance changes.",
+            "A long task list is not yet a plan; order, estimated time, and the next action also need to be clear."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "Scheduling and Time Estimation",
+          "content": [
+            "Scheduling places activities in a calendar; it is more than writing them in a list.",
+            "A time block is a defined period reserved for a particular activity or outcome.",
+            "Study blocks should fit the task's length and difficulty, with transition and recovery time between them.",
+            "Initial time estimates are often inaccurate; recording actual duration can improve future estimates.",
+            "For unfamiliar or complex work, use a time range instead of treating one estimate as certain.",
+            "Start and end times should fit fixed commitments and travel requirements.",
+            "Placing several demanding tasks back to back can reduce quality or make the schedule slip.",
+            "Short gaps may be useful for small tasks, but not every free minute needs to be filled.",
+            "For work requiring deep concentration, reduce unnecessary switching between tasks.",
+            "A calendar is useful when it reflects reality; an unrealistic schedule can create needless feelings of falling behind."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "Task Design and Execution",
+          "content": [
+            "A well-defined task begins with a clear verb and has an observable outcome.",
+            "'Study biology' is vague; 'redraw the chapter diagram from memory' describes a clearer action.",
+            "Breaking a large task into smaller parts makes its starting point and duration easier to estimate.",
+            "Each task should have a clear output or a practical definition of done.",
+            "Sequence steps according to prerequisites rather than momentary preference alone.",
+            "Grouping similar tasks can reduce the mental and practical cost of switching contexts.",
+            "Use one reliable place to capture future tasks instead of scattering them across messages, notebooks, and memory.",
+            "When beginning, choose the next action; the entire project does not need to be solved at once.",
+            "After a stage is complete, inspect its output and adjust the next stage when necessary.",
+            "If a task repeatedly slips, reconsider its size, clarity, prerequisites, or scheduled time."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "Habits, Routines, and Behavioral Cues",
+          "content": [
+            "A habit is a behavior that can become easier and more automatic through repetition in relatively stable contexts.",
+            "A study routine can make the time, place, and sequence of starting activities more predictable.",
+            "Beginning with a small, clear behavior reduces barriers created by an overly complicated plan.",
+            "An environmental cue, such as placing a book on a desk, can remind someone of an intended action.",
+            "Repeating a behavior in a stable context can support a routine, although habit development varies across people and actions.",
+            "Simple tracking, such as marking completed days, provides information about consistency.",
+            "Missing one planned session does not erase all progress; returning to the routine matters more than perfection.",
+            "Routines should adapt to changes in school schedules, home circumstances, and the need for rest.",
+            "Changing the environment and reducing friction can sometimes help more than relying on willpower alone.",
+            "A useful routine supports life; it should not become a rigid rule that excludes flexibility or well-being."
+          ]
+        },
+        {
+          "id": "section-8",
+          "title": "Procrastination and Task Initiation",
+          "content": [
+            "Procrastination can be associated with ambiguity, difficulty, concern about outcomes, or more attractive alternatives.",
+            "It should not be reduced to laziness or treated as a fixed character flaw.",
+            "Defining the first action reduces ambiguity and can make a task easier to start.",
+            "Specifying a time and situation for starting—such as 'after lunch, I will solve question one at my desk'—is an implementation intention.",
+            "A short start can help overcome initial resistance, but it does not replace the time needed to finish the task.",
+            "If a task is too difficult, identify a prerequisite or worked example before attempting independent practice.",
+            "If a task feels too large, divide it into a step that can be started in one short session.",
+            "Reducing environmental distractions and preparing materials can lower the friction of beginning.",
+            "After starting, evaluate progress by the action completed, not only by the time spent sitting at a desk.",
+            "When ongoing delay seriously affects school or daily life, speaking with a trusted adult or school counselor may help."
+          ]
+        },
+        {
+          "id": "section-9",
+          "title": "Progress Monitoring and Plan Review",
+          "content": [
+            "Progress monitoring compares what has been done with evidence defined for the goal.",
+            "Study hours alone are incomplete; answer quality, independent problem solving, and project outputs also matter.",
+            "Recording planned and actual duration reveals estimation errors.",
+            "A brief daily review can identify completed work and the first step for tomorrow.",
+            "A weekly review creates space to examine workload, new priorities, and approaching deadlines.",
+            "During review, distinguish controllable obstacles from events that could not reasonably be predicted.",
+            "When progress is below expectations, inspect the plan's assumptions first; self-blame provides little actionable information.",
+            "Teacher feedback, assessment results, and assignment quality can provide evidence for adjusting a goal.",
+            "A flexible plan allows low-priority tasks to be moved, reduced, or removed.",
+            "The cycle of planning, acting, checking, and adjusting gradually builds a more accurate understanding of one's work."
+          ]
+        },
+        {
+          "id": "section-10",
+          "title": "Sustainable Productivity and Digital Organization",
+          "content": [
+            "Sustainable productivity considers learning quality alongside rest, relationships, sleep, and other responsibilities.",
+            "Filling every free period with work removes the buffer needed for unexpected events.",
+            "Short breaks and activity changes can help manage fatigue; useful timing depends on the task and the learner.",
+            "Digital tools should reduce organizational friction rather than become a constant source of distraction.",
+            "One calendar for time commitments and one task list are often simpler than several competing systems.",
+            "Clear file and folder names make it easier to find the correct version of notes or projects.",
+            "Limit unnecessary notifications and choose specific times to check messages.",
+            "Before adopting a new tool, identify the real problem it is intended to solve.",
+            "Store personal information and study plans with attention to privacy and sharing settings.",
+            "Evaluate a plan by visible progress and a sustainable balance, not by the number of tasks or the length of the workday."
+          ]
+        }
+      ]
+    }
+  },
+  "branches": [
+    {
+      "id": "goals",
+      "title": {
+        "fa": "هدف‌گذاری",
+        "en": "Goal Setting"
+      },
+      "description": {
+        "fa": "تعریف هدف‌های روشن و تبدیل آن‌ها به اقدام‌های قابل پیگیری.",
+        "en": "Defining clear goals and translating them into trackable actions."
+      },
+      "topicIds": [
+        "planning-goal-setting",
+        "planning-smart-goals"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "planning-horizons",
+      "title": {
+        "fa": "افق‌های برنامه‌ریزی",
+        "en": "Planning Horizons"
+      },
+      "description": {
+        "fa": "طراحی برنامه‌های بلندمدت، هفتگی و روزانه و حرکت از موعد به عقب.",
+        "en": "Designing long-range, weekly, and daily plans, including backward planning."
+      },
+      "topicIds": [
+        "planning-backward-planning",
+        "planning-weekly-planning",
+        "planning-daily-planning"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "priorities",
+      "title": {
+        "fa": "اولویت‌بندی",
+        "en": "Prioritization"
+      },
+      "description": {
+        "fa": "مقایسه اهمیت، فوریت، اثر و وابستگی وظایف.",
+        "en": "Comparing task importance, urgency, impact, and dependencies."
+      },
+      "topicIds": [
+        "planning-prioritization"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "scheduling",
+      "title": {
+        "fa": "زمان‌بندی و برآورد",
+        "en": "Scheduling and Estimation"
+      },
+      "description": {
+        "fa": "تخصیص بلوک زمانی و برآورد واقع‌بینانه مدت کار.",
+        "en": "Allocating time blocks and estimating task duration realistically."
+      },
+      "topicIds": [
+        "planning-time-blocking",
+        "planning-time-estimation"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "task-design",
+      "title": {
+        "fa": "طراحی وظایف",
+        "en": "Task Design"
+      },
+      "description": {
+        "fa": "خردکردن پروژه‌ها و تعریف اقدام بعدی و معیار پایان.",
+        "en": "Breaking projects into next actions and clear completion criteria."
+      },
+      "topicIds": [
+        "planning-task-breakdown"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "habits",
+      "title": {
+        "fa": "عادت‌ها و روال‌ها",
+        "en": "Habits and Routines"
+      },
+      "description": {
+        "fa": "ساخت رفتارهای تکرارشونده و استفاده از نشانه‌های اجرایی.",
+        "en": "Building repeatable behaviors and using implementation cues."
+      },
+      "topicIds": [
+        "planning-habit-routines",
+        "planning-implementation-intentions"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "procrastination",
+      "title": {
+        "fa": "آغاز کار و مدیریت تعویق",
+        "en": "Task Initiation and Procrastination"
+      },
+      "description": {
+        "fa": "شناخت موانع شروع و تبدیل آن‌ها به راهکارهای عملی.",
+        "en": "Identifying barriers to starting and translating them into practical responses."
+      },
+      "topicIds": [
+        "planning-procrastination"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "review",
+      "title": {
+        "fa": "پایش و بازبینی",
+        "en": "Monitoring and Review"
+      },
+      "description": {
+        "fa": "اندازه‌گیری پیشرفت و اصلاح برنامه بر اساس شواهد.",
+        "en": "Tracking progress and revising plans using evidence."
+      },
+      "topicIds": [
+        "planning-progress-review"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "digital-systems",
+      "title": {
+        "fa": "سازمان‌دهی دیجیتال",
+        "en": "Digital Organization"
+      },
+      "description": {
+        "fa": "سامان‌دهی تقویم، فهرست وظایف، یادداشت‌ها و فایل‌ها.",
+        "en": "Organizing calendars, task lists, notes, and files."
+      },
+      "topicIds": [
+        "planning-digital-organization"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "projects",
+      "title": {
+        "fa": "پروژه‌های درسی",
+        "en": "Academic Projects"
+      },
+      "description": {
+        "fa": "مدیریت پروژه‌های چندمرحله‌ای و کار گروهی.",
+        "en": "Managing multi-stage projects and collaborative work."
+      },
+      "topicIds": [
+        "planning-project-planning"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "sustainable-work",
+      "title": {
+        "fa": "بهره‌وری پایدار",
+        "en": "Sustainable Productivity"
+      },
+      "description": {
+        "fa": "حفظ تعادل میان پیشرفت، استراحت و مسئولیت‌های دیگر.",
+        "en": "Balancing progress with rest and other responsibilities."
+      },
+      "topicIds": [
+        "planning-sustainable-productivity"
+      ],
+      "status": "published"
+    }
+  ],
+  "topics": [
+    {
+      "id": "planning-goal-setting",
+      "branchId": "goals",
+      "title": {
+        "fa": "هدف‌گذاری آموزشی",
+        "en": "Academic Goal Setting"
+      },
+      "description": {
+        "fa": "تبدیل خواسته‌های کلی به هدف‌های روشن، قابل پیگیری و قابل بازبینی.",
+        "en": "Turning broad intentions into clear, trackable, reviewable goals."
+      },
+      "level": "Beginner",
+      "content": {
+        "fa": [
+          "هدف آموزشی باید روشن کند چه دانشی، مهارتی یا خروجی‌ای قرار است به دست آید.",
+          "به‌جای هدف مبهم «در ریاضی بهتر شوم»، می‌توان هدف را به «حل مستقل معادله‌های درجه دوم» تبدیل کرد.",
+          "هدف‌های فرایندی رفتارهایی را مشخص می‌کنند که دانش‌آموز می‌تواند انجام دهد و پیگیری کند.",
+          "هدف‌های نتیجه‌ای به سطح نهایی عملکرد یا خروجی اشاره دارند و همیشه به‌تنهایی تحت کنترل فرد نیستند.",
+          "هدف نزدیک، یک گام قابل اجرا در مسیر هدف بلندمدت فراهم می‌کند.",
+          "برای هر هدف، زمان بازبینی و نشانه پیشرفت تعریف کن.",
+          "هدف بیش از حد آسان ممکن است جهت‌دهی کمی داشته باشد و هدف نامتناسب دشوار می‌تواند برنامه را غیرواقعی کند.",
+          "پیش‌نیازها و منابع لازم را پیش از تعیین موعد بررسی کن.",
+          "هدف‌ها را با توجه به بازخورد، تغییر شرایط و میزان پیشرفت اصلاح کن.",
+          "هدف خوب به اقدام بعدی منتهی می‌شود؛ اگر نمی‌توانی نخستین قدم را نام ببری، هدف هنوز به اندازه کافی عملیاتی نشده است."
+        ],
+        "en": [
+          "An academic goal should state what knowledge, skill, or output is intended.",
+          "Instead of “get better at math,” define an outcome such as solving quadratic equations independently.",
+          "Process goals specify behaviors that a learner can perform and track.",
+          "Outcome goals describe a final performance or product, which may not be fully under personal control.",
+          "A near-term goal provides an actionable step toward a longer-term direction.",
+          "Define a review date and evidence of progress for each goal.",
+          "A goal that is too easy may provide little direction, while an unrealistic challenge can undermine the plan.",
+          "Check prerequisites and available resources before setting a deadline.",
+          "Revise goals in response to feedback, changing conditions, and observed progress.",
+          "A useful goal leads to a next action; if the first step cannot be named, the goal may still be too vague."
+        ]
+      },
+      "sourceIds": [
+        "zimmerman-srl",
+        "locke-latham-goals",
+        "sheeran-implementation-intentions",
+        "liu-time-management-2026",
+        "steel-procrastination"
+      ]
+    },
+    {
+      "id": "planning-smart-goals",
+      "branchId": "goals",
+      "title": {
+        "fa": "چارچوب SMART و محدودیت‌های آن",
+        "en": "The SMART Goal Framework and Its Limits"
+      },
+      "description": {
+        "fa": "استفاده سنجیده از هدف‌های مشخص، قابل اندازه‌گیری، دست‌یافتنی، مرتبط و زمان‌مند.",
+        "en": "Using specific, measurable, achievable, relevant, and time-bound goals thoughtfully."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "در چارچوب SMART، حرف S به مشخص‌بودن هدف اشاره دارد؛ باید معلوم باشد دقیقاً چه کاری انجام می‌شود.",
+          "حرف M بر قابلیت سنجش تأکید می‌کند؛ برای هدف باید نشانه‌ای قابل مشاهده تعریف شود.",
+          "حرف A به دست‌یافتنی‌بودن با توجه به منابع و پیش‌نیازها اشاره دارد.",
+          "حرف R می‌پرسد آیا هدف با نیاز، ارزش یا مسیر اصلی فرد ارتباط دارد.",
+          "حرف T وجود بازه زمانی یا موعد بازبینی را روشن می‌کند.",
+          "SMART ابزار پرسش‌گری است، نه فرمول علمی قطعی که موفقیت را تضمین کند.",
+          "همه هدف‌ها به یک عدد ساده تبدیل نمی‌شوند؛ کیفیت استدلال یا عمق فهم ممکن است به معیارهای کیفی نیاز داشته باشد.",
+          "هدف‌هایی که صرفاً عددی‌اند ممکن است توجه را از فهم و کیفیت به شمارش فعالیت‌ها منحرف کنند.",
+          "برای هدف‌های یادگیری، معیار تسلط مانند توضیح بدون منبع یا حل مسئله تازه می‌تواند از تعداد ساعت مفیدتر باشد.",
+          "پس از تعیین هدف SMART، آن را به برنامه اقدام و بازبینی تبدیل کن."
+        ],
+        "en": [
+          "In SMART, Specific means the intended action or outcome is clearly described.",
+          "Measurable means that observable evidence is defined for judging progress.",
+          "Achievable asks whether the goal fits available resources and prerequisites.",
+          "Relevant asks whether the goal connects to the learner’s needs, values, or larger direction.",
+          "Time-bound identifies a time frame or review point.",
+          "SMART is a questioning framework, not a scientific formula that guarantees success.",
+          "Not every goal can be reduced to a simple number; reasoning quality and depth of understanding may require qualitative evidence.",
+          "Purely numerical goals can shift attention from learning quality to counting activity.",
+          "For learning goals, evidence such as explaining without notes or solving a new problem may be more informative than hours spent.",
+          "After writing a SMART goal, translate it into actions and a review process."
+        ]
+      },
+      "sourceIds": [
+        "zimmerman-srl",
+        "locke-latham-goals",
+        "sheeran-implementation-intentions",
+        "liu-time-management-2026",
+        "steel-procrastination"
+      ]
+    },
+    {
+      "id": "planning-backward-planning",
+      "branchId": "planning-horizons",
+      "title": {
+        "fa": "برنامه‌ریزی معکوس",
+        "en": "Backward Planning"
+      },
+      "description": {
+        "fa": "شروع از موعد و خروجی نهایی و طراحی مراحل لازم به ترتیب معکوس.",
+        "en": "Starting with a deadline and final outcome, then arranging the required steps in reverse."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "در برنامه‌ریزی معکوس، ابتدا موعد نهایی و تعریف دقیق خروجی مشخص می‌شود.",
+          "سپس همه مراحل ضروری برای رسیدن به خروجی فهرست می‌شوند.",
+          "هر مرحله باید زمان تقریبی، پیش‌نیاز و نشانه پایان داشته باشد.",
+          "از موعد نهایی به عقب حرکت کن و آخرین زمان امن برای هر مرحله را تعیین کن.",
+          "برای بازبینی، اصلاح و تحویل نهایی زمان جداگانه کنار بگذار.",
+          "وابستگی‌ها را شناسایی کن؛ ممکن است شروع یک مرحله تا پایان مرحله قبلی ممکن نباشد.",
+          "برای پروژه‌های گروهی، زمان هماهنگی و دریافت پاسخ دیگران را نیز حساب کن.",
+          "در صورت نامطمئن‌بودن مدت کار، بازه زمانی و حاشیه امن در نظر بگیر.",
+          "اگر یک مرحله عقب افتاد، کل برنامه را دوباره محاسبه کن؛ صرفاً سرعت همه بخش‌های بعدی را زیاد نکن.",
+          "برنامه معکوس برای پروژه و آزمون مناسب است، اما باید با بازبینی‌های دوره‌ای به‌روزرسانی شود."
+        ],
+        "en": [
+          "Backward planning begins by defining the final deadline and the exact deliverable.",
+          "Next, list the stages required to produce that deliverable.",
+          "Each stage should have an estimated duration, prerequisites, and a completion signal.",
+          "Work backward from the final date to identify the latest safe completion point for each stage.",
+          "Reserve separate time for review, revision, and final submission.",
+          "Identify dependencies; one stage may not begin until another is complete.",
+          "For group projects, include coordination time and delays while waiting for other people.",
+          "When duration is uncertain, use a range and include a buffer.",
+          "If a stage slips, recalculate the plan instead of simply speeding up every later stage.",
+          "Backward planning is useful for projects and assessments, but it needs periodic updating."
+        ]
+      },
+      "sourceIds": [
+        "zimmerman-srl",
+        "locke-latham-goals",
+        "sheeran-implementation-intentions",
+        "liu-time-management-2026",
+        "steel-procrastination"
+      ]
+    },
+    {
+      "id": "planning-weekly-planning",
+      "branchId": "planning-horizons",
+      "title": {
+        "fa": "برنامه‌ریزی هفتگی",
+        "en": "Weekly Planning"
+      },
+      "description": {
+        "fa": "هماهنگ‌کردن تکالیف، درس‌ها، موعدها و زمان آزاد در یک نمای هفتگی.",
+        "en": "Coordinating assignments, subjects, deadlines, and free time in a weekly view."
+      },
+      "level": "Beginner",
+      "content": {
+        "fa": [
+          "بازبینی هفتگی را در زمان نسبتاً ثابتی انجام بده تا برنامه هفته بعد از حافظه و حدس ساخته نشود.",
+          "ابتدا کلاس‌ها، آزمون‌ها، قرارها و تعهدهای غیرقابل جابه‌جایی را وارد تقویم کن.",
+          "سپس موعد تکالیف و زمان لازم برای آماده‌سازی آن‌ها را مشخص کن.",
+          "درس‌های دشوار یا حجیم را به چند نشست در روزهای مختلف تقسیم کن.",
+          "برای هر روز ظرفیت واقعی در نظر بگیر و همه وظایف را در یک روز فشرده نکن.",
+          "بازه‌های خالی و زمان استراحت را نیز در برنامه حفظ کن.",
+          "برای تکالیف بلندمدت، یک گام کوچک در چند روز هفته قرار بده.",
+          "در پایان هفته، برنامه پیش‌بینی‌شده را با کار انجام‌شده مقایسه کن.",
+          "وظایف انجام‌نشده را بررسی کن: آیا زمان کم بود، هدف مبهم بود یا اولویت تغییر کرد؟",
+          "برنامه هفتگی باید نقشه راه باشد، نه قراردادی سخت که با اولین تغییر از بین برود."
+        ],
+        "en": [
+          "Conduct a weekly review at a reasonably consistent time so the next week is not planned from memory alone.",
+          "First enter classes, assessments, appointments, and other fixed commitments in the calendar.",
+          "Then note assignment deadlines and the time needed to prepare for them.",
+          "Divide difficult or large subjects into several sessions across different days.",
+          "Estimate realistic daily capacity instead of concentrating every task on one day.",
+          "Preserve open time and rest periods in the schedule.",
+          "For long assignments, place a small next step on several days of the week.",
+          "At the end of the week, compare the intended plan with completed work.",
+          "Review unfinished tasks: was time insufficient, was the task vague, or did priorities change?",
+          "A 2026 meta-analysis of college-student studies found a moderate positive association between time management and learning outcomes, but very high study heterogeneity means the estimate should not be treated as a universal causal effect.",
+          "A weekly plan is a guide, not a rigid contract that collapses after the first change."
+        ]
+      },
+      "sourceIds": [
+        "zimmerman-srl",
+        "locke-latham-goals",
+        "sheeran-implementation-intentions",
+        "liu-time-management-2026",
+        "steel-procrastination"
+      ]
+    },
+    {
+      "id": "planning-daily-planning",
+      "branchId": "planning-horizons",
+      "title": {
+        "fa": "برنامه‌ریزی روزانه",
+        "en": "Daily Planning"
+      },
+      "description": {
+        "fa": "انتخاب چند اقدام روشن و واقع‌بینانه برای یک روز مشخص.",
+        "en": "Selecting a small set of clear and realistic actions for a particular day."
+      },
+      "level": "Beginner",
+      "content": {
+        "fa": [
+          "برنامه روزانه را با بررسی تقویم و تعهدهای ثابت آغاز کن.",
+          "یک تا سه اولویت اصلی تعیین کن تا تمرکز روز پراکنده نشود.",
+          "وظایف را با فعل عملی بنویس؛ مانند «حل پنج سؤال» به‌جای «ریاضی».",
+          "کارهای دشوار را در زمانی قرار بده که احتمالاً امکان تمرکز مناسبی داری.",
+          "برای شروع و پایان هر بلوک، زمان تقریبی و خروجی مورد انتظار مشخص کن.",
+          "زمان انتقال، آماده‌سازی و استراحت را در نظر بگیر.",
+          "یک فضای خالی برای کار پیش‌بینی‌نشده باقی بگذار.",
+          "هنگام تغییر برنامه، اولویت‌ها را دوباره بررسی کن و فقط کارهای ضروری را جابه‌جا نکن.",
+          "در پایان روز، انجام‌شده‌ها و مانع‌های مهم را کوتاه ثبت کن.",
+          "اگر برنامه روزانه بارها عملی نمی‌شود، حجم آن را کاهش بده و علت را بررسی کن."
+        ],
+        "en": [
+          "Begin a daily plan by checking the calendar and fixed commitments.",
+          "Choose one to three main priorities so attention does not become scattered.",
+          "Write tasks with action verbs, such as “solve five questions” instead of “math.”",
+          "Schedule demanding work when you are more likely to have suitable conditions for concentration.",
+          "For each block, define an approximate start, finish, and expected output.",
+          "Include transition, preparation, and break time.",
+          "Leave some open space for unexpected work.",
+          "When the day changes, reconsider priorities rather than moving every task automatically.",
+          "At the end of the day, briefly record what was completed and the main obstacles.",
+          "If a daily plan repeatedly proves impossible, reduce its load and investigate why."
+        ]
+      },
+      "sourceIds": [
+        "zimmerman-srl",
+        "locke-latham-goals",
+        "sheeran-implementation-intentions",
+        "liu-time-management-2026",
+        "steel-procrastination"
+      ]
+    },
+    {
+      "id": "planning-prioritization",
+      "branchId": "priorities",
+      "title": {
+        "fa": "اولویت‌بندی وظایف",
+        "en": "Task Prioritization"
+      },
+      "description": {
+        "fa": "تشخیص کارهای مهم، فوری و وابسته و انتخاب ترتیب منطقی اجرا.",
+        "en": "Identifying important, urgent, and dependent tasks to choose a sensible order."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "پیش از رتبه‌بندی، همه وظایف واقعی را ثبت کن تا تصمیم بر اساس فهرست ناقص نباشد.",
+          "اهمیت را با ارتباط کار با هدف‌های آموزشی و پیامد انجام‌ندادن بسنج.",
+          "فوریت را با فاصله تا موعد و زمان لازم برای آماده‌سازی ارزیابی کن.",
+          "ماتریس اهمیت و فوریت می‌تواند کارها را به چهار گروه برای بررسی اولیه تقسیم کند.",
+          "کار مهم و غیرفوری معمولاً به زمان‌بندی زودهنگام نیاز دارد، نه رهاکردن تا لحظه آخر.",
+          "کار فوری و کم‌اهمیت ممکن است قابل واگذاری، ساده‌سازی یا محدودکردن باشد.",
+          "معیار اثر و دشواری را به ماتریس اضافه کن، اگر تصمیم‌ها با دو معیار ساده روشن نمی‌شوند.",
+          "وابستگی‌های کارها را بررسی کن؛ گاهی یک اقدام کوچک، چند مرحله بعدی را ممکن می‌کند.",
+          "اولویت‌ها را هر زمان که موعد یا اطلاعات تازه‌ای تغییر کرد بازبینی کن.",
+          "اولویت‌بندی خوب به معنی انجام همه کارها نیست؛ گاهی لازم است آگاهانه «نه» بگویی یا کاری را حذف کنی."
+        ],
+        "en": [
+          "Before ranking tasks, capture the actual workload so decisions are not based on an incomplete list.",
+          "Judge importance by contribution to learning goals and the consequences of not completing the task.",
+          "Judge urgency by the distance to the deadline and the preparation time required.",
+          "An importance–urgency matrix can sort tasks into four groups for an initial review.",
+          "Important but non-urgent work usually needs early scheduling rather than postponement until the last moment.",
+          "Urgent but low-impact work may be delegated, simplified, or limited when appropriate.",
+          "Add impact and difficulty criteria when two simple dimensions do not clarify the decision.",
+          "Check task dependencies; a small action may unlock several later stages.",
+          "Review priorities whenever deadlines or new information change.",
+          "Good prioritization does not mean doing everything; it may require deliberately declining or removing a task."
+        ]
+      },
+      "sourceIds": [
+        "zimmerman-srl",
+        "locke-latham-goals",
+        "sheeran-implementation-intentions",
+        "liu-time-management-2026",
+        "steel-procrastination"
+      ]
+    },
+    {
+      "id": "planning-time-blocking",
+      "branchId": "scheduling",
+      "title": {
+        "fa": "زمان‌بندی بلوکی",
+        "en": "Time Blocking"
+      },
+      "description": {
+        "fa": "اختصاص بازه‌های مشخص تقویم به فعالیت‌های معین و قابل مشاهده.",
+        "en": "Reserving defined calendar periods for specific, observable activities."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "در زمان‌بندی بلوکی، هر بازه تقویم به یک هدف یا نوع فعالیت اختصاص داده می‌شود.",
+          "نام بلوک باید خروجی را مشخص کند؛ «مرور فصل دو با پرسش» از «مطالعه» روشن‌تر است.",
+          "مدت بلوک را با نوع تکلیف و تجربه قبلی تنظیم کن، نه با یک عدد ثابت برای همه کارها.",
+          "میان دو فعالیت متفاوت، زمان کوتاهی برای جمع‌کردن وسایل و تغییر زمینه بگذار.",
+          "بلوک‌های تمرکز را در ساعت‌هایی قرار بده که با برنامه مدرسه و شرایط روز سازگارند.",
+          "جلسه‌ها را بیش از حد طولانی نکن؛ در صورت افت توجه، فعالیت را به بخش‌های کوچک‌تر تقسیم کن.",
+          "برای کارهای انعطاف‌پذیر از بلوک‌های قابل جابه‌جایی استفاده کن.",
+          "زمان خالی را به‌عنوان ظرفیت پشتیبان حفظ کن.",
+          "پس از چند روز، مدت واقعی کار را با بلوک برنامه‌ریزی‌شده مقایسه کن.",
+          "زمان‌بندی بلوکی ابزار تصمیم‌گیری است، نه الزام به اجرای دقیقه‌به‌دقیقه در شرایط متغیر."
+        ],
+        "en": [
+          "Time blocking reserves calendar periods for a defined goal or type of activity.",
+          "Name a block by its output; “review chapter two with questions” is clearer than “study.”",
+          "Fit block length to the task and past experience rather than applying one fixed duration to every activity.",
+          "Leave a short transition period between different activities to put materials away and change context.",
+          "Place focus blocks where they fit school commitments and the conditions of the day.",
+          "Avoid making every session excessively long; divide work when attention or task demands require it.",
+          "Use movable blocks for tasks that have flexible deadlines.",
+          "Keep some unscheduled time as a capacity buffer.",
+          "After several days, compare actual task duration with the planned block.",
+          "Time blocking is a decision aid, not a demand for minute-by-minute execution under changing conditions."
+        ]
+      },
+      "sourceIds": [
+        "zimmerman-srl",
+        "locke-latham-goals",
+        "sheeran-implementation-intentions",
+        "liu-time-management-2026",
+        "steel-procrastination"
+      ]
+    },
+    {
+      "id": "planning-time-estimation",
+      "branchId": "scheduling",
+      "title": {
+        "fa": "برآورد زمان و حاشیه امن",
+        "en": "Time Estimation and Buffers"
+      },
+      "description": {
+        "fa": "بهبود پیش‌بینی مدت کار با ثبت تجربه و درنظرگرفتن عدم‌قطعیت.",
+        "en": "Improving duration estimates through experience records and explicit uncertainty."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "برآورد زمان، پیش‌بینی مدت لازم برای رسیدن به خروجی مشخص است.",
+          "کار را به مراحل کوچک‌تر تقسیم کن؛ تخمین یک پروژه بزرگ معمولاً دشوارتر است.",
+          "برای هر مرحله، تجربه کارهای مشابه را به یاد بیاور یا زمان یک نمونه را اندازه بگیر.",
+          "برای وظیفه جدید، یک بازه حداقل و حداکثر در نظر بگیر.",
+          "زمان آماده‌سازی، پیدا کردن منابع، استراحت و بازبینی را از قلم نینداز.",
+          "حاشیه امن برای تفاوت سرعت، خطا و اتفاق غیرمنتظره است؛ زمان اضافه به معنی تنبلی نیست.",
+          "زمان برنامه‌ریزی‌شده و واقعی را ثبت کن تا الگوی برآورد خود را بشناسی.",
+          "اگر همواره کمتر از زمان واقعی تخمین می‌زنی، از میانگین تجربه‌های قبلی استفاده کن و حاشیه اضافه کن.",
+          "اگر برآورد به‌طور پیوسته بیش از حد زیاد است، بررسی کن آیا کارها بیش از اندازه خرد شده‌اند یا خیر.",
+          "هدف برآورد دقیقِ قطعی نیست؛ هدف ساختن برنامه‌ای مقاوم در برابر عدم‌قطعیت است."
+        ],
+        "en": [
+          "Time estimation predicts how long a defined outcome will take.",
+          "Break work into smaller stages because estimating a large project at once is difficult.",
+          "Use experience from similar tasks or time one representative example.",
+          "For an unfamiliar task, estimate a reasonable range rather than one certain number.",
+          "Include preparation, finding resources, breaks, and review time.",
+          "A buffer accounts for variation, mistakes, and unexpected events; it is not wasted time.",
+          "Record planned and actual duration to understand personal estimation patterns.",
+          "If estimates are consistently too short, use past averages and add a suitable buffer.",
+          "If estimates are consistently too long, check whether tasks have been divided into unnecessarily tiny pieces.",
+          "The goal is not perfect certainty; it is a plan that can withstand uncertainty."
+        ]
+      },
+      "sourceIds": [
+        "zimmerman-srl",
+        "locke-latham-goals",
+        "sheeran-implementation-intentions",
+        "liu-time-management-2026",
+        "steel-procrastination"
+      ]
+    },
+    {
+      "id": "planning-task-breakdown",
+      "branchId": "task-design",
+      "title": {
+        "fa": "خردکردن وظایف و تعیین اقدام بعدی",
+        "en": "Task Breakdown and Next Actions"
+      },
+      "description": {
+        "fa": "تبدیل پروژه‌های بزرگ و مبهم به گام‌های کوچک، مشخص و قابل آغاز.",
+        "en": "Turning large, vague projects into small, clear, startable steps."
+      },
+      "level": "Beginner",
+      "content": {
+        "fa": [
+          "وظیفه بزرگ را به خروجی‌های میانی تقسیم کن که بتوان پایان هرکدام را تشخیص داد.",
+          "هر گام باید با یک فعل قابل مشاهده مانند خواندن، حل‌کردن، نوشتن یا بررسی‌کردن توصیف شود.",
+          "«شروع تحقیق» اقدام دقیق نیست؛ «یافتن دو منبع علمی درباره موضوع» گام روشن‌تری است.",
+          "پیش‌نیازها و ترتیب منطقی فعالیت‌ها را مشخص کن.",
+          "برای هر گام، مواد و ابزار مورد نیاز را پیش از شروع آماده کن.",
+          "اقدام بعدی باید به اندازه‌ای کوچک باشد که بتوان بدون برنامه‌ریزی دوباره آن را آغاز کرد.",
+          "برای پروژه‌های طولانی، نقاط کنترل میان‌راه تعریف کن تا مشکل‌ها زودتر دیده شوند.",
+          "معیار پایان را مشخص کن تا وظیفه بیش از حد ادامه پیدا نکند.",
+          "اگر مرحله‌ای متوقف شد، بررسی کن آیا اطلاعات، مهارت یا تصمیمی کم است.",
+          "پس از تکمیل هر گام، فقط مرحله بعدی را به‌روزرسانی کن؛ لازم نیست همه جزئیات آینده ثابت بمانند."
+        ],
+        "en": [
+          "Divide a large task into intermediate outputs whose completion can be recognized.",
+          "Describe each step with an observable verb such as read, solve, draft, or check.",
+          "“Start research” is vague; “find two scholarly sources on the topic” is a clearer step.",
+          "Identify prerequisites and the logical order of activities.",
+          "Prepare the materials and tools needed for each step before beginning.",
+          "The next action should be small enough to start without another round of planning.",
+          "For long projects, define checkpoints so problems become visible early.",
+          "Define what “done” means so a task does not continue indefinitely.",
+          "If a step stalls, identify whether information, skill, or a decision is missing.",
+          "After completing a step, update the next one; not every future detail needs to remain fixed."
+        ]
+      },
+      "sourceIds": [
+        "zimmerman-srl",
+        "locke-latham-goals",
+        "sheeran-implementation-intentions",
+        "liu-time-management-2026",
+        "steel-procrastination"
+      ]
+    },
+    {
+      "id": "planning-habit-routines",
+      "branchId": "habits",
+      "title": {
+        "fa": "ساخت عادت‌های مطالعه",
+        "en": "Building Study Habits"
+      },
+      "description": {
+        "fa": "طراحی رفتارهای تکرارشونده با نشانه‌های پایدار و شروع‌های کوچک.",
+        "en": "Designing repeatable behaviors with stable cues and manageable starts."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "عادت مطالعه زمانی آسان‌تر می‌شود که رفتار مورد نظر به موقعیت یا نشانه‌ای نسبتاً ثابت پیوند بخورد.",
+          "به‌جای برنامه مبهم، رفتار دقیق را بنویس؛ مانند بازکردن دفتر و پاسخ‌دادن به یک پرسش.",
+          "شروع کوچک کمک می‌کند رفتار جدید در برنامه شلوغ نیز قابل اجرا باشد.",
+          "محیط را آماده کن تا ابزار لازم در دسترس و موانع غیرضروری کمتر باشند.",
+          "یک روال کوتاه پیش از مطالعه می‌تواند انتقال از فعالیت قبلی به کار درسی را آسان کند.",
+          "تکرار به‌تنهایی تضمین‌کننده عادت نیست؛ ثبات زمینه، معنا و امکان اجرا نیز اهمیت دارند.",
+          "پیگیری رفتار را ساده نگه دار تا خودِ ثبت‌کردن به وظیفه‌ای سنگین تبدیل نشود.",
+          "پس از وقفه یا روز ناموفق، در اولین فرصت با اندازه‌ای واقع‌بینانه برگرد.",
+          "عادت باید با تغییر برنامه هفتگی و نیازهای استراحت قابل تنظیم باشد.",
+          "موفقیت را با تداوم قابل حفظ بسنج، نه با زنجیره‌ای بی‌وقفه که هر لغزش را شکست تلقی کند."
+        ],
+        "en": [
+          "A study habit becomes easier to repeat when it is linked to a relatively stable context or cue.",
+          "Write the exact behavior instead of a vague intention, such as opening a notebook and answering one question.",
+          "A small start can make a new behavior possible even during a busy schedule.",
+          "Prepare the environment so materials are available and unnecessary barriers are reduced.",
+          "A short pre-study routine can ease the transition from a previous activity to schoolwork.",
+          "Repetition alone does not guarantee a habit; context stability, meaning, and feasibility also matter.",
+          "Keep tracking simple so recording the behavior does not become a demanding task itself.",
+          "After a break or an unsuccessful day, return at the next realistic opportunity.",
+          "A habit should adapt to changes in the weekly schedule and the need for rest.",
+          "Measure success by sustainable continuity, not by an unbroken streak that treats every lapse as failure."
+        ]
+      },
+      "sourceIds": [
+        "zimmerman-srl",
+        "locke-latham-goals",
+        "sheeran-implementation-intentions",
+        "liu-time-management-2026",
+        "steel-procrastination"
+      ]
+    },
+    {
+      "id": "planning-implementation-intentions",
+      "branchId": "habits",
+      "title": {
+        "fa": "قصد اجرایی؛ برنامه اگر ـ آنگاه",
+        "en": "Implementation Intentions: If–Then Plans"
+      },
+      "description": {
+        "fa": "پیوند دادن یک موقعیت مشخص به پاسخ عملی از پیش تعیین‌شده.",
+        "en": "Linking a specific situation to a planned response."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "قصد اجرایی برنامه‌ای است که یک نشانه یا موقعیت را به پاسخ مشخص پیوند می‌دهد.",
+          "قالب رایج آن «اگر موقعیت X رخ داد، آنگاه رفتار Y را انجام می‌دهم» است.",
+          "موقعیت باید قابل تشخیص باشد؛ عبارت «وقتی وقت داشتم» معمولاً بیش از حد مبهم است.",
+          "پاسخ باید عملی و در کنترل فرد باشد؛ مانند بازکردن دفتر و حل سؤال اول.",
+          "برای مانع‌های قابل پیش‌بینی نیز می‌توان برنامه جایگزین ساخت.",
+          "نمونه: «اگر تلفنم هنگام مطالعه پیام داد، آن را بررسی نمی‌کنم و در زمان استراحت می‌بینم».",
+          "یک فراتحلیل از ۶۴۲ آزمون، اثرهای مفیدی برای قصدهای اجرایی در پیامدهای شناختی، عاطفی و رفتاری گزارش کرد؛ بااین‌حال اندازه اثر به ساختار برنامه و شرایط اجرا وابسته بود.",
+          "برنامه اگر ـ آنگاه انگیزه یا مهارت لازم را به‌تنهایی ایجاد نمی‌کند؛ فقط پیوند اقدام و نشانه را روشن‌تر می‌کند.",
+          "برنامه را پیش از موقعیت در ذهن مرور کن و در صورت تغییر شرایط آن را اصلاح کن.",
+          "از چند برنامه ساده و مرتبط استفاده کن؛ فهرست طولانی قانون‌ها ممکن است اجرای آن‌ها را دشوار کند."
+        ],
+        "en": [
+          "An implementation intention links a recognizable cue or situation to a specific response.",
+          "A common format is “If situation X occurs, then I will perform action Y.”",
+          "The cue should be identifiable; “when I have time” is usually too vague.",
+          "The response should be actionable and within the learner’s control, such as opening a notebook and solving the first question.",
+          "A backup plan can be created for predictable obstacles.",
+          "Example: “If my phone notifies me while I study, I will leave it until the planned break.”",
+          "A meta-analysis of 642 tests reported useful effects of implementation intentions across cognitive, affective, and behavioral outcomes, while effect sizes varied by plan structure and context.",
+          "An if–then plan does not create motivation or skill by itself; it clarifies the link between a cue and an action.",
+          "Rehearse the plan before the situation and revise it when circumstances change.",
+          "Use a few relevant plans; a long list of rules may make execution harder."
+        ]
+      },
+      "sourceIds": [
+        "zimmerman-srl",
+        "locke-latham-goals",
+        "sheeran-implementation-intentions",
+        "liu-time-management-2026",
+        "steel-procrastination"
+      ]
+    },
+    {
+      "id": "planning-procrastination",
+      "branchId": "procrastination",
+      "title": {
+        "fa": "مدیریت تعویق و شروع کار",
+        "en": "Managing Procrastination and Starting"
+      },
+      "description": {
+        "fa": "شناخت مانع‌های شروع و تبدیل آن‌ها به اقدام‌های قابل اجرا.",
+        "en": "Identifying barriers to starting and translating them into workable actions."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "به‌تعویق‌انداختن ممکن است زمانی رخ دهد که کار دشوار، ناخوشایند، مبهم یا دور از پاداش به نظر برسد.",
+          "برای فهم علت، از خود بپرس چه چیزی شروع را سخت کرده است: ندانستن قدم اول، ترس از اشتباه یا کمبود اطلاعات؟",
+          "وظیفه را با یک اقدام کوچک و دقیق آغاز کن، نه با انتظار برای انگیزه کامل.",
+          "محیط و ابزار را پیش از شروع آماده کن تا تصمیم‌های اضافی کمتر شوند.",
+          "زمان مشخصی برای آغاز تعیین کن و آن را به یک نشانه روزمره پیوند بده.",
+          "اگر موضوع مبهم است، یک پرسش روشن برای معلم یا هم‌کلاسی آماده کن.",
+          "اگر تکلیف دشوار است، نمونه‌ای را بررسی کن و سپس بخشی را مستقل حل کن.",
+          "اگر نگرانی از نتیجه مانع است، پیش‌نویس اولیه را از نسخه نهایی جدا کن.",
+          "پس از شروع، پیشرفت را با گام‌های تکمیل‌شده دنبال کن و برنامه را در صورت نیاز تنظیم کن.",
+          "اگر تعویق پایدار فشار قابل توجهی ایجاد می‌کند، کمک گرفتن از مشاور مدرسه یا فرد مورد اعتماد راه مناسبی است."
+        ],
+        "en": [
+          "Procrastination may occur when a task feels difficult, unpleasant, unclear, or distant from its reward.",
+          "To understand the barrier, ask what makes starting difficult: an unknown first step, fear of mistakes, or missing information?",
+          "Begin with one small, specific action instead of waiting for perfect motivation.",
+          "Prepare the environment and materials in advance to reduce extra decisions.",
+          "Choose a clear start time and connect it to an everyday cue.",
+          "If the task is unclear, prepare a focused question for a teacher or classmate.",
+          "If the task is difficult, inspect an example and then solve a part independently.",
+          "If concern about the result is a barrier, separate the first draft from the final version.",
+          "Track completed steps after starting and adjust the plan when needed.",
+          "When persistent delay creates significant strain, support from a school counselor or trusted adult may be appropriate."
+        ]
+      },
+      "sourceIds": [
+        "zimmerman-srl",
+        "locke-latham-goals",
+        "sheeran-implementation-intentions",
+        "liu-time-management-2026",
+        "steel-procrastination"
+      ]
+    },
+    {
+      "id": "planning-progress-review",
+      "branchId": "review",
+      "title": {
+        "fa": "پایش پیشرفت و بازبینی هفتگی",
+        "en": "Progress Tracking and Weekly Review"
+      },
+      "description": {
+        "fa": "استفاده از شواهد انجام کار برای اصلاح برنامه و هدف‌ها.",
+        "en": "Using evidence of completed work to revise plans and goals."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "شاخص پیشرفت باید به هدف ارتباط مستقیم داشته باشد؛ زمان پشت میز به‌تنهایی نشانه تسلط نیست.",
+          "برای هر پروژه یک خروجی میانی انتخاب کن که بتوان کیفیت آن را بررسی کرد.",
+          "ثبت زمان واقعی به شناسایی خطاهای تکراری در برآورد کمک می‌کند.",
+          "بازبینی روزانه می‌تواند کوتاه باشد و فقط سه پرسش را پاسخ دهد: چه شد، چه مانعی بود و قدم بعدی چیست؟",
+          "بازبینی هفتگی موعدهای آینده و تعادل میان درس‌ها و تعهدها را بررسی می‌کند.",
+          "اگر هدف انجام نشده است، علت را دسته‌بندی کن: ظرفیت، ابهام، پیش‌نیاز، زمان‌بندی یا تغییر اولویت.",
+          "وظایف عقب‌افتاده را بدون بررسی خودکار به روز بعد منتقل نکن؛ ارزش و ضرورتشان را دوباره بسنج.",
+          "از بازخورد آزمون و معلم برای اصلاح برنامه مطالعه استفاده کن، نه فقط برای ثبت نمره.",
+          "بازبینی باید به تصمیم بعدی منتهی شود؛ ثبت داده بدون تغییر یا یادگیری ارزش محدودی دارد.",
+          "به‌جای قضاوت درباره شخصیت، درباره سیستم و تصمیم‌های قابل اصلاح سؤال بپرس."
+        ],
+        "en": [
+          "A progress measure should connect directly to the goal; desk time alone does not show mastery.",
+          "Choose an intermediate output for each project whose quality can be inspected.",
+          "Recording actual duration helps reveal repeated errors in time estimates.",
+          "A daily review can be brief and answer three questions: what happened, what blocked progress, and what comes next?",
+          "A weekly review checks upcoming deadlines and balance across subjects and commitments.",
+          "When a goal is not met, classify the reason: capacity, ambiguity, prerequisites, scheduling, or changed priority.",
+          "Do not automatically move unfinished tasks to tomorrow; reassess their value and necessity.",
+          "Use assessment and teacher feedback to revise the study plan, not merely to record a grade.",
+          "A review should lead to a next decision; data without learning or adjustment has limited value.",
+          "Ask about adjustable systems and decisions rather than making judgments about personal character."
+        ]
+      },
+      "sourceIds": [
+        "zimmerman-srl",
+        "locke-latham-goals",
+        "sheeran-implementation-intentions",
+        "liu-time-management-2026",
+        "steel-procrastination"
+      ]
+    },
+    {
+      "id": "planning-digital-organization",
+      "branchId": "digital-systems",
+      "title": {
+        "fa": "سازمان‌دهی دیجیتال و مدیریت فایل‌ها",
+        "en": "Digital Organization and File Management"
+      },
+      "description": {
+        "fa": "ساخت سیستم ساده و قابل بازیابی برای تقویم، وظایف، یادداشت‌ها و فایل‌ها.",
+        "en": "Creating a simple, retrievable system for calendars, tasks, notes, and files."
+      },
+      "level": "Beginner",
+      "content": {
+        "fa": [
+          "ابزار دیجیتال باید یک نیاز مشخص را برطرف کند؛ تعداد بیشتر برنامه‌ها به معنی سازمان‌دهی بهتر نیست.",
+          "از یک تقویم اصلی برای کلاس‌ها، آزمون‌ها و موعدها استفاده کن.",
+          "یک فهرست وظایف قابل اعتماد داشته باش و موارد را در چند اپلیکیشن پراکنده نکن.",
+          "نام فایل را با موضوع، تاریخ یا نسخه مشخص کن تا نسخه درست آسان‌تر پیدا شود.",
+          "پوشه‌ها را بر اساس درس یا پروژه بچین و از ساختار بیش از حد عمیق پرهیز کن.",
+          "یادداشت دیجیتال زمانی مفید است که بتوان آن را با جست‌وجو، برچسب یا پیوند بازیابی کرد.",
+          "اعلان‌های غیرضروری را خاموش کن و زمان مشخصی برای پیام‌ها تعیین کن.",
+          "برای فایل‌های مهم نسخه پشتیبان مناسب داشته باش و همگام‌سازی را با دسترسی و فضای ذخیره‌سازی بررسی کن.",
+          "پیش از انتشار یا اشتراک‌گذاری سند، دسترسی‌ها و اطلاعات شخصی داخل آن را بررسی کن.",
+          "هر چند هفته سیستم را پاک‌سازی کن و ابزارهایی را که استفاده واقعی ندارند حذف یا کنار بگذار."
+        ],
+        "en": [
+          "A digital tool should solve a specific problem; using more apps does not automatically improve organization.",
+          "Use one primary calendar for classes, assessments, and deadlines.",
+          "Maintain one reliable task list instead of scattering tasks across several applications.",
+          "Name files with a topic, date, or version so the correct copy is easier to find.",
+          "Organize folders by subject or project and avoid an unnecessarily deep structure.",
+          "Digital notes are useful when they can be retrieved through search, tags, or links.",
+          "Disable unnecessary notifications and choose specific times to check messages.",
+          "Keep appropriate backups for important files and review sync permissions and storage limits.",
+          "Before publishing or sharing a document, check its access settings and personal information.",
+          "Every few weeks, clean the system and remove tools that provide no real benefit."
+        ]
+      },
+      "sourceIds": [
+        "zimmerman-srl",
+        "locke-latham-goals",
+        "sheeran-implementation-intentions",
+        "liu-time-management-2026",
+        "steel-procrastination"
+      ]
+    },
+    {
+      "id": "planning-project-planning",
+      "branchId": "projects",
+      "title": {
+        "fa": "برنامه‌ریزی پروژه‌های درسی",
+        "en": "Planning Academic Projects"
+      },
+      "description": {
+        "fa": "مدیریت پروژه‌های چندمرحله‌ای با خروجی، نقاط عطف و بازبینی.",
+        "en": "Managing multi-stage projects through deliverables, milestones, and review."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "پروژه را با یک شرح کوتاه از مسئله، هدف و خروجی نهایی تعریف کن.",
+          "موفقیت پروژه را با معیارهایی مانند کامل‌بودن، دقت، کیفیت منبع و زمان تحویل مشخص کن.",
+          "خروجی نهایی را به مراحل پژوهش، طراحی، تولید، بازبینی و ارائه تقسیم کن.",
+          "برای هر مرحله مسئول، زمان تقریبی و معیار پایان تعیین کن.",
+          "منابع مورد نیاز و محدودیت‌های دسترسی را در آغاز شناسایی کن.",
+          "نقاط عطف میان‌راه کمک می‌کنند کیفیت و زمان‌بندی پیش از موعد نهایی بررسی شود.",
+          "در پروژه گروهی، وظایف و روش ارتباط را از ابتدا روشن کن.",
+          "برای دریافت بازخورد و اصلاح، زمان جداگانه در نظر بگیر.",
+          "نسخه‌های فایل را منظم نگه دار تا تغییرهای گروهی باعث گم‌شدن کار نشود.",
+          "پس از ارائه، یک مرور کوتاه انجام بده: چه چیزی خوب پیش رفت و در پروژه بعدی چه چیزی باید تغییر کند؟"
+        ],
+        "en": [
+          "Define a project with a brief statement of the problem, purpose, and final deliverable.",
+          "Describe success through criteria such as completeness, accuracy, source quality, and delivery time.",
+          "Divide the final output into research, design, production, review, and presentation stages.",
+          "Assign an owner, estimated duration, and completion criterion to each stage.",
+          "Identify required resources and access constraints at the beginning.",
+          "Interim milestones allow quality and timing to be checked before the final deadline.",
+          "For group work, clarify responsibilities and communication methods early.",
+          "Reserve separate time for feedback and revision.",
+          "Keep file versions organized so collaborative changes do not cause work to be lost.",
+          "After presenting, review what worked and what should change in the next project."
+        ]
+      },
+      "sourceIds": [
+        "zimmerman-srl",
+        "locke-latham-goals",
+        "sheeran-implementation-intentions",
+        "liu-time-management-2026",
+        "steel-procrastination"
+      ]
+    },
+    {
+      "id": "planning-sustainable-productivity",
+      "branchId": "sustainable-work",
+      "title": {
+        "fa": "بهره‌وری پایدار و تعادل مطالعه",
+        "en": "Sustainable Productivity and Study Balance"
+      },
+      "description": {
+        "fa": "تنظیم بار کاری به‌گونه‌ای که پیشرفت با استراحت و مسئولیت‌های دیگر سازگار بماند.",
+        "en": "Shaping workload so progress remains compatible with rest and other responsibilities."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "بهره‌وری پایدار یعنی برنامه بتواند در طول زمان ادامه یابد، نه اینکه فقط یک روز بسیار پربار بسازد.",
+          "زمان استراحت، خواب و فعالیت‌های ضروری بخشی از ظرفیت برنامه هستند، نه مانع‌هایی که باید حذف شوند.",
+          "نشانه‌های خستگی و افت کیفیت را در ارزیابی حجم کار جدی بگیر.",
+          "پس از فعالیت ذهنی دشوار، تغییر نوع فعالیت یا وقفه کوتاه می‌تواند برای بازیابی مفید باشد.",
+          "همه روزها ظرفیت یکسان ندارند؛ برنامه باید امکان روزهای سبک‌تر و سنگین‌تر را داشته باشد.",
+          "وقتی حجم کار از ظرفیت فراتر می‌رود، اولویت‌ها و موعدها را بازبینی کن و در صورت نیاز کمک بخواه.",
+          "از مقایسه برنامه خود با ساعات مطالعه دیگران برای تعیین ظرفیت شخصی استفاده نکن.",
+          "استراحت را به پاداشی تبدیل نکن که فقط پس از تکمیل بی‌نقص همه وظایف اجازه آن داده شود.",
+          "هدف‌های بلندمدت باید با روابط، مسئولیت‌های مدرسه و زندگی روزمره قابل جمع باشند.",
+          "یک سیستم مفید به پیشرفت کمک می‌کند و در عین حال امکان انعطاف، توقف و شروع دوباره را حفظ می‌کند."
+        ],
+        "en": [
+          "Sustainable productivity means a plan can continue over time, not merely produce one unusually busy day.",
+          "Rest, sleep, and essential activities are part of planning capacity, not obstacles to be eliminated.",
+          "Treat signs of fatigue and declining work quality as relevant evidence when reviewing workload.",
+          "After demanding cognitive work, a short break or a change of activity may support recovery.",
+          "Daily capacity varies; a plan should allow for lighter and heavier days.",
+          "When workload exceeds capacity, review priorities and deadlines and ask for help when needed.",
+          "Do not use other people’s study hours as a measure of your personal capacity.",
+          "Do not make rest a reward allowed only after every task has been completed perfectly.",
+          "Long-term goals should remain compatible with relationships, school responsibilities, and daily life.",
+          "A useful system supports progress while preserving flexibility, stopping points, and the ability to restart."
+        ]
+      },
+      "sourceIds": [
+        "zimmerman-srl",
+        "locke-latham-goals",
+        "sheeran-implementation-intentions",
+        "liu-time-management-2026",
+        "steel-procrastination"
+      ]
+    }
+  ],
+  "visuals": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDAwIiBoZWlnaHQ9Ijc2MCIgdmlld0JveD0iMCAwIDE0MDAgNzYwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUgZGVzYyI+Cjx0aXRsZSBpZD0idGl0bGUiPlBsYW5uaW5nIGFuZCBQcm9kdWN0aXZpdHk6IFBsYW4sIEFjdCwgUmV2aWV3PC90aXRsZT48ZGVzYyBpZD0iZGVzYyI+QSBiaWxpbmd1YWwgc3R1ZHkgcGxhbm5pbmcgaW5mb2dyYXBoaWMgc2hvd2luZyBnb2FscywgcGxhbm5pbmcgaG9yaXpvbnMsIHByaW9yaXRpemF0aW9uLCBzY2hlZHVsaW5nLCBhY3Rpb24sIGFuZCByZXZpZXcuPC9kZXNjPgo8ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMDgxNDI2Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMTcyYjRjIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9ImFjY2VudCIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjAiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzRmOGNmZiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzhkNzlmZiIvPjwvbGluZWFyR3JhZGllbnQ+PGZpbHRlciBpZD0ic2hhZG93Ij48ZmVHYXVzc2lhbkJsdXIgc3RkRGV2aWF0aW9uPSI5Ii8+PC9maWx0ZXI+PC9kZWZzPgo8cmVjdCB3aWR0aD0iMTQwMCIgaGVpZ2h0PSI3NjAiIHJ4PSIzNCIgZmlsbD0idXJsKCNiZykiLz48Y2lyY2xlIGN4PSIxMTcwIiBjeT0iMTIwIiByPSIxODAiIGZpbGw9IiM1MjZiZmYiIG9wYWNpdHk9Ii4xMCIvPjxjaXJjbGUgY3g9IjE5MCIgY3k9IjY5MCIgcj0iMjIwIiBmaWxsPSIjMThiNmE0IiBvcGFjaXR5PSIuMDgiLz4KPHRleHQgeD0iNzAwIiB5PSI3OCIgZmlsbD0iI2YyZjZmZiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzYiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlBMQU4g4oCiIEFDVCDigKIgUkVWSUVXPC90ZXh0Pjx0ZXh0IHg9IjcwMCIgeT0iMTE2IiBmaWxsPSIjYWViZmUwIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QSBwcmFjdGljYWwgY3ljbGUgZm9yIGxlYXJuaW5nIGFuZCBldmVyeWRheSB3b3JrPC90ZXh0Pgo8cmVjdCB4PSI0NCIgeT0iMTU0IiB3aWR0aD0iMTcyIiBoZWlnaHQ9IjIyNiIgcng9IjIyIiBmaWxsPSIjMTAxZjM3IiBzdHJva2U9IiM0NzdmZmYiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9IjEzMCIgY3k9IjE5NCIgcj0iMjYiIGZpbGw9IiM0NzdmZmYiIG9wYWNpdHk9Ii4yMyIvPjx0ZXh0IHg9IjEzMCIgeT0iMjAyIiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MDE8L3RleHQ+PHRleHQgeD0iMTMwIiB5PSIyNTYiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5HT0FMUzwvdGV4dD48dGV4dCB4PSIxMzAiIHk9IjMxNCIgZmlsbD0iI2FlYmZlMCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkRlZmluZSBhIGNsZWFyIG91dGNvbWU8L3RleHQ+PHJlY3QgeD0iMjc0IiB5PSIxNTQiIHdpZHRoPSIxNzIiIGhlaWdodD0iMjI2IiByeD0iMjIiIGZpbGw9IiMxMDFmMzciIHN0cm9rZT0iIzZjNzlmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iMzYwIiBjeT0iMTk0IiByPSIyNiIgZmlsbD0iIzZjNzlmZiIgb3BhY2l0eT0iLjIzIi8+PHRleHQgeD0iMzYwIiB5PSIyMDIiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4wMjwvdGV4dD48dGV4dCB4PSIzNjAiIHk9IjI1NiIgZmlsbD0iI2ZmZmZmZiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlBSSU9SSVRJRVM8L3RleHQ+PHRleHQgeD0iMzYwIiB5PSIzMTQiIGZpbGw9IiNhZWJmZTAiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5DaG9vc2Ugd2hhdCBtYXR0ZXJzIGZpcnN0PC90ZXh0PjxyZWN0IHg9IjUwNCIgeT0iMTU0IiB3aWR0aD0iMTcyIiBoZWlnaHQ9IjIyNiIgcng9IjIyIiBmaWxsPSIjMTAxZjM3IiBzdHJva2U9IiM4OTcxZmYiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9IjU5MCIgY3k9IjE5NCIgcj0iMjYiIGZpbGw9IiM4OTcxZmYiIG9wYWNpdHk9Ii4yMyIvPjx0ZXh0IHg9IjU5MCIgeT0iMjAyIiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+MDM8L3RleHQ+PHRleHQgeD0iNTkwIiB5PSIyNTYiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TQ0hFRFVMRTwvdGV4dD48dGV4dCB4PSI1OTAiIHk9IjMxNCIgZmlsbD0iI2FlYmZlMCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlBsYWNlIGFjdGlvbnMgaW4gYSBjYWxlbmRhcjwvdGV4dD48cmVjdCB4PSI3MzQiIHk9IjE1NCIgd2lkdGg9IjE3MiIgaGVpZ2h0PSIyMjYiIHJ4PSIyMiIgZmlsbD0iIzEwMWYzNyIgc3Ryb2tlPSIjNGU5ZGNiIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSI4MjAiIGN5PSIxOTQiIHI9IjI2IiBmaWxsPSIjNGU5ZGNiIiBvcGFjaXR5PSIuMjMiLz48dGV4dCB4PSI4MjAiIHk9IjIwMiIgZmlsbD0iI2ZmZmZmZiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjA0PC90ZXh0Pjx0ZXh0IHg9IjgyMCIgeT0iMjU2IiBmaWxsPSIjZmZmZmZmIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QUNUSU9OPC90ZXh0Pjx0ZXh0IHg9IjgyMCIgeT0iMzE0IiBmaWxsPSIjYWViZmUwIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+U3RhcnQgd2l0aCB0aGUgbmV4dCBzdGVwPC90ZXh0PjxyZWN0IHg9Ijk2NCIgeT0iMTU0IiB3aWR0aD0iMTcyIiBoZWlnaHQ9IjIyNiIgcng9IjIyIiBmaWxsPSIjMTAxZjM3IiBzdHJva2U9IiMyOGE5OTUiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9IjEwNTAiIGN5PSIxOTQiIHI9IjI2IiBmaWxsPSIjMjhhOTk1IiBvcGFjaXR5PSIuMjMiLz48dGV4dCB4PSIxMDUwIiB5PSIyMDIiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4wNTwvdGV4dD48dGV4dCB4PSIxMDUwIiB5PSIyNTYiIGZpbGw9IiNmZmZmZmYiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5UUkFDSzwvdGV4dD48dGV4dCB4PSIxMDUwIiB5PSIzMTQiIGZpbGw9IiNhZWJmZTAiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5SZWNvcmQgb2JzZXJ2YWJsZSBwcm9ncmVzczwvdGV4dD48cmVjdCB4PSIxMTk0IiB5PSIxNTQiIHdpZHRoPSIxNzIiIGhlaWdodD0iMjI2IiByeD0iMjIiIGZpbGw9IiMxMDFmMzciIHN0cm9rZT0iIzRiYWY4NiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iMTI4MCIgY3k9IjE5NCIgcj0iMjYiIGZpbGw9IiM0YmFmODYiIG9wYWNpdHk9Ii4yMyIvPjx0ZXh0IHg9IjEyODAiIHk9IjIwMiIgZmlsbD0iI2ZmZmZmZiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjA2PC90ZXh0Pjx0ZXh0IHg9IjEyODAiIHk9IjI1NiIgZmlsbD0iI2ZmZmZmZiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlJFVklFVzwvdGV4dD48dGV4dCB4PSIxMjgwIiB5PSIzMTQiIGZpbGw9IiNhZWJmZTAiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5BZGp1c3QgdXNpbmcgZXZpZGVuY2U8L3RleHQ+PHBhdGggZD0iTTIyNiAzNTMgSDI1OCBsLTEwIC05IG0xMCA5IGwtMTAgOSIgc3Ryb2tlPSIjOWRiNWU4IiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik00NTYgMzUzIEg0ODggbC0xMCAtOSBtMTAgOSBsLTEwIDkiIHN0cm9rZT0iIzlkYjVlOCIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNNjg2IDM1MyBINzE4IGwtMTAgLTkgbTEwIDkgbC0xMCA5IiBzdHJva2U9IiM5ZGI1ZTgiIHN0cm9rZS13aWR0aD0iMyIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTkxNiAzNTMgSDk0OCBsLTEwIC05IG0xMCA5IGwtMTAgOSIgc3Ryb2tlPSIjOWRiNWU4IiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xMTQ2IDM1MyBIMTE3OCBsLTEwIC05IG0xMCA5IGwtMTAgOSIgc3Ryb2tlPSIjOWRiNWU4IiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijg1IiB5PSI0NzUiIHdpZHRoPSIxMjMwIiBoZWlnaHQ9IjIwNSIgcng9IjI0IiBmaWxsPSIjMGUxZDMzIiBzdHJva2U9IiMyZTQ2NmQiLz48dGV4dCB4PSI3MDAiIHk9IjUyMCIgZmlsbD0iI2YyZjZmZiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkEgUkVBTElTVElDIFBMQU4gTEVBVkVTIFJPT00gRk9SIENIQU5HRTwvdGV4dD48dGV4dCB4PSI3MDAiIHk9IjU1NSIgZmlsbD0iI2I3YzhlNyIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTkiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJ1aWxkIGEgcGxhbiB0aGF0IGNhbiBhZGFwdCB3aGVuIHJlYWxpdHkgY2hhbmdlcy48L3RleHQ+PGcgZmlsbD0iI2Q1ZTBmNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPjx0ZXh0IHg9IjI5MCIgeT0iNjEwIj5CVUZGRVIgVElNRTwvdGV4dD48dGV4dCB4PSI3MDAiIHk9IjYxMCI+UkVTVDwvdGV4dD48dGV4dCB4PSIxMTEwIiB5PSI2MTAiPkZMRVhJQklMSVRZPC90ZXh0PjwvZz48cGF0aCBkPSJNMjIwIDYzMiBIMTE4MCIgc3Ryb2tlPSJ1cmwoI2FjY2VudCkiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHRleHQgeD0iNzAwIiB5PSI3MTUiIGZpbGw9IiM4NzliYmYiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TdHVkeU1hdGUg4oCiIFBsYW5uaW5nICZhbXA7IFByb2R1Y3Rpdml0eTwvdGV4dD48L3N2Zz4=",
+      "title": {
+        "fa": "چرخه برنامه‌ریزی تا بازبینی",
+        "en": "The Planning-to-Review Cycle"
+      },
+      "alt": {
+        "fa": "اینفوگرافیک شش مرحله‌ای هدف‌گذاری، اولویت‌بندی، زمان‌بندی، اقدام، پیگیری و بازبینی",
+        "en": "Six-stage infographic showing goals, priorities, scheduling, action, tracking, and review"
+      },
+      "caption": {
+        "fa": "برنامه‌ریزی یک چرخه قابل اصلاح است؛ برای استراحت، حاشیه امن و انعطاف نیز جا بگذار.",
+        "en": "Planning is an adjustable cycle. Leave room for rest, buffers, and flexibility."
+      }
+    }
+  ],
+  "references": [
+    {
+      "id": "liu-time-management-2026",
+      "authors": "Liu, B., Ma, P., & Jia, F.",
+      "year": "2026",
+      "title": "Systematic review and meta-analysis of the impact of time management on college students’ learning outcomes",
+      "publication": "Frontiers in Psychology, 17, 1700298",
+      "doi": "10.3389/fpsyg.2026.1700298",
+      "url": "https://doi.org/10.3389/fpsyg.2026.1700298",
+      "type": "Meta-analysis"
+    },
+    {
+      "id": "frontiers-time-management-2025",
+      "authors": "Patzak, A., Zhang, X., & Vytasek, J.",
+      "year": "2025",
+      "title": "Boosting productivity and wellbeing through time management: evidence-based strategies for higher education and workforce development",
+      "publication": "Frontiers in Education",
+      "doi": "10.3389/feduc.2025.1623228",
+      "url": "https://doi.org/10.3389/feduc.2025.1623228",
+      "type": "Systematic review"
+    },
+    {
+      "id": "sheeran-implementation-intentions",
+      "authors": "Sheeran, P., Listrom, O., & Gollwitzer, P. M.",
+      "year": "2025",
+      "title": "The when and how of planning: Meta-analysis of the scope and components of implementation intentions in 642 tests",
+      "publication": "European Review of Social Psychology, 36(1), 162–194",
+      "doi": "10.1080/10463283.2024.2334563",
+      "url": "https://doi.org/10.1080/10463283.2024.2334563",
+      "type": "Meta-analysis"
+    },
+    {
+      "id": "zimmerman-srl",
+      "authors": "Zimmerman, B. J.",
+      "year": "2002",
+      "title": "Becoming a Self-Regulated Learner: An Overview",
+      "publication": "Theory Into Practice, 41(2), 64–70",
+      "doi": "10.1207/s15430421tip4102_2",
+      "url": "https://doi.org/10.1207/s15430421tip4102_2",
+      "type": "Theoretical review"
+    },
+    {
+      "id": "locke-latham-goals",
+      "authors": "Locke, E. A., & Latham, G. P.",
+      "year": "2002",
+      "title": "Building a Practically Useful Theory of Goal Setting and Task Motivation: A 35-Year Odyssey",
+      "publication": "American Psychologist, 57(9), 705–717",
+      "doi": "10.1037/0003-066X.57.9.705",
+      "url": "https://doi.org/10.1037/0003-066X.57.9.705",
+      "type": "Research review"
+    },
+    {
+      "id": "gollwitzer-implementation-intentions",
+      "authors": "Gollwitzer, P. M.",
+      "year": "1999",
+      "title": "Implementation Intentions: Strong Effects of Simple Plans",
+      "publication": "American Psychologist, 54(7), 493–503",
+      "doi": "10.1037/0003-066X.54.7.493",
+      "url": "https://doi.org/10.1037/0003-066X.54.7.493",
+      "type": "Research review"
+    },
+    {
+      "id": "steel-procrastination",
+      "authors": "Steel, P.",
+      "year": "2007",
+      "title": "The Nature of Procrastination: A Meta-Analytic and Theoretical Review of Quintessential Self-Regulatory Failure",
+      "publication": "Psychological Bulletin, 133(1), 65–94",
+      "doi": "10.1037/0033-2909.133.1.65",
+      "url": "https://doi.org/10.1037/0033-2909.133.1.65",
+      "type": "Meta-analysis"
+    },
+    {
+      "id": "claessens-time-management",
+      "authors": "Claessens, B. J. C., van Eerde, W., Rutte, C. G., & Roe, R. A.",
+      "year": "2007",
+      "title": "A Review of the Time Management Literature",
+      "publication": "Personnel Review, 36(2), 255–276",
+      "doi": "10.1108/00483480710726136",
+      "url": "https://doi.org/10.1108/00483480710726136",
+      "type": "Literature review"
+    }
+  ],
+  "editorialNotes": {
+    "fa": "روش‌ها به‌عنوان ابزارهای قابل آزمون معرفی شده‌اند، نه نسخه‌های قطعی برای همه. یافته‌های پژوهشی با توجه به نوع مطالعه، جمعیت و محدودیت‌های روش‌شناختی تفسیر شوند.",
+    "en": "Methods are presented as tools to test, not universal prescriptions. Research findings should be interpreted in light of study design, population, and methodological limits."
+  }
+}
