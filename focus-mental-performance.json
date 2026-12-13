@@ -1,0 +1,1605 @@
+{
+  "schemaVersion": "1.1.0",
+  "contentPackId": "focus-mental-performance-v1",
+  "domainId": "focus",
+  "domain": {
+    "title": {
+      "fa": "تمرکز و عملکرد ذهنی",
+      "en": "Focus & Mental Performance"
+    },
+    "subtitle": {
+      "fa": "شناخت توجه، مدیریت حواس‌پرتی و پرورش عملکرد ذهنی پایدار و آگاهانه",
+      "en": "Understanding attention, managing distraction, and developing sustainable, intentional mental performance"
+    },
+    "icon": "🎯",
+    "level": "Foundational to Advanced",
+    "languageSupport": [
+      "fa",
+      "en"
+    ]
+  },
+  "editorialStandard": {
+    "chapterUnitsPerLanguage": 100,
+    "topicUnitsPerLanguage": {
+      "minimum": 10,
+      "maximum": 15
+    },
+    "note": {
+      "fa": "هر عضو آرایه یک واحد محتوایی مستقل است. هر فصل اصلی ۱۰ بخش و هر بخش ۱۰ واحد دارد؛ مقاله‌های تفصیلی نیز در هر زبان ۱۰ واحد دارند. تعداد خطوط نمایشی با اندازه صفحه تغییر می‌کند.",
+      "en": "Each array item is an independent content unit. Each main chapter has 10 sections of 10 units; each detailed article has 10 units per language. Rendered line wrapping depends on screen size."
+    }
+  },
+  "chapter": {
+    "fa": {
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "۱. مفهوم توجه و نقش آن در عملکرد ذهنی",
+          "content": [
+            "توجه فرایندی است که به کمک آن بخشی از اطلاعات محیط یا ذهن برای پردازش بیشتر در اولویت قرار می‌گیرد.",
+            "توجه یک منبع نامحدود نیست؛ در هر لحظه، تعداد و پیچیدگی فعالیت‌هایی که می‌توان با دقت انجام داد محدود است.",
+            "تمرکز معمولاً به حفظ توجه بر یک هدف یا فعالیت در یک بازه مشخص اشاره دارد، نه حذف کامل همه افکار دیگر.",
+            "توجه میان محرک‌های بیرونی مانند صدا و محرک‌های درونی مانند فکر، خاطره و نگرانی جابه‌جا می‌شود.",
+            "کیفیت عملکرد به تناسب میان نیاز تکلیف و منابع توجهی در دسترس وابسته است.",
+            "توجه انتخابی، پایدار و اجرایی جنبه‌های متفاوتی از هدایت توجه را توصیف می‌کنند و نباید آن‌ها را یک توانایی واحد دانست.",
+            "میزان دشواری، تازگی، اهمیت و جذابیت فعالیت بر اینکه توجه به آن جلب شود اثر می‌گذارد.",
+            "هدف روشن کمک می‌کند نشانه‌های مرتبط با کار را از اطلاعات کم‌اهمیت‌تر تشخیص دهیم.",
+            "احساس تمرکز با کیفیت واقعی عملکرد یکسان نیست؛ نتیجه را باید با دقت، فهم و تکمیل درست کار سنجید.",
+            "هدف این قلمرو آموزش کنترل انعطاف‌پذیر توجه است؛ نه انتظار تمرکز بی‌وقفه یا حذف کامل حواس‌پرتی."
+          ],
+          "sourceIds": [
+            "petersen-posner-2012"
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "۲. شبکه‌ها و کارکردهای اصلی توجه",
+          "content": [
+            "پژوهش‌های شناختی چند کارکرد مرتبط با توجه را از هم متمایز می‌کنند؛ از آماده‌باش تا جهت‌دهی و کنترل تعارض.",
+            "آماده‌باش به آمادگی برای دریافت اطلاعات یا پاسخ به رویداد مربوط می‌شود و می‌تواند با نشانه‌های زمانی یا هشدار تقویت شود.",
+            "جهت‌دهی توجه یعنی انتخاب محل یا منبعی که در حال حاضر اطلاعات مهم‌تری در آن قرار دارد.",
+            "کنترل اجرایی توجه هنگام رقابت پاسخ‌ها، تعارض اطلاعات یا نیاز به مهار واکنش نامناسب اهمیت پیدا می‌کند.",
+            "این کارکردها در موقعیت واقعی با هم تعامل می‌کنند و مرزهای آن‌ها همیشه کاملاً جدا نیست.",
+            "توجه از پایین به بالا ممکن است با محرک برجسته‌ای مانند صدای ناگهانی جلب شود.",
+            "هدایت از بالا به پایین زمانی نقش دارد که هدف یا دستورالعمل، فرد را به جست‌وجوی نشانه‌های مشخص سوق دهد.",
+            "توانایی حفظ هدف در ذهن کمک می‌کند محرک‌های نامرتبط کمتر مسیر فعالیت را تغییر دهند.",
+            "کنترل توجه به معنای نادیده‌گرفتن همه محرک‌ها نیست؛ گاهی تغییر سریع توجه برای ایمنی یا حل مسئله ضروری است.",
+            "شناخت این کارکردها کمک می‌کند به جای برچسب کلیِ «بی‌تمرکزی»، مانع دقیق‌تر یک فعالیت را شناسایی کنیم."
+          ],
+          "sourceIds": [
+            "petersen-posner-2012"
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "۳. توجه انتخابی و توجه پایدار",
+          "content": [
+            "توجه انتخابی به اولویت‌دادن به اطلاعات مرتبط و کاهش پردازش اطلاعات رقیب در یک موقعیت اشاره دارد.",
+            "برای مطالعه، توجه انتخابی یعنی دنبال‌کردن سؤال اصلی و تشخیص بخش‌هایی که به پاسخ آن کمک می‌کنند.",
+            "توجه پایدار به حفظ آمادگی و دقت در طول فعالیتی گفته می‌شود که به مراقبت مداوم نیاز دارد.",
+            "این دو کارکرد یکی نیستند؛ ممکن است فرد موضوع درست را انتخاب کند اما در ادامه نتواند توجه را پایدار نگه دارد.",
+            "طول زمان تمرکز برای همه فعالیت‌ها و همه افراد یکسان نیست و به دشواری، آشنایی و شرایط محیط وابسته است.",
+            "تکراری‌بودن محرک‌ها می‌تواند تشخیص رویداد مهم را دشوار کند، به‌ویژه وقتی فعالیت طولانی و یکنواخت باشد.",
+            "تعریف نشانه‌های کلیدی پیش از شروع، انتخاب اطلاعات مرتبط را آسان‌تر می‌کند.",
+            "برای سنجش توجه پایدار، تنها مدت نشستن کافی نیست؛ دقت و تعداد خطاها نیز باید بررسی شوند.",
+            "تغییر سطح دشواری یا افزودن بازخورد معنادار می‌تواند به حفظ مشارکت در برخی تکالیف کمک کند.",
+            "بهتر است طول یک نوبت کار را با مشاهده عملکرد خود تنظیم کنیم، نه با یک عدد ثابت و همگانی."
+          ],
+          "sourceIds": [
+            "petersen-posner-2012"
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "۴. کنترل اجرایی و مهار حواس‌پرتی",
+          "content": [
+            "کنترل اجرایی به فرایندهایی گفته می‌شود که رفتار و فکر را با هدف جاری هماهنگ نگه می‌دارند.",
+            "مهار پاسخ یعنی متوقف‌کردن یا به‌تعویق‌انداختن واکنشی که در آن لحظه با هدف سازگار نیست.",
+            "انعطاف شناختی توانایی تغییر زاویه نگاه یا راهبرد هنگام تغییر نیازهای تکلیف است.",
+            "به‌روزرسانی ذهنی یعنی نگه‌داشتن اطلاعات مرتبط و جایگزین‌کردن اطلاعاتی که دیگر کاربرد ندارند.",
+            "این فرایندها به هم مرتبط‌اند، اما هرکدام در موقعیت‌های متفاوتی اهمیت بیشتری پیدا می‌کنند.",
+            "هنگام مطالعه، دیدن اعلان ممکن است میل فوری به بررسی پیام ایجاد کند؛ مهار پاسخ فرصت انتخاب آگاهانه می‌دهد.",
+            "قرار دادن محرک وسوسه‌انگیز خارج از میدان دید، نیاز به تصمیم‌گیری مکرر را کاهش می‌دهد.",
+            "هدف باید به شکل جمله‌ای کوتاه و قابل مشاهده در دسترس باشد تا هنگام انحراف بتوان به آن برگشت.",
+            "خطا در کنترل توجه همیشه نشانه ضعف اراده نیست؛ خستگی، اضطراب، پیچیدگی تکلیف و محیط نیز اثر دارند.",
+            "کنترل بهتر معمولاً از ترکیب طراحی محیط، روشن‌کردن هدف و تمرین بازگشت به کار حاصل می‌شود."
+          ],
+          "sourceIds": [
+            "petersen-posner-2012"
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "۵. محیط تمرکز و مدیریت محرک‌های مزاحم",
+          "content": [
+            "حواس‌پرتی زمانی رخ می‌دهد که محرکی خارج از هدف جاری، منابع پردازش را به خود اختصاص دهد.",
+            "محرک‌های بیرونی می‌توانند صدا، رفت‌وآمد، اعلان، گفت‌وگو یا اشیای قابل مشاهده باشند.",
+            "محرک‌های درونی مانند نگرانی، فکرهای ناخواسته و برنامه‌ریزی ذهنی نیز ممکن است مسیر توجه را تغییر دهند.",
+            "پیش از شروع، چند مانع مشخص محیطی را پیدا کن؛ اصلاح یک مانع مهم از تغییرهای متعدد و بی‌هدف بهتر است.",
+            "برای فعالیت‌های نیازمند خواندن دقیق، میز خلوت و دسترسی محدود به منابع غیرمرتبط می‌تواند بار انتخاب را کم کند.",
+            "اگر صدا قابل حذف نیست، می‌توان زمان یا محل فعالیت را تغییر داد یا از راهکار ایمن و مناسب محیط استفاده کرد.",
+            "یادداشت‌کردن یک کار ناگهانی روی کاغذ می‌تواند نیاز به نگه‌داشتن آن در ذهن را کمتر کند.",
+            "مرز روشن میان زمان کار و زمان پاسخ‌گویی به دیگران، وقفه‌های پیش‌بینی‌نشده را کاهش می‌دهد.",
+            "محیط مناسب برای همه یکسان نیست؛ برخی به سکوت نیاز دارند و برخی با صدای پس‌زمینه ملایم بهتر کار می‌کنند.",
+            "پس از هر تغییر محیط، نتیجه را با کیفیت کار بسنج و فقط تغییرهای مفید را حفظ کن."
+          ],
+          "sourceIds": [
+            "petersen-posner-2012",
+            "smallwood-schooler-2015"
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "۶. توجه دیجیتال و استفاده آگاهانه از فناوری",
+          "content": [
+            "ابزار دیجیتال می‌تواند هم منبع یادگیری باشد و هم با اعلان‌ها، پیوندها و محتوای نامرتبط توجه را قطع کند.",
+            "هر اعلان یک درخواست بالقوه برای تغییر توجه است؛ لازم نیست همه درخواست‌ها فوراً پاسخ داده شوند.",
+            "خاموش‌کردن اعلان‌های غیرضروری هنگام کار عمیق، تعداد وقفه‌های قابل پیشگیری را کمتر می‌کند.",
+            "بازبودن چندین پنجره و زبانه ممکن است جست‌وجو را آسان کند، اما انتخاب مقصد بعدی را نیز دشوارتر می‌سازد.",
+            "پیش از بازکردن مرورگر، پرسش یا کاری را که برای آن به اینترنت نیاز داری مشخص کن.",
+            "می‌توان منابع موردنیاز را از قبل آماده کرد تا جست‌وجوی بی‌هدف در میانه کار کاهش یابد.",
+            "گذاشتن تلفن همراه در محل مشخص و دور از دسترس فوری، برای بعضی افراد از بررسی عادتی آن جلوگیری می‌کند.",
+            "فناوری را بر اساس کارکرد انتخاب کن؛ هر ابزار تازه الزاماً تمرکز را بهتر نمی‌کند.",
+            "میان استفاده فعال از فناوری برای تولید یا یادگیری و مصرف پیوسته محتوای نامرتبط تفاوت بگذار.",
+            "پس از پایان کار، بررسی کن کدام ابزار مفید بود و کدام قابلیت باعث وقفه یا پراکندگی شد."
+          ],
+          "sourceIds": [
+            "petersen-posner-2012",
+            "smallwood-schooler-2015"
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "۷. ذهن‌پریشی و بازگشت آگاهانه به کار",
+          "content": [
+            "ذهن‌پریشی زمانی رخ می‌دهد که جریان فکر از فعالیت جاری به موضوعی دیگر منتقل می‌شود.",
+            "این تجربه بخشی معمول از ذهن انسان است و نباید هر بار آن را به‌عنوان شکست یا مشکل شخصیتی تعبیر کرد.",
+            "گاهی فکرهای خودانگیخته با نگرانی یا خطا همراه‌اند و گاهی به برنامه‌ریزی یا ایده‌پردازی کمک می‌کنند.",
+            "اثر ذهن‌پریشی به زمان وقوع، محتوای فکر و نوع تکلیف بستگی دارد.",
+            "فرد ممکن است مدتی از کار منحرف شود بی‌آنکه متوجه این تغییر شده باشد؛ آگاهی از انحراف گام نخست بازگشت است.",
+            "وقتی متوجه انحراف شدی، بدون سرزنش نام آن را مشخص کن و توجه را به نشانه بعدی تکلیف برگردان.",
+            "نوشتن فکر مزاحم در یک یادداشت کوتاه می‌تواند کمک کند بعداً به آن رسیدگی شود.",
+            "اگر موضوع ذهنی نیازمند اقدام فوری است، آن را بررسی کن؛ اگر نه، برای زمان مناسب‌تری ثبتش کن.",
+            "هدف واقع‌بینانه صفرکردن افکار نامرتبط نیست؛ هدف کوتاه‌ترکردن زمان تشخیص و بازگشت است.",
+            "ثبت زمان‌ها و موقعیت‌های پرتکرار ذهن‌پریشی می‌تواند محرک‌های قابل اصلاح را آشکار کند."
+          ],
+          "sourceIds": [
+            "smallwood-schooler-2015"
+          ]
+        },
+        {
+          "id": "section-8",
+          "title": "۸. بار شناختی و مدیریت پیچیدگی",
+          "content": [
+            "بار شناختی به میزان تقاضایی اشاره دارد که یک فعالیت از منابع محدود پردازش و حافظه کاری ایجاد می‌کند.",
+            "وقتی عناصر زیادی باید هم‌زمان در ذهن نگه داشته شوند، دنبال‌کردن مراحل و ارتباط‌ها دشوارتر می‌شود.",
+            "پیچیدگی ذاتی موضوع به تعداد و تعامل اجزای آن مربوط است و همیشه نمی‌توان آن را حذف کرد.",
+            "ارائه نامنظم، دستورهای مبهم و اطلاعات تزئینی می‌توانند بار غیرضروری ایجاد کنند.",
+            "تقسیم یک فرایند پیچیده به گام‌های معنادار، مسیر پردازش را روشن‌تر می‌کند.",
+            "مثال حل‌شده، نمودار خوانا و تعریف اصطلاحات می‌توانند از جست‌وجوی بی‌هدف در اطلاعات بکاهند.",
+            "در موضوع دشوار، ابتدا ساختار کلی را بفهم و سپس جزئیات را به آن پیوند بده.",
+            "افزودن هم‌زمان موسیقی، گفت‌وگو و چند صفحه باز ممکن است برای تکلیف‌های دشوار رقابت توجهی ایجاد کند.",
+            "میزان راهنمایی مناسب به دانش قبلی یادگیرنده بستگی دارد؛ راهنمایی بیش از حد یا کمتر از نیاز می‌تواند ناکارآمد باشد.",
+            "اگر فهم متوقف شد، به جای تکرار سریع، مشخص کن کدام مرحله یا رابطه بیشترین ابهام را دارد."
+          ],
+          "sourceIds": [
+            "sweller-1988",
+            "mayer-moreno-2003"
+          ]
+        },
+        {
+          "id": "section-9",
+          "title": "۹. عملکرد ذهنی در شرایط فشار و اضطراب",
+          "content": [
+            "فشار زمانی و نگرانی می‌توانند توجه را به تهدیدها، پیامدها یا اشتباه‌های احتمالی معطوف کنند.",
+            "نظریه کنترل توجه پیش‌بینی می‌کند که اضطراب ممکن است کارایی برخی فرایندهای کنترل توجه را کاهش دهد.",
+            "اثر اضطراب بر نتیجه همیشه یکسان نیست؛ فرد گاهی با تلاش بیشتر کیفیت عملکرد را حفظ می‌کند، اما انرژی بیشتری مصرف می‌کند.",
+            "تبدیل هدف مبهم به گام بعدی مشخص، توجه را از نگرانی کلی به اقدام قابل انجام هدایت می‌کند.",
+            "پیش از فعالیت ارزیابی‌شونده، دستورها و وسایل لازم را آماده کن تا فشارهای غیرضروری کمتر شوند.",
+            "هنگام گیرکردن، چند لحظه مکث کن، سؤال را دوباره بخوان و داده‌های مهم را از اطلاعات فرعی جدا کن.",
+            "خودگویی واقع‌بینانه مانند «ابتدا همین بخش را حل می‌کنم» از وعده‌های افراطی و غیرواقعی مفیدتر است.",
+            "تمرین در شرایطی شبیه موقعیت واقعی می‌تواند آشنایی با قالب تکلیف را بیشتر کند، اما جای استراحت و آمادگی را نمی‌گیرد.",
+            "اگر نگرانی پایدار و شدید عملکرد روزمره را مختل می‌کند، گفت‌وگو با فرد بزرگسال مورد اعتماد یا متخصص مناسب است.",
+            "هدف مدیریت فشار حذف کامل هیجان نیست؛ هدف حفظ توان تصمیم‌گیری و انجام گام بعدی است."
+          ],
+          "sourceIds": [
+            "eysenck-2007"
+          ]
+        },
+        {
+          "id": "section-10",
+          "title": "۱۰. ساخت و ارزیابی یک روال تمرکز",
+          "content": [
+            "روال تمرکز مجموعه‌ای کوتاه از اقدام‌های تکرارپذیر است که شروع کار و بازگشت به آن را آسان‌تر می‌کند.",
+            "پیش از شروع، یک خروجی روشن تعریف کن؛ مانند خواندن یک بخش و پاسخ‌دادن به سه پرسش درباره آن.",
+            "ابزار و منابع لازم را آماده کن و موارد غیرضروری را از محیط کار کنار بگذار.",
+            "برای شروع از یک بازه قابل مدیریت استفاده کن و طول آن را بر اساس نوع تکلیف و کیفیت عملکرد تنظیم کن.",
+            "در طول کار، فقط پیشرفت مرتبط با هدف را پیگیری کن؛ سنجش‌های مکرر و بی‌فایده خود می‌توانند وقفه بسازند.",
+            "اگر توجه منحرف شد، محرک را نام‌گذاری کن، تصمیم بگیر آیا نیازمند اقدام فوری است و به گام بعدی برگرد.",
+            "وقفه کوتاه را برای تغییر وضعیت، حرکت ملایم یا استراحت چشم و ذهن به کار ببر، نه برای ورود به جریان تازه‌ای از اعلان‌ها.",
+            "پایان هر نوبت، خروجی واقعی و مانع اصلی را ثبت کن تا جلسه بعدی با تصمیم روشن شروع شود.",
+            "روال را با چند روز مشاهده و اصلاح ارزیابی کن؛ یک تجربه موفق یا ناموفق برای نتیجه‌گیری قطعی کافی نیست.",
+            "تمرکز مؤثر ترکیبی از هدف روشن، محیط مناسب، روش متناسب، انعطاف و بازبینی واقع‌بینانه است."
+          ],
+          "sourceIds": [
+            "petersen-posner-2012",
+            "smallwood-schooler-2015"
+          ]
+        }
+      ]
+    },
+    "en": {
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "1. Attention and Its Role in Mental Performance",
+          "content": [
+            "Attention is the process through which some information from the environment or the mind is prioritized for further processing.",
+            "Attention is not unlimited; the number and complexity of activities that can be handled accurately at one moment are constrained.",
+            "Concentration usually means maintaining attention on a goal or activity for a period, not eliminating every unrelated thought.",
+            "Attention can shift between external input, such as sounds, and internal input, such as memories, plans, and worries.",
+            "Performance depends partly on how the demands of a task match the attentional resources available at that moment.",
+            "Selective, sustained, and executive attention describe related but distinguishable functions rather than one single ability.",
+            "Task difficulty, novelty, importance, and interest all influence what captures attention.",
+            "A clear goal helps a learner distinguish task-relevant cues from less useful information.",
+            "Feeling focused is not the same as performing well; accuracy, understanding, and successful completion provide better evidence.",
+            "The aim is flexible attention control, not uninterrupted concentration or the complete absence of distraction."
+          ],
+          "sourceIds": [
+            "petersen-posner-2012"
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "2. Core Functions and Networks of Attention",
+          "content": [
+            "Cognitive research distinguishes several related attentional functions, including alerting, orienting, and executive control.",
+            "Alerting refers to readiness to receive information or respond to an event; cues can influence this readiness.",
+            "Orienting is the selection of a location or source that currently contains relevant information.",
+            "Executive attention becomes important when responses compete, information conflicts, or an inappropriate response must be inhibited.",
+            "These functions interact in real situations, and their boundaries are not always completely separate.",
+            "Bottom-up attention can be captured by a salient event, such as an unexpected sound.",
+            "Top-down guidance occurs when a goal or instruction directs a person to search for particular information.",
+            "Keeping the current goal active helps reduce the chance that irrelevant cues will redirect an activity.",
+            "Attention control does not mean ignoring every stimulus; a rapid shift may be necessary for safety or problem solving.",
+            "Understanding these functions helps identify a specific obstacle instead of using the vague label 'poor concentration.'"
+          ],
+          "sourceIds": [
+            "petersen-posner-2012"
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "3. Selective and Sustained Attention",
+          "content": [
+            "Selective attention prioritizes relevant information while reducing the influence of competing information in a given situation.",
+            "During reading, selective attention can mean following the central question and identifying the passages that help answer it.",
+            "Sustained attention refers to maintaining readiness and accuracy during an activity that requires continued monitoring.",
+            "These functions are not identical: a person may select the right topic but struggle to maintain attention over time.",
+            "A suitable focus period varies with the task, the learner, familiarity, and environmental conditions.",
+            "Repetitive signals can make an important event harder to detect, especially during a long and monotonous task.",
+            "Identifying key cues before starting can make relevant information easier to select.",
+            "Time spent sitting is not enough to measure sustained attention; accuracy and error rates also matter.",
+            "Changing task difficulty or adding meaningful feedback can help maintain engagement in some activities.",
+            "Set work intervals by observing performance rather than relying on one fixed duration for everyone."
+          ],
+          "sourceIds": [
+            "petersen-posner-2012"
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "4. Executive Control and Inhibiting Distraction",
+          "content": [
+            "Executive control refers to processes that keep thoughts and actions aligned with a current goal.",
+            "Response inhibition means stopping or delaying a reaction that is not appropriate for the current goal.",
+            "Cognitive flexibility is the ability to change perspective or strategy when task demands change.",
+            "Updating involves keeping relevant information active and replacing information that is no longer useful.",
+            "These processes are related, but each can matter more in different situations.",
+            "During study, a notification may create an immediate urge to check a message; inhibition creates room for a deliberate choice.",
+            "Moving a tempting cue out of sight can reduce the need to make the same decision repeatedly.",
+            "Keeping the goal visible in a short, observable sentence makes it easier to return after an interruption.",
+            "A lapse in attention control is not always a lack of willpower; fatigue, anxiety, task complexity, and context also matter.",
+            "More reliable control usually comes from combining environmental design, clear goals, and practice in returning to the task."
+          ],
+          "sourceIds": [
+            "petersen-posner-2012"
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "5. The Focus Environment and Managing Distractions",
+          "content": [
+            "A distraction occurs when information outside the current goal captures processing resources.",
+            "External distractions can include noise, movement, notifications, conversations, or visible objects.",
+            "Internal distractions, such as worries, unwanted thoughts, and mental planning, can also redirect attention.",
+            "Before starting, identify a few specific environmental obstacles; removing one major obstacle is better than making many unfocused changes.",
+            "For tasks that require careful reading, a clear workspace and limited access to unrelated materials can reduce unnecessary choices.",
+            "When noise cannot be removed, consider changing the time or location, or using an appropriate and safe environmental adjustment.",
+            "Writing an unexpected task on a note can reduce the need to keep it active in working memory.",
+            "Clear boundaries around work time and response time can reduce unplanned interruptions.",
+            "The best environment differs across people; some need quiet, while others work well with mild background sound.",
+            "After changing the environment, evaluate the result through work quality and keep only changes that help."
+          ],
+          "sourceIds": [
+            "petersen-posner-2012",
+            "smallwood-schooler-2015"
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "6. Digital Attention and Intentional Technology Use",
+          "content": [
+            "Digital tools can support learning, but notifications, links, and unrelated content can interrupt attention.",
+            "Every notification is a possible request to switch attention; not every request needs an immediate response.",
+            "Turning off nonessential notifications during focused work reduces avoidable interruptions.",
+            "Keeping many windows and tabs open may make information available, but it can also make the next choice harder.",
+            "Before opening a browser, define the question or task for which the internet is needed.",
+            "Preparing required resources in advance can reduce aimless searching during a task.",
+            "Keeping a phone in a designated place away from immediate reach may help some people avoid habitual checking.",
+            "Choose technology for its function; a new tool does not automatically improve concentration.",
+            "Distinguish active use of technology for learning or creation from continuous consumption of unrelated content.",
+            "After a session, review which tools helped and which features created interruptions or fragmentation."
+          ],
+          "sourceIds": [
+            "petersen-posner-2012",
+            "smallwood-schooler-2015"
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "7. Mind Wandering and Returning with Awareness",
+          "content": [
+            "Mind wandering occurs when thought moves away from the current activity toward another topic.",
+            "It is a common feature of mental life and should not automatically be treated as a failure or a character flaw.",
+            "Some spontaneous thoughts are associated with worry or errors, while others may support planning or idea generation.",
+            "The effects of mind wandering depend on when it occurs, what the thought is about, and what the task requires.",
+            "A person may drift away without noticing; awareness of the shift is the first step toward returning.",
+            "When you notice a drift, label it without self-criticism and direct attention to the next task cue.",
+            "Writing a distracting thought in a brief note can make it easier to address later.",
+            "If the thought requires immediate action, address it; otherwise, record it for a more suitable time.",
+            "The realistic goal is not zero unrelated thoughts; it is noticing them sooner and returning more effectively.",
+            "Tracking recurring times and situations of mind wandering can reveal obstacles that can be adjusted."
+          ],
+          "sourceIds": [
+            "smallwood-schooler-2015"
+          ]
+        },
+        {
+          "id": "section-8",
+          "title": "8. Cognitive Load and Managing Complexity",
+          "content": [
+            "Cognitive load refers to the demands an activity places on limited processing and working-memory resources.",
+            "When many elements must be held and related at once, following steps and relationships becomes more difficult.",
+            "Intrinsic complexity is related to the number and interaction of elements in the subject and cannot always be removed.",
+            "Disorganized presentation, unclear instructions, and decorative information can add avoidable demands.",
+            "Breaking a complex process into meaningful steps can make the path through it clearer.",
+            "Worked examples, readable diagrams, and defined terms can reduce unproductive searching through information.",
+            "For a difficult topic, understand the overall structure first and then connect the details to it.",
+            "Adding music, conversation, and several open pages may create competition for attention during demanding work.",
+            "The appropriate amount of guidance depends on prior knowledge; too much or too little guidance can both be inefficient.",
+            "When understanding stalls, identify the step or relationship that is most unclear instead of simply repeating the material faster."
+          ],
+          "sourceIds": [
+            "sweller-1988",
+            "mayer-moreno-2003"
+          ]
+        },
+        {
+          "id": "section-9",
+          "title": "9. Mental Performance Under Pressure and Anxiety",
+          "content": [
+            "Time pressure and worry can draw attention toward threats, consequences, or possible mistakes.",
+            "Attentional control theory proposes that anxiety can reduce the efficiency of some attentional-control processes.",
+            "The effect of anxiety on outcomes is not identical for everyone; extra effort may preserve performance quality while increasing mental cost.",
+            "Turning a vague goal into one specific next step redirects attention from general worry toward an actionable task.",
+            "Prepare instructions and required materials before an evaluated activity to reduce avoidable pressure.",
+            "When stuck, pause briefly, reread the question, and separate essential information from details that are not needed.",
+            "Realistic self-talk, such as 'I will solve this part first,' is more useful than extreme or unrealistic promises.",
+            "Practising with a format similar to the real task can increase familiarity, but it does not replace preparation or rest.",
+            "When persistent and intense worry disrupts daily life, speak with a trusted adult or an appropriate professional.",
+            "The goal of managing pressure is not to eliminate emotion; it is to preserve decision-making and take the next step."
+          ],
+          "sourceIds": [
+            "eysenck-2007"
+          ]
+        },
+        {
+          "id": "section-10",
+          "title": "10. Building and Evaluating a Focus Routine",
+          "content": [
+            "A focus routine is a short set of repeatable actions that makes starting and returning to work easier.",
+            "Before starting, define a clear output, such as reading one section and answering three questions about it.",
+            "Prepare the required materials and move unnecessary items away from the work area.",
+            "Begin with a manageable interval and adjust its length to the task and the quality of performance.",
+            "During work, monitor progress relevant to the goal; frequent but unhelpful checking can itself create interruptions.",
+            "If attention drifts, label the distraction, decide whether it needs immediate action, and return to the next step.",
+            "Use a short break to change posture, move gently, or rest the eyes and mind rather than entering another stream of notifications.",
+            "At the end of a session, record the actual output and the main obstacle so the next session can start clearly.",
+            "Evaluate and adjust the routine over several days; one successful or unsuccessful session is not enough for a firm conclusion.",
+            "Effective focus combines a clear goal, a suitable environment, an appropriate method, flexibility, and realistic review."
+          ],
+          "sourceIds": [
+            "petersen-posner-2012",
+            "smallwood-schooler-2015"
+          ]
+        }
+      ]
+    }
+  },
+  "branches": [
+    {
+      "id": "attention-foundations",
+      "title": {
+        "fa": "مبانی توجه",
+        "en": "Foundations of Attention"
+      },
+      "description": {
+        "fa": "تعریف توجه، انتخاب اطلاعات مرتبط و نقش آن در فعالیت ذهنی.",
+        "en": "The definition of attention, relevant information selection, and its role in mental activity."
+      },
+      "topicIds": [
+        "focus-selective-attention"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "sustained-attention",
+      "title": {
+        "fa": "توجه پایدار",
+        "en": "Sustained Attention"
+      },
+      "description": {
+        "fa": "حفظ آمادگی و دقت در طول فعالیت‌های پیوسته.",
+        "en": "Maintaining readiness and accuracy during ongoing tasks."
+      },
+      "topicIds": [
+        "focus-sustained-attention"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "executive-attention",
+      "title": {
+        "fa": "کنترل اجرایی توجه",
+        "en": "Executive Attentional Control"
+      },
+      "description": {
+        "fa": "مهار پاسخ، حفظ هدف و انعطاف در انتخاب راهبرد.",
+        "en": "Response inhibition, goal maintenance, and strategic flexibility."
+      },
+      "topicIds": [
+        "focus-executive-control"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "distraction-management",
+      "title": {
+        "fa": "مدیریت حواس‌پرتی",
+        "en": "Distraction Management"
+      },
+      "description": {
+        "fa": "شناسایی موانع درونی و بیرونی و طراحی راه بازگشت.",
+        "en": "Identifying internal and external obstacles and planning a return."
+      },
+      "topicIds": [
+        "focus-distraction-management"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "digital-attention",
+      "title": {
+        "fa": "توجه در محیط دیجیتال",
+        "en": "Digital Attention"
+      },
+      "description": {
+        "fa": "مدیریت اعلان‌ها، برنامه‌ها و جست‌وجوی آنلاین.",
+        "en": "Managing notifications, applications, and online search."
+      },
+      "topicIds": [
+        "focus-digital-attention"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "task-switching",
+      "title": {
+        "fa": "جابه‌جایی بین تکلیف‌ها",
+        "en": "Task Switching"
+      },
+      "description": {
+        "fa": "شناخت هزینه‌های تغییر توجه و کاهش جابه‌جایی غیرضروری.",
+        "en": "Understanding switching costs and reducing unnecessary task changes."
+      },
+      "topicIds": [
+        "focus-task-switching"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "mind-wandering",
+      "title": {
+        "fa": "ذهن‌پریشی",
+        "en": "Mind Wandering"
+      },
+      "description": {
+        "fa": "آگاهی از جابه‌جایی فکر و بازگشت بدون قضاوت.",
+        "en": "Awareness of thought drift and nonjudgmental return."
+      },
+      "topicIds": [
+        "focus-mind-wandering"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "cognitive-load",
+      "title": {
+        "fa": "بار شناختی",
+        "en": "Cognitive Load"
+      },
+      "description": {
+        "fa": "سازمان‌دهی اطلاعات و کاهش تقاضاهای غیرضروری.",
+        "en": "Organizing information and reducing unnecessary demands."
+      },
+      "topicIds": [
+        "focus-cognitive-load"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "focused-work",
+      "title": {
+        "fa": "کار متمرکز و تنظیم دشواری",
+        "en": "Focused Work and Challenge"
+      },
+      "description": {
+        "fa": "طراحی جلسه تمرکز، وقفه مناسب و تنظیم سطح دشواری.",
+        "en": "Designing focus sessions, suitable breaks, and task challenge."
+      },
+      "topicIds": [
+        "focus-focused-sessions",
+        "focus-breaks-recovery",
+        "focus-flow-challenge"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "attention-awareness",
+      "title": {
+        "fa": "آگاهی از توجه و ذهن‌آگاهی",
+        "en": "Attentional Awareness and Mindfulness"
+      },
+      "description": {
+        "fa": "تمرین آگاهی از توجه با توجه به محدودیت شواهد.",
+        "en": "Practising attentional awareness while acknowledging evidence limitations."
+      },
+      "topicIds": [
+        "focus-mindfulness"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "performance-under-pressure",
+      "title": {
+        "fa": "عملکرد زیر فشار",
+        "en": "Performance Under Pressure"
+      },
+      "description": {
+        "fa": "مدیریت توجه هنگام فشار و نگرانی عملکرد.",
+        "en": "Managing attention during pressure and performance worry."
+      },
+      "topicIds": [
+        "focus-performance-pressure"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "self-monitoring",
+      "title": {
+        "fa": "خودپایش و ارزیابی",
+        "en": "Self-Monitoring and Evaluation"
+      },
+      "description": {
+        "fa": "ثبت سنجیده الگوهای توجه و ارزیابی کیفیت کار.",
+        "en": "Thoughtful tracking of attention patterns and work quality."
+      },
+      "topicIds": [
+        "focus-self-monitoring"
+      ],
+      "status": "published"
+    }
+  ],
+  "topics": [
+    {
+      "id": "focus-selective-attention",
+      "branchId": "attention-foundations",
+      "title": {
+        "fa": "توجه انتخابی و تشخیص اطلاعات مهم",
+        "en": "Selective Attention and Identifying Relevant Information"
+      },
+      "description": {
+        "fa": "چگونه نشانه‌های مرتبط با هدف را از محرک‌های رقیب تشخیص دهیم.",
+        "en": "How to prioritize task-relevant cues over competing information."
+      },
+      "level": "Beginner",
+      "summary": {
+        "fa": "توجه انتخابی به معنای اولویت‌دادن به اطلاعات مرتبط با هدف در میان محرک‌های متعدد است.",
+        "en": "Selective attention prioritizes information relevant to a goal among competing inputs."
+      },
+      "content": {
+        "fa": [
+          "در یک محیط پر از اطلاعات، همه محرک‌ها به یک اندازه برای هدف فعلی اهمیت ندارند.",
+          "توجه انتخابی به فرد کمک می‌کند ویژگی‌ها یا پیام‌هایی را دنبال کند که برای انجام تکلیف ضروری‌ترند.",
+          "هدف روشن مانند یک فیلتر عمل می‌کند و به تشخیص اطلاعات مرتبط کمک می‌کند.",
+          "هنگام خواندن متن، پرسش راهنما می‌تواند توجه را به تعریف‌ها، علت‌ها یا شواهد مورد نیاز هدایت کند.",
+          "برجستگی یک محرک همیشه به معنای مفیدبودن آن نیست؛ اعلان پرنور ممکن است از یک جمله مهم چشمگیرتر باشد.",
+          "پیش از شروع، مشخص کن در این فعالیت دقیقاً باید چه چیزی را پیدا، مقایسه یا توضیح دهی.",
+          "اگر دو نشانه با هم رقابت می‌کنند، به دستور اصلی تکلیف و معیار موفقیت بازگرد.",
+          "توجه انتخابی به معنای حذف دائمی محرک‌های دیگر نیست؛ اطلاعات تازه و مهم ممکن است نیازمند تغییر اولویت باشند.",
+          "تمرین با متن‌های دارای پرسش مشخص می‌تواند مهارت یافتن شواهد مرتبط را پرورش دهد.",
+          "کیفیت انتخاب را با کامل‌بودن پاسخ و میزان ارتباط شواهد با پرسش ارزیابی کن."
+        ],
+        "en": [
+          "In an information-rich environment, not every stimulus is equally relevant to the current goal.",
+          "Selective attention helps a person prioritize features or messages that matter most for a task.",
+          "A clear goal acts like a filter and supports the identification of relevant information.",
+          "While reading, a guiding question can direct attention toward the definitions, causes, or evidence needed.",
+          "A salient stimulus is not necessarily useful; a bright notification may look more noticeable than an important sentence.",
+          "Before starting, specify exactly what you need to find, compare, or explain.",
+          "When two cues compete, return to the main instruction and the criterion for success.",
+          "Selective attention does not mean permanently ignoring other cues; new and important information may require a change of priority.",
+          "Practising with texts that have a clear question can develop the ability to locate relevant evidence.",
+          "Evaluate your selection by the completeness of the answer and the relevance of the evidence to the question."
+        ]
+      },
+      "example": {
+        "fa": "هنگام مطالعه زیست‌شناسی، اگر پرسش درباره تفاوت دو نوع انتقال باشد، ابتدا نشانه‌هایی مانند مصرف انرژی، جهت حرکت و نوع پروتئین را پیدا کن.",
+        "en": "When studying biology, if the question asks you to compare two transport processes, first locate cues such as energy use, direction of movement, and protein involvement."
+      },
+      "tips": {
+        "fa": [
+          "پیش از مطالعه، یک پرسش روشن بنویس.",
+          "واژه‌ها و شواهد مرتبط را علامت بزن، نه هر جمله را.",
+          "در پایان بررسی کن پاسخ واقعاً به پرسش مربوط است."
+        ],
+        "en": [
+          "Write one clear question before reading.",
+          "Mark relevant terms and evidence, not every sentence.",
+          "Check whether the final answer actually addresses the question."
+        ]
+      },
+      "sourceIds": [
+        "petersen-posner-2012",
+        "smallwood-schooler-2015"
+      ]
+    },
+    {
+      "id": "focus-sustained-attention",
+      "branchId": "sustained-attention",
+      "title": {
+        "fa": "توجه پایدار و حفظ دقت در طول زمان",
+        "en": "Sustained Attention and Maintaining Accuracy Over Time"
+      },
+      "description": {
+        "fa": "شناخت عوامل مؤثر بر حفظ توجه در فعالیت‌های طولانی یا یکنواخت.",
+        "en": "Understanding what supports attention during prolonged or repetitive tasks."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "توجه پایدار شامل حفظ آمادگی و پایش درست در طول یک فعالیت است.",
+        "en": "Sustained attention involves maintaining readiness and monitoring during an activity."
+      },
+      "content": {
+        "fa": [
+          "بعضی فعالیت‌ها به یک انتخاب لحظه‌ای نیاز ندارند و باید برای مدتی با دقت پایش شوند.",
+          "در چنین فعالیت‌هایی، افت توجه ممکن است به شکل کندی پاسخ، جاافتادن نشانه یا افزایش خطا ظاهر شود.",
+          "مدت زمان مناسب برای کار پیوسته به نوع تکلیف، دشواری و تجربه فرد وابسته است.",
+          "تکلیف یکنواخت ممکن است به دلیل کمبود تغییر و بازخورد، حفظ مشارکت را دشوار کند.",
+          "تقسیم کار به بخش‌های معنادار می‌تواند نقاط بازبینی طبیعی ایجاد کند.",
+          "تغییر کوچک در نوع پاسخ، مانند توضیح‌دادن پس از خواندن، می‌تواند مشارکت فعال‌تری ایجاد کند.",
+          "استراحت کوتاه را زمانی به کار ببر که کیفیت کار افت کرده یا مرحله‌ای کامل شده است؛ نه صرفاً از روی عادت.",
+          "مدت کار را با کیفیت خروجی بسنج و آن را برای همه درس‌ها یکسان فرض نکن.",
+          "برای فعالیت‌های حساس، چک‌لیست یا نشانه‌های دیداری می‌توانند احتمال جاافتادن مرحله را کاهش دهند.",
+          "هدف توجه پایدار، حفظ دقت کافی برای تکلیف است؛ نه ثابت نگه‌داشتن شدت تمرکز در تمام لحظه‌ها."
+        ],
+        "en": [
+          "Some activities do not require a single moment of selection; they require accurate monitoring over time.",
+          "In such tasks, declining attention may appear as slower responses, missed cues, or more errors.",
+          "A suitable period of continuous work depends on the task, its difficulty, and the learner's experience.",
+          "A monotonous task may make engagement harder because it offers little variation or feedback.",
+          "Dividing work into meaningful parts can create natural points for review.",
+          "A small change in response type, such as explaining after reading, can encourage more active engagement.",
+          "Use a short break when work quality declines or a stage is complete, rather than following habit alone.",
+          "Judge work intervals by output quality and do not assume the same duration suits every subject.",
+          "For tasks with important steps, a checklist or visual cue can reduce omissions.",
+          "The aim of sustained attention is adequate accuracy for the task, not an unchanging intensity of focus every moment."
+        ]
+      },
+      "example": {
+        "fa": "در یک تمرین طولانی تشخیص واژه‌ها، هر بخش را با تعداد پاسخ درست و خطاها بررسی کن تا افت دقت را زودتر ببینی.",
+        "en": "During a long word-identification exercise, review correct responses and errors in sections so that a decline in accuracy becomes visible."
+      },
+      "tips": {
+        "fa": [
+          "یک خروجی قابل سنجش برای هر بخش تعریف کن.",
+          "پس از هر بخش، دقت را بررسی کن.",
+          "در صورت افت کیفیت، مرحله را کوتاه‌تر یا متنوع‌تر کن."
+        ],
+        "en": [
+          "Define a measurable output for each part.",
+          "Check accuracy after each part.",
+          "If quality declines, shorten or vary the next stage."
+        ]
+      },
+      "sourceIds": [
+        "petersen-posner-2012",
+        "smallwood-schooler-2015"
+      ]
+    },
+    {
+      "id": "focus-executive-control",
+      "branchId": "executive-attention",
+      "title": {
+        "fa": "کنترل اجرایی، مهار پاسخ و انعطاف شناختی",
+        "en": "Executive Control, Response Inhibition, and Cognitive Flexibility"
+      },
+      "description": {
+        "fa": "بررسی مهارت‌های کنترل هدف، مهار واکنش و تغییر راهبرد.",
+        "en": "A practical introduction to goal control, response inhibition, and shifting strategies."
+      },
+      "level": "Advanced",
+      "summary": {
+        "fa": "کنترل اجرایی به هماهنگ‌ماندن رفتار و فکر با هدف و تنظیم پاسخ در موقعیت‌های رقابتی کمک می‌کند.",
+        "en": "Executive control helps align thought and action with goals and regulate responses under competition."
+      },
+      "content": {
+        "fa": [
+          "کنترل اجرایی نامی برای چند فرایند شناختی مرتبط است که رفتار هدفمند را تنظیم می‌کنند.",
+          "مهار پاسخ به معنای توقف واکنشی است که در آن لحظه برای هدف جاری مناسب نیست.",
+          "به‌روزرسانی ذهنی کمک می‌کند اطلاعات مرتبط فعال بماند و داده قدیمی جای خود را به داده لازم بدهد.",
+          "انعطاف شناختی امکان تغییر راهبرد را هنگامی فراهم می‌کند که روش قبلی دیگر پاسخ‌گو نیست.",
+          "این فرایندها در تکلیف‌های واقعی با هم کار می‌کنند و یک آزمون کوتاه همه آن‌ها را اندازه نمی‌گیرد.",
+          "نوشتن هدف روی برگه می‌تواند نیاز به نگهداری پیوسته آن در ذهن را کاهش دهد.",
+          "پیش از واکنش به پیام یا محرک، مکث کوتاه فرصتی برای انتخاب پاسخ مناسب ایجاد می‌کند.",
+          "اگر راه‌حل فعلی کار نمی‌کند، شواهد را بررسی کن و فقط در صورت نیاز راهبرد را تغییر بده.",
+          "کنترل اجرایی با خواب، فشار، پیچیدگی و تجربه تعامل دارد و نباید فقط به اراده نسبت داده شود.",
+          "تمرین کاربردی یعنی ساختن موقعیت‌های کوچک برای مکث، بررسی هدف و انتخاب آگاهانه پاسخ."
+        ],
+        "en": [
+          "Executive control is an umbrella term for related cognitive processes that regulate goal-directed behavior.",
+          "Response inhibition means stopping a reaction that is not appropriate for the current goal.",
+          "Updating helps keep relevant information active while replacing information that is no longer needed.",
+          "Cognitive flexibility allows a strategy to change when the previous approach no longer works.",
+          "These processes work together in real tasks, and one brief test cannot measure all of them.",
+          "Writing a goal on paper can reduce the need to keep it continuously active in mind.",
+          "A brief pause before responding to a message or cue creates room to choose an appropriate action.",
+          "When an approach is not working, review the evidence and change strategy only when needed.",
+          "Executive control interacts with sleep, pressure, task complexity, and experience; it should not be attributed to willpower alone.",
+          "Practical training means creating small opportunities to pause, check the goal, and choose a response deliberately."
+        ]
+      },
+      "example": {
+        "fa": "هنگام حل مسئله، اگر نخستین روش به نتیجه نرسید، به‌جای تکرار بی‌پایان آن، داده‌های مسئله و شرط‌ها را دوباره بررسی کن.",
+        "en": "When solving a problem, if the first method fails, review the given information and constraints instead of repeating the same approach indefinitely."
+      },
+      "tips": {
+        "fa": [
+          "هدف را کوتاه و قابل مشاهده نگه دار.",
+          "پیش از واکنش فوری یک مکث ایجاد کن.",
+          "برای تغییر روش، دلیل روشن داشته باش."
+        ],
+        "en": [
+          "Keep the goal short and visible.",
+          "Create a pause before an impulsive response.",
+          "Have a clear reason before changing methods."
+        ]
+      },
+      "sourceIds": [
+        "petersen-posner-2012",
+        "eysenck-2007"
+      ]
+    },
+    {
+      "id": "focus-distraction-management",
+      "branchId": "distraction-management",
+      "title": {
+        "fa": "مدیریت حواس‌پرتی‌های بیرونی و درونی",
+        "en": "Managing External and Internal Distractions"
+      },
+      "description": {
+        "fa": "شناسایی منابع حواس‌پرتی و طراحی پاسخ مناسب به آن‌ها.",
+        "en": "Identifying sources of distraction and designing suitable responses."
+      },
+      "level": "Beginner",
+      "summary": {
+        "fa": "مدیریت حواس‌پرتی با شناخت محرک‌ها و کاهش موانع قابل‌کنترل آغاز می‌شود.",
+        "en": "Distraction management starts by identifying cues and reducing controllable obstacles."
+      },
+      "content": {
+        "fa": [
+          "حواس‌پرتی می‌تواند از محیط بیرونی یا از افکار و احساسات درونی سرچشمه بگیرد.",
+          "صدای ناگهانی، گفت‌وگو، رفت‌وآمد و اعلان نمونه‌هایی از محرک‌های بیرونی هستند.",
+          "نگرانی، فکر تکراری و یادآوری یک کار ناتمام نمونه‌هایی از محرک‌های درونی‌اند.",
+          "برای هر نوع حواس‌پرتی راه‌حل متفاوتی لازم است؛ حذف صدا با ثبت یک فکر مزاحم یکسان نیست.",
+          "پیش از شروع، سه عامل محتمل را بنویس و مهم‌ترین عامل قابل اصلاح را انتخاب کن.",
+          "برای کارهای نیازمند تمرکز، وسایل غیرمرتبط را از میدان دید و دسترسی فوری خارج کن.",
+          "فکرهای نیازمند رسیدگی را در فهرستی جدا ثبت کن تا در زمان مناسب بررسی شوند.",
+          "اگر وقفه اجتناب‌ناپذیر است، پیش از پاسخ‌گویی محل بازگشت خود را در کار مشخص کن.",
+          "پس از وقفه، با انجام کوچک‌ترین گام بعدی دوباره وارد فعالیت شو.",
+          "موفقیت را با کاهش زمان بازگشت و حفظ کیفیت کار بسنج، نه با انتظار محیط کاملاً بی‌نقص."
+        ],
+        "en": [
+          "Distraction can come from the external environment or from internal thoughts and feelings.",
+          "Unexpected sounds, conversations, movement, and notifications are examples of external cues.",
+          "Worry, repetitive thoughts, and reminders of unfinished tasks are examples of internal cues.",
+          "Different distractions require different responses; removing noise is not the same as recording a thought.",
+          "Before starting, list three likely obstacles and choose the most important one that can be changed.",
+          "For demanding work, move unrelated materials out of sight and away from immediate reach.",
+          "Record thoughts that need attention on a separate list and review them at a suitable time.",
+          "When an interruption is unavoidable, identify the point where you will resume before responding.",
+          "After an interruption, restart with the smallest clear next step.",
+          "Measure success by shorter recovery time and maintained work quality, not by expecting a perfect environment."
+        ]
+      },
+      "example": {
+        "fa": "اگر هنگام مطالعه مرتب به کارهای فردا فکر می‌کنی، آن‌ها را در فهرست جدا بنویس و به بخش فعلی درس برگرد.",
+        "en": "If tomorrow's tasks repeatedly come to mind while studying, record them on a separate list and return to the current section."
+      },
+      "tips": {
+        "fa": [
+          "نوع حواس‌پرتی را مشخص کن.",
+          "محرک‌های قابل‌کنترل را از محیط کم کن.",
+          "برای بازگشت پس از وقفه یک گام از پیش تعیین کن."
+        ],
+        "en": [
+          "Identify the type of distraction.",
+          "Reduce controllable cues in the environment.",
+          "Choose a restart step before an interruption occurs."
+        ]
+      },
+      "sourceIds": [
+        "mark-2008",
+        "smallwood-schooler-2015"
+      ]
+    },
+    {
+      "id": "focus-digital-attention",
+      "branchId": "digital-attention",
+      "title": {
+        "fa": "توجه دیجیتال، اعلان‌ها و تلفن همراه",
+        "en": "Digital Attention, Notifications, and Smartphones"
+      },
+      "description": {
+        "fa": "استفاده هدفمند از ابزارهای دیجیتال بدون وقفه‌های غیرضروری.",
+        "en": "Using digital tools intentionally while reducing avoidable interruptions."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "فناوری هم می‌تواند دسترسی به دانش را آسان کند و هم با جابه‌جایی‌های پی‌درپی توجه را پراکنده سازد.",
+        "en": "Technology can improve access to knowledge while repeated attention shifts may fragment work."
+      },
+      "content": {
+        "fa": [
+          "فناوری به خودی خود مفید یا مضر نیست؛ اثر آن به هدف استفاده و طراحی محیط دیجیتال بستگی دارد.",
+          "اعلان‌های غیرضروری می‌توانند توجه را از فعالیت اصلی به پیام یا برنامه دیگری منتقل کنند.",
+          "هنگام انجام کار دشوار، اعلان‌های غیرضروری را خاموش یا در زمان مشخصی دسته‌بندی کن.",
+          "پیش از جست‌وجو، پرسش مشخصی بنویس تا وب‌گردی به مسیرهای نامرتبط کشیده نشود.",
+          "فقط زبانه‌ها و برنامه‌هایی را باز نگه دار که برای مرحله فعلی لازم‌اند.",
+          "فهرست منابع لازم را پیش از آغاز آماده کن تا وسط کار مجبور به جست‌وجوی پراکنده نشوی.",
+          "بررسی تلفن را به زمان‌های برنامه‌ریزی‌شده و مناسب موکول کن، مگر اینکه انتظار پیام ضروری داشته باشی.",
+          "وجود تلفن در میدان دید ممکن است برای برخی افراد یادآور بررسی آن باشد؛ اثر این وضعیت در همه افراد یکسان نیست.",
+          "ابزار دیجیتال را بر اساس قابلیت و نیاز واقعی انتخاب کن، نه صرفاً تازگی یا محبوبیت آن.",
+          "پس از جلسه، تعداد وقفه‌ها و کیفیت خروجی را مرور کن تا تنظیمات مناسب خودت را پیدا کنی."
+        ],
+        "en": [
+          "Technology is not inherently helpful or harmful; its effect depends on the purpose of use and the digital environment.",
+          "Nonessential notifications can redirect attention from the main activity to another message or application.",
+          "During demanding work, silence nonessential notifications or review them at a designated time.",
+          "Write a specific search question before browsing so that searching is less likely to drift into unrelated paths.",
+          "Keep open only the tabs and applications needed for the current stage.",
+          "Prepare required resources before starting to avoid scattered searches in the middle of a task.",
+          "Schedule phone checks at suitable times unless an important message is genuinely expected.",
+          "A visible phone may remind some people to check it; this effect is not identical for everyone.",
+          "Choose a digital tool for its function and actual need, not only because it is new or popular.",
+          "After a session, review interruptions and output quality to identify settings that work for you."
+        ]
+      },
+      "example": {
+        "fa": "برای نوشتن گزارش، فایل منبع، سند نوشتاری و یادداشت‌های لازم را باز نگه دار و برنامه‌های سرگرمی را ببند.",
+        "en": "When writing a report, keep the source file, writing document, and required notes available, and close unrelated entertainment apps."
+      },
+      "tips": {
+        "fa": [
+          "اعلان‌های غیرضروری را مدیریت کن.",
+          "پیش از جست‌وجو سؤال را بنویس.",
+          "در پایان بررسی کن فناوری کجا کمک کرد و کجا وقفه ساخت."
+        ],
+        "en": [
+          "Manage nonessential notifications.",
+          "Write the search question before browsing.",
+          "Review where technology helped and where it caused interruptions."
+        ]
+      },
+      "sourceIds": [
+        "ward-2017",
+        "mark-2008"
+      ]
+    },
+    {
+      "id": "focus-task-switching",
+      "branchId": "task-switching",
+      "title": {
+        "fa": "جابه‌جایی بین تکلیف‌ها و هزینه تغییر توجه",
+        "en": "Task Switching and the Cost of Changing Attention"
+      },
+      "description": {
+        "fa": "درک زمان و خطاهای احتمالی هنگام تغییر سریع میان فعالیت‌های متفاوت.",
+        "en": "Understanding possible time and accuracy costs when rapidly changing between activities."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "تغییر مکرر تکلیف می‌تواند زمان بازتنظیم و احتمال خطا را افزایش دهد.",
+        "en": "Frequent task changes can add reconfiguration time and increase the chance of error."
+      },
+      "content": {
+        "fa": [
+          "جابه‌جایی تکلیف یعنی انتقال توجه و قواعد ذهنی از یک فعالیت به فعالیت دیگر.",
+          "پس از تغییر تکلیف، ممکن است زمان لازم باشد تا هدف، اطلاعات و روش پاسخ‌دهی جدید دوباره فعال شوند.",
+          "پژوهش‌های آزمایشگاهی معمولاً پس از تغییر تکلیف، کندی یا خطای بیشتری را در برخی شرایط گزارش می‌کنند.",
+          "میزان هزینه تغییر به شباهت دو تکلیف، دشواری، آشنایی و فرصت آماده‌سازی وابسته است.",
+          "انجام هم‌زمان چند کار پیچیده اغلب به جابه‌جایی سریع توجه تبدیل می‌شود، نه پردازش مستقل و کامل همه آن‌ها.",
+          "گروه‌بندی کارهای مشابه می‌تواند تعداد تغییرهای غیرضروری را کاهش دهد.",
+          "پیش از تغییر فعالیت، وضعیت فعلی و گام بعدی را در یک یادداشت کوتاه ثبت کن.",
+          "گاهی تغییر تکلیف ضروری است؛ در این حالت زمان کوتاهی برای بازبینی دستور جدید در نظر بگیر.",
+          "برای فعالیت‌های حساس مانند محاسبه دقیق، نوشتن یا فهم متن دشوار، تغییرهای بی‌دلیل را محدود کن.",
+          "به جای ممنوع‌کردن همه جابه‌جایی‌ها، هزینه آن‌ها را در کیفیت و زمان واقعی کار بررسی کن."
+        ],
+        "en": [
+          "Task switching is the movement of attention and mental rules from one activity to another.",
+          "After a switch, time may be needed to reactivate the new goal, information, and response rules.",
+          "Laboratory research often finds slower responses or more errors after a task switch under some conditions.",
+          "The size of a switch cost depends on task similarity, difficulty, familiarity, and preparation time.",
+          "Doing several demanding activities at once often becomes rapid attention switching rather than fully independent processing.",
+          "Grouping similar tasks can reduce unnecessary changes.",
+          "Before changing activities, record the current status and the next step in a brief note.",
+          "Some switches are necessary; in that case, allow a moment to review the new instructions.",
+          "For demanding activities such as precise calculation, writing, or understanding difficult text, limit unnecessary switches.",
+          "Rather than banning every switch, evaluate its actual cost in work quality and time."
+        ]
+      },
+      "example": {
+        "fa": "اگر هنگام حل تمرین ریاضی مرتب به پیام‌ها پاسخ دهی، هر بار باید دوباره صورت سؤال و مرحله حل را در ذهن فعال کنی.",
+        "en": "If you answer messages repeatedly while solving a mathematics problem, you may need to reactivate the problem statement and solution step each time."
+      },
+      "tips": {
+        "fa": [
+          "کارهای مشابه را در یک بازه گروه‌بندی کن.",
+          "پیش از وقفه، محل ادامه را یادداشت کن.",
+          "پس از تغییر کار، هدف و دستور جدید را دوباره مرور کن."
+        ],
+        "en": [
+          "Group similar tasks into one period.",
+          "Record where to resume before an interruption.",
+          "After a switch, review the new goal and instructions."
+        ]
+      },
+      "sourceIds": [
+        "monsell-2003",
+        "mark-2008"
+      ]
+    },
+    {
+      "id": "focus-mind-wandering",
+      "branchId": "mind-wandering",
+      "title": {
+        "fa": "ذهن‌پریشی و آگاهی از انحراف توجه",
+        "en": "Mind Wandering and Awareness of Attention Drift"
+      },
+      "description": {
+        "fa": "شناخت جابه‌جایی خودانگیخته فکر و یادگیری بازگشت بدون سرزنش.",
+        "en": "Understanding spontaneous thought shifts and learning to return without self-criticism."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "ذهن‌پریشی تجربه‌ای رایج است؛ آگاهی از آن به انتخاب زمان بازگشت کمک می‌کند.",
+        "en": "Mind wandering is common; awareness of it supports a deliberate return to the task."
+      },
+      "content": {
+        "fa": [
+          "ذهن‌پریشی زمانی رخ می‌دهد که فکر از تکلیف جاری جدا و به موضوعی دیگر معطوف می‌شود.",
+          "این تجربه می‌تواند خودآگاه یا بدون آگاهی فوری فرد رخ دهد.",
+          "ذهن‌پریشی ممکن است با خطا و کاهش فهم همراه شود، اما گاهی به برنامه‌ریزی و ایده‌پردازی نیز کمک می‌کند.",
+          "اثر آن به محتوای فکر، نوع فعالیت و زمان وقوع وابسته است.",
+          "هنگام خواندن متن دشوار، فکرهای نامرتبط ممکن است باعث شوند چشم‌ها حرکت کنند اما معنا پردازش نشود.",
+          "وقتی متوجه انحراف شدی، بدون قضاوت آن را نام‌گذاری کن؛ برای مثال «فکرم به برنامه فردا رفت».",
+          "سپس به آخرین جمله یا گام مشخص برگرد و از همان نقطه ادامه بده.",
+          "اگر فکر نیازمند اقدام است، آن را در یک یادداشت کوتاه ثبت کن تا در زمان مناسب بررسی شود.",
+          "هدف تمرین، حذف همه افکار خودانگیخته نیست؛ هدف افزایش آگاهی و کوتاه‌ترشدن بازگشت است.",
+          "بررسی زمان‌ها و محرک‌های رایج می‌تواند به تغییر محیط یا روش کار کمک کند."
+        ],
+        "en": [
+          "Mind wandering occurs when thought moves away from the current task toward another topic.",
+          "It can happen with awareness or without immediate awareness.",
+          "Mind wandering may be associated with errors or reduced comprehension, but it can also support planning and idea generation.",
+          "Its effects depend on thought content, the type of activity, and when it occurs.",
+          "While reading difficult text, unrelated thought may allow the eyes to move across the page without meaningful processing.",
+          "When you notice a drift, label it without judgment, for example, 'My mind moved to tomorrow's plan.'",
+          "Then return to the last clear sentence or task step and continue from there.",
+          "If the thought requires action, record it briefly and review it at a suitable time.",
+          "The aim is not to eliminate all spontaneous thought; it is to increase awareness and shorten recovery time.",
+          "Reviewing common times and triggers may suggest useful changes to the environment or work method."
+        ]
+      },
+      "example": {
+        "fa": "اگر پس از چند پاراگراف متوجه شدی چیزی از متن به یاد نداری، به آخرین بخش معنادار برگرد و یک جمله از آن را با زبان خود توضیح بده.",
+        "en": "If you notice after several paragraphs that you cannot recall the text, return to the last meaningful section and explain one sentence in your own words."
+      },
+      "tips": {
+        "fa": [
+          "انحراف توجه را بدون سرزنش تشخیص بده.",
+          "از آخرین نقطه روشن فعالیت ادامه بده.",
+          "فکرهای نیازمند اقدام را ثبت کن."
+        ],
+        "en": [
+          "Notice attention drift without self-criticism.",
+          "Resume from the last clear point in the task.",
+          "Record thoughts that require later action."
+        ]
+      },
+      "sourceIds": [
+        "smallwood-schooler-2015"
+      ]
+    },
+    {
+      "id": "focus-cognitive-load",
+      "branchId": "cognitive-load",
+      "title": {
+        "fa": "بار شناختی و ساده‌سازی پردازش اطلاعات",
+        "en": "Cognitive Load and Simplifying Information Processing"
+      },
+      "description": {
+        "fa": "کاهش تقاضاهای غیرضروری و سازمان‌دهی مطالب پیچیده.",
+        "en": "Reducing unnecessary demands and organizing complex material."
+      },
+      "level": "Advanced",
+      "summary": {
+        "fa": "مدیریت بار شناختی با سازمان‌دهی اطلاعات و حذف پیچیدگی‌های غیرضروری به فهم کمک می‌کند.",
+        "en": "Managing cognitive load supports understanding by organizing information and removing avoidable complexity."
+      },
+      "content": {
+        "fa": [
+          "بار شناختی به تقاضاهایی اشاره دارد که یک فعالیت بر پردازش اطلاعات و حافظه کاری تحمیل می‌کند.",
+          "وقتی عناصر زیادی به‌طور هم‌زمان باید نگه‌داری و با هم مرتبط شوند، کار دشوارتر می‌شود.",
+          "در نظریه بار شناختی، پیچیدگی ذاتی موضوع از دشواری‌های ناشی از ارائه نامناسب متمایز می‌شود.",
+          "اطلاعات تزئینی، دستور مبهم و جابه‌جایی غیرضروری میان منابع می‌توانند بار اضافی ایجاد کنند.",
+          "تقسیم فرایند پیچیده به گام‌های معنادار، روابط را قابل‌پیگیری‌تر می‌کند.",
+          "نمودار، مثال حل‌شده و تعریف اصطلاحات زمانی مفیدند که مستقیماً به فهم هدف کمک کنند.",
+          "در یادگیری تازه، راهنمایی روشن می‌تواند از جست‌وجوی بی‌هدف بکاهد؛ با افزایش مهارت می‌توان راهنمایی را تدریجی کاهش داد.",
+          "هم‌زمانی چند منبع صوتی و دیداری ممکن است برای تکلیف دشوار رقابت ایجاد کند.",
+          "سادگی به معنای حذف مفهوم مهم نیست؛ باید اطلاعات ضروری حفظ و ارائه آن خواناتر شود.",
+          "وقتی یادگیری متوقف می‌شود، دقیقاً مشخص کن کدام گام یا رابطه بیشترین بار یا ابهام را ایجاد کرده است."
+        ],
+        "en": [
+          "Cognitive load refers to the demands an activity places on information processing and working memory.",
+          "When many elements must be held and related at the same time, a task becomes more difficult.",
+          "Cognitive load theory distinguishes the inherent complexity of material from difficulty caused by poor presentation.",
+          "Decorative information, unclear instructions, and unnecessary movement between sources can add extra demands.",
+          "Breaking a complex process into meaningful steps makes relationships easier to follow.",
+          "A diagram, worked example, or defined term is useful when it directly supports the learning goal.",
+          "For new learning, clear guidance can reduce unproductive search; as expertise grows, guidance can be reduced gradually.",
+          "Several simultaneous audio and visual sources may compete during a demanding task.",
+          "Simplicity does not mean removing important concepts; essential information should remain while its presentation becomes clearer.",
+          "When learning stalls, identify the exact step or relationship creating the greatest demand or uncertainty."
+        ]
+      },
+      "example": {
+        "fa": "برای فهم یک فرایند زیستی چندمرحله‌ای، ابتدا یک نمودار ساده از ترتیب مراحل بساز و سپس جزئیات هر مرحله را اضافه کن.",
+        "en": "To understand a multi-step biological process, first create a simple diagram of the sequence and then add the details of each step."
+      },
+      "tips": {
+        "fa": [
+          "مطالب را به بخش‌های معنادار تقسیم کن.",
+          "اطلاعات تزئینی و غیرمرتبط را کنار بگذار.",
+          "برای هر مرحله، رابطه علت و معلولی را مشخص کن."
+        ],
+        "en": [
+          "Divide material into meaningful parts.",
+          "Remove decorative and unrelated information.",
+          "Identify the cause-and-effect relationship at each step."
+        ]
+      },
+      "sourceIds": [
+        "sweller-1988",
+        "mayer-moreno-2003"
+      ]
+    },
+    {
+      "id": "focus-focused-sessions",
+      "branchId": "focused-work",
+      "title": {
+        "fa": "جلسه‌های کار متمرکز و شروع مؤثر",
+        "en": "Focused Work Sessions and Effective Starts"
+      },
+      "description": {
+        "fa": "طراحی یک بازه کار روشن با نقطه شروع، خروجی و پایان مشخص.",
+        "en": "Designing a clear work period with a defined start, output, and finish."
+      },
+      "level": "Beginner",
+      "summary": {
+        "fa": "جلسه متمرکز با تعیین خروجی روشن و آماده‌سازی شرایط شروع می‌شود.",
+        "en": "A focused session begins with a clear output and prepared working conditions."
+      },
+      "content": {
+        "fa": [
+          "جلسه کار متمرکز یک بازه هدفمند است که در آن یک خروجی مشخص دنبال می‌شود.",
+          "پیش از شروع، نتیجه را به شکلی تعریف کن که بتوانی پایان آن را تشخیص دهی.",
+          "هدف «درس‌خواندن» مبهم است؛ هدف «توضیح سه تفاوت اصلی این مبحث» قابل مشاهده‌تر است.",
+          "منابع ضروری را آماده کن تا در میانه کار به جست‌وجوی وسایل نپردازی.",
+          "طول بازه را با دشواری و نوع فعالیت هماهنگ کن؛ یک زمان جادویی برای همه وجود ندارد.",
+          "در شروع، یک گام کوچک و واضح انتخاب کن تا مانع ناشی از ابهام کمتر شود.",
+          "اگر کار بزرگ است، آن را به بخش‌های قابل انجام تقسیم کن، اما پیوند میان بخش‌ها را حفظ کن.",
+          "در پایان، خروجی را بررسی کن و یک یادداشت کوتاه درباره مرحله بعد بنویس.",
+          "جلسه متمرکز نباید به رقابت برای طولانی‌ترین زمان بی‌وقفه تبدیل شود.",
+          "روال مناسب با مشاهده چند جلسه و اصلاح بر اساس کیفیت واقعی کار ساخته می‌شود."
+        ],
+        "en": [
+          "A focused work session is a goal-directed period in which one defined output is pursued.",
+          "Before starting, define a result whose completion you can recognize.",
+          "'Study the subject' is vague; 'explain the three main differences in this topic' is more observable.",
+          "Prepare essential resources so you do not need to search for materials midway through the task.",
+          "Match the interval to the task and its difficulty; there is no magic duration for everyone.",
+          "Choose one small, clear starting step to reduce ambiguity.",
+          "If the task is large, divide it into manageable parts while preserving the connection between them.",
+          "At the end, review the output and write a brief note about the next step.",
+          "A focused session should not become a contest to work for the longest uninterrupted period.",
+          "A useful routine is built by reviewing several sessions and adjusting it to actual work quality."
+        ]
+      },
+      "example": {
+        "fa": "به‌جای «امروز شیمی بخوانم»، خروجی جلسه را «توضیح مفهوم مول و حل پنج مسئله نمونه» تعیین کن.",
+        "en": "Instead of 'study chemistry today,' define the session output as 'explain the mole concept and solve five practice problems.'"
+      },
+      "tips": {
+        "fa": [
+          "یک خروجی روشن بنویس.",
+          "منابع ضروری را از قبل آماده کن.",
+          "در پایان، مرحله بعد را ثبت کن."
+        ],
+        "en": [
+          "Write one clear output.",
+          "Prepare required resources in advance.",
+          "Record the next step at the end."
+        ]
+      },
+      "sourceIds": [
+        "mark-2008",
+        "petersen-posner-2012"
+      ]
+    },
+    {
+      "id": "focus-mindfulness",
+      "branchId": "attention-awareness",
+      "title": {
+        "fa": "ذهن‌آگاهی و تمرین آگاهی از توجه",
+        "en": "Mindfulness and Practising Attentional Awareness"
+      },
+      "description": {
+        "fa": "آشنایی محتاطانه با تمرین‌های توجه به لحظه و محدودیت شواهد آن‌ها.",
+        "en": "A careful introduction to present-moment attention practices and the limits of the evidence."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "ذهن‌آگاهی می‌تواند در برخی برنامه‌ها به آگاهی از تجربه کمک کند، اما اثر شناختی آن در همه پژوهش‌ها یکسان نیست.",
+        "en": "Mindfulness may support awareness in some programs, but cognitive effects are not identical across studies."
+      },
+      "content": {
+        "fa": [
+          "ذهن‌آگاهی معمولاً به توجه آگاهانه به تجربه اکنون، همراه با نگرشی پذیرا و کم‌قضاوت اشاره دارد.",
+          "یک تمرین ساده می‌تواند مشاهده تنفس یا صداها برای مدت کوتاه و بازگرداندن توجه پس از انحراف باشد.",
+          "هدف تمرین ایجاد ذهن خالی نیست؛ هدف مشاهده تجربه و انتخاب آگاهانه محل توجه است.",
+          "وقتی فکر منحرف شد، آن را تشخیص بده و بدون سرزنش به نقطه توجه برگرد.",
+          "پژوهش‌ها درباره اثر ذهن‌آگاهی بر عملکرد شناختی نتایج یکسانی ندارند و نوع برنامه و گروه مقایسه اهمیت دارد.",
+          "فراتحلیل‌ها گاهی اثرهای کوچک تا متوسط گزارش کرده‌اند، اما این یافته‌ها تضمین نمی‌کنند هر تمرین کوتاه تمرکز را بهتر کند.",
+          "ذهن‌آگاهی جایگزین آموزش مناسب، خواب کافی، حمایت آموزشی یا رسیدگی تخصصی به مشکلات پایدار نیست.",
+          "تمرین را کوتاه، داوطلبانه و متناسب با شرایط خود انتخاب کن؛ اگر ناراحت‌کننده شد آن را متوقف کن.",
+          "به جای ادعای درمان یا افزایش قطعی هوش، هدف تمرین را آگاهی از انحراف و بازگشت تعریف کن.",
+          "برای ارزیابی، تغییرات قابل مشاهده در آرامش حین کار یا سرعت بازگشت به تکلیف را در چند نوبت بررسی کن."
+        ],
+        "en": [
+          "Mindfulness commonly refers to paying deliberate attention to present experience with an accepting, less judgmental attitude.",
+          "A simple practice may involve briefly noticing the breath or sounds and returning attention after it drifts.",
+          "The aim is not to create an empty mind; it is to observe experience and choose where attention goes.",
+          "When thought wanders, notice it and return to the chosen focus without self-criticism.",
+          "Research findings on mindfulness and cognitive performance are mixed, and program type and comparison groups matter.",
+          "Some meta-analyses report small-to-moderate effects, but this does not guarantee that every brief exercise improves concentration.",
+          "Mindfulness does not replace suitable instruction, adequate sleep, educational support, or professional help for persistent difficulties.",
+          "Choose a brief, voluntary practice that suits your situation; stop if it feels uncomfortable.",
+          "Rather than claiming a cure or a guaranteed intelligence boost, define the aim as noticing attention drift and returning.",
+          "To evaluate it, observe practical changes in work-time awareness or recovery after distraction across several sessions."
+        ]
+      },
+      "example": {
+        "fa": "پیش از شروع مطالعه، یک دقیقه به تنفس طبیعی توجه کن؛ هر بار فکرت رفت، فقط متوجه شو و توجه را برگردان.",
+        "en": "Before studying, spend one minute noticing natural breathing; whenever thought drifts, simply notice it and return attention."
+      },
+      "tips": {
+        "fa": [
+          "تمرین را کوتاه و بدون اجبار انجام بده.",
+          "هدف را آگاهی از انحراف قرار بده، نه حذف فکر.",
+          "اثر را در چند نوبت و با انتظار واقع‌بینانه بررسی کن."
+        ],
+        "en": [
+          "Keep the practice brief and voluntary.",
+          "Aim to notice attention drift, not to eliminate thought.",
+          "Evaluate its effect across several sessions with realistic expectations."
+        ]
+      },
+      "sourceIds": [
+        "mindfulness-meta-2023",
+        "mindfulness-meta-2021"
+      ]
+    },
+    {
+      "id": "focus-performance-pressure",
+      "branchId": "performance-under-pressure",
+      "title": {
+        "fa": "تمرکز هنگام فشار و مدیریت نگرانی عملکرد",
+        "en": "Focus Under Pressure and Managing Performance Worry"
+      },
+      "description": {
+        "fa": "حفظ گام بعدی و تصمیم‌گیری روشن در موقعیت‌های پراسترس.",
+        "en": "Maintaining the next step and making clear decisions in demanding situations."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "فشار می‌تواند توجه را تغییر دهد؛ راهبردهای روشن به حفظ عملکرد کمک می‌کنند، اما جای حمایت لازم را نمی‌گیرند.",
+        "en": "Pressure can alter attention; clear strategies may support performance but do not replace needed support."
+      },
+      "content": {
+        "fa": [
+          "هنگام ارزیابی یا محدودیت زمانی، توجه ممکن است به پیامدها و احتمال اشتباه کشیده شود.",
+          "نظریه کنترل توجه توضیح می‌دهد که اضطراب می‌تواند کارایی مهار و جابه‌جایی توجه را تحت تأثیر قرار دهد.",
+          "اثر اضطراب بر دقت و سرعت برای همه افراد و همه تکلیف‌ها یکسان نیست.",
+          "تلاش بیشتر گاهی کیفیت نتیجه را حفظ می‌کند، اما ممکن است هزینه ذهنی انجام کار را افزایش دهد.",
+          "در موقعیت فشار، دستور را دوباره بخوان و اولین اقدام قابل انجام را مشخص کن.",
+          "اطلاعات اصلی را از نگرانی‌های پیش‌بینی‌کننده جدا کن؛ ابتدا به داده‌ای پاسخ بده که در اختیار توست.",
+          "خودگویی واقع‌بینانه می‌تواند توجه را از قضاوت کلی به یک گام مشخص منتقل کند.",
+          "تمرین قالب سؤال یا موقعیت مشابه می‌تواند ناآشنایی را کاهش دهد، ولی تضمین عملکرد کامل نیست.",
+          "اگر نگرانی شدید و مداوم است یا زندگی روزانه را مختل می‌کند، از بزرگسال مورد اعتماد یا متخصص کمک بگیر.",
+          "هدف، نداشتن هیچ اضطرابی نیست؛ هدف استفاده از راهبردهای سالم برای ادامه فعالیت است."
+        ],
+        "en": [
+          "During evaluation or time pressure, attention may shift toward consequences and the possibility of mistakes.",
+          "Attentional control theory explains how anxiety may affect the efficiency of inhibition and attentional shifting.",
+          "The effect of anxiety on speed and accuracy is not the same for every person or task.",
+          "Extra effort may sometimes preserve outcome quality while increasing the mental cost of performance.",
+          "Under pressure, reread the instruction and identify the first actionable step.",
+          "Separate essential information from predictions and worries; first respond to the information you can use.",
+          "Realistic self-talk can shift attention from global judgment to one specific action.",
+          "Practising a similar question format or situation may reduce unfamiliarity, but it cannot guarantee perfect performance.",
+          "If worry is intense, persistent, or disrupts daily life, seek help from a trusted adult or an appropriate professional.",
+          "The aim is not to have no anxiety; it is to use healthy strategies to continue the task."
+        ]
+      },
+      "example": {
+        "fa": "در آزمون، اگر با سؤال دشوار روبه‌رو شدی، نشانه‌های داده‌شده را مشخص کن و ابتدا بخشی را حل کن که از آن مطمئن هستی.",
+        "en": "During a test, if you meet a difficult question, identify the given information and begin with the part you can solve confidently."
+      },
+      "tips": {
+        "fa": [
+          "دستور را یک بار دقیق بخوان.",
+          "اولین گام قابل انجام را مشخص کن.",
+          "برای نگرانی شدید و پایدار کمک مناسب بگیر."
+        ],
+        "en": [
+          "Read the instruction carefully once.",
+          "Identify the first actionable step.",
+          "Seek appropriate support for intense and persistent worry."
+        ]
+      },
+      "sourceIds": [
+        "eysenck-2007"
+      ]
+    },
+    {
+      "id": "focus-self-monitoring",
+      "branchId": "self-monitoring",
+      "title": {
+        "fa": "خودپایش توجه و ارزیابی کیفیت تمرکز",
+        "en": "Self-Monitoring Attention and Evaluating Focus Quality"
+      },
+      "description": {
+        "fa": "استفاده از نشانه‌های ساده برای شناخت الگوهای توجه و اصلاح روال کار.",
+        "en": "Using simple indicators to understand attention patterns and adjust work routines."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "خودپایش یعنی مشاهده رفتار و نتیجه برای تصمیم‌گیری بهتر، نه قضاوت سخت‌گیرانه درباره خود.",
+        "en": "Self-monitoring means observing behavior and outcomes to make better decisions, not harshly judging oneself."
+      },
+      "content": {
+        "fa": [
+          "خودپایش توجه یعنی ثبت و بررسی اینکه در چه شرایطی توجه حفظ یا منحرف می‌شود.",
+          "هدف ثبت، شناخت الگوهاست؛ نه اندازه‌گیری ارزش یا توانایی شخصی.",
+          "یک ثبت ساده می‌تواند شامل نوع تکلیف، مدت تقریبی، تعداد وقفه و کیفیت خروجی باشد.",
+          "برای مقایسه، هر بار یک یا دو شاخص مشخص را دنبال کن تا ثبت اطلاعات خودش به حواس‌پرتی تبدیل نشود.",
+          "احساس تمرکز را با معیار رفتاری مانند تکمیل درست بخش یا تعداد خطاها مقایسه کن.",
+          "اگر عملکرد در یک محیط بهتر است، تفاوت‌های قابل مشاهده آن محیط را یادداشت کن.",
+          "یک جلسه ناموفق به تنهایی نشان نمی‌دهد روش مناسب نیست؛ شرایط همان روز را نیز در نظر بگیر.",
+          "پس از چند مشاهده، فقط یک تغییر قابل اجرا را آزمایش کن تا اثر آن روشن‌تر باشد.",
+          "از ثبت بیش از حد و وسواس‌گونه پرهیز کن؛ داده باید به تصمیم کمک کند.",
+          "روال زمانی مفید است که هم کیفیت کار و هم امکان ادامه‌دادن پایدار را پشتیبانی کند."
+        ],
+        "en": [
+          "Attention self-monitoring means recording and reviewing the conditions in which attention is maintained or diverted.",
+          "The purpose is to identify patterns, not to measure personal worth or ability.",
+          "A simple record may include task type, approximate duration, interruptions, and output quality.",
+          "Track one or two clear indicators at a time so that recording does not become another distraction.",
+          "Compare the feeling of being focused with behavioral evidence, such as accurate completion or error counts.",
+          "If performance is better in one environment, record its observable differences.",
+          "One unsuccessful session does not prove that a method is unsuitable; consider the conditions of that day.",
+          "After several observations, test just one practical change so its effect is easier to interpret.",
+          "Avoid excessive or obsessive tracking; data should support a decision.",
+          "A useful routine supports both work quality and the ability to continue sustainably."
+        ]
+      },
+      "example": {
+        "fa": "برای سه جلسه، فقط تعداد وقفه‌ها و میزان تکمیل کار را ثبت کن و سپس یک تغییر محیطی را آزمایش کن.",
+        "en": "Across three sessions, record only interruptions and task completion, then test one environmental change."
+      },
+      "tips": {
+        "fa": [
+          "شاخص‌های کم و روشن انتخاب کن.",
+          "چند جلسه را با هم مقایسه کن.",
+          "هر بار فقط یک تغییر را آزمایش کن."
+        ],
+        "en": [
+          "Choose a small number of clear indicators.",
+          "Compare several sessions together.",
+          "Test only one change at a time."
+        ]
+      },
+      "sourceIds": [
+        "smallwood-schooler-2015",
+        "monsell-2003"
+      ]
+    },
+    {
+      "id": "focus-breaks-recovery",
+      "branchId": "focused-work",
+      "title": {
+        "fa": "وقفه‌های کوتاه و بازگشت به عملکرد",
+        "en": "Brief Breaks and Returning to Effective Work"
+      },
+      "description": {
+        "fa": "شناخت نقش وقفه‌های کوتاه بدون تبدیل آن‌ها به وقفه‌های پراکنده دیجیتال.",
+        "en": "Understanding brief breaks without turning them into fragmented digital interruptions."
+      },
+      "level": "Beginner",
+      "summary": {
+        "fa": "وقفه کوتاه می‌تواند فرصتی برای تغییر وضعیت و بازگشت آماده‌تر به فعالیت باشد؛ نیازها و آثار آن وابسته به تکلیف‌اند.",
+        "en": "A brief break can provide a chance to reset before returning, although needs and effects depend on the task."
+      },
+      "content": {
+        "fa": [
+          "وقفه کوتاه فاصله‌ای برنامه‌ریزی‌شده یا طبیعی میان بخش‌های فعالیت است.",
+          "هدف آن تغییر موقت وضعیت و فراهم‌کردن امکان بازگشت است، نه فرار نامحدود از تکلیف.",
+          "نشانه مناسب برای وقفه می‌تواند پایان یک بخش یا افت محسوس کیفیت کار باشد.",
+          "در وقفه می‌توان وضعیت بدن را تغییر داد، چند قدم راه رفت یا چشم‌ها را از صفحه دور کرد.",
+          "ورود به پیام‌ها و محتوای نامرتبط ممکن است وقفه را طولانی و بازگشت را دشوار کند.",
+          "مدت و زمان وقفه باید با نوع تکلیف، شرایط فرد و نیازهای ایمنی هماهنگ باشد.",
+          "پس از وقفه، با نگاه‌کردن به یادداشت مرحله بعد دوباره وارد کار شو.",
+          "اگر وقفه‌ها بسیار مکررند، بررسی کن آیا تکلیف مبهم، دشوار یا فاقد منابع لازم است.",
+          "وقفه جایگزین استراحت کافی و مراقبت از سلامت نیست و نباید برای تحمل برنامه فرساینده به کار رود.",
+          "اثر وقفه را با کیفیت و پایداری کار پس از بازگشت ارزیابی کن."
+        ],
+        "en": [
+          "A brief break is a planned or natural pause between parts of an activity.",
+          "Its purpose is to change state temporarily and support a return, not to create unlimited avoidance.",
+          "A useful cue for a break may be the completion of a section or a noticeable decline in work quality.",
+          "During a break, a person may change posture, walk a little, or look away from a screen.",
+          "Entering unrelated messages or content may extend the break and make returning harder.",
+          "The duration and timing of a break should suit the task, the person, and safety needs.",
+          "After a break, return by checking the note that identifies the next step.",
+          "If breaks are extremely frequent, check whether the task is unclear, too difficult, or missing required resources.",
+          "A break does not replace adequate rest or health care and should not be used to tolerate an exhausting schedule.",
+          "Evaluate a break by the quality and sustainability of work after returning."
+        ]
+      },
+      "example": {
+        "fa": "پس از تکمیل یک بخش از گزارش، چند دقیقه از صفحه فاصله بگیر و قبل از بازگشت، تیتر بخش بعدی را مرور کن.",
+        "en": "After completing a report section, step away from the screen briefly and review the next section heading before returning."
+      },
+      "tips": {
+        "fa": [
+          "پایان بخش را نشانه وقفه قرار بده.",
+          "وقفه را با کار ساده و غیرمزاحم پر کن.",
+          "پیش از شروع وقفه، گام بازگشت را مشخص کن."
+        ],
+        "en": [
+          "Use the end of a section as a break cue.",
+          "Choose a simple, non-distracting break activity.",
+          "Identify the restart step before the break begins."
+        ]
+      },
+      "sourceIds": [
+        "mark-2008",
+        "sweller-1988"
+      ]
+    },
+    {
+      "id": "focus-flow-challenge",
+      "branchId": "focused-work",
+      "title": {
+        "fa": "تعادل دشواری و مهارت در فعالیت متمرکز",
+        "en": "Balancing Challenge and Skill in Focused Activity"
+      },
+      "description": {
+        "fa": "تنظیم سطح دشواری برای حفظ درگیری معنادار بدون فشار بیش از حد.",
+        "en": "Adjusting task difficulty to support meaningful engagement without excessive strain."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "تناسب نسبی دشواری و مهارت می‌تواند مشارکت را حمایت کند؛ اما تجربه جریان تضمین‌شدنی یا یکسان برای همه نیست.",
+        "en": "A reasonable match between challenge and skill can support engagement, but flow is neither guaranteed nor identical for everyone."
+      },
+      "content": {
+        "fa": [
+          "فعالیت بیش از حد آسان ممکن است برای برخی افراد کم‌جاذبه شود و فعالیت بیش از حد دشوار می‌تواند سردرگمی ایجاد کند.",
+          "تنظیم دشواری به معنای حذف چالش نیست؛ چالش باید با منابع و پیش‌نیازهای فعلی تناسب داشته باشد.",
+          "هدف روشن و بازخورد قابل فهم، تشخیص پیشرفت را آسان‌تر می‌کنند.",
+          "در یک مسئله دشوار، می‌توان ابتدا یک نمونه ساده‌تر را بررسی کرد و سپس پیچیدگی را افزایش داد.",
+          "در یک تمرین ساده، می‌توان معیار دقت یا محدودیت تازه‌ای افزود تا نیاز به توجه بیشتر شود.",
+          "برخی افراد حالت جذب عمیق در کار را جریان یا غرقگی توصیف می‌کنند، اما این تجربه همیشه رخ نمی‌دهد.",
+          "نباید جریان را معیار ارزشمندی کار یا نشانه برتری فردی دانست.",
+          "اگر فشار یا خستگی زیاد شد، سطح دشواری، راهنمایی یا مدت کار را بازتنظیم کن.",
+          "بازخورد سریع و مرتبط می‌تواند به تنظیم راهبرد کمک کند، اما بازخورد بیش از حد نیز ممکن است مزاحم شود.",
+          "بهترین سطح چالش را با فهم، دقت و امکان ادامه فعالیت ارزیابی کن."
+        ],
+        "en": [
+          "An activity that is too easy may become unengaging for some people, while one that is too difficult may create confusion.",
+          "Adjusting difficulty does not mean removing challenge; the challenge should match current resources and prerequisites.",
+          "A clear goal and understandable feedback make progress easier to recognize.",
+          "For a difficult problem, begin with a simpler example and then increase complexity.",
+          "For an easy exercise, add an accuracy criterion or a new constraint that requires more attention.",
+          "Some people describe deep absorption in an activity as flow, but this experience does not always occur.",
+          "Flow should not be treated as a measure of personal worth or superiority.",
+          "If strain or fatigue becomes high, adjust task difficulty, guidance, or work duration.",
+          "Fast, relevant feedback can support strategy adjustment, although excessive feedback may also interrupt.",
+          "Evaluate an appropriate challenge by understanding, accuracy, and the ability to continue the activity."
+        ]
+      },
+      "example": {
+        "fa": "اگر مسئله‌ای بسیار دشوار است، یک نمونه راهنمایی‌شده را بررسی کن و سپس مسئله‌ای مشابه را مستقل حل کن.",
+        "en": "If a problem is very difficult, review a guided example and then solve a similar problem independently."
+      },
+      "tips": {
+        "fa": [
+          "هدف و معیار موفقیت را روشن کن.",
+          "دشواری را مرحله‌به‌مرحله تنظیم کن.",
+          "به جای دنبال‌کردن حالت جریان، کیفیت یادگیری را بسنج."
+        ],
+        "en": [
+          "Make the goal and success criterion clear.",
+          "Adjust difficulty gradually.",
+          "Measure learning quality rather than chasing a flow state."
+        ]
+      },
+      "sourceIds": [
+        "sweller-1988",
+        "petersen-posner-2012"
+      ]
+    }
+  ],
+  "visuals": [
+    {
+      "id": "focus-control-cycle",
+      "title": {
+        "fa": "چرخه کاربردی کنترل توجه",
+        "en": "A Practical Attention-Control Cycle"
+      },
+      "alt": {
+        "fa": "چهار مرحله تعریف هدف، آماده‌سازی محیط، تشخیص انحراف و بازبینی خروجی",
+        "en": "Four steps: define the goal, shape the environment, notice and return, and review the output"
+      },
+      "caption": {
+        "fa": "تمرکز انعطاف‌پذیر با هدف روشن، شرایط مناسب و بازبینی واقع‌بینانه ساخته می‌شود.",
+        "en": "Flexible focus is supported by clear goals, suitable conditions, and realistic review."
+      },
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjcyMCIgdmlld0JveD0iMCAwIDEyMDAgNzIwIj4KPGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJiZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzBiMTUzMCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzE4MmE0YyIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJhY2NlbnQiIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIwIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiM2YzhjZmYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNhNDc3ZmYiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz4KPHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iNzIwIiByeD0iMzQiIGZpbGw9InVybCgjYmcpIi8+PHRleHQgeD0iNjAwIiB5PSI2NiIgZmlsbD0iI2ZmZiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkZPQ1VTICZhbXA7IE1FTlRBTCBQRVJGT1JNQU5DRTwvdGV4dD48dGV4dCB4PSI2MDAiIHk9IjEwNSIgZmlsbD0iI2E5YjlkOCIgZm9udC1zaXplPSIyMiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkEgcHJhY3RpY2FsIGF0dGVudGlvbi1jb250cm9sIGN5Y2xlPC90ZXh0Pgo8ZyBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+CjxyZWN0IHg9IjcwIiB5PSIxNzAiIHdpZHRoPSI0NzAiIGhlaWdodD0iMTg1IiByeD0iMjQiIGZpbGw9IiMxNDI1NDIiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iMTMwIiBjeT0iMjMwIiByPSIzMCIgZmlsbD0idXJsKCNhY2NlbnQpIi8+PHRleHQgeD0iMTMwIiB5PSIyNDAiIGZpbGw9IiNmZmYiIGZvbnQtc2l6ZT0iMjgiIGZvbnQtd2VpZ2h0PSI3MDAiPjE8L3RleHQ+PHRleHQgeD0iMzIwIiB5PSIyMjYiIGZpbGw9IiNmZmYiIGZvbnQtc2l6ZT0iMjgiIGZvbnQtd2VpZ2h0PSI3MDAiPkRFRklORSBUSEUgR09BTDwvdGV4dD48dGV4dCB4PSIzMjAiIHk9IjI3MCIgZmlsbD0iI2M1ZDFlOCIgZm9udC1zaXplPSIxOSI+Q2hvb3NlIG9uZSBjbGVhciwgb2JzZXJ2YWJsZSBvdXRjb21lPC90ZXh0Pjx0ZXh0IHg9IjMyMCIgeT0iMzA1IiBmaWxsPSIjYzVkMWU4IiBmb250LXNpemU9IjE5Ij7Zh9iv2YEg2LHZiNi02YYg2Ygg2YLYp9io2YQg2YXYtNin2YfYr9mHINin2YbYqtiu2KfYqCDaqdmGPC90ZXh0Pgo8cmVjdCB4PSI2NjAiIHk9IjE3MCIgd2lkdGg9IjQ3MCIgaGVpZ2h0PSIxODUiIHJ4PSIyNCIgZmlsbD0iIzE0MjU0MiIgc3Ryb2tlPSIjYTQ3N2ZmIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSI3MjAiIGN5PSIyMzAiIHI9IjMwIiBmaWxsPSJ1cmwoI2FjY2VudCkiLz48dGV4dCB4PSI3MjAiIHk9IjI0MCIgZmlsbD0iI2ZmZiIgZm9udC1zaXplPSIyOCIgZm9udC13ZWlnaHQ9IjcwMCI+MjwvdGV4dD48dGV4dCB4PSI5MTUiIHk9IjIyNiIgZmlsbD0iI2ZmZiIgZm9udC1zaXplPSIyOCIgZm9udC13ZWlnaHQ9IjcwMCI+U0hBUEUgVEhFIEVOVklST05NRU5UPC90ZXh0Pjx0ZXh0IHg9IjkxNSIgeT0iMjcwIiBmaWxsPSIjYzVkMWU4IiBmb250LXNpemU9IjE5Ij5QcmVwYXJlIHRvb2xzOyByZWR1Y2UgYXZvaWRhYmxlIGN1ZXM8L3RleHQ+PHRleHQgeD0iOTE1IiB5PSIzMDUiIGZpbGw9IiNjNWQxZTgiIGZvbnQtc2l6ZT0iMTkiPtin2KjYstin2LEg2LHYpyDYotmF2KfYr9mHINmIINmF2K3YsdqpINin2LbYp9mB24wg2LHYpyDaqdmFINqp2YY8L3RleHQ+CjxyZWN0IHg9IjcwIiB5PSI0MTAiIHdpZHRoPSI0NzAiIGhlaWdodD0iMTg1IiByeD0iMjQiIGZpbGw9IiMxNDI1NDIiIHN0cm9rZT0iIzVlZTRlOSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iMTMwIiBjeT0iNDcwIiByPSIzMCIgZmlsbD0iIzIzOGY5YSIvPjx0ZXh0IHg9IjEzMCIgeT0iNDgwIiBmaWxsPSIjZmZmIiBmb250LXNpemU9IjI4IiBmb250LXdlaWdodD0iNzAwIj4zPC90ZXh0Pjx0ZXh0IHg9IjMyMCIgeT0iNDY2IiBmaWxsPSIjZmZmIiBmb250LXNpemU9IjI4IiBmb250LXdlaWdodD0iNzAwIj5OT1RJQ0UgJmFtcDsgUkVUVVJOPC90ZXh0Pjx0ZXh0IHg9IjMyMCIgeT0iNTEwIiBmaWxsPSIjYzVkMWU4IiBmb250LXNpemU9IjE5Ij5Ob3RpY2UgZHJpZnQgd2l0aG91dCBzZWxmLWNyaXRpY2lzbTwvdGV4dD48dGV4dCB4PSIzMjAiIHk9IjU0NSIgZmlsbD0iI2M1ZDFlOCIgZm9udC1zaXplPSIxOSI+2KfZhtit2LHYp9mBINix2Kcg2KjYqNuM2YYg2Ygg2KjYr9mI2YYg2LPYsdiy2YbYtCDYqNix2q/YsdivPC90ZXh0Pgo8cmVjdCB4PSI2NjAiIHk9IjQxMCIgd2lkdGg9IjQ3MCIgaGVpZ2h0PSIxODUiIHJ4PSIyNCIgZmlsbD0iIzE0MjU0MiIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSI3MjAiIGN5PSI0NzAiIHI9IjMwIiBmaWxsPSJ1cmwoI2FjY2VudCkiLz48dGV4dCB4PSI3MjAiIHk9IjQ4MCIgZmlsbD0iI2ZmZiIgZm9udC1zaXplPSIyOCIgZm9udC13ZWlnaHQ9IjcwMCI+NDwvdGV4dD48dGV4dCB4PSI5MTUiIHk9IjQ2NiIgZmlsbD0iI2ZmZiIgZm9udC1zaXplPSIyOCIgZm9udC13ZWlnaHQ9IjcwMCI+UkVWSUVXIFRIRSBPVVRQVVQ8L3RleHQ+PHRleHQgeD0iOTE1IiB5PSI1MTAiIGZpbGw9IiNjNWQxZTgiIGZvbnQtc2l6ZT0iMTkiPkNoZWNrIGFjY3VyYWN5IGFuZCBjaG9vc2UgbmV4dCBzdGVwPC90ZXh0Pjx0ZXh0IHg9IjkxNSIgeT0iNTQ1IiBmaWxsPSIjYzVkMWU4IiBmb250LXNpemU9IjE5Ij7Yr9mC2Kog2LHYpyDYqNiz2YbYrCDZiCDar9in2YUg2KjYudiv24wg2LHYpyDYp9mG2KrYrtin2Kgg2qnZhjwvdGV4dD4KPC9nPjx0ZXh0IHg9IjYwMCIgeT0iNjY1IiBmaWxsPSIjOTFhNGM4IiBmb250LXNpemU9IjE3IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RmxleGlibGUgZm9jdXMgaXMgYnVpbHQgdGhyb3VnaCBjbGVhciBnb2Fscywgc3VpdGFibGUgY29uZGl0aW9ucywgYW5kIHJlYWxpc3RpYyByZXZpZXcuPC90ZXh0Pjwvc3ZnPg=="
+    }
+  ],
+  "references": [
+    {
+      "id": "petersen-posner-2012",
+      "authors": "Petersen, S. E., & Posner, M. I.",
+      "year": "2012",
+      "title": "The Attention System of the Human Brain: 20 Years After",
+      "publication": "Annual Review of Neuroscience, 35, 73–89",
+      "doi": "10.1146/annurev-neuro-062111-150525",
+      "url": "https://doi.org/10.1146/annurev-neuro-062111-150525"
+    },
+    {
+      "id": "monsell-2003",
+      "authors": "Monsell, S.",
+      "year": "2003",
+      "title": "Task switching",
+      "publication": "Trends in Cognitive Sciences, 7(3), 134–140",
+      "doi": "10.1016/S1364-6613(03)00028-7",
+      "url": "https://doi.org/10.1016/S1364-6613(03)00028-7"
+    },
+    {
+      "id": "smallwood-schooler-2015",
+      "authors": "Smallwood, J., & Schooler, J. W.",
+      "year": "2015",
+      "title": "The Science of Mind Wandering: Empirically Navigating the Stream of Consciousness",
+      "publication": "Annual Review of Psychology, 66, 487–518",
+      "doi": "10.1146/annurev-psych-010814-015331",
+      "url": "https://doi.org/10.1146/annurev-psych-010814-015331"
+    },
+    {
+      "id": "eysenck-2007",
+      "authors": "Eysenck, M. W., Derakshan, N., Santos, R., & Calvo, M. G.",
+      "year": "2007",
+      "title": "Anxiety and cognitive performance: Attentional control theory",
+      "publication": "Emotion, 7(2), 336–353",
+      "doi": "10.1037/1528-3542.7.2.336",
+      "url": "https://doi.org/10.1037/1528-3542.7.2.336"
+    },
+    {
+      "id": "sweller-1988",
+      "authors": "Sweller, J.",
+      "year": "1988",
+      "title": "Cognitive Load During Problem Solving: Effects on Learning",
+      "publication": "Cognitive Science, 12(2), 257–285",
+      "doi": "10.1207/s15516709cog1202_4",
+      "url": "https://doi.org/10.1207/s15516709cog1202_4"
+    },
+    {
+      "id": "mayer-moreno-2003",
+      "authors": "Mayer, R. E., & Moreno, R.",
+      "year": "2003",
+      "title": "Nine Ways to Reduce Cognitive Load in Multimedia Learning",
+      "publication": "Educational Psychologist, 38(1), 43–52",
+      "doi": "10.1207/S15326985EP3801_6",
+      "url": "https://doi.org/10.1207/S15326985EP3801_6"
+    },
+    {
+      "id": "ward-2017",
+      "authors": "Ward, A. F., Duke, K., Gneezy, A., & Bos, M. W.",
+      "year": "2017",
+      "title": "Brain Drain: The Mere Presence of One’s Own Smartphone Reduces Available Cognitive Capacity",
+      "publication": "Journal of the Association for Consumer Research, 2(2), 140–154",
+      "doi": "10.1086/691462",
+      "url": "https://doi.org/10.1086/691462"
+    },
+    {
+      "id": "mark-2008",
+      "authors": "Mark, G., Gudith, D., & Klocke, U.",
+      "year": "2008",
+      "title": "The Cost of Interrupted Work: More Speed and Stress",
+      "publication": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems, 107–110",
+      "doi": "10.1145/1357054.1357072",
+      "url": "https://doi.org/10.1145/1357054.1357072"
+    },
+    {
+      "id": "mindfulness-meta-2023",
+      "authors": "Zainal, N. H., & Newman, M. G.",
+      "year": "2024",
+      "title": "Mindfulness enhances cognitive functioning: A meta-analysis of 111 randomized controlled trials",
+      "publication": "Health Psychology Review, 18(2), 369–395 (published online 2023)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37578065/"
+    },
+    {
+      "id": "mindfulness-meta-2021",
+      "authors": "Im, S., Stavas, J., Lee, J., Mir, Z., Hazlett-Stevens, H., & Capilouto, G.",
+      "year": "2021",
+      "title": "Does mindfulness-based intervention improve cognitive function?: A meta-analysis of controlled studies",
+      "publication": "Clinical Psychology Review (2021), article 101972",
+      "doi": "10.1016/j.cpr.2021.101972",
+      "url": "https://doi.org/10.1016/j.cpr.2021.101972"
+    }
+  ]
+}
