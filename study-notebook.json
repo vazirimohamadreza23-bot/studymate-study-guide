@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "toolId": "study-notebook",
+  "engine": "notes",
+  "title": {
+    "fa": "دفتر یادداشت درسی",
+    "en": "Study Notebook"
+  },
+  "description": {
+    "fa": "یادداشت‌های درسی را با عنوان، متن و برچسب ذخیره و مدیریت کن. اطلاعات فقط در همین مرورگر نگهداری می‌شوند.",
+    "en": "Create and manage study notes with titles, body text and tags. Notes stay in this browser."
+  },
+  "config": {
+    "formTitle": {
+      "fa": "ثبت یادداشت تازه",
+      "en": "Create a new note"
+    },
+    "maxNotes": 250,
+    "maxTitleLength": 120,
+    "maxBodyLength": 5000,
+    "maxTagsLength": 160,
+    "storageKey": "sm_tool_study-notebook_v1",
+    "features": {
+      "create": true,
+      "list": true,
+      "delete": true,
+      "search": false,
+      "edit": false,
+      "export": false,
+      "templatesAvailableInPack": true
+    },
+    "privacy": {
+      "storage": "local-only",
+      "networkRequired": false
+    }
+  },
+  "data": {
+    "templates": [
+      {
+        "id": "lesson-summary",
+        "title": {
+          "fa": "خلاصهٔ درس",
+          "en": "Lesson summary"
+        },
+        "body": {
+          "fa": "موضوع درس:\nمفاهیم اصلی:\nتعریف‌ها و نکته‌ها:\nمثال‌ها:\nپرسش‌های باقی‌مانده:",
+          "en": "Lesson topic:\nMain concepts:\nDefinitions and key points:\nExamples:\nQuestions to revisit:"
+        },
+        "tags": [
+          "خلاصه",
+          "درس"
+        ]
+      },
+      {
+        "id": "exam-review",
+        "title": {
+          "fa": "مرور امتحانی",
+          "en": "Exam review"
+        },
+        "body": {
+          "fa": "موضوع امتحان:\nنکات مهم:\nفرمول‌ها و تعریف‌ها:\nاشتباهات پرتکرار:\nموارد نیازمند مرور:",
+          "en": "Exam topic:\nKey points:\nFormulas and definitions:\nCommon mistakes:\nItems to review:"
+        },
+        "tags": [
+          "امتحان",
+          "مرور"
+        ]
+      },
+      {
+        "id": "research-note",
+        "title": {
+          "fa": "یادداشت پژوهشی",
+          "en": "Research note"
+        },
+        "body": {
+          "fa": "پرسش پژوهش:\nیافته‌ها:\nشواهد و مثال‌ها:\nمنبع:\nجمع‌بندی:",
+          "en": "Research question:\nFindings:\nEvidence and examples:\nSource:\nConclusion:"
+        },
+        "tags": [
+          "پژوهش",
+          "منبع"
+        ]
+      }
+    ],
+    "noteFields": [
+      "title",
+      "body",
+      "tags",
+      "date"
+    ],
+    "emptyState": {
+      "fa": "هنوز یادداشتی ذخیره نکرده‌ای. اولین یادداشتت را بساز.",
+      "en": "No notes yet. Create your first note."
+    }
+  }
+}

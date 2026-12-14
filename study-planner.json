@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "toolId": "study-planner",
+  "engine": "legacy",
+  "title": {
+    "fa": "برنامه‌ریز مطالعه",
+    "en": "Study Planner"
+  },
+  "description": {
+    "fa": "ساخت برنامهٔ روزانهٔ مطالعه با اولویت‌بندی و پیگیری انجام کارها.",
+    "en": "Organize daily study tasks, priorities and completion."
+  },
+  "config": {
+    "weekStartsOn": "saturday",
+    "taskTitleMaxLength": 180,
+    "priorityOptions": [
+      {
+        "id": "high",
+        "label": {
+          "fa": "زیاد",
+          "en": "High"
+        }
+      },
+      {
+        "id": "medium",
+        "label": {
+          "fa": "متوسط",
+          "en": "Medium"
+        }
+      },
+      {
+        "id": "low",
+        "label": {
+          "fa": "کم",
+          "en": "Low"
+        }
+      }
+    ],
+    "statusOptions": [
+      {
+        "id": "todo",
+        "label": {
+          "fa": "انجام‌نشده",
+          "en": "To do"
+        }
+      },
+      {
+        "id": "done",
+        "label": {
+          "fa": "انجام‌شده",
+          "en": "Done"
+        }
+      }
+    ],
+    "features": {
+      "taskCompletion": true,
+      "taskDeletion": true,
+      "progressSummary": true,
+      "calendarView": false,
+      "dueDate": false,
+      "reminders": false
+    },
+    "privacy": {
+      "storage": "local-only",
+      "networkRequired": false
+    }
+  },
+  "data": {
+    "suggestedSubjects": [
+      {
+        "fa": "زیست‌شناسی",
+        "en": "Biology"
+      },
+      {
+        "fa": "شیمی",
+        "en": "Chemistry"
+      },
+      {
+        "fa": "فیزیک",
+        "en": "Physics"
+      },
+      {
+        "fa": "ریاضی",
+        "en": "Mathematics"
+      },
+      {
+        "fa": "زبان انگلیسی",
+        "en": "English"
+      }
+    ],
+    "planningTips": [
+      {
+        "fa": "کارهای بزرگ را به وظیفه‌های کوچک‌تر تقسیم کن.",
+        "en": "Break large tasks into smaller actions."
+      },
+      {
+        "fa": "برای هر روز تعداد واقع‌بینانه‌ای از وظایف انتخاب کن.",
+        "en": "Choose a realistic number of tasks for each day."
+      },
+      {
+        "fa": "در پایان روز، کارهای باقی‌مانده را دوباره اولویت‌بندی کن.",
+        "en": "At the end of the day, reprioritize unfinished tasks."
+      }
+    ]
+  }
+}

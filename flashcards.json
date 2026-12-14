@@ -1,0 +1,267 @@
+{
+  "schemaVersion": 1,
+  "toolId": "flashcards",
+  "engine": "legacy",
+  "title": {
+    "fa": "فلش‌کارت‌های یادگیری",
+    "en": "Learning Flashcards"
+  },
+  "description": {
+    "fa": "یک مجموعهٔ آغازین دوزبانه برای بازیابی فعال و مرور مفاهیم پایهٔ یادگیری.",
+    "en": "A starter bilingual deck for active recall and core learning concepts."
+  },
+  "config": {
+    "defaultDeckId": "learning-foundations",
+    "shuffle": false,
+    "features": {
+      "flip": true,
+      "nextPrevious": true,
+      "shuffle": true,
+      "confidenceRating": false,
+      "spacedScheduling": false
+    },
+    "privacy": {
+      "storage": "local-only",
+      "networkRequired": false
+    }
+  },
+  "data": {
+    "decks": [
+      {
+        "id": "learning-foundations",
+        "title": {
+          "fa": "مبانی یادگیری",
+          "en": "Learning Foundations"
+        },
+        "description": {
+          "fa": "مفاهیم پایه برای مطالعهٔ مؤثر",
+          "en": "Core concepts for effective studying"
+        },
+        "cards": [
+          {
+            "id": "active-recall",
+            "front": {
+              "fa": "بازیابی فعال چیست؟",
+              "en": "What is active recall?"
+            },
+            "back": {
+              "fa": "تلاش برای به‌یادآوردن اطلاعات بدون نگاه‌کردن به پاسخ یا متن.",
+              "en": "Trying to retrieve information from memory without looking at the answer or text."
+            }
+          },
+          {
+            "id": "spaced-practice",
+            "front": {
+              "fa": "تمرین فاصله‌دار چه فایده‌ای دارد؟",
+              "en": "What is the benefit of spaced practice?"
+            },
+            "back": {
+              "fa": "مرور را در چند نوبت و با فاصلهٔ زمانی پخش می‌کند تا یادگیری پایدارتر شود.",
+              "en": "It distributes review across sessions over time to support more durable learning."
+            }
+          },
+          {
+            "id": "interleaving",
+            "front": {
+              "fa": "تمرین درهم‌آمیخته چیست؟",
+              "en": "What is interleaved practice?"
+            },
+            "back": {
+              "fa": "ترکیب و جابه‌جایی چند نوع مسئله یا موضوع مرتبط در یک برنامهٔ تمرینی.",
+              "en": "Mixing different but related problem types or topics within practice."
+            }
+          },
+          {
+            "id": "elaboration",
+            "front": {
+              "fa": "بسط‌دهی در یادگیری یعنی چه؟",
+              "en": "What does elaboration mean in learning?"
+            },
+            "back": {
+              "fa": "پیوند دادن مطلب جدید با دانسته‌های قبلی از راه توضیح، مثال و پرسش «چرا؟».",
+              "en": "Connecting new material to prior knowledge through explanations, examples and why-questions."
+            }
+          },
+          {
+            "id": "feedback",
+            "front": {
+              "fa": "بازخورد مؤثر چه ویژگی‌ای دارد؟",
+              "en": "What makes feedback effective?"
+            },
+            "back": {
+              "fa": "مشخص، به‌موقع و قابل‌استفاده است و نشان می‌دهد گام بعدی برای بهبود چیست.",
+              "en": "It is specific, timely and actionable, showing what to improve next."
+            }
+          },
+          {
+            "id": "study-goal",
+            "front": {
+              "fa": "یک هدف مطالعهٔ خوب چگونه تعریف می‌شود؟",
+              "en": "How is a useful study goal defined?"
+            },
+            "back": {
+              "fa": "روشن، قابل‌اندازه‌گیری، واقع‌بینانه و دارای زمان یا معیار پایان است.",
+              "en": "It is clear, measurable, realistic and has a time or completion criterion."
+            }
+          },
+          {
+            "id": "metacognition",
+            "front": {
+              "fa": "فراشناخت چیست؟",
+              "en": "What is metacognition?"
+            },
+            "back": {
+              "fa": "آگاهی و نظارت بر فرایند فکرکردن و یادگیری خود.",
+              "en": "Awareness of and monitoring one’s own thinking and learning."
+            }
+          },
+          {
+            "id": "chunking",
+            "front": {
+              "fa": "قطعه‌بندی اطلاعات چیست؟",
+              "en": "What is chunking?"
+            },
+            "back": {
+              "fa": "گروه‌بندی اطلاعات کوچک در واحدهای معنادارتر برای پردازش و یادآوری آسان‌تر.",
+              "en": "Grouping small pieces of information into meaningful units for easier processing and recall."
+            }
+          },
+          {
+            "id": "retrieval-cue",
+            "front": {
+              "fa": "نشانهٔ بازیابی چه نقشی دارد؟",
+              "en": "What is the role of a retrieval cue?"
+            },
+            "back": {
+              "fa": "سرنخی است که دسترسی به اطلاعات ذخیره‌شده در حافظه را آسان‌تر می‌کند.",
+              "en": "It is a prompt that helps access information stored in memory."
+            }
+          },
+          {
+            "id": "transfer",
+            "front": {
+              "fa": "انتقال یادگیری یعنی چه؟",
+              "en": "What is learning transfer?"
+            },
+            "back": {
+              "fa": "به‌کارگیری دانسته‌ها یا مهارت‌های آموخته‌شده در مسئله یا موقعیتی تازه.",
+              "en": "Applying learned knowledge or skills to a new problem or situation."
+            }
+          }
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "id": "active-recall",
+        "front": {
+          "fa": "بازیابی فعال چیست؟",
+          "en": "What is active recall?"
+        },
+        "back": {
+          "fa": "تلاش برای به‌یادآوردن اطلاعات بدون نگاه‌کردن به پاسخ یا متن.",
+          "en": "Trying to retrieve information from memory without looking at the answer or text."
+        }
+      },
+      {
+        "id": "spaced-practice",
+        "front": {
+          "fa": "تمرین فاصله‌دار چه فایده‌ای دارد؟",
+          "en": "What is the benefit of spaced practice?"
+        },
+        "back": {
+          "fa": "مرور را در چند نوبت و با فاصلهٔ زمانی پخش می‌کند تا یادگیری پایدارتر شود.",
+          "en": "It distributes review across sessions over time to support more durable learning."
+        }
+      },
+      {
+        "id": "interleaving",
+        "front": {
+          "fa": "تمرین درهم‌آمیخته چیست؟",
+          "en": "What is interleaved practice?"
+        },
+        "back": {
+          "fa": "ترکیب و جابه‌جایی چند نوع مسئله یا موضوع مرتبط در یک برنامهٔ تمرینی.",
+          "en": "Mixing different but related problem types or topics within practice."
+        }
+      },
+      {
+        "id": "elaboration",
+        "front": {
+          "fa": "بسط‌دهی در یادگیری یعنی چه؟",
+          "en": "What does elaboration mean in learning?"
+        },
+        "back": {
+          "fa": "پیوند دادن مطلب جدید با دانسته‌های قبلی از راه توضیح، مثال و پرسش «چرا؟».",
+          "en": "Connecting new material to prior knowledge through explanations, examples and why-questions."
+        }
+      },
+      {
+        "id": "feedback",
+        "front": {
+          "fa": "بازخورد مؤثر چه ویژگی‌ای دارد؟",
+          "en": "What makes feedback effective?"
+        },
+        "back": {
+          "fa": "مشخص، به‌موقع و قابل‌استفاده است و نشان می‌دهد گام بعدی برای بهبود چیست.",
+          "en": "It is specific, timely and actionable, showing what to improve next."
+        }
+      },
+      {
+        "id": "study-goal",
+        "front": {
+          "fa": "یک هدف مطالعهٔ خوب چگونه تعریف می‌شود؟",
+          "en": "How is a useful study goal defined?"
+        },
+        "back": {
+          "fa": "روشن، قابل‌اندازه‌گیری، واقع‌بینانه و دارای زمان یا معیار پایان است.",
+          "en": "It is clear, measurable, realistic and has a time or completion criterion."
+        }
+      },
+      {
+        "id": "metacognition",
+        "front": {
+          "fa": "فراشناخت چیست؟",
+          "en": "What is metacognition?"
+        },
+        "back": {
+          "fa": "آگاهی و نظارت بر فرایند فکرکردن و یادگیری خود.",
+          "en": "Awareness of and monitoring one’s own thinking and learning."
+        }
+      },
+      {
+        "id": "chunking",
+        "front": {
+          "fa": "قطعه‌بندی اطلاعات چیست؟",
+          "en": "What is chunking?"
+        },
+        "back": {
+          "fa": "گروه‌بندی اطلاعات کوچک در واحدهای معنادارتر برای پردازش و یادآوری آسان‌تر.",
+          "en": "Grouping small pieces of information into meaningful units for easier processing and recall."
+        }
+      },
+      {
+        "id": "retrieval-cue",
+        "front": {
+          "fa": "نشانهٔ بازیابی چه نقشی دارد؟",
+          "en": "What is the role of a retrieval cue?"
+        },
+        "back": {
+          "fa": "سرنخی است که دسترسی به اطلاعات ذخیره‌شده در حافظه را آسان‌تر می‌کند.",
+          "en": "It is a prompt that helps access information stored in memory."
+        }
+      },
+      {
+        "id": "transfer",
+        "front": {
+          "fa": "انتقال یادگیری یعنی چه؟",
+          "en": "What is learning transfer?"
+        },
+        "back": {
+          "fa": "به‌کارگیری دانسته‌ها یا مهارت‌های آموخته‌شده در مسئله یا موقعیتی تازه.",
+          "en": "Applying learned knowledge or skills to a new problem or situation."
+        }
+      }
+    ]
+  }
+}

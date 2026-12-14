@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "toolId": "goal-tracker",
+  "engine": "tracker",
+  "title": {
+    "fa": "پیگیری هدف‌های یادگیری",
+    "en": "Learning Goal Tracker"
+  },
+  "description": {
+    "fa": "هدف‌های آموزشی را ثبت کن و با توضیح کوتاه، پیشرفت خود را در همین مرورگر دنبال کن.",
+    "en": "Record learning goals and track them locally with a short detail for each goal."
+  },
+  "config": {
+    "formTitle": {
+      "fa": "افزودن هدف تازه",
+      "en": "Add a new goal"
+    },
+    "maxRecords": 200,
+    "titleMaxLength": 140,
+    "detailMaxLength": 180,
+    "categories": [
+      {
+        "id": "academic",
+        "label": {
+          "fa": "درسی",
+          "en": "Academic"
+        }
+      },
+      {
+        "id": "language",
+        "label": {
+          "fa": "زبان",
+          "en": "Language"
+        }
+      },
+      {
+        "id": "skill",
+        "label": {
+          "fa": "مهارت",
+          "en": "Skill"
+        }
+      },
+      {
+        "id": "project",
+        "label": {
+          "fa": "پروژه",
+          "en": "Project"
+        }
+      }
+    ],
+    "privacy": {
+      "storage": "local-only",
+      "networkRequired": false
+    },
+    "supportedInCurrentRenderer": [
+      "add goal title",
+      "add a short detail",
+      "list saved goals",
+      "delete a goal"
+    ],
+    "notYetSupportedInCurrentRenderer": [
+      "deadline date",
+      "progress percentage",
+      "priority selector",
+      "goal completion status",
+      "category filter"
+    ]
+  },
+  "data": {
+    "suggestedGoals": [
+      {
+        "title": {
+          "fa": "مرور فصل زیست‌شناسی",
+          "en": "Review a Biology chapter"
+        },
+        "detail": {
+          "fa": "خواندن درس و پاسخ‌دادن به پرسش‌های پایان فصل",
+          "en": "Read the lesson and answer end-of-chapter questions"
+        }
+      },
+      {
+        "title": {
+          "fa": "یادگیری ۲۰ واژهٔ انگلیسی",
+          "en": "Learn 20 English words"
+        },
+        "detail": {
+          "fa": "معنی، تلفظ و یک مثال برای هر واژه",
+          "en": "Meaning, pronunciation and one example for each word"
+        }
+      },
+      {
+        "title": {
+          "fa": "حل ۱۵ مسئلهٔ ریاضی",
+          "en": "Solve 15 Mathematics problems"
+        },
+        "detail": {
+          "fa": "بررسی پاسخ‌ها و ثبت خطاهای پرتکرار",
+          "en": "Check answers and record recurring mistakes"
+        }
+      }
+    ],
+    "goalReviewPrompts": [
+      {
+        "fa": "چه چیزی را به‌طور مشخص می‌خواهم به دست آورم؟",
+        "en": "What exactly do I want to achieve?"
+      },
+      {
+        "fa": "از کجا می‌فهمم هدفم انجام شده است؟",
+        "en": "How will I know the goal is complete?"
+      },
+      {
+        "fa": "کوچک‌ترین گام بعدی چیست؟",
+        "en": "What is the smallest next action?"
+      }
+    ]
+  }
+}

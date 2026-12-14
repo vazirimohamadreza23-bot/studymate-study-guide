@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "toolId": "focus-timer",
+  "engine": "legacy",
+  "title": {
+    "fa": "تایمر تمرکز",
+    "en": "Focus Timer"
+  },
+  "description": {
+    "fa": "مدیریت بازه‌های تمرکز و استراحت با تنظیمات پیشنهادی پومودورو.",
+    "en": "Manage focused work and breaks with practical Pomodoro presets."
+  },
+  "config": {
+    "timeUnit": "minutes",
+    "defaultPresetId": "focus-25",
+    "presets": [
+      {
+        "id": "focus-25",
+        "kind": "focus",
+        "minutes": 25,
+        "label": {
+          "fa": "تمرکز استاندارد",
+          "en": "Standard focus"
+        }
+      },
+      {
+        "id": "focus-50",
+        "kind": "focus",
+        "minutes": 50,
+        "label": {
+          "fa": "تمرکز عمیق",
+          "en": "Deep focus"
+        }
+      },
+      {
+        "id": "short-break-5",
+        "kind": "break",
+        "minutes": 5,
+        "label": {
+          "fa": "استراحت کوتاه",
+          "en": "Short break"
+        }
+      },
+      {
+        "id": "long-break-10",
+        "kind": "break",
+        "minutes": 10,
+        "label": {
+          "fa": "استراحت بلند",
+          "en": "Long break"
+        }
+      },
+      {
+        "id": "custom-15",
+        "kind": "focus",
+        "minutes": 15,
+        "label": {
+          "fa": "تمرکز کوتاه",
+          "en": "Short focus"
+        }
+      }
+    ],
+    "recommendedCycle": {
+      "focusSessions": 4,
+      "shortBreakMinutes": 5,
+      "longBreakMinutes": 15
+    },
+    "features": {
+      "pauseResume": true,
+      "reset": true,
+      "customPresets": true,
+      "soundAlert": false,
+      "backgroundNotifications": false
+    },
+    "privacy": {
+      "storage": "local-only",
+      "networkRequired": false
+    }
+  },
+  "data": {
+    "defaultPresetId": "focus-25",
+    "guidance": [
+      {
+        "fa": "پیش از شروع، یک کار مشخص و قابل‌اندازه‌گیری انتخاب کن.",
+        "en": "Choose one specific, measurable task before starting."
+      },
+      {
+        "fa": "در زمان استراحت از صفحه‌نمایش فاصله بگیر و کمی حرکت کن.",
+        "en": "Step away from the screen and move a little during breaks."
+      },
+      {
+        "fa": "اگر تمرکزت افت کرد، مدت بازه را متناسب با شرایطت تنظیم کن.",
+        "en": "Adjust the interval to your needs when concentration drops."
+      }
+    ]
+  }
+}
