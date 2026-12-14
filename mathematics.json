@@ -1,0 +1,1351 @@
+{
+  "schemaVersion": "1.0.0",
+  "packId": "mathematics-v1",
+  "categoryId": "mathematics",
+  "category": {
+    "title": {
+      "fa": "ریاضیات و آمار",
+      "en": "Mathematics & Statistics"
+    },
+    "description": {
+      "fa": "مفاهیم بنیادین ریاضی، از دستگاه‌های عددی و جبر تا تابع، هندسه، مثلثات، حسابان، احتمال و تحلیل داده.",
+      "en": "Core mathematical ideas, from number systems and algebra to functions, geometry, trigonometry, calculus, probability, and data analysis."
+    },
+    "icon": "∑"
+  },
+  "editorialStandard": {
+    "contentLanguages": [
+      "fa",
+      "en"
+    ],
+    "unitsPerArticlePerLanguage": 40,
+    "articlePurpose": {
+      "fa": "آشنایی میان‌رشته‌ای و ساختن بنیان مفهومی؛ نه جایگزین آموزش تخصصی.",
+      "en": "Interdisciplinary orientation and conceptual foundations; not a substitute for specialist instruction."
+    },
+    "contentPrinciples": [
+      "evidence-informed",
+      "original-paraphrase",
+      "conceptual-accuracy",
+      "limitations-explicit",
+      "bilingual-equivalence"
+    ]
+  },
+  "articles": [
+    {
+      "id": "number-systems",
+      "title": {
+        "fa": "دستگاه‌های عددی",
+        "en": "Number Systems"
+      },
+      "description": {
+        "fa": "بررسی مجموعه‌های اعداد طبیعی، صحیح، گویا، گنگ و حقیقی و نقش آن‌ها در نمایش کمیت‌ها و استدلال ریاضی.",
+        "en": "An introduction to natural, integer, rational, irrational, and real numbers and their roles in representing quantities and supporting mathematical reasoning."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "دستگاه عددی چارچوبی برای دسته‌بندی اعداد و بیان کمیت‌ها با نمادهای دقیق است.",
+          "اعداد طبیعی معمولاً برای شمارش به کار می‌روند؛ در برخی قراردادها صفر نیز در این مجموعه قرار می‌گیرد.",
+          "اعداد صحیح شامل اعداد مثبت، منفی و صفر هستند و جهت یا بدهی و بستانکاری را نیز نمایش می‌دهند.",
+          "عدد گویا را می‌توان به صورت نسبت دو عدد صحیح نوشت، به شرط آنکه مخرج صفر نباشد.",
+          "نمایش اعشاری عدد گویا یا پایان‌پذیر است یا با الگویی تکرارشونده ادامه پیدا می‌کند.",
+          "عدد گنگ عدد حقیقی‌ای است که به صورت نسبت دو عدد صحیح قابل بیان نیست.",
+          "عدد حقیقی از اجتماع اعداد گویا و گنگ ساخته می‌شود و با نقاط روی محور پیوسته متناظر است.",
+          "مجموعه اعداد مختلط با افزودن واحد موهومی، دامنه عددی را فراتر از اعداد حقیقی گسترش می‌دهد.",
+          "رابطه شمول مجموعه‌ها را می‌توان به صورت طبیعی، صحیح، گویا، حقیقی و سپس مختلط نمایش داد.",
+          "هر عدد صحیح یک عدد گویاست، زیرا می‌توان آن را با مخرج یک نوشت.",
+          "هر عدد گویا حقیقی است، اما هر عدد حقیقی گویا نیست.",
+          "ریشه دوم عددهای مثبت و منفی باید با توجه به دامنه تعریف و قراردادهای جبر بررسی شود.",
+          "عدد صفر نه مثبت است و نه منفی، اما هم‌زمان عددی زوج و عضو اعداد صحیح است.",
+          "قدر مطلق فاصله عدد از صفر روی محور اعداد را بیان می‌کند و همواره نامنفی است.",
+          "قرینه جمعی عددی است که مجموع آن با عدد اصلی صفر می‌شود.",
+          "معکوس ضربی عدد ناصفر عددی است که حاصل‌ضرب آن‌ها یک می‌شود.",
+          "ترتیب اعداد حقیقی با رابطه بزرگ‌تر و کوچک‌تر، مقایسه کمیت‌ها را ممکن می‌کند.",
+          "فاصله دو عدد حقیقی با قدر مطلق اختلاف آن‌ها محاسبه می‌شود.",
+          "بازه‌ها مجموعه‌ای از اعداد را با تعیین کران‌های باز یا بسته مشخص می‌کنند.",
+          "نمادگذاری بازه‌ای برای بیان دامنه تابع‌ها و جواب نامعادله‌ها بسیار سودمند است.",
+          "توان صحیح مثبت، تکرار ضرب یک پایه در خودش را خلاصه می‌کند.",
+          "توان صفر هر پایه ناصفر برابر یک است؛ این قرارداد با قواعد توان سازگار است.",
+          "توان منفی به معکوس توان مثبت متناظر اشاره دارد، مشروط بر ناصفر بودن پایه.",
+          "ریشه‌گیری عملیاتی معکوس توان‌رسانی است، اما در اعداد حقیقی به محدودیت دامنه توجه دارد.",
+          "اعداد اول بزرگ‌تر از یک‌اند و فقط دو مقسوم‌علیه مثبت دارند.",
+          "تجزیه به عوامل اول، ساختار ضربی عدد صحیح مثبت را آشکار می‌کند.",
+          "بزرگ‌ترین مقسوم‌علیه مشترک و کوچک‌ترین مضرب مشترک در ساده‌سازی کسرها کاربرد دارند.",
+          "کسرهای هم‌ارز مقدار یکسانی را با صورت و مخرج متفاوت نمایش می‌دهند.",
+          "برای جمع کسرها باید واحدهای کسری یا مخرج‌های مشترک در نظر گرفته شوند.",
+          "گرد کردن عدد، تقریبی کنترل‌شده می‌سازد و اطلاعاتی از دقت اولیه را کنار می‌گذارد.",
+          "نماد علمی اعداد بسیار بزرگ یا کوچک را با توان‌های ده نمایش می‌دهد.",
+          "ارقام معنادار برای گزارش اندازه‌گیری‌ها و جلوگیری از دقت‌نمایی بیش از حد اهمیت دارند.",
+          "محور اعداد ترتیب و فاصله را به شکل هندسی پیوند می‌دهد.",
+          "مختصات دکارتی هر نقطه را با یک یا چند عدد مرتب مشخص می‌کند.",
+          "عملیات حسابی روی اعداد باید با قواعد ترتیب عملیات و پرانتزها انجام شود.",
+          "تقسیم بر صفر در حساب معمول اعداد تعریف نشده است.",
+          "در محاسبات تقریبی باید خطای مطلق و نسبی را از هم تشخیص داد.",
+          "انتخاب دستگاه عددی مناسب به نوع مسئله و کمیتی که مدل می‌شود وابسته است.",
+          "نمونه‌های روزمره مانند دما، ارتفاع و بدهی نشان می‌دهند اعداد منفی معنای کاربردی دارند.",
+          "فهم مجموعه‌های عددی پایه‌ای برای جبر، هندسه، حسابان و آمار فراهم می‌کند."
+        ],
+        "en": [
+          "A number system is a framework for classifying numbers and expressing quantities with precise symbols.",
+          "Natural numbers are commonly used for counting; some conventions include zero in this set.",
+          "Integers include positive numbers, negative numbers, and zero, allowing direction and signed quantities to be represented.",
+          "A rational number can be written as a ratio of two integers, provided the denominator is not zero.",
+          "The decimal expansion of a rational number either terminates or eventually repeats a pattern.",
+          "An irrational number is a real number that cannot be expressed as a ratio of two integers.",
+          "The real numbers combine rational and irrational numbers and correspond to points on a continuous number line.",
+          "Complex numbers extend the number system beyond the reals by introducing the imaginary unit.",
+          "The inclusion relationship can be represented as natural numbers within integers, rationals, reals, and then complex numbers.",
+          "Every integer is rational because it can be written with a denominator of one.",
+          "Every rational number is real, but not every real number is rational.",
+          "Square roots of positive and negative values must be considered with attention to the chosen number domain.",
+          "Zero is neither positive nor negative, yet it is an even integer.",
+          "Absolute value represents a number's distance from zero on the number line and is never negative.",
+          "The additive inverse of a number is the value that sums with it to produce zero.",
+          "The multiplicative inverse of a nonzero number is the value that produces one when multiplied by it.",
+          "The order relation on real numbers makes comparison of quantities possible.",
+          "The distance between two real numbers is the absolute value of their difference.",
+          "Intervals describe collections of numbers using open or closed endpoints.",
+          "Interval notation is useful for describing function domains and solution sets of inequalities.",
+          "A positive integer exponent abbreviates repeated multiplication of a base by itself.",
+          "Any nonzero base raised to the zero power equals one, a convention consistent with exponent laws.",
+          "A negative exponent represents the reciprocal of the corresponding positive power, when the base is nonzero.",
+          "Roots are inverse operations to exponentiation, although real-valued roots have domain restrictions.",
+          "Prime numbers are integers greater than one with exactly two positive divisors.",
+          "Prime factorization reveals the multiplicative structure of a positive integer.",
+          "Greatest common divisors and least common multiples help simplify fractions and coordinate repeated cycles.",
+          "Equivalent fractions represent the same value with different numerators and denominators.",
+          "Adding fractions requires a common unit or a common denominator.",
+          "Rounding produces a controlled approximation but discards some information about the original precision.",
+          "Scientific notation represents very large or very small numbers using powers of ten.",
+          "Significant figures help communicate measurement precision without implying unjustified accuracy.",
+          "The number line connects numerical order and distance to a geometric representation.",
+          "Cartesian coordinates identify each point using one or more ordered numbers.",
+          "Arithmetic operations must follow agreed rules for precedence and parentheses.",
+          "Division by zero is undefined in ordinary arithmetic over the real numbers.",
+          "Approximate calculations benefit from distinguishing absolute error from relative error.",
+          "The appropriate number system depends on the type of problem and the quantity being modeled.",
+          "Everyday examples such as temperature, elevation, and debt show why negative numbers are useful.",
+          "Understanding number sets provides a foundation for algebra, geometry, calculus, and statistics."
+        ]
+      },
+      "example": {
+        "fa": "دمای ۳ درجه زیر صفر با عدد ۳− نمایش داده می‌شود؛ نسبت یک‌دوم عددی گویاست، درحالی‌که π عددی گنگ است. این مثال‌ها نشان می‌دهند انتخاب مجموعه عددی به نوع کمیت بستگی دارد.",
+        "en": "A temperature three degrees below zero is represented by −3; one-half is rational, while π is irrational. These examples show that the appropriate number set depends on the quantity being described."
+      },
+      "learningObjectives": {
+        "fa": [
+          "مجموعه‌های اصلی اعداد را تعریف و با یکدیگر مقایسه کن.",
+          "تفاوت عدد گویا و گنگ را با نمایش اعشاری توضیح بده.",
+          "قدر مطلق، فاصله، بازه و قرینه را در مسائل ساده به کار ببر.",
+          "قواعد پایه توان‌ها و ریشه‌ها را با توجه به دامنه بیان کن.",
+          "تقریب و دقت عددی را در گزارش کمیت‌ها تشخیص بده."
+        ],
+        "en": [
+          "Define and compare the principal sets of numbers.",
+          "Explain the difference between rational and irrational numbers using decimal expansions.",
+          "Use absolute value, distance, intervals, and additive inverses in basic problems.",
+          "State basic laws of exponents and roots with attention to domain restrictions.",
+          "Distinguish approximation from measurement precision."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا هر عدد صحیح را می‌توان عددی گویا دانست؟",
+          "چه ویژگی‌ای نمایش اعشاری عدد گنگ را از عدد گویا جدا می‌کند؟",
+          "قدر مطلق چه تفاوتی با قرینه یک عدد دارد؟",
+          "چرا تقسیم بر صفر در حساب معمول تعریف نشده است؟"
+        ],
+        "en": [
+          "Why can every integer be considered a rational number?",
+          "What property distinguishes the decimal expansion of an irrational number from that of a rational number?",
+          "How does absolute value differ from the additive inverse of a number?",
+          "Why is division by zero undefined in ordinary arithmetic?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه رابطه مجموعه‌های عددی",
+          "en": "Map of Number Sets"
+        },
+        "alt": {
+          "fa": "نمودار شماتیک گسترش مجموعه‌های عددی از طبیعی تا مختلط",
+          "en": "A schematic showing the expansion of number sets from natural to complex numbers."
+        },
+        "caption": {
+          "fa": "این نمودار رابطه شمول مجموعه‌ها را به‌صورت ساده نشان می‌دهد؛ برخی کتاب‌ها صفر را در تعریف اعداد طبیعی قرار می‌دهند و برخی نه.",
+          "en": "The diagram simplifies set inclusion; textbooks differ on whether zero is included among natural numbers."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPk1hcCBvZiBOdW1iZXIgU2V0czwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE4IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+VGhlIGRpYWdyYW0gc2ltcGxpZmllcyBzZXQgaW5jbHVzaW9uOyB0ZXh0Ym9va3MgZGlmZmVyIG9uIHdoZXRoZXIgemVybyBpcyBpbmNsdWRlZCBhbW9uZyBuYXR1cmFsIG51bWJlcnMuPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjU4LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNTguMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjExNS4yIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPk5hdHVyYWw8L3RleHQ+PHBhdGggZD0iTTIwNC40IDIwOSBIMjE2LjQgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSIyMjAuNCIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iMjUwLjQiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iMjUwLjQiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MjwvdGV4dD48dGV4dCB4PSIzMDcuNiIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5JbnRlZ2VyczwvdGV4dD48cGF0aCBkPSJNMzk2LjggMjA5IEg0MDguOCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjQxMi44IiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI0NDIuOCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI0NDIuOCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4zPC90ZXh0Pjx0ZXh0IHg9IjUwMC4wIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlJhdGlvbmFsPC90ZXh0PjxwYXRoIGQ9Ik01ODkuMiAyMDkgSDYwMS4yIG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNjA1LjIiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjYzNS4yIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjYzNS4yIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjQ8L3RleHQ+PHRleHQgeD0iNjkyLjQiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+UmVhbDwvdGV4dD48cGF0aCBkPSJNNzgxLjYgMjA5IEg3OTMuNiBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc5Ny42IiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI4MjcuNiIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI4MjcuNiIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij41PC90ZXh0Pjx0ZXh0IHg9Ijg4NC44IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkNvbXBsZXg8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjM0MCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSDigKIgQ29uY2VwdHVhbCBsZWFybmluZyBkaWFncmFtPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-precalculus-2e",
+        "openstax-contemporary-mathematics",
+        "nctm-principles-standards"
+      ]
+    },
+    {
+      "id": "algebraic-expressions",
+      "title": {
+        "fa": "عبارت‌های جبری",
+        "en": "Algebraic Expressions"
+      },
+      "description": {
+        "fa": "آشنایی با متغیر، ضریب، جمله، چندجمله‌ای، اتحادها، تجزیه و روش‌های تبدیل عبارت‌ها برای مدل‌سازی رابطه‌های کمّی.",
+        "en": "An introduction to variables, coefficients, terms, polynomials, identities, factorization, and transformations used to model quantitative relationships."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "جبر زبان نمادینی است که رابطه‌های میان کمیت‌های معلوم و نامعلوم را بیان می‌کند.",
+          "متغیر نمادی مانند x است که می‌تواند مقدارهای متفاوت بگیرد.",
+          "ثابت مقداری مشخص است که در یک عبارت یا مسئله تغییر نمی‌کند.",
+          "ضریب عددی است که در یک جمله جبری در متغیر یا متغیرها ضرب می‌شود.",
+          "جمله جبری از حاصل‌ضرب عددها و متغیرها با توان‌های مجاز ساخته می‌شود.",
+          "جمله‌های متشابه بخش متغیری یکسان با توان‌های یکسان دارند.",
+          "تنها جمله‌های متشابه را می‌توان با جمع یا تفریق ضرایب با هم ترکیب کرد.",
+          "ساده‌سازی یعنی نوشتن عبارتی هم‌ارز با شکل کوتاه‌تر یا ساختار روشن‌تر.",
+          "پرانتزها گروه‌بندی عملیات را مشخص می‌کنند و با خاصیت توزیعی باز می‌شوند.",
+          "خاصیت توزیعی می‌گوید ضرب یک عدد در مجموع، با جمع حاصل‌ضرب‌ها برابر است.",
+          "یک چندجمله‌ای مجموع متناهی جمله‌هایی با توان‌های صحیح نامنفی متغیر است.",
+          "درجه تک‌متغیره چندجمله‌ای بزرگ‌ترین توان متغیر با ضریب ناصفر است.",
+          "تک‌جمله‌ای یک جمله، دو‌جمله‌ای دو جمله و سه‌جمله‌ای سه جمله دارد.",
+          "عبارت گویا نسبت دو چندجمله‌ای است و نقاط مخرج صفر از دامنه آن حذف می‌شوند.",
+          "جایگذاری مقدار متغیرها در عبارت، مقدار عددی آن را به دست می‌دهد.",
+          "ارزیابی عبارت باید با ترتیب عملیات و توجه به علامت‌ها انجام شود.",
+          "خاصیت جابجایی و شرکت‌پذیری جمع و ضرب، بازآرایی عبارت‌ها را ممکن می‌کند.",
+          "خاصیت توزیعی پیوند اصلی میان ضرب و جمع در جبر است.",
+          "اتحاد جبری تساوی‌ای است که برای همه مقدارهای مجاز متغیرها برقرار می‌ماند.",
+          "مربع مجموع و مربع تفاضل دو اتحاد مهم برای گسترش و تجزیه‌اند.",
+          "تفاضل دو مربع به حاصل‌ضرب مجموع و تفاضل دو عبارت تبدیل می‌شود.",
+          "تجزیه یعنی نوشتن عبارت به صورت حاصل‌ضرب عامل‌های ساده‌تر.",
+          "عامل مشترک‌گیری یکی از نخستین روش‌های تجزیه چندجمله‌ای‌هاست.",
+          "تجزیه با گروه‌بندی زمانی مفید است که جمله‌ها به دسته‌های مناسب تقسیم شوند.",
+          "عبارت‌های هم‌ارز ممکن است شکل ظاهری متفاوت اما مقدار یکسان داشته باشند.",
+          "برای بررسی هم‌ارزی می‌توان دو عبارت را ساده کرد یا در دامنه مناسب مقایسه نمود.",
+          "مخرج مشترک در جمع و تفریق عبارت‌های گویا نقش مشابه کسرهای عددی دارد.",
+          "محدودیت‌های دامنه باید پیش از حذف عامل‌ها در عبارت‌های کسری ثبت شوند.",
+          "معادله گزاره‌ای است که برابری دو عبارت را مطالبه می‌کند.",
+          "حل معادله یعنی یافتن مقدارهایی که برابری را درست می‌کنند.",
+          "عملیات یکسان روی دو طرف معادله، هم‌ارزی جواب‌ها را حفظ می‌کند.",
+          "نامعادله با نمادهایی مانند بزرگ‌تر و کوچک‌تر، ترتیب مقدارها را بیان می‌کند.",
+          "ضرب یا تقسیم نامعادله در عدد منفی جهت علامت نامعادله را وارونه می‌کند.",
+          "قدر مطلق می‌تواند فاصله یک متغیر از نقطه مرجع را به شکل جبری بیان کند.",
+          "عبارت‌های جبری در فرمول‌های هندسه، فیزیک، اقتصاد و علوم داده حضور دارند.",
+          "مدل جبری باید واحدها و معنای کمیت‌ها را نیز در نظر بگیرد.",
+          "نمادگذاری منظم باعث می‌شود مراحل حل قابل پیگیری و بررسی باشند.",
+          "پاسخ به‌دست‌آمده را می‌توان با جایگذاری در عبارت یا مسئله اصلی وارسی کرد.",
+          "اشتباه رایج، ترکیب جمله‌های نامتشابه یا حذف نادرست عامل‌هاست.",
+          "مهارت در عبارت‌های جبری پایه حل معادله‌ها، تابع‌ها و مدل‌های ریاضی است."
+        ],
+        "en": [
+          "Algebra is a symbolic language for expressing relationships among known and unknown quantities.",
+          "A variable is a symbol, such as x, that can take different values.",
+          "A constant is a specified value that does not vary within a given expression or problem.",
+          "A coefficient is a numerical factor multiplied by a variable or a product of variables.",
+          "An algebraic term is formed from numerical factors and variables raised to permitted powers.",
+          "Like terms have the same variable part with the same exponents.",
+          "Only like terms can be combined by adding or subtracting their coefficients.",
+          "Simplifying means rewriting an equivalent expression in a shorter or clearer form.",
+          "Parentheses show grouping and can be expanded using the distributive property.",
+          "The distributive property states that multiplying a number by a sum equals adding the individual products.",
+          "A polynomial is a finite sum of terms with nonnegative integer exponents on its variables.",
+          "The degree of a nonzero single-variable polynomial is its greatest exponent with a nonzero coefficient.",
+          "A monomial has one term, a binomial has two, and a trinomial has three.",
+          "A rational expression is a ratio of polynomials, with values making its denominator zero excluded from the domain.",
+          "Substitution assigns values to variables to evaluate an expression numerically.",
+          "Evaluating expressions requires attention to operation precedence and signs.",
+          "The commutative and associative properties of addition and multiplication allow terms to be rearranged.",
+          "The distributive property is the central algebraic link between multiplication and addition.",
+          "An algebraic identity is an equality that holds for every permitted value of its variables.",
+          "The square of a sum and the square of a difference are important expansion and factorization identities.",
+          "The difference of two squares factors into the product of a sum and a difference.",
+          "Factorization rewrites an expression as a product of simpler factors.",
+          "Taking out a common factor is one of the first methods for factoring polynomials.",
+          "Factoring by grouping is useful when terms can be arranged into compatible groups.",
+          "Equivalent expressions may look different while representing the same value.",
+          "Equivalence can be checked by simplifying both expressions or comparing them on their common domain.",
+          "A common denominator plays a role in adding and subtracting rational expressions similar to numerical fractions.",
+          "Domain restrictions must be recorded before canceling factors in fractional expressions.",
+          "An equation is a statement that two expressions are equal.",
+          "Solving an equation means finding values that make the equality true.",
+          "Applying the same valid operation to both sides preserves the solution set.",
+          "An inequality uses symbols such as greater than or less than to describe order.",
+          "Multiplying or dividing an inequality by a negative number reverses its direction.",
+          "Absolute value can express the distance of a variable from a reference point algebraically.",
+          "Algebraic expressions appear in formulas across geometry, physics, economics, and data science.",
+          "An algebraic model must also account for the units and meanings of its quantities.",
+          "Consistent notation makes solution steps easier to follow and verify.",
+          "A result can often be checked by substitution into the original expression or problem.",
+          "Common errors include combining unlike terms or canceling factors incorrectly.",
+          "Fluency with algebraic expressions supports equations, functions, and mathematical models."
+        ]
+      },
+      "example": {
+        "fa": "برای محاسبه مساحت مستطیلی با طول x+3 و عرض x، عبارت x(x+3) ساخته می‌شود. با خاصیت توزیعی، این عبارت به x²+3x تبدیل می‌شود؛ این دو نمایش برای هر مقدار مجاز x هم‌ارزند.",
+        "en": "For a rectangle with length x+3 and width x, the area is x(x+3). Applying the distributive property gives x²+3x; the two expressions are equivalent for every permitted value of x."
+      },
+      "learningObjectives": {
+        "fa": [
+          "متغیر، ثابت، ضریب و جمله را در یک عبارت تشخیص بده.",
+          "جمله‌های متشابه را ترکیب و عبارت‌ها را ساده کن.",
+          "اتحادهای مهم را برای گسترش یا تجزیه به کار ببر.",
+          "دامنه عبارت‌های گویا را با توجه به مخرج تعیین کن.",
+          "حل معادله و نامعادله را با حفظ هم‌ارزی توضیح بده."
+        ],
+        "en": [
+          "Identify variables, constants, coefficients, and terms in an expression.",
+          "Combine like terms and simplify expressions.",
+          "Use common identities to expand or factor expressions.",
+          "Determine the domain of rational expressions from their denominators.",
+          "Explain equation and inequality solving while preserving equivalence."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا نمی‌توان دو جمله با بخش متغیری متفاوت را با هم جمع کرد؟",
+          "خاصیت توزیعی چگونه در بازکردن پرانتز به کار می‌رود؟",
+          "چرا باید محدودیت مخرج را پیش از ساده‌سازی عبارت گویا ثبت کرد؟",
+          "هنگام ضرب نامعادله در عدد منفی چه تغییری رخ می‌دهد؟"
+        ],
+        "en": [
+          "Why can two terms with different variable parts not be combined as like terms?",
+          "How does the distributive property help expand parentheses?",
+          "Why should denominator restrictions be recorded before simplifying a rational expression?",
+          "What changes when an inequality is multiplied by a negative number?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "از عبارت جبری تا شکل تجزیه‌شده",
+          "en": "From Expression to Factored Form"
+        },
+        "alt": {
+          "fa": "نمایش شماتیک ساده‌سازی و تجزیه یک عبارت جبری",
+          "en": "A schematic path from an algebraic expression to an equivalent factored form."
+        },
+        "caption": {
+          "fa": "نمودار مسیر مفهومی را نشان می‌دهد؛ برای هر تبدیل باید برابری جبری و دامنه مجاز حفظ شود.",
+          "en": "The diagram shows a conceptual pathway; each transformation must preserve algebraic equality and domain restrictions."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkZyb20gRXhwcmVzc2lvbiB0byBGYWN0b3JlZCBGb3JtPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIxMTIiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5UaGUgZGlhZ3JhbSBzaG93cyBhIGNvbmNlcHR1YWwgcGF0aHdheTsgZWFjaCB0cmFuc2Zvcm1hdGlvbiBtdXN0IHByZXNlcnZlIGFsZ2VicmFpYyBlcXVhbGl0eSBhbmQgZG9tYWluIHJlc3RyaWN0aW9ucy48L3RleHQ+PHJlY3QgeD0iMjguMCIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTguMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI1OC4wIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjE8L3RleHQ+PHRleHQgeD0iMTM5LjIiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+RXhwcmVzc2lvbjwvdGV4dD48cGF0aCBkPSJNMjUyLjUgMjA5IEgyNjQuNSBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjI2OC41IiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIyOTguNSIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSIyOTguNSIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4yPC90ZXh0Pjx0ZXh0IHg9IjM3OS44IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkdyb3VwaW5nPC90ZXh0PjxwYXRoIGQ9Ik00OTMuMCAyMDkgSDUwNS4wIG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNTA5LjAiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjUzOS4wIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjUzOS4wIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjM8L3RleHQ+PHRleHQgeD0iNjIwLjIiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+U2ltcGxpZnk8L3RleHQ+PHBhdGggZD0iTTczMy41IDIwOSBINzQ1LjUgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI3NDkuNSIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNzc5LjUiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNzc5LjUiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI4NjAuOCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5GYWN0b3I8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjM0MCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSDigKIgQ29uY2VwdHVhbCBsZWFybmluZyBkaWFncmFtPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-precalculus-2e",
+        "openstax-contemporary-mathematics",
+        "nctm-principles-standards"
+      ]
+    },
+    {
+      "id": "functions-graphs",
+      "title": {
+        "fa": "تابع‌ها و نمودارها",
+        "en": "Functions and Graphs"
+      },
+      "description": {
+        "fa": "شناخت تابع به‌عنوان رابطه‌ای ورودی‌ـ‌خروجی، دامنه و برد، نمایش‌های مختلف، خانواده‌های تابع و تفسیر نمودارها.",
+        "en": "Understanding functions as input-output relationships, their domains and ranges, multiple representations, common families, and the interpretation of graphs."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "تابع رابطه‌ای است که به هر ورودی مجاز دقیقاً یک خروجی نسبت می‌دهد.",
+          "ورودی معمولاً با متغیر مستقل و خروجی با متغیر وابسته نمایش داده می‌شود.",
+          "دامنه تابع مجموعه تمام ورودی‌هایی است که تابع برای آن‌ها تعریف شده است.",
+          "برد مجموعه خروجی‌هایی است که تابع واقعاً تولید می‌کند.",
+          "قانون تابع می‌تواند با فرمول، جدول، نمودار یا توصیف کلامی بیان شود.",
+          "نماد f(x) خروجی تابع f را برای ورودی x نشان می‌دهد.",
+          "برای بررسی تابع بودن یک رابطه در نمودار، آزمون خط عمودی به کار می‌رود.",
+          "نمودار تابع مجموعه نقاطی به شکل (x,f(x)) در صفحه مختصات است.",
+          "نقاط تقاطع با محور افقی ریشه‌ها یا صفرهای تابع‌اند.",
+          "نقطه تقاطع با محور عمودی مقدار تابع در ورودی صفر را نشان می‌دهد، اگر تعریف شده باشد.",
+          "تابع خطی نموداری خط راست دارد و شیب آن نرخ تغییر ثابت را نشان می‌دهد.",
+          "تابع درجه دوم نموداری سهمی دارد و رأس آن کمینه یا بیشینه را مشخص می‌کند.",
+          "تابع چندجمله‌ای با جمع متناهی توان‌های صحیح نامنفی ساخته می‌شود.",
+          "تابع گویا نسبت دو چندجمله‌ای است و در صفرهای مخرج تعریف نمی‌شود.",
+          "تابع نمایی متغیر را در توان قرار می‌دهد و در مدل رشد یا کاهش درصدی دیده می‌شود.",
+          "تابع لگاریتمی وارون تابع نمایی با پایه مجاز است.",
+          "تابع قدرمطلق فاصله از صفر را مدل می‌کند و نمودار V شکل دارد.",
+          "تابع پله‌ای در بازه‌هایی مقدار ثابت می‌گیرد و در مرزها ممکن است پرش داشته باشد.",
+          "تابع زوج نسبت به محور عمودی تقارن دارد و شرط f(−x)=f(x) را برآورده می‌کند.",
+          "تابع فرد نسبت به مبدأ تقارن دارد و شرط f(−x)=−f(x) را دارد.",
+          "افزایش یا کاهش تابع با مقایسه خروجی‌ها در طول دامنه بررسی می‌شود.",
+          "بیشینه و کمینه محلی به رفتار تابع در همسایگی یک نقطه مربوط‌اند.",
+          "بیشینه و کمینه مطلق بزرگ‌ترین و کوچک‌ترین مقدار تابع در دامنه موردنظر هستند.",
+          "ترکیب تابع‌ها خروجی یک تابع را به‌عنوان ورودی تابع دیگر استفاده می‌کند.",
+          "تابع وارون ورودی و خروجی را جابه‌جا می‌کند و تنها در صورت یک‌به‌یک بودن روی دامنه مناسب تابع است.",
+          "انتقال افقی یا عمودی نمودار، مکان آن را بدون تغییر شکل پایه جابه‌جا می‌کند.",
+          "بازتاب نمودار نسبت به محور، علامت خروجی یا ورودی را مطابق قاعده تغییر می‌دهد.",
+          "کشیدگی و فشردگی نمودار از ضرب ورودی یا خروجی در ضریب‌های مشخص حاصل می‌شود.",
+          "شیب خط از نسبت تغییر عمودی به تغییر افقی محاسبه می‌شود.",
+          "نرخ تغییر متوسط در یک بازه، تغییر خروجی را بر تغییر ورودی تقسیم می‌کند.",
+          "نرخ تغییر لحظه‌ای با مفهوم مشتق در حسابان دقیق‌تر بررسی می‌شود.",
+          "مقیاس محورهای نمودار بر برداشت بصری از تغییرها اثر می‌گذارد.",
+          "نمودار همبستگی یا روند را نشان می‌دهد، اما به‌تنهایی علت را اثبات نمی‌کند.",
+          "در مدل‌سازی، واحدهای ورودی و خروجی باید با تعریف مسئله سازگار باشند.",
+          "برخی تابع‌ها در ورودی‌های خاص تعریف نمی‌شوند؛ مانند مخرج صفر یا لگاریتم عدد نامثبت.",
+          "دامنه و برد باید همراه فرمول گزارش شوند تا مدل مبهم نباشد.",
+          "جدول مقادیر برای مشاهده الگو و برآورد شکل نمودار مفید است.",
+          "استفاده از چند نمایش به فهم بهتر ساختار و رفتار تابع کمک می‌کند.",
+          "تقریب نموداری باید با محاسبه یا داده‌های مسئله کنترل شود.",
+          "تابع‌ها زبان اصلی توصیف تغییر، وابستگی و مدل‌سازی در ریاضیات و علوم‌اند."
+        ],
+        "en": [
+          "A function is a relationship that assigns exactly one output to each permitted input.",
+          "The input is often represented by an independent variable and the output by a dependent variable.",
+          "The domain is the set of all inputs for which the function is defined.",
+          "The range is the set of output values the function actually produces.",
+          "A function rule can be expressed by a formula, table, graph, or verbal description.",
+          "The notation f(x) represents the output of function f for the input x.",
+          "The vertical line test helps determine whether a plotted relation is a function of x.",
+          "The graph of a function consists of points of the form (x, f(x)) in the coordinate plane.",
+          "Intersections with the horizontal axis are the function's roots or zeros.",
+          "The vertical intercept gives the function's value at input zero, when that input is in the domain.",
+          "A linear function has a straight-line graph, and its slope represents a constant rate of change.",
+          "A quadratic function has a parabolic graph, whose vertex identifies a minimum or maximum.",
+          "A polynomial function is formed from a finite sum of nonnegative integer powers.",
+          "A rational function is a ratio of polynomials and is undefined where its denominator is zero.",
+          "An exponential function places the variable in the exponent and appears in percentage growth or decay models.",
+          "A logarithmic function is the inverse of an exponential function with an admissible base.",
+          "The absolute-value function models distance from zero and has a V-shaped graph.",
+          "A piecewise function uses different rules on different intervals and may jump at boundaries.",
+          "An even function is symmetric about the vertical axis and satisfies f(−x)=f(x).",
+          "An odd function is symmetric about the origin and satisfies f(−x)=−f(x).",
+          "Increasing or decreasing behavior is studied by comparing outputs across the domain.",
+          "A local maximum or minimum describes the function's behavior near a particular input.",
+          "An absolute maximum or minimum is the greatest or least function value on the domain under consideration.",
+          "Composition uses the output of one function as the input of another.",
+          "An inverse function swaps inputs and outputs and requires an appropriate one-to-one domain.",
+          "A horizontal or vertical translation shifts a graph without changing its basic shape.",
+          "A reflection changes signs of inputs or outputs according to the transformation rule.",
+          "Graph stretches and compressions result from multiplying inputs or outputs by specified factors.",
+          "The slope of a line is calculated as vertical change divided by horizontal change.",
+          "Average rate of change divides the output change by the input change over an interval.",
+          "Instantaneous rate of change is examined more precisely through the derivative in calculus.",
+          "The scale of graph axes influences the visual impression of changes.",
+          "A graph may show association or a trend, but it does not by itself establish causation.",
+          "In modeling, input and output units must match the meaning of the problem.",
+          "Some functions are undefined at particular inputs, such as a zero denominator or a nonpositive logarithm argument.",
+          "Domain and range should accompany a formula to make a model unambiguous.",
+          "A table of values helps reveal patterns and estimate the shape of a graph.",
+          "Using multiple representations supports a deeper understanding of a function's structure and behavior.",
+          "A visual estimate from a graph should be checked against calculations or the data in the problem.",
+          "Functions are a central language for describing change, dependence, and models across mathematics and science."
+        ]
+      },
+      "example": {
+        "fa": "اگر هزینه ثابت یک خدمت ۲۰ واحد و هزینه هر جلسه ۵ واحد باشد، تابع C(n)=20+5n هزینه کل را برحسب تعداد جلسه n نشان می‌دهد. دامنه عملی تابع به تعداد صحیح و نامنفی جلسه‌ها محدود است.",
+        "en": "If a service has a fixed cost of 20 units and costs 5 units per session, C(n)=20+5n models total cost for n sessions. Its practical domain is restricted to nonnegative whole numbers of sessions."
+      },
+      "learningObjectives": {
+        "fa": [
+          "تعریف تابع و تفاوت دامنه و برد را توضیح بده.",
+          "از آزمون خط عمودی برای تشخیص نمودار تابع استفاده کن.",
+          "ویژگی‌های خطی، درجه دوم، نمایی و لگاریتمی را مقایسه کن.",
+          "انتقال، بازتاب و کشیدگی نمودار را تفسیر کن.",
+          "محدودیت دامنه و واحدهای یک مدل تابعی را بیان کن."
+        ],
+        "en": [
+          "Explain the definition of a function and distinguish domain from range.",
+          "Use the vertical line test to identify graphs of functions.",
+          "Compare linear, quadratic, exponential, and logarithmic functions.",
+          "Interpret graph translations, reflections, stretches, and compressions.",
+          "State domain restrictions and units in a functional model."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا هر ورودی تابع فقط یک خروجی دارد؟",
+          "دامنه با برد چه تفاوتی دارد؟",
+          "چه اطلاعاتی از شیب تابع خطی به دست می‌آید؟",
+          "چرا نمودار به‌تنهایی رابطه علت و معلولی را اثبات نمی‌کند؟"
+        ],
+        "en": [
+          "Why must each input of a function have exactly one output?",
+          "How does the domain differ from the range?",
+          "What information does the slope of a linear function provide?",
+          "Why does a graph alone not prove a causal relationship?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نمایش‌های گوناگون یک تابع",
+          "en": "Multiple Representations of a Function"
+        },
+        "alt": {
+          "fa": "پیوند ورودی، قانون تابع و خروجی در یک مدل ساده",
+          "en": "The relationship among a function input, rule, and output."
+        },
+        "caption": {
+          "fa": "تابع را می‌توان به چند روش نمایش داد؛ هر نمایش بخشی از ساختار یا رفتار آن را برجسته می‌کند.",
+          "en": "A function can be represented in several ways, each highlighting part of its structure or behavior."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPk11bHRpcGxlIFJlcHJlc2VudGF0aW9ucyBvZiBhIEZ1bmN0aW9uPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIxMTIiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5BIGZ1bmN0aW9uIGNhbiBiZSByZXByZXNlbnRlZCBpbiBzZXZlcmFsIHdheXMsIGVhY2ggaGlnaGxpZ2h0aW5nIHBhcnQgb2YgaXRzIHN0cnVjdHVyZSBvciBiZWhhdmlvci48L3RleHQ+PHJlY3QgeD0iMjguMCIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTguMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI1OC4wIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjE8L3RleHQ+PHRleHQgeD0iMTM5LjIiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+SW5wdXQ8L3RleHQ+PHBhdGggZD0iTTI1Mi41IDIwOSBIMjY0LjUgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSIyNjguNSIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iMjk4LjUiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iMjk4LjUiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MjwvdGV4dD48dGV4dCB4PSIzNzkuOCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5SdWxlPC90ZXh0PjxwYXRoIGQ9Ik00OTMuMCAyMDkgSDUwNS4wIG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNTA5LjAiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjUzOS4wIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjUzOS4wIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjM8L3RleHQ+PHRleHQgeD0iNjIwLjIiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+T3V0cHV0PC90ZXh0PjxwYXRoIGQ9Ik03MzMuNSAyMDkgSDc0NS41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzQ5LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9Ijc3OS41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9Ijc3OS41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjQ8L3RleHQ+PHRleHQgeD0iODYwLjgiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+R3JhcGg8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjM0MCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSDigKIgQ29uY2VwdHVhbCBsZWFybmluZyBkaWFncmFtPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-precalculus-2e",
+        "openstax-calculus-volume-1",
+        "nctm-principles-standards"
+      ]
+    },
+    {
+      "id": "geometry-proof",
+      "title": {
+        "fa": "هندسه و اثبات",
+        "en": "Geometry and Proof"
+      },
+      "description": {
+        "fa": "مطالعه شکل، اندازه، موقعیت و روابط فضایی همراه با استدلال قیاسی، تعریف‌ها، قضیه‌ها و روش‌های اثبات.",
+        "en": "The study of shape, size, position, and spatial relationships together with deductive reasoning, definitions, theorems, and proof methods."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "هندسه شاخه‌ای از ریاضیات است که شکل‌ها، اندازه‌ها، موقعیت‌ها و روابط فضایی را بررسی می‌کند.",
+          "نقطه، خط و صفحه از مفاهیم بنیادی و تعریف‌نشده در هندسه اقلیدسی‌اند.",
+          "پاره‌خط بخشی از خط است که دو نقطه انتهایی مشخص دارد.",
+          "نیم‌خط از یک نقطه آغاز می‌شود و در یک جهت بی‌نهایت ادامه می‌یابد.",
+          "زاویه از دو نیم‌خط با مبدأ مشترک تشکیل می‌شود.",
+          "زاویه‌ها بر اساس اندازه می‌توانند تند، راست، باز یا نیم‌صفحه باشند.",
+          "زاویه‌های متمم مجموع ۹۰ درجه و زاویه‌های مکمل مجموع ۱۸۰ درجه دارند.",
+          "زاویه‌های متقابل به رأس در تقاطع دو خط با یکدیگر برابرند.",
+          "خطوط موازی در یک صفحه همدیگر را قطع نمی‌کنند و فاصله ثابتی دارند.",
+          "خطوط عمود با زاویه قائمه یکدیگر را قطع می‌کنند.",
+          "مثلث چندضلعی سه‌ضلعی است و مجموع زاویه‌های داخلی آن در هندسه اقلیدسی ۱۸۰ درجه است.",
+          "مثلث‌ها را می‌توان بر اساس ضلع‌ها یا زاویه‌هایشان دسته‌بندی کرد.",
+          "هم‌نهشتی یعنی دو شکل با جابه‌جایی و چرخش و بازتاب بر هم منطبق شوند.",
+          "تشابه یعنی شکل‌ها زاویه‌های متناظر برابر و نسبت ضلع‌های متناظر ثابت داشته باشند.",
+          "قضیه فیثاغورس در مثلث قائم‌الزاویه رابطه مربع وتر و دو ضلع دیگر را بیان می‌کند.",
+          "چهارضلعی‌ها با ویژگی‌هایی مانند موازی بودن ضلع‌ها و اندازه زاویه‌ها طبقه‌بندی می‌شوند.",
+          "محیط اندازه مجموع طول مرز یک شکل دوبعدی است.",
+          "مساحت اندازه ناحیه پوشیده‌شده در سطح را بیان می‌کند.",
+          "حجم مقدار فضای اشغال‌شده توسط یک جسم سه‌بعدی را اندازه می‌گیرد.",
+          "واحدهای طول، مساحت و حجم به‌ترتیب بُعدهای خطی، مربعی و مکعبی دارند.",
+          "دایره مجموعه نقاطی در یک صفحه است که فاصله ثابتی از مرکز دارند.",
+          "شعاع فاصله مرکز تا دایره و قطر پاره‌خطی گذرنده از مرکز با دو سر روی دایره است.",
+          "محیط دایره متناسب با قطر آن است و نسبت این دو مقدار π نامیده می‌شود.",
+          "تبدیل‌های هندسی شامل انتقال، دوران، بازتاب و بزرگ‌نمایی هستند.",
+          "مختصات دکارتی امکان بررسی هندسه را با ابزارهای جبری فراهم می‌کند.",
+          "بردار دارای اندازه و جهت است و می‌تواند جابه‌جایی را نمایش دهد.",
+          "استدلال هندسی باید از فرض‌ها و تعریف‌های روشن به نتیجه برسد.",
+          "تعریف دقیق مشخص می‌کند یک شیء چه ویژگی‌هایی باید داشته باشد.",
+          "قضیه گزاره‌ای است که در چارچوب اصول پذیرفته‌شده نیازمند اثبات است.",
+          "اثبات قیاسی زنجیره‌ای از گزاره‌هاست که هر گام آن با تعریف، اصل یا قضیه پشتیبانی می‌شود.",
+          "شکل هندسی می‌تواند به فهم کمک کند، اما جایگزین اثبات کامل نیست.",
+          "مثال نقض یک گزاره کلی را با نشان دادن موردی ناسازگار رد می‌کند.",
+          "اثبات مستقیم از فرض‌ها به نتیجه موردنظر حرکت می‌کند.",
+          "اثبات خلف با فرض نادرستی نتیجه و رسیدن به تناقض پیش می‌رود.",
+          "استقرا در برخی گزاره‌های مربوط به اعداد طبیعی از پایه و گام استقرا استفاده می‌کند.",
+          "مقیاس و واحدها هنگام محاسبه طول، مساحت و حجم باید یکسان‌سازی شوند.",
+          "اندازه‌گیری واقعی با خطای ابزار و محدودیت دقت همراه است.",
+          "مدل‌های هندسی شکل‌های واقعی را ساده می‌کنند و همه جزئیات را نشان نمی‌دهند.",
+          "هندسه تحلیلی رابطه جبر و هندسه را در صفحه مختصات برقرار می‌کند.",
+          "هندسه در معماری، طراحی، نقشه‌برداری، گرافیک و علوم فیزیکی کاربرد دارد."
+        ],
+        "en": [
+          "Geometry is the branch of mathematics that studies shapes, sizes, positions, and spatial relationships.",
+          "Points, lines, and planes are foundational undefined concepts in Euclidean geometry.",
+          "A line segment is a part of a line with two specified endpoints.",
+          "A ray begins at one point and extends infinitely in one direction.",
+          "An angle is formed by two rays that share a common endpoint.",
+          "Angles may be acute, right, obtuse, or straight according to their measures.",
+          "Complementary angles sum to 90 degrees, while supplementary angles sum to 180 degrees.",
+          "Vertical angles formed by intersecting lines are equal.",
+          "Parallel lines in a plane do not intersect and maintain a constant separation.",
+          "Perpendicular lines intersect at a right angle.",
+          "A triangle is a three-sided polygon, and its interior angles sum to 180 degrees in Euclidean geometry.",
+          "Triangles can be classified by their side lengths or their angle measures.",
+          "Congruence means two figures can be made to coincide through translations, rotations, or reflections.",
+          "Similarity means corresponding angles are equal and corresponding side lengths have a constant ratio.",
+          "The Pythagorean theorem relates the squares of the hypotenuse and legs of a right triangle.",
+          "Quadrilaterals are classified by properties such as parallel sides and angle measures.",
+          "Perimeter measures the total length around a two-dimensional boundary.",
+          "Area measures the region covered by a two-dimensional figure.",
+          "Volume measures the space occupied by a three-dimensional object.",
+          "Units of length, area, and volume have linear, squared, and cubed dimensions respectively.",
+          "A circle is the set of points in a plane at a fixed distance from a center.",
+          "The radius joins the center to the circle, while a diameter crosses the center with endpoints on the circle.",
+          "A circle's circumference is proportional to its diameter, and their ratio is called pi.",
+          "Geometric transformations include translation, rotation, reflection, and scaling.",
+          "Cartesian coordinates allow geometric relationships to be studied with algebraic tools.",
+          "A vector has magnitude and direction and can represent displacement.",
+          "A geometric argument must move from clear assumptions and definitions to a justified conclusion.",
+          "A precise definition states the properties an object must satisfy.",
+          "A theorem is a statement that requires proof within an accepted mathematical framework.",
+          "A deductive proof is a sequence of claims, each supported by a definition, axiom, or previously established theorem.",
+          "A geometric drawing may support understanding but cannot replace a complete proof.",
+          "A counterexample disproves a universal statement by providing one case that fails it.",
+          "A direct proof proceeds from the assumptions to the desired conclusion.",
+          "A proof by contradiction assumes the conclusion is false and derives an inconsistency.",
+          "Mathematical induction uses a base case and an inductive step for certain statements about natural numbers.",
+          "Units and scales must be made consistent when calculating length, area, and volume.",
+          "Real measurements include instrument error and limits on precision.",
+          "Geometric models simplify real objects and do not display every detail.",
+          "Analytic geometry connects algebra and geometry through coordinate systems.",
+          "Geometry is used in architecture, design, surveying, graphics, and physical sciences."
+        ]
+      },
+      "example": {
+        "fa": "برای اثبات هم‌نهشتی دو مثلث، می‌توان سه ضلع متناظر را برابر نشان داد و از معیار ضلع‌ـ‌ضلع‌ـ‌ضلع استفاده کرد. نتیجه فقط زمانی معتبر است که تطابق ضلع‌ها درست تعیین شده باشد.",
+        "en": "To prove two triangles congruent, one may show that all three pairs of corresponding sides are equal and use the side-side-side criterion. The conclusion depends on matching the corresponding sides correctly."
+      },
+      "learningObjectives": {
+        "fa": [
+          "مفاهیم بنیادی خط، زاویه، مثلث و دایره را تعریف کن.",
+          "هم‌نهشتی و تشابه را از هم متمایز کن.",
+          "قضیه فیثاغورس و روابط محیط، مساحت و حجم را تفسیر کن.",
+          "نقش فرض، تعریف، قضیه و مثال نقض را در اثبات توضیح بده.",
+          "محدودیت شکل‌های رسم‌شده و مدل‌های هندسی را بیان کن."
+        ],
+        "en": [
+          "Define foundational concepts such as lines, angles, triangles, and circles.",
+          "Distinguish congruence from similarity.",
+          "Interpret the Pythagorean theorem and formulas for perimeter, area, and volume.",
+          "Explain the roles of assumptions, definitions, theorems, and counterexamples in proof.",
+          "Describe limitations of drawings and geometric models."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا شکل رسم‌شده به‌تنهایی اثبات یک قضیه نیست؟",
+          "تفاوت هم‌نهشتی و تشابه چیست؟",
+          "در اثبات خلف چه فرضی موقتاً پذیرفته می‌شود؟",
+          "یک مثال نقض چگونه گزاره‌ای کلی را رد می‌کند؟"
+        ],
+        "en": [
+          "Why is a drawing alone not a proof of a theorem?",
+          "What is the difference between congruence and similarity?",
+          "What temporary assumption is made in a proof by contradiction?",
+          "How can a counterexample disprove a universal claim?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "مسیر استدلال هندسی",
+          "en": "A Geometry Proof Path"
+        },
+        "alt": {
+          "fa": "نمودار مراحل ساده از فرض‌ها تا نتیجه در استدلال هندسی",
+          "en": "A schematic sequence from assumptions to a conclusion in geometric reasoning."
+        },
+        "caption": {
+          "fa": "این الگو یک نمای کلی است؛ اثبات واقعی باید هر گام را با دلیل معتبر پشتیبانی کند.",
+          "en": "This is an overview; a valid proof must justify every step with an accepted reason."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkEgR2VvbWV0cnkgUHJvb2YgUGF0aDwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE4IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+VGhpcyBpcyBhbiBvdmVydmlldzsgYSB2YWxpZCBwcm9vZiBtdXN0IGp1c3RpZnkgZXZlcnkgc3RlcCB3aXRoIGFuIGFjY2VwdGVkIHJlYXNvbi48L3RleHQ+PHJlY3QgeD0iMjguMCIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTguMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI1OC4wIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjE8L3RleHQ+PHRleHQgeD0iMTM5LjIiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+QXNzdW1wdGlvbnM8L3RleHQ+PHBhdGggZD0iTTI1Mi41IDIwOSBIMjY0LjUgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSIyNjguNSIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iMjk4LjUiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iMjk4LjUiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MjwvdGV4dD48dGV4dCB4PSIzNzkuOCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5EZWZpbml0aW9uczwvdGV4dD48cGF0aCBkPSJNNDkzLjAgMjA5IEg1MDUuMCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjUwOS4wIiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1MzkuMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI1MzkuMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4zPC90ZXh0Pjx0ZXh0IHg9IjYyMC4yIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlRoZW9yZW1zPC90ZXh0PjxwYXRoIGQ9Ik03MzMuNSAyMDkgSDc0NS41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzQ5LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9Ijc3OS41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9Ijc3OS41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjQ8L3RleHQ+PHRleHQgeD0iODYwLjgiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+Q29uY2x1c2lvbjwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMzQwIiBmb250LXNpemU9IjE2IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIOKAoiBDb25jZXB0dWFsIGxlYXJuaW5nIGRpYWdyYW08L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-precalculus-2e",
+        "openstax-contemporary-mathematics",
+        "nctm-principles-standards"
+      ]
+    },
+    {
+      "id": "trigonometry",
+      "title": {
+        "fa": "مثلثات",
+        "en": "Trigonometry"
+      },
+      "description": {
+        "fa": "بررسی رابطه زاویه‌ها و ضلع‌ها، دایره واحد، تابع‌های مثلثاتی، اتحادها و کاربردهای مثلثات در مدل‌سازی تناوبی و هندسی.",
+        "en": "The study of relationships between angles and sides, the unit circle, trigonometric functions, identities, and applications in periodic and geometric modeling."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "مثلثات شاخه‌ای از ریاضیات است که رابطه زاویه‌ها و طول ضلع‌ها را مطالعه می‌کند.",
+          "در مثلث قائم‌الزاویه، وتر بلندترین ضلع و روبه‌روی زاویه قائمه است.",
+          "سینوس زاویه نسبت ضلع مقابل به وتر را در مثلث قائم‌الزاویه بیان می‌کند.",
+          "کسینوس نسبت ضلع مجاور به وتر و تانژانت نسبت ضلع مقابل به ضلع مجاور است.",
+          "این نسبت‌ها برای زاویه‌های تند تعریف می‌شوند و با دایره واحد به زاویه‌های گسترده‌تر تعمیم می‌یابند.",
+          "دایره واحد دایره‌ای با شعاع یک و مرکز مبدأ مختصات است.",
+          "نقطه متناظر زاویه θ روی دایره واحد مختصات (cosθ,sinθ) دارد.",
+          "زاویه می‌تواند با درجه یا رادیان اندازه‌گیری شود.",
+          "یک دور کامل برابر ۳۶۰ درجه یا ۲π رادیان است.",
+          "تبدیل درجه به رادیان با ضرب در π/180 انجام می‌شود.",
+          "علامت سینوس و کسینوس در ربع‌های مختلف دایره واحد تغییر می‌کند.",
+          "تانژانت برابر نسبت سینوس به کسینوس است، هرگاه کسینوس صفر نباشد.",
+          "تابع‌های معکوس مثلثاتی زاویه‌ای را از مقدار نسبت متناظر بازیابی می‌کنند.",
+          "دامنه تابع سینوس و کسینوس همه اعداد حقیقی است و برد آن‌ها بین منفی یک و یک قرار دارد.",
+          "تابع تانژانت در زاویه‌هایی که کسینوس صفر است تعریف نمی‌شود.",
+          "دوره تناوبی کمترین فاصله افقی تکرار الگوی تابع است.",
+          "تابع سینوس و کسینوس دوره پایه ۲π دارند.",
+          "ضریب جلوی زاویه در تابع، دوره را تغییر می‌دهد.",
+          "دامنه نوسان تابع سینوسی با ضریب عمودی تعیین می‌شود.",
+          "انتقال عمودی نمودار، خط میانی نوسان را جابه‌جا می‌کند.",
+          "اتحاد فیثاغورثی sin²θ+cos²θ=1 از معادله دایره واحد به دست می‌آید.",
+          "اتحادهای نسبت‌ها و وارون‌ها راه‌های مختلف بیان تابع‌های مثلثاتی را پیوند می‌دهند.",
+          "اتحاد جمع و تفاضل زاویه، تابع مجموع دو زاویه را به نسبت‌های جداگانه تبدیل می‌کند.",
+          "فرمول دوبرابر زاویه برای ساده‌سازی و حل بعضی معادله‌ها به کار می‌رود.",
+          "معادله مثلثاتی ممکن است در یک بازه چند جواب داشته باشد.",
+          "جواب‌های تناوبی با اضافه شدن مضرب‌های دوره اصلی تکرار می‌شوند.",
+          "قانون سینوس‌ها در هر مثلث رابطه ضلع‌ها را با سینوس زاویه‌های مقابل مرتبط می‌کند.",
+          "قانون کسینوس‌ها تعمیمی از قضیه فیثاغورس برای مثلث دلخواه است.",
+          "مساحت مثلث را می‌توان با نصف حاصل‌ضرب دو ضلع و سینوس زاویه بین آن‌ها محاسبه کرد.",
+          "زاویه ارتفاع و زاویه فرود در مسائل مشاهده و اندازه‌گیری کاربرد دارند.",
+          "مثلثات در تحلیل موج، صوت، نور، مدار و حرکت تناوبی به کار می‌رود.",
+          "مدل سینوسی برای پدیده‌هایی مناسب است که الگوی تکرارشونده نسبتاً منظم دارند.",
+          "هر پدیده دوره‌ای الزاماً موج سینوسی کامل نیست و ممکن است چند مؤلفه داشته باشد.",
+          "در مدل‌سازی، واحد زاویه باید با ابزار محاسبه و فرمول سازگار باشد.",
+          "ماشین‌حساب ممکن است در حالت درجه یا رادیان باشد و انتخاب نادرست پاسخ را تغییر می‌دهد.",
+          "تقارن تابع‌های زوج و فرد، نمودارها و محاسبات مثلثاتی را ساده می‌کند.",
+          "تبدیل‌های مثلثاتی باید با دامنه و نقاط تعریف‌نشده همراه باشند.",
+          "نمودار تابع‌ها رفتار، دوره، دامنه نوسان و جابه‌جایی را آشکار می‌کند.",
+          "تقریب عددی زاویه‌ها و نسبت‌ها با توجه به واحد و دقت ابزار گزارش می‌شود.",
+          "مثلثات پیوندی میان هندسه، جبر، حسابان و مدل‌سازی علمی فراهم می‌کند."
+        ],
+        "en": [
+          "Trigonometry is the branch of mathematics that studies relationships between angles and side lengths.",
+          "In a right triangle, the hypotenuse is the longest side and lies opposite the right angle.",
+          "The sine of an acute angle is the ratio of the opposite side to the hypotenuse.",
+          "The cosine is the ratio of the adjacent side to the hypotenuse, and tangent is opposite over adjacent.",
+          "These ratios are defined for acute angles in right triangles and extended to other angles through the unit circle.",
+          "The unit circle is a circle of radius one centered at the origin.",
+          "The point corresponding to an angle θ on the unit circle has coordinates (cosθ, sinθ).",
+          "Angles can be measured in degrees or radians.",
+          "One full revolution equals 360 degrees or 2π radians.",
+          "Degrees are converted to radians by multiplying by π/180.",
+          "The signs of sine and cosine change across the quadrants of the unit circle.",
+          "Tangent equals sine divided by cosine wherever cosine is nonzero.",
+          "Inverse trigonometric functions recover an angle from a corresponding ratio value.",
+          "Sine and cosine have all real numbers as their domain and values between −1 and 1 as their range.",
+          "The tangent function is undefined at angles where cosine equals zero.",
+          "The period is the smallest horizontal distance over which a function's pattern repeats.",
+          "The basic sine and cosine functions have a period of 2π.",
+          "A coefficient multiplying the angle changes the period of a trigonometric function.",
+          "The vertical coefficient determines the amplitude of a sinusoidal function.",
+          "A vertical translation moves the midline of an oscillating graph.",
+          "The Pythagorean identity sin²θ+cos²θ=1 follows from the equation of the unit circle.",
+          "Reciprocal and quotient identities connect different ways of expressing trigonometric functions.",
+          "Angle-sum and angle-difference identities express a combined angle using separate ratios.",
+          "Double-angle formulas help simplify expressions and solve selected equations.",
+          "A trigonometric equation may have several solutions within a specified interval.",
+          "Periodic solutions repeat by adding integer multiples of the relevant period.",
+          "The law of sines relates each side of a triangle to the sine of its opposite angle.",
+          "The law of cosines generalizes the Pythagorean theorem to any triangle.",
+          "A triangle's area can be calculated using half the product of two sides and the sine of their included angle.",
+          "Angles of elevation and depression appear in observation and measurement problems.",
+          "Trigonometry is used to analyze waves, sound, light, circuits, and periodic motion.",
+          "A sinusoidal model is suitable for phenomena with a reasonably regular repeating pattern.",
+          "Not every periodic phenomenon is a perfect sine wave; some patterns combine several components.",
+          "In modeling, the angle unit must match the calculation tool and the formula being used.",
+          "A calculator may be set to degrees or radians, and the wrong setting changes the result.",
+          "Even and odd function symmetries can simplify trigonometric graphs and calculations.",
+          "Trigonometric transformations must be considered together with domains and undefined points.",
+          "Graphs reveal function behavior, period, amplitude, and translations.",
+          "Numerical approximations of angles and ratios should report the chosen unit and relevant precision.",
+          "Trigonometry connects geometry, algebra, calculus, and scientific modeling."
+        ]
+      },
+      "example": {
+        "fa": "برای برآورد ارتفاع یک ساختمان، فاصله افقی مشاهده‌گر تا پای ساختمان و زاویه ارتفاع اندازه‌گیری می‌شود. در مدل ساده و با زمین افقی، تانژانت زاویه برابر نسبت اختلاف ارتفاع تا سطح چشم به فاصله افقی است.",
+        "en": "To estimate a building’s height, an observer measures the horizontal distance to its base and the angle of elevation. In a simplified model with level ground, the tangent of the angle equals the height difference above eye level divided by horizontal distance."
+      },
+      "learningObjectives": {
+        "fa": [
+          "سینوس، کسینوس و تانژانت را در مثلث قائم‌الزاویه تعریف کن.",
+          "نقش دایره واحد و مختصات آن را توضیح بده.",
+          "درجه و رادیان را تبدیل و با دقت مناسب استفاده کن.",
+          "دوره، دامنه نوسان و انتقال نمودارهای مثلثاتی را تفسیر کن.",
+          "قانون سینوس‌ها، قانون کسینوس‌ها و اتحادهای پایه را در مسئله تشخیص بده."
+        ],
+        "en": [
+          "Define sine, cosine, and tangent in a right triangle.",
+          "Explain the role of the unit circle and its coordinates.",
+          "Convert between degrees and radians and use the correct unit.",
+          "Interpret period, amplitude, and translations of trigonometric graphs.",
+          "Identify appropriate uses of the laws of sines and cosines and basic identities."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چگونه دایره واحد تعریف سینوس و کسینوس را به همه زاویه‌ها گسترش می‌دهد؟",
+          "چرا حالت درجه و رادیان ماشین‌حساب اهمیت دارد؟",
+          "دامنه نوسان با دوره تابع چه تفاوتی دارد؟",
+          "چه زمانی قانون کسینوس‌ها از قضیه فیثاغورس مناسب‌تر است؟"
+        ],
+        "en": [
+          "How does the unit circle extend sine and cosine to angles beyond acute angles?",
+          "Why does a calculator’s degree or radian mode matter?",
+          "How does amplitude differ from period?",
+          "When is the law of cosines more appropriate than the Pythagorean theorem?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "از زاویه تا تابع تناوبی",
+          "en": "From Angle to Periodic Function"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی پیوند زاویه، دایره واحد و تابع مثلثاتی",
+          "en": "A conceptual link among an angle, the unit circle, and a trigonometric function."
+        },
+        "caption": {
+          "fa": "نمودار مسیر مفهومی را نشان می‌دهد؛ موقعیت نقطه روی دایره واحد با زاویه و مختصات آن مرتبط است.",
+          "en": "The diagram is conceptual; a point on the unit circle is determined by its angle and coordinates."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkZyb20gQW5nbGUgdG8gUGVyaW9kaWMgRnVuY3Rpb248L3RleHQ+PHRleHQgeD0iNTAiIHk9IjExMiIgZm9udC1zaXplPSIxOCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlRoZSBkaWFncmFtIGlzIGNvbmNlcHR1YWw7IGEgcG9pbnQgb24gdGhlIHVuaXQgY2lyY2xlIGlzIGRldGVybWluZWQgYnkgaXRzIGFuZ2xlIGFuZCBjb29yZGluYXRlcy48L3RleHQ+PHJlY3QgeD0iMjguMCIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTguMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI1OC4wIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjE8L3RleHQ+PHRleHQgeD0iMTM5LjIiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+QW5nbGU8L3RleHQ+PHBhdGggZD0iTTI1Mi41IDIwOSBIMjY0LjUgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSIyNjguNSIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iMjk4LjUiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iMjk4LjUiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MjwvdGV4dD48dGV4dCB4PSIzNzkuOCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5Vbml0IGNpcmNsZTwvdGV4dD48cGF0aCBkPSJNNDkzLjAgMjA5IEg1MDUuMCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjUwOS4wIiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1MzkuMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI1MzkuMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4zPC90ZXh0Pjx0ZXh0IHg9IjYyMC4yIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlJhdGlvczwvdGV4dD48cGF0aCBkPSJNNzMzLjUgMjA5IEg3NDUuNSBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc0OS41IiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI3NzkuNSIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI3NzkuNSIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij40PC90ZXh0Pjx0ZXh0IHg9Ijg2MC44IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkZ1bmN0aW9uPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIzNDAiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5TdHVkeU1hdGUg4oCiIENvbmNlcHR1YWwgbGVhcm5pbmcgZGlhZ3JhbTwvdGV4dD48L3N2Zz4=",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-precalculus-2e",
+        "openstax-calculus-volume-1"
+      ]
+    },
+    {
+      "id": "limits-continuity",
+      "title": {
+        "fa": "حد و پیوستگی",
+        "en": "Limits and Continuity"
+      },
+      "description": {
+        "fa": "مطالعه رفتار تابع در نزدیکی یک ورودی، مفهوم حد یک‌طرفه، پیوستگی، ناپیوستگی و نقش این مفاهیم در بنیان حسابان.",
+        "en": "The study of function behavior near an input, one-sided limits, continuity, discontinuities, and the role of these ideas in the foundations of calculus."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "حد توصیف می‌کند خروجی تابع هنگام نزدیک‌شدن ورودی به یک مقدار به چه عددی نزدیک می‌شود.",
+          "حد به رفتار تابع در نزدیکی نقطه مربوط است و لزوماً به مقدار تابع در خود نقطه وابسته نیست.",
+          "نماد حد، نزدیک‌شدن x به a و نزدیک‌شدن f(x) به یک مقدار را نشان می‌دهد.",
+          "حد چپ رفتار تابع را هنگام نزدیک‌شدن از مقادیر کوچک‌تر بررسی می‌کند.",
+          "حد راست رفتار تابع را هنگام نزدیک‌شدن از مقادیر بزرگ‌تر بررسی می‌کند.",
+          "حد دوطرفه زمانی وجود دارد که حد چپ و راست وجود داشته و برابر باشند.",
+          "اگر دو حد یک‌طرفه متفاوت باشند، حد دوطرفه وجود ندارد.",
+          "ممکن است تابع در نقطه‌ای تعریف نشده باشد اما حد آن نقطه وجود داشته باشد.",
+          "ممکن است مقدار تابع با حد آن در همان نقطه برابر نباشد.",
+          "در پیوستگی در نقطه، تابع باید در آن نقطه تعریف شده باشد.",
+          "برای پیوستگی، حد دوطرفه باید وجود داشته باشد و با مقدار تابع برابر شود.",
+          "ناپیوستگی حذف‌شدنی زمانی رخ می‌دهد که یک حفره در نمودار با بازتعریف مقدار قابل رفع باشد.",
+          "ناپیوستگی پرشی زمانی است که حدهای چپ و راست مقدارهای متفاوت داشته باشند.",
+          "ناپیوستگی بی‌نهایت با رشد بدون کران تابع در نزدیکی نقطه همراه است.",
+          "مجانب قائم اغلب با رفتار بی‌نهایت تابع در نزدیکی یک ورودی ارتباط دارد.",
+          "قواعد حد برای جمع، تفریق، ضرب و تقسیم در شرایط مناسب محاسبه را ساده می‌کنند.",
+          "قاعده خارج‌قسمت نیازمند ناصفر بودن حد مخرج است.",
+          "جایگذاری مستقیم وقتی مفید است که تابع و عملیات در نقطه پیوسته و تعریف‌شده باشند.",
+          "صورت‌های نامعین مانند صفر بر صفر به بررسی و تبدیل جبری نیاز دارند.",
+          "تجزیه و ساده‌سازی ممکن است ساختار حد را روشن کند، اما دامنه اصلی باید ثبت شود.",
+          "ضرب مزدوج در برخی عبارت‌های رادیکالی به رفع ابهام جبری کمک می‌کند.",
+          "حد در بی‌نهایت رفتار تابع را برای ورودی‌های بسیار بزرگ یا کوچک بررسی می‌کند.",
+          "مجانب افقی به حد تابع در بی‌نهایت مربوط است و لزوماً نمودار را قطع نمی‌کند.",
+          "پیوستگی روی بازه یعنی تابع در همه نقاط داخلی و مطابق تعریف در کران‌های بازه پیوسته باشد.",
+          "قضیه مقدار میانی برای تابع پیوسته در بازه بسته، وجود مقدارهای بین دو خروجی انتهایی را تضمین می‌کند.",
+          "حد دنباله‌ها و حد تابع‌ها مفاهیم مرتبط اما با تعریف‌های متفاوت‌اند.",
+          "تعریف اپسیلون‌ـ‌دلتا بیان دقیقی از نزدیکی خروجی به حد در پاسخ به نزدیکی ورودی است.",
+          "در تعریف دقیق حد، برای هر دقت خروجی باید فاصله ورودی مناسبی پیدا شود.",
+          "نمودار برای حد شهود می‌دهد، اما اثبات دقیق به تعریف و قواعد نیاز دارد.",
+          "داده‌های تجربی می‌توانند رفتار نزدیک نقطه را نشان دهند، ولی به‌تنهایی حد ریاضی را اثبات نمی‌کنند.",
+          "پیوستگی مدل‌ها در علوم می‌تواند تغییر ناگهانی یا نرم یک کمیت را توصیف کند.",
+          "مدل پیوسته فرض می‌کند کمیت در بازه‌ای از ورودی‌ها بدون پرش تعریف شده است.",
+          "برخی کمیت‌های شمارشی ذاتاً گسسته‌اند و مدل پیوسته برای آن‌ها تقریبی است.",
+          "حد پایه تعریف مشتق و انتگرال در حسابان است.",
+          "مشتق از حد نسبت تغییرات برای بررسی نرخ تغییر لحظه‌ای ساخته می‌شود.",
+          "انتگرال نیز از فرایندهای حدی برای جمع پیوسته کمیت‌ها بهره می‌گیرد.",
+          "شرایط قضیه‌ها اهمیت دارند؛ حذف یک شرط می‌تواند نتیجه را نامعتبر کند.",
+          "بررسی حدهای یک‌طرفه در نقاط مرزی دامنه ضروری است.",
+          "پیوستگی تابع به معنای همواربودن مشتق‌پذیر آن نیست.",
+          "فهم حد و پیوستگی زبان دقیق‌تری برای توصیف تغییر فراهم می‌کند."
+        ],
+        "en": [
+          "A limit describes the value that a function's output approaches as its input approaches a specified number.",
+          "A limit concerns behavior near a point and does not necessarily depend on the function's value at that point.",
+          "Limit notation expresses an input approaching a and the corresponding output approaching a value.",
+          "A left-hand limit studies the function as inputs approach from values smaller than the point.",
+          "A right-hand limit studies the function as inputs approach from values greater than the point.",
+          "A two-sided limit exists when both one-sided limits exist and are equal.",
+          "If the one-sided limits differ, the two-sided limit does not exist.",
+          "A function may be undefined at a point even though its limit there exists.",
+          "The function's value at a point may differ from the limit at that point.",
+          "For continuity at a point, the function must be defined at that point.",
+          "Continuity also requires the two-sided limit to exist and equal the function's value.",
+          "A removable discontinuity occurs when a hole in a graph could be fixed by redefining the value.",
+          "A jump discontinuity occurs when the left and right limits have different values.",
+          "An infinite discontinuity involves unbounded function behavior near a point.",
+          "A vertical asymptote is often associated with unbounded behavior near an input.",
+          "Limit laws for sums, differences, products, and quotients simplify calculations under suitable conditions.",
+          "The quotient law requires the limit of the denominator to be nonzero.",
+          "Direct substitution is useful when the function and operations are defined and continuous at the input.",
+          "Indeterminate forms such as zero divided by zero require further analysis or algebraic transformation.",
+          "Factoring and simplifying can clarify a limit, but the original domain restrictions should be retained.",
+          "Multiplying by a conjugate can help simplify some expressions involving radicals.",
+          "A limit at infinity studies behavior for very large positive or negative inputs.",
+          "A horizontal asymptote relates to a function's limit at infinity and need not be crossed only once.",
+          "Continuity on an interval means continuity at every interior point, with endpoint conditions treated according to the interval.",
+          "The intermediate value theorem guarantees that a continuous function on a closed interval takes every value between its endpoint outputs.",
+          "Sequence limits and function limits are related ideas but use distinct definitions.",
+          "The epsilon-delta definition gives a precise meaning to output closeness in response to input closeness.",
+          "In the formal definition, every requested output tolerance must have a suitable input distance.",
+          "A graph provides intuition for limits, but rigorous justification uses definitions and valid rules.",
+          "Experimental data may suggest near-point behavior but do not by themselves prove a mathematical limit.",
+          "Continuity in scientific models can describe smooth changes in a measured quantity.",
+          "A continuous model assumes a quantity is defined without jumps across an interval of inputs.",
+          "Some countable quantities are inherently discrete, so a continuous model may only approximate them.",
+          "Limits provide the foundation for defining derivatives and integrals in calculus.",
+          "A derivative is built from a limit of difference quotients to describe instantaneous change.",
+          "An integral also uses limiting processes to represent continuous accumulation.",
+          "The conditions of a theorem matter; removing a condition can make its conclusion invalid.",
+          "One-sided limits are especially important at endpoints of a function's domain.",
+          "Continuity does not guarantee that a function is differentiable or smooth.",
+          "Understanding limits and continuity provides a precise language for describing change."
+        ]
+      },
+      "example": {
+        "fa": "تابع f(x)=(x²−1)/(x−1) برای x نابرابر ۱ تعریف شده است و با ساده‌سازی در این دامنه برابر x+1 می‌شود. وقتی x به ۱ نزدیک می‌شود، حد تابع ۲ است، هرچند مقدار تابع در ۱ در عبارت اصلی تعریف نشده است.",
+        "en": "The function f(x)=(x²−1)/(x−1) is defined for x other than 1 and simplifies to x+1 on that domain. As x approaches 1, the limit is 2 even though the original function is undefined at 1."
+      },
+      "learningObjectives": {
+        "fa": [
+          "حد تابع را به‌عنوان رفتار خروجی در نزدیکی ورودی توضیح بده.",
+          "حدهای چپ، راست و دوطرفه را از هم متمایز کن.",
+          "سه شرط پیوستگی در یک نقطه را بیان کن.",
+          "ناپیوستگی حذف‌شدنی، پرشی و بی‌نهایت را مقایسه کن.",
+          "نقش حد در تعریف مشتق را توضیح بده."
+        ],
+        "en": [
+          "Explain a function limit as output behavior near an input.",
+          "Distinguish left-hand, right-hand, and two-sided limits.",
+          "State the three conditions for continuity at a point.",
+          "Compare removable, jump, and infinite discontinuities.",
+          "Explain the role of limits in the definition of a derivative."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چگونه ممکن است حد تابع وجود داشته باشد اما مقدار تابع تعریف نشده باشد؟",
+          "چه شرطی برای وجود حد دوطرفه لازم است؟",
+          "سه شرط پیوستگی در یک نقطه کدام‌اند؟",
+          "قضیه مقدار میانی چه چیزی را برای تابع پیوسته تضمین می‌کند؟"
+        ],
+        "en": [
+          "How can a function have a limit at a point where its value is undefined?",
+          "What condition is required for a two-sided limit to exist?",
+          "What are the three conditions for continuity at a point?",
+          "What does the intermediate value theorem guarantee for a continuous function?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "از نزدیک‌شدن به مفهوم حد",
+          "en": "Approaching the Idea of a Limit"
+        },
+        "alt": {
+          "fa": "نمایش مراحل شهودی تعریف حد و بررسی پیوستگی",
+          "en": "A schematic progression from approaching a point to evaluating a limit and continuity."
+        },
+        "caption": {
+          "fa": "نمودار شماتیک است؛ برای اثبات حد باید از تعریف دقیق یا قواعد معتبر استفاده کرد.",
+          "en": "This diagram is intuitive; a proof of a limit requires a formal definition or valid limit laws."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkFwcHJvYWNoaW5nIHRoZSBJZGVhIG9mIGEgTGltaXQ8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjExMiIgZm9udC1zaXplPSIxOCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlRoaXMgZGlhZ3JhbSBpcyBpbnR1aXRpdmU7IGEgcHJvb2Ygb2YgYSBsaW1pdCByZXF1aXJlcyBhIGZvcm1hbCBkZWZpbml0aW9uIG9yIHZhbGlkIGxpbWl0IGxhd3MuPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjU4LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNTguMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjEzOS4yIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPklucHV0IGFwcHJvYWNoZXM8L3RleHQ+PHBhdGggZD0iTTI1Mi41IDIwOSBIMjY0LjUgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSIyNjguNSIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iMjk4LjUiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iMjk4LjUiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MjwvdGV4dD48dGV4dCB4PSIzNzkuOCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5PdXRwdXQgYmVoYXZpb3I8L3RleHQ+PHBhdGggZD0iTTQ5My4wIDIwOSBINTA1LjAgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI1MDkuMCIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTM5LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNTM5LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI2MjAuMiIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5MaW1pdDwvdGV4dD48cGF0aCBkPSJNNzMzLjUgMjA5IEg3NDUuNSBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc0OS41IiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI3NzkuNSIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI3NzkuNSIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij40PC90ZXh0Pjx0ZXh0IHg9Ijg2MC44IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkNvbnRpbnVpdHk8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjM0MCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSDigKIgQ29uY2VwdHVhbCBsZWFybmluZyBkaWFncmFtPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-calculus-volume-1",
+        "openstax-precalculus-2e"
+      ]
+    },
+    {
+      "id": "differentiation",
+      "title": {
+        "fa": "مشتق‌گیری",
+        "en": "Differentiation"
+      },
+      "description": {
+        "fa": "آشنایی با مشتق به‌عنوان نرخ تغییر لحظه‌ای و شیب مماس، قواعد مشتق‌گیری و کاربرد آن در تحلیل تغییر و بهینه‌سازی.",
+        "en": "An introduction to derivatives as instantaneous rates of change and tangent slopes, differentiation rules, and applications to change analysis and optimization."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "مشتق مفهومی در حسابان است که نرخ تغییر لحظه‌ای یک تابع را اندازه می‌گیرد.",
+          "مشتق در یک نقطه از حد نسبت تغییر خروجی به تغییر ورودی به دست می‌آید.",
+          "نسبت تغییرات برای دو نقطه، شیب خطی است که آن دو نقطه را به هم وصل می‌کند.",
+          "با نزدیک‌شدن دو نقطه به یکدیگر، خط قاطع می‌تواند به خط مماس نزدیک شود.",
+          "مشتق تابع در نقطه، در صورت وجود، شیب خط مماس بر نمودار در همان نقطه است.",
+          "نمادهای رایج مشتق شامل f′(x)، dy/dx و نمادگذاری‌های وابسته‌اند.",
+          "مشتق‌پذیری در نقطه مستلزم پیوستگی در آن نقطه است.",
+          "پیوستگی به‌تنهایی مشتق‌پذیری را تضمین نمی‌کند؛ گوشه تیز می‌تواند مشتق را ناموجود کند.",
+          "مشتق تابع ثابت صفر است، زیرا خروجی با تغییر ورودی عوض نمی‌شود.",
+          "مشتق تابع خطی برابر شیب ثابت آن است.",
+          "قاعده توان، مشتق x به توان n را به n ضربدر x به توان n−1 تبدیل می‌کند.",
+          "قاعده ضریب ثابت امکان بیرون‌آوردن ضریب از عمل مشتق‌گیری را فراهم می‌کند.",
+          "مشتق مجموع یا تفاضل برابر مجموع یا تفاضل مشتق‌هاست.",
+          "قاعده ضرب، مشتق حاصل‌ضرب دو تابع را با دو جمله مرتبط بیان می‌کند.",
+          "قاعده خارج‌قسمت برای مشتق نسبت دو تابع در نقاط مجاز استفاده می‌شود.",
+          "قاعده زنجیره‌ای مشتق تابع مرکب را با مشتق لایه‌های بیرونی و درونی پیوند می‌دهد.",
+          "مشتق تابع نمایی و لگاریتمی با قواعد خاص خود محاسبه می‌شود.",
+          "مشتق تابع‌های مثلثاتی در بسیاری از مدل‌های موج و حرکت کاربرد دارد.",
+          "مشتق دوم، مشتق مشتق اول است و تغییر نرخ تغییر را توصیف می‌کند.",
+          "علامت مشتق اول در بازه‌ها به بررسی صعودی یا نزولی بودن تابع کمک می‌کند.",
+          "نقطه بحرانی جایی است که مشتق صفر یا تعریف‌نشده باشد، در حالی که تابع تعریف شده است.",
+          "نقطه بحرانی لزوماً بیشینه یا کمینه نیست و باید رفتار اطراف آن بررسی شود.",
+          "آزمون مشتق اول با تغییر علامت مشتق، نوع اکسترمم محلی را بررسی می‌کند.",
+          "آزمون مشتق دوم در شرایط مناسب درباره تقعر و اکسترمم اطلاعات می‌دهد.",
+          "مشتق دوم مثبت معمولاً با تقعر رو به بالا و مشتق دوم منفی با تقعر رو به پایین همراه است.",
+          "نقاط عطف مکان‌هایی هستند که تقعر تابع در آن‌ها تغییر می‌کند.",
+          "خط مماس را می‌توان با مشتق و مختصات نقطه تماس نوشت.",
+          "تقریب خطی از خط مماس برای تخمین مقدار تابع نزدیک نقطه استفاده می‌کند.",
+          "دیفرانسیل‌ها تغییرهای کوچک را در یک تقریب خطی مدل می‌کنند.",
+          "سرعت لحظه‌ای مشتق مکان نسبت به زمان است.",
+          "شتاب لحظه‌ای مشتق سرعت نسبت به زمان یا مشتق دوم مکان است.",
+          "در اقتصاد، مشتق می‌تواند نرخ تغییر هزینه، درآمد یا مقدار تولید را توصیف کند.",
+          "در زیست‌شناسی، مشتق ممکن است نرخ تغییر جمعیت را در مدل زمانی نشان دهد.",
+          "مسائل بهینه‌سازی با تعریف تابع هدف و بررسی نقاط بحرانی آغاز می‌شوند.",
+          "محدودیت‌های دامنه و شرایط مسئله در بهینه‌سازی باید حفظ شوند.",
+          "واحد مشتق، واحد خروجی تقسیم بر واحد ورودی است.",
+          "تخمین عددی مشتق از داده‌های گسسته به فاصله نمونه‌ها و نویز حساس است.",
+          "مشتق‌گیری خودکار و نرم‌افزارها محاسبه را آسان می‌کنند، اما فهم فرض‌ها همچنان لازم است.",
+          "جواب مشتق را می‌توان با نمودار یا تقریب تفاضل محدود به‌صورت معقول بررسی کرد.",
+          "مشتق ابزار اصلی تحلیل حساسیت، تغییر و بهینه‌سازی در علوم و مهندسی است."
+        ],
+        "en": [
+          "A derivative is a calculus concept that measures the instantaneous rate of change of a function.",
+          "At a point, a derivative is defined through a limit of the ratio of output change to input change.",
+          "A difference quotient between two points gives the slope of the secant line joining them.",
+          "As the points move closer, the secant line may approach a tangent line.",
+          "When it exists, the derivative at a point is the slope of the tangent to the graph there.",
+          "Common derivative notations include f′(x), dy/dx, and related forms.",
+          "Differentiability at a point implies continuity at that point.",
+          "Continuity alone does not guarantee differentiability; a sharp corner may prevent a derivative from existing.",
+          "The derivative of a constant function is zero because its output does not change with input.",
+          "The derivative of a linear function is its constant slope.",
+          "The power rule changes the derivative of x to the nth power into n times x to the power n minus one.",
+          "The constant multiple rule allows a constant factor to remain outside differentiation.",
+          "The derivative of a sum or difference is the sum or difference of the derivatives.",
+          "The product rule expresses the derivative of a product through two related terms.",
+          "The quotient rule differentiates a ratio of functions at permitted inputs.",
+          "The chain rule relates the derivative of a composite function to its inner and outer layers.",
+          "Exponential and logarithmic functions have their own differentiation rules.",
+          "Derivatives of trigonometric functions appear in many wave and motion models.",
+          "The second derivative is the derivative of the first derivative and describes change in the rate of change.",
+          "The sign of the first derivative helps determine where a function increases or decreases.",
+          "A critical number occurs where the derivative is zero or undefined while the function itself is defined.",
+          "A critical number is not necessarily a maximum or minimum; nearby behavior must be examined.",
+          "The first derivative test uses sign changes to classify local extrema.",
+          "The second derivative test can provide information about concavity and extrema under suitable conditions.",
+          "A positive second derivative is associated with concave-up behavior, and a negative one with concave-down behavior.",
+          "Inflection points are locations where the concavity of a function changes.",
+          "A tangent-line equation can be written using the derivative and the point of contact.",
+          "Linear approximation uses a tangent line to estimate function values near a point.",
+          "Differentials model small changes through a linear approximation.",
+          "Instantaneous velocity is the derivative of position with respect to time.",
+          "Instantaneous acceleration is the derivative of velocity or the second derivative of position.",
+          "In economics, derivatives can describe changing cost, revenue, or production levels.",
+          "In biology, a derivative can represent the rate of population change in a time-based model.",
+          "Optimization problems begin by defining an objective function and examining critical points.",
+          "Domain restrictions and the conditions of the problem must be retained during optimization.",
+          "The units of a derivative are output units divided by input units.",
+          "Numerical derivative estimates from discrete data are sensitive to sample spacing and noise.",
+          "Automatic differentiation and software make calculation easier, but understanding assumptions remains important.",
+          "A derivative result can be checked plausibly using a graph or a finite-difference estimate.",
+          "Differentiation is a central tool for sensitivity analysis, change, and optimization in science and engineering."
+        ]
+      },
+      "example": {
+        "fa": "اگر مکان جسم با تابع s(t)=t² نمایش داده شود، مشتق آن v(t)=2t است؛ بنابراین در این مدل ساده، سرعت لحظه‌ای به زمان وابسته است. واحدها باید با واحد زمان و مکان سازگار باشند.",
+        "en": "If an object’s position is modeled by s(t)=t², its derivative is v(t)=2t; in this simplified model, instantaneous velocity depends on time. The units must be consistent with the chosen time and position units."
+      },
+      "learningObjectives": {
+        "fa": [
+          "مشتق را به‌عنوان حد نسبت تغییرات و شیب مماس توضیح بده.",
+          "قاعده توان، جمع، ضرب، خارج‌قسمت و زنجیره‌ای را تشخیص بده.",
+          "از علامت مشتق برای بررسی صعود، نزول و اکسترمم استفاده کن.",
+          "مشتق را در مدل‌های نرخ تغییر و بهینه‌سازی تفسیر کن.",
+          "واحد و محدودیت‌های تقریب عددی مشتق را بیان کن."
+        ],
+        "en": [
+          "Explain a derivative as a limit of a difference quotient and a tangent slope.",
+          "Identify the power, sum, product, quotient, and chain rules.",
+          "Use derivative signs to examine increase, decrease, and extrema.",
+          "Interpret derivatives in rate-of-change and optimization models.",
+          "State units and limitations of numerical derivative estimates."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا مشتق‌پذیری در یک نقطه پیوستگی را نتیجه می‌دهد؟",
+          "چرا هر نقطه بحرانی اکسترمم نیست؟",
+          "قاعده زنجیره‌ای در چه نوع تابعی به کار می‌رود؟",
+          "واحد مشتق چگونه از واحدهای تابع اصلی به دست می‌آید؟"
+        ],
+        "en": [
+          "Why does differentiability at a point imply continuity there?",
+          "Why is not every critical number an extremum?",
+          "For what kind of function is the chain rule used?",
+          "How are derivative units obtained from the units of the original function?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "از خط قاطع تا خط مماس",
+          "en": "From Secant to Tangent"
+        },
+        "alt": {
+          "fa": "نمایش مفهومی نزدیک‌شدن خط قاطع به خط مماس و تعبیر مشتق",
+          "en": "A conceptual view of a secant approaching a tangent and the meaning of a derivative."
+        },
+        "caption": {
+          "fa": "مشتق در صورت وجود شیب مماس است؛ تصویر فقط مفهوم را نشان می‌دهد و جای تعریف حد را نمی‌گیرد.",
+          "en": "A derivative is the tangent slope when it exists; the illustration does not replace the limit definition."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkZyb20gU2VjYW50IHRvIFRhbmdlbnQ8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjExMiIgZm9udC1zaXplPSIxOCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPkEgZGVyaXZhdGl2ZSBpcyB0aGUgdGFuZ2VudCBzbG9wZSB3aGVuIGl0IGV4aXN0czsgdGhlIGlsbHVzdHJhdGlvbiBkb2VzIG5vdCByZXBsYWNlIHRoZSBsaW1pdCBkZWZpbml0aW9uLjwvdGV4dD48cmVjdCB4PSIyOC4wIiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1OC4wIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjU4LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MTwvdGV4dD48dGV4dCB4PSIxMzkuMiIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5Ud28gcG9pbnRzPC90ZXh0PjxwYXRoIGQ9Ik0yNTIuNSAyMDkgSDI2NC41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjY4LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjI5OC41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjI5OC41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzc5LjgiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+U2VjYW50PC90ZXh0PjxwYXRoIGQ9Ik00OTMuMCAyMDkgSDUwNS4wIG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNTA5LjAiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjUzOS4wIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjUzOS4wIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjM8L3RleHQ+PHRleHQgeD0iNjIwLjIiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+TGltaXRpbmcgZ2FwPC90ZXh0PjxwYXRoIGQ9Ik03MzMuNSAyMDkgSDc0NS41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzQ5LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9Ijc3OS41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9Ijc3OS41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjQ8L3RleHQ+PHRleHQgeD0iODYwLjgiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+VGFuZ2VudDwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMzQwIiBmb250LXNpemU9IjE2IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIOKAoiBDb25jZXB0dWFsIGxlYXJuaW5nIGRpYWdyYW08L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-calculus-volume-1",
+        "openstax-precalculus-2e"
+      ]
+    },
+    {
+      "id": "probability-statistics",
+      "title": {
+        "fa": "احتمال و آمار",
+        "en": "Probability and Statistics"
+      },
+      "description": {
+        "fa": "آشنایی با گردآوری داده، آمار توصیفی، احتمال، متغیر تصادفی، نمونه‌گیری و استنباط آماری برای تحلیل شواهد.",
+        "en": "An introduction to data collection, descriptive statistics, probability, random variables, sampling, and statistical inference for evidence-based analysis."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "آمار علم گردآوری، سازمان‌دهی، خلاصه‌سازی، تحلیل و تفسیر داده‌هاست.",
+          "احتمال زبان ریاضی برای توصیف عدم قطعیت و امکان رخدادهاست.",
+          "جامعه آماری مجموعه کامل افراد یا مواردی است که پرسش پژوهش به آن‌ها مربوط می‌شود.",
+          "نمونه بخشی از جامعه است که برای مطالعه انتخاب می‌شود.",
+          "نمونه‌گیری مناسب باید تا حد امکان نماینده ویژگی‌های مهم جامعه باشد.",
+          "نمونه‌گیری تصادفی شانس انتخاب هر عضو را بر اساس یک سازوکار مشخص تعیین می‌کند.",
+          "نمونه‌گیری سوگیرانه می‌تواند برآوردها را به شکلی نظام‌مند منحرف کند.",
+          "سرشماری اطلاعات همه اعضای جامعه را گردآوری می‌کند و معمولاً پرهزینه‌تر است.",
+          "داده کیفی دسته یا ویژگی را توصیف می‌کند و الزاماً مقدار عددی ندارد.",
+          "داده کمی مقدار عددی دارد و می‌تواند گسسته یا پیوسته باشد.",
+          "متغیر گسسته معمولاً از شمارش به دست می‌آید و مقدارهای جدا از هم دارد.",
+          "متغیر پیوسته می‌تواند در یک بازه هر مقدار حقیقی مجاز را بگیرد.",
+          "جدول فراوانی تعداد یا نسبت مشاهده‌های هر دسته یا مقدار را خلاصه می‌کند.",
+          "نمودار میله‌ای برای مقایسه دسته‌ها مناسب است.",
+          "نمودار هیستوگرام توزیع یک متغیر کمی را در بازه‌های پیوسته نشان می‌دهد.",
+          "نمودار جعبه‌ای میانه، چارک‌ها و گستره میان‌چارکی را خلاصه می‌کند.",
+          "میانگین مجموع داده‌ها تقسیم بر تعداد مشاهده‌هاست و به داده‌های دورافتاده حساس است.",
+          "میانه مقدار میانی داده‌های مرتب‌شده است و در برابر برخی دورافتاده‌ها مقاوم‌تر است.",
+          "نما مقداری است که بیشترین تکرار را دارد و ممکن است چندگانه باشد.",
+          "دامنه اختلاف بیشترین و کمترین مقدار مشاهده‌شده است.",
+          "واریانس پراکندگی داده‌ها را بر اساس فاصله مربع‌شده از میانگین توصیف می‌کند.",
+          "انحراف معیار ریشه دوم واریانس است و در واحد داده بیان می‌شود.",
+          "چارک‌ها داده‌های مرتب‌شده را به چهار بخش تقریبی تقسیم می‌کنند.",
+          "همبستگی جهت و شدت رابطه خطی میان دو متغیر را توصیف می‌کند.",
+          "همبستگی مثبت یعنی دو متغیر به‌طور معمول در یک جهت تغییر می‌کنند.",
+          "همبستگی منفی یعنی افزایش یک متغیر با کاهش دیگری همراه است.",
+          "همبستگی نزدیک صفر، نبود رابطه خطی قوی را نشان می‌دهد، نه لزوماً نبود هر نوع رابطه.",
+          "همبستگی به‌تنهایی رابطه علت و معلولی را اثبات نمی‌کند.",
+          "فضای نمونه مجموعه همه پیامدهای ممکن یک آزمایش تصادفی است.",
+          "رویداد زیرمجموعه‌ای از فضای نمونه است و ممکن است چند پیامد داشته باشد.",
+          "احتمال رویداد در مدل کلاسیک، نسبت پیامدهای مطلوب به پیامدهای هم‌احتمال کل است.",
+          "احتمال همواره بین صفر و یک قرار دارد.",
+          "متمم رویداد شامل پیامدهایی است که در آن رویداد قرار ندارند.",
+          "احتمال شرطی احتمال یک رویداد با دانستن وقوع رویداد دیگر است.",
+          "استقلال دو رویداد یعنی دانستن وقوع یکی احتمال دیگری را تغییر نمی‌دهد.",
+          "متغیر تصادفی به پیامدهای آزمایش عدد اختصاص می‌دهد.",
+          "توزیع احتمال، احتمال‌های متناظر با مقدارهای متغیر تصادفی را توصیف می‌کند.",
+          "قانون اعداد بزرگ توضیح می‌دهد میانگین نمونه‌های مستقل در شرایط مناسب به مقدار مورد انتظار نزدیک می‌شود.",
+          "استنباط آماری از نمونه برای نتیجه‌گیری محتاطانه درباره جامعه استفاده می‌کند.",
+          "فاصله اطمینان بازه‌ای از مقدارهای سازگار با روش نمونه‌گیری و سطح اطمینان تعیین‌شده است."
+        ],
+        "en": [
+          "Statistics is the science of collecting, organizing, summarizing, analyzing, and interpreting data.",
+          "Probability is the mathematical language used to describe uncertainty and the possibility of events.",
+          "A population is the complete set of people or cases relevant to a research question.",
+          "A sample is a subset of a population selected for study.",
+          "A sound sampling method aims to represent important characteristics of the population.",
+          "Random sampling uses a defined mechanism to determine the chance of selecting each population member.",
+          "Sampling bias can systematically distort estimates.",
+          "A census collects information from every population member and is often more costly.",
+          "Qualitative data describe categories or attributes and are not necessarily numerical.",
+          "Quantitative data are numerical and may be discrete or continuous.",
+          "A discrete variable commonly comes from counting and has separated possible values.",
+          "A continuous variable can take any permitted real value within an interval.",
+          "A frequency table summarizes the count or proportion of observations in each category or value.",
+          "A bar chart is useful for comparing categories.",
+          "A histogram displays the distribution of a quantitative variable across continuous intervals.",
+          "A box plot summarizes the median, quartiles, and interquartile range.",
+          "The mean is the sum of observations divided by their number and is sensitive to extreme values.",
+          "The median is the middle value of ordered data and is more resistant to some outliers.",
+          "The mode is the most frequently observed value and a dataset may have more than one mode.",
+          "The range is the difference between the largest and smallest observed values.",
+          "Variance describes spread using squared distances from the mean.",
+          "Standard deviation is the square root of variance and is expressed in the data's units.",
+          "Quartiles divide ordered data into four approximate sections.",
+          "Correlation describes the direction and strength of a linear relationship between two variables.",
+          "Positive correlation means two variables tend to change in the same direction.",
+          "Negative correlation means an increase in one variable tends to accompany a decrease in the other.",
+          "A correlation near zero indicates little linear association, not necessarily the absence of every relationship.",
+          "Correlation alone does not establish a causal relationship.",
+          "The sample space is the set of all possible outcomes of a random experiment.",
+          "An event is a subset of the sample space and may contain several outcomes.",
+          "In a classical model, probability is the ratio of favorable equally likely outcomes to all outcomes.",
+          "Probabilities always lie between zero and one.",
+          "The complement of an event contains outcomes that are not in that event.",
+          "Conditional probability is the probability of one event given that another event has occurred.",
+          "Two events are independent when knowing that one occurred does not change the probability of the other.",
+          "A random variable assigns numerical values to outcomes of an experiment.",
+          "A probability distribution describes the probabilities associated with values of a random variable.",
+          "The law of large numbers explains why averages of independent samples approach an expected value under suitable conditions.",
+          "Statistical inference uses sample information to make cautious conclusions about a population.",
+          "A confidence interval is a range produced by a sampling method with a stated confidence level."
+        ]
+      },
+      "example": {
+        "fa": "در یک نظرسنجی مدرسه‌ای، میانگین زمان مطالعه نمونه ممکن است برای برآورد جامعه دانش‌آموزان استفاده شود؛ اما نتیجه به روش انتخاب نمونه، نرخ پاسخ‌گویی و کیفیت پرسش‌ها وابسته است.",
+        "en": "In a school survey, the sample mean study time may be used to estimate the student population. The result nevertheless depends on the sampling method, response rate, and quality of the questions."
+      },
+      "learningObjectives": {
+        "fa": [
+          "جامعه، نمونه و روش‌های نمونه‌گیری را توضیح بده.",
+          "داده‌های کیفی و کمی و نمودارهای مناسب را تشخیص بده.",
+          "میانگین، میانه، نما و شاخص‌های پراکندگی را تفسیر کن.",
+          "احتمال، احتمال شرطی و استقلال را از هم متمایز کن.",
+          "محدودیت همبستگی و استنباط از نمونه را بیان کن."
+        ],
+        "en": [
+          "Explain populations, samples, and sampling methods.",
+          "Distinguish qualitative and quantitative data and select suitable displays.",
+          "Interpret the mean, median, mode, and measures of spread.",
+          "Distinguish probability, conditional probability, and independence.",
+          "State limitations of correlation and sample-based inference."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا نمونه‌گیری سوگیرانه می‌تواند نتیجه پژوهش را منحرف کند؟",
+          "میانه در چه شرایطی از میانگین مقاوم‌تر است؟",
+          "چرا همبستگی به‌تنهایی علت را اثبات نمی‌کند؟",
+          "احتمال شرطی چه اطلاعات اضافی در اختیار می‌گذارد؟"
+        ],
+        "en": [
+          "Why can biased sampling distort a research conclusion?",
+          "Under what conditions is the median more resistant than the mean?",
+          "Why does correlation alone not prove causation?",
+          "What additional information does conditional probability provide?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "از داده تا استنباط",
+          "en": "From Data to Inference"
+        },
+        "alt": {
+          "fa": "مسیر گردآوری داده، خلاصه‌سازی، تحلیل و استنباط",
+          "en": "A schematic path from data collection through summary and analysis to inference."
+        },
+        "caption": {
+          "fa": "استنباط از نمونه به جامعه با عدم قطعیت همراه است و باید روش انتخاب داده‌ها گزارش شود.",
+          "en": "Inference from a sample to a population is uncertain, so the data-selection method must be reported."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkZyb20gRGF0YSB0byBJbmZlcmVuY2U8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjExMiIgZm9udC1zaXplPSIxOCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPkluZmVyZW5jZSBmcm9tIGEgc2FtcGxlIHRvIGEgcG9wdWxhdGlvbiBpcyB1bmNlcnRhaW4sIHNvIHRoZSBkYXRhLXNlbGVjdGlvbiBtZXRob2QgbXVzdCBiZSByZXBvcnRlZC48L3RleHQ+PHJlY3QgeD0iMjguMCIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTguMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI1OC4wIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjE8L3RleHQ+PHRleHQgeD0iMTM5LjIiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+Q29sbGVjdDwvdGV4dD48cGF0aCBkPSJNMjUyLjUgMjA5IEgyNjQuNSBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjI2OC41IiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIyOTguNSIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSIyOTguNSIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4yPC90ZXh0Pjx0ZXh0IHg9IjM3OS44IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlN1bW1hcml6ZTwvdGV4dD48cGF0aCBkPSJNNDkzLjAgMjA5IEg1MDUuMCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjUwOS4wIiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1MzkuMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI1MzkuMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4zPC90ZXh0Pjx0ZXh0IHg9IjYyMC4yIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkFuYWx5emU8L3RleHQ+PHBhdGggZD0iTTczMy41IDIwOSBINzQ1LjUgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI3NDkuNSIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNzc5LjUiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNzc5LjUiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI4NjAuOCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5JbmZlcjwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMzQwIiBmb250LXNpemU9IjE2IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIOKAoiBDb25jZXB0dWFsIGxlYXJuaW5nIGRpYWdyYW08L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-introductory-statistics-2e",
+        "openstax-contemporary-mathematics",
+        "nctm-principles-standards"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "openstax-precalculus-2e",
+      "authors": "Jay Abramson et al.",
+      "year": 2021,
+      "title": "Precalculus 2e",
+      "type": "Open textbook",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/details/books/precalculus-2e",
+      "supports": [
+        "number systems",
+        "algebra",
+        "functions",
+        "graphs",
+        "geometry",
+        "trigonometry"
+      ]
+    },
+    {
+      "id": "openstax-calculus-volume-1",
+      "authors": "Gilbert Strang and Edwin Herman",
+      "year": 2016,
+      "title": "Calculus Volume 1",
+      "type": "Open textbook",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/details/books/calculus-volume-1",
+      "supports": [
+        "limits",
+        "continuity",
+        "differentiation",
+        "mathematical modeling"
+      ]
+    },
+    {
+      "id": "openstax-introductory-statistics-2e",
+      "authors": "Barbara Illowsky and Susan Dean",
+      "year": 2023,
+      "title": "Introductory Statistics 2e",
+      "type": "Open textbook",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/details/books/introductory-statistics-2e",
+      "supports": [
+        "data",
+        "descriptive statistics",
+        "probability",
+        "statistical inference"
+      ]
+    },
+    {
+      "id": "openstax-contemporary-mathematics",
+      "authors": "OpenStax authors",
+      "year": 2021,
+      "title": "Contemporary Mathematics",
+      "type": "Open textbook",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/details/books/contemporary-mathematics",
+      "supports": [
+        "quantitative reasoning",
+        "mathematical communication",
+        "applications"
+      ]
+    },
+    {
+      "id": "nctm-principles-standards",
+      "authors": "National Council of Teachers of Mathematics",
+      "year": 2000,
+      "title": "Principles and Standards for School Mathematics",
+      "type": "Professional standards",
+      "publisher": "NCTM",
+      "url": "https://www.nctm.org/Standards-and-Positions/Principles-and-Standards/",
+      "supports": [
+        "mathematical reasoning",
+        "problem solving",
+        "representation",
+        "communication"
+      ]
+    }
+  ],
+  "editorialNotes": {
+    "fa": [
+      "این فایل دسته دوم دانشنامه عمومی و مطابق شناسه‌های نقشه راه ریاضیات و آمار تدوین شده است.",
+      "هر یک از هشت مقاله دقیقاً ۴۰ واحد محتوایی فارسی و ۴۰ واحد محتوایی انگلیسی دارد.",
+      "مثال‌ها آموزشی‌اند و برای نشان‌دادن کاربرد مفاهیم طراحی شده‌اند؛ در مسئله واقعی باید فرض‌ها و واحدها بررسی شوند.",
+      "نمودارهای SVG درون JSON جاسازی شده‌اند تا انتشار این دسته به فایل تصویری جداگانه نیاز نداشته باشد.",
+      "محتوا بازنویسی مفهومی منابع آموزشی معتبر است و جایگزین کتاب درسی یا دوره تخصصی نیست."
+    ],
+    "en": [
+      "This is the second general encyclopedia category and follows the Mathematics and Statistics roadmap identifiers.",
+      "Each of the eight articles contains exactly 40 Persian and 40 English content units.",
+      "Examples are educational illustrations; real applications require checking assumptions and units.",
+      "SVG diagrams are embedded in the JSON so this category requires no separate image files.",
+      "Content is an original conceptual paraphrase of reliable educational sources and does not replace textbooks or specialist courses."
+    ]
+  }
+}

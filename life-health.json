@@ -1,0 +1,1392 @@
+{
+  "schemaVersion": "1.0.0",
+  "packId": "life-health-v1",
+  "categoryId": "life-health",
+  "category": {
+    "title": {
+      "fa": "علوم زیستی و سلامت",
+      "en": "Life Sciences & Health"
+    },
+    "description": {
+      "fa": "نگاهی علمی به سلول، ژنتیک، بدن انسان، ایمنی، ریزاندامگان، تغذیه، خواب و سلامت جمعیت.",
+      "en": "An evidence-informed overview of cells, genetics, the human body, immunity, microorganisms, nutrition, sleep, and population health."
+    },
+    "icon": "🧬"
+  },
+  "editorialStandard": {
+    "contentLanguages": [
+      "fa",
+      "en"
+    ],
+    "unitsPerArticlePerLanguage": 40,
+    "articlePurpose": {
+      "fa": "آشنایی میان‌رشته‌ای و ساختن بنیان مفهومی؛ نه جایگزین آموزش تخصصی.",
+      "en": "Interdisciplinary orientation and conceptual foundations; not a substitute for specialist instruction."
+    },
+    "contentPrinciples": [
+      "evidence-informed",
+      "original-paraphrase",
+      "conceptual-accuracy",
+      "limitations-explicit",
+      "bilingual-equivalence"
+    ]
+  },
+  "articles": [
+    {
+      "id": "human-cell-biology",
+      "title": {
+        "fa": "زیست‌شناسی سلول انسانی",
+        "en": "Human Cell Biology"
+      },
+      "description": {
+        "fa": "بررسی ساختار و کارکرد سلول‌های انسانی، غشای سلولی، اندامک‌ها، تولید انرژی، ارتباط سلولی و حفظ هم‌ایستایی.",
+        "en": "An introduction to the structure and function of human cells, membranes, organelles, energy conversion, cell communication, and homeostasis."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "سلول کوچک‌ترین واحد زنده‌ای است که می‌تواند مجموعه‌ای از فرایندهای حیاتی را انجام دهد.",
+          "بدن انسان از سلول‌های فراوانی تشکیل شده که در بافت‌ها و اندام‌ها سازمان می‌یابند.",
+          "بیشتر سلول‌های انسانی ساختاری یوکاریوتی دارند و ماده ژنتیکی اصلی آن‌ها در هسته قرار دارد.",
+          "غشای پلاسمایی مرزی انتخاب‌پذیر میان سلول و محیط بیرون ایجاد می‌کند.",
+          "غشای سلولی از دولایه فسفولیپیدی و مجموعه‌ای از پروتئین‌ها ساخته شده است.",
+          "پروتئین‌های غشایی در انتقال مواد، دریافت پیام و شناسایی سلول نقش دارند.",
+          "انتشار حرکت خالص ذرات از ناحیه غلظت بیشتر به کمتر است.",
+          "اسمز به حرکت خالص آب از غشای انتخاب‌پذیر در پاسخ به اختلاف پتانسیل آب گفته می‌شود.",
+          "انتقال فعال می‌تواند مواد را برخلاف شیب غلظت جابه‌جا کند و به انرژی نیاز دارد.",
+          "سیتوپلاسم فضای داخلی سلول به‌جز هسته را شامل می‌شود و محل بسیاری از واکنش‌هاست.",
+          "هسته DNA را نگهداری می‌کند و در تنظیم فعالیت ژن‌ها نقش مرکزی دارد.",
+          "هسته‌چه در ساخت اجزای ریبوزوم مشارکت می‌کند.",
+          "ریبوزوم‌ها محل ساخته‌شدن زنجیره‌های پروتئینی بر اساس پیام RNA هستند.",
+          "شبکه آندوپلاسمی زبر به دلیل حضور ریبوزوم‌ها در ساخت و پردازش برخی پروتئین‌ها مشارکت دارد.",
+          "شبکه آندوپلاسمی صاف در ساخت چربی‌ها، ذخیره کلسیم و فرایندهای سم‌زدایی نقش دارد.",
+          "دستگاه گلژی پروتئین‌ها و لیپیدها را اصلاح، دسته‌بندی و برای مقصد مناسب بسته‌بندی می‌کند.",
+          "میتوکندری از راه تنفس سلولی بخش بزرگی از ATP موردنیاز سلول را تولید می‌کند.",
+          "ATP مولکولی است که انتقال انرژی قابل استفاده در واکنش‌های سلولی را ممکن می‌سازد.",
+          "لیزوزوم‌ها آنزیم‌هایی دارند که در تجزیه مواد و بازیافت اجزای سلولی مشارکت می‌کنند.",
+          "اسکلت سلولی به حفظ شکل، جابه‌جایی درون‌سلولی و حرکت برخی سلول‌ها کمک می‌کند.",
+          "ریزپرزها سطح غشا را برای جذب بیشتر افزایش می‌دهند.",
+          "مژک‌ها در برخی سلول‌ها حرکت مایع یا ذرات را در امتداد سطح سلول تسهیل می‌کنند.",
+          "سلول‌ها با پیام‌های شیمیایی و تماس مستقیم با یکدیگر ارتباط برقرار می‌کنند.",
+          "گیرنده‌های سلولی پیام‌های بیرونی را دریافت و مسیرهای پاسخ درون‌سلولی را فعال می‌کنند.",
+          "تخصص‌یافتگی سلول یعنی ساختار و فعالیت آن با وظیفه خاصی سازگار می‌شود.",
+          "سلول‌های عصبی برای دریافت و انتقال پیام تخصص یافته‌اند.",
+          "سلول‌های ماهیچه‌ای برای تولید نیرو و انقباض سازگار شده‌اند.",
+          "سلول‌های پوششی سطوح بدن را می‌پوشانند و در حفاظت یا جذب مشارکت می‌کنند.",
+          "سلول‌های خونی وظایفی مانند انتقال اکسیژن، دفاع و انعقاد را بر عهده دارند.",
+          "چرخه سلولی مراحل رشد، همانندسازی DNA و تقسیم سلول را سازمان می‌دهد.",
+          "میتوز هسته را به دو هسته با مجموعه کروموزومی مشابه تقسیم می‌کند.",
+          "سیتوکینز معمولاً پس از تقسیم هسته، سیتوپلاسم را میان سلول‌های دختر جدا می‌کند.",
+          "تمایز سلولی سبب می‌شود سلول‌های دارای ژنوم مشابه، ساختار و عملکرد متفاوت پیدا کنند.",
+          "مرگ برنامه‌ریزی‌شده سلولی به حذف کنترل‌شده سلول‌های آسیب‌دیده یا غیرضروری کمک می‌کند.",
+          "هم‌ایستایی سلولی به حفظ شرایط داخلی در محدوده‌های سازگار با فعالیت طبیعی اشاره دارد.",
+          "کمبود اکسیژن، تغییر دما یا اختلال در مواد غذایی می‌تواند عملکرد سلول را تغییر دهد.",
+          "سلول‌ها بافت‌ها را می‌سازند و بافت‌ها در سازمان‌یابی اندام‌ها مشارکت می‌کنند.",
+          "تصویرهای میکروسکوپی نمایشی محدود از سلول‌اند و به روش رنگ‌آمیزی و بزرگ‌نمایی وابسته‌اند.",
+          "اندازه سلول با میکرومتر سنجیده می‌شود و مقیاس تصویری باید هنگام مشاهده بررسی شود.",
+          "دانش سلولی برای فهم فیزیولوژی، ژنتیک، ایمنی‌شناسی و زیست‌پزشکی پایه‌ای است."
+        ],
+        "en": [
+          "A cell is the smallest living unit capable of carrying out a coordinated set of life processes.",
+          "The human body contains many cells organized into tissues and organs.",
+          "Most human cells are eukaryotic, with their primary genetic material housed in a nucleus.",
+          "The plasma membrane creates a selectively permeable boundary between the cell and its surroundings.",
+          "The cell membrane consists of a phospholipid bilayer with many associated proteins.",
+          "Membrane proteins participate in transport, signal reception, and cell recognition.",
+          "Diffusion is the net movement of particles from a region of higher concentration to lower concentration.",
+          "Osmosis is the net movement of water across a selectively permeable membrane in response to water-potential differences.",
+          "Active transport can move substances against a concentration gradient and requires energy.",
+          "The cytoplasm includes the internal cell region outside the nucleus and hosts many reactions.",
+          "The nucleus stores DNA and has a central role in regulating cell activity.",
+          "The nucleolus contributes to the production of ribosomal components.",
+          "Ribosomes build protein chains using information carried by RNA.",
+          "The rough endoplasmic reticulum participates in the production and processing of many proteins.",
+          "The smooth endoplasmic reticulum contributes to lipid synthesis, calcium storage, and detoxification processes.",
+          "The Golgi apparatus modifies, sorts, and packages proteins and lipids for appropriate destinations.",
+          "Mitochondria produce much of the ATP used by cells through cellular respiration.",
+          "ATP is a molecule that enables the transfer of usable energy in cellular reactions.",
+          "Lysosomes contain enzymes involved in breaking down materials and recycling cellular components.",
+          "The cytoskeleton helps maintain cell shape, support internal transport, and enable some forms of movement.",
+          "Microvilli increase membrane surface area and can improve absorptive capacity.",
+          "Cilia in some cells help move fluid or particles along the cell surface.",
+          "Cells communicate through chemical signals and direct contact.",
+          "Cell receptors receive external signals and activate response pathways inside the cell.",
+          "Cell specialization means that a cell's structure and activity are adapted to particular functions.",
+          "Neurons are specialized to receive and transmit signals.",
+          "Muscle cells are adapted to generate force and contract.",
+          "Epithelial cells cover body surfaces and participate in protection or absorption.",
+          "Blood cells carry out functions such as oxygen transport, defense, and clotting.",
+          "The cell cycle organizes growth, DNA replication, and cell division.",
+          "Mitosis divides the nucleus into two nuclei with similar chromosome sets.",
+          "Cytokinesis usually separates the cytoplasm between daughter cells after nuclear division.",
+          "Cell differentiation allows cells with similar genomes to develop different structures and functions.",
+          "Programmed cell death helps remove damaged or unnecessary cells in a controlled way.",
+          "Cellular homeostasis refers to maintaining internal conditions within ranges compatible with normal activity.",
+          "Low oxygen, temperature changes, or altered nutrient availability can affect cell function.",
+          "Cells form tissues, and tissues contribute to the organization of organs.",
+          "Microscope images are limited views of cells and depend on staining methods and magnification.",
+          "Cell size is often measured in micrometres, so image scale should be checked when observing specimens.",
+          "Cell biology provides foundations for physiology, genetics, immunology, and biomedical science."
+        ]
+      },
+      "example": {
+        "fa": "در یک سلول پوششی روده، ریزپرزها سطح تماس با محتویات روده را افزایش می‌دهند. غشای انتخاب‌پذیر و پروتئین‌های انتقال‌دهنده به جذب مواد کمک می‌کنند؛ این نمونه نشان می‌دهد شکل سلول با کارکرد آن مرتبط است.",
+        "en": "In an intestinal epithelial cell, microvilli increase the surface area exposed to intestinal contents. The selective membrane and transport proteins support absorption, illustrating how cell structure relates to function."
+      },
+      "learningObjectives": {
+        "fa": [
+          "اجزای اصلی سلول یوکاریوتی و وظیفه آن‌ها را توضیح بده.",
+          "انتشار، اسمز و انتقال فعال را مقایسه کن.",
+          "نقش اندامک‌ها در ساخت پروتئین و تولید انرژی را بیان کن.",
+          "تخصص‌یافتگی و ارتباط سلولی را با مثال توضیح بده.",
+          "میتوز، تمایز و هم‌ایستایی سلولی را از هم متمایز کن."
+        ],
+        "en": [
+          "Explain the main components of a eukaryotic cell and their functions.",
+          "Compare diffusion, osmosis, and active transport.",
+          "Describe organelle roles in protein production and energy conversion.",
+          "Explain cell specialization and communication with examples.",
+          "Distinguish mitosis, differentiation, and cellular homeostasis."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا غشای پلاسمایی انتخاب‌پذیر نامیده می‌شود؟",
+          "تفاوت انتقال فعال و انتشار چیست؟",
+          "ریبوزوم و دستگاه گلژی در مسیر تولید و ارسال پروتئین چه نقش‌هایی دارند؟",
+          "چرا سلول‌های دارای DNA مشابه می‌توانند کارکردهای متفاوت داشته باشند؟"
+        ],
+        "en": [
+          "Why is the plasma membrane described as selectively permeable?",
+          "How does active transport differ from diffusion?",
+          "What roles do ribosomes and the Golgi apparatus play in protein production and delivery?",
+          "Why can cells with similar DNA perform different functions?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "سازمان درونی سلول",
+          "en": "Organization Inside a Cell"
+        },
+        "alt": {
+          "fa": "نمایش شماتیک ارتباط غشا، اندامک‌ها، انرژی و کارکرد سلول",
+          "en": "A schematic connecting the membrane, organelles, energy, and cell functions."
+        },
+        "caption": {
+          "fa": "اندامک‌ها در یک شبکه هماهنگ کار می‌کنند؛ تصویر مقیاس واقعی و جایگاه دقیق همه ساختارها را نشان نمی‌دهد.",
+          "en": "Organelles operate in a coordinated network; the diagram does not show real scale or every exact location."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPk9yZ2FuaXphdGlvbiBJbnNpZGUgYSBDZWxsPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIxMTIiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5PcmdhbmVsbGVzIG9wZXJhdGUgaW4gYSBjb29yZGluYXRlZCBuZXR3b3JrOyB0aGUgZGlhZ3JhbSBkb2VzIG5vdCBzaG93IHJlYWwgc2NhbGUgb3IgZXZlcnkgZXhhY3QgbG9jYXRpb24uPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzNGQzOTkiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjU4LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzRkMzk5Ii8+PHRleHQgeD0iNTguMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjEzOS4yIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPk1lbWJyYW5lPC90ZXh0PjxwYXRoIGQ9Ik0yNTIuNSAyMDkgSDI2NC41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjY4LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzNGQzOTkiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjI5OC41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM0ZDM5OSIvPjx0ZXh0IHg9IjI5OC41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzc5LjgiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+T3JnYW5lbGxlczwvdGV4dD48cGF0aCBkPSJNNDkzLjAgMjA5IEg1MDUuMCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjUwOS4wIiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzRkMzk5IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1MzkuMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzNGQzOTkiLz48dGV4dCB4PSI1MzkuMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4zPC90ZXh0Pjx0ZXh0IHg9IjYyMC4yIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkFUUCBhbmQgZW5lcmd5PC90ZXh0PjxwYXRoIGQ9Ik03MzMuNSAyMDkgSDc0NS41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzQ5LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzNGQzOTkiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9Ijc3OS41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM0ZDM5OSIvPjx0ZXh0IHg9Ijc3OS41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjQ8L3RleHQ+PHRleHQgeD0iODYwLjgiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+Q2VsbCByZXNwb25zZTwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMzQwIiBmb250LXNpemU9IjE2IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIOKAoiBDb25jZXB0dWFsIGxlYXJuaW5nIGRpYWdyYW08L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-biology-2e",
+        "openstax-anatomy-physiology-2e"
+      ]
+    },
+    {
+      "id": "dna-gene-expression",
+      "title": {
+        "fa": "DNA و بیان ژن",
+        "en": "DNA and Gene Expression"
+      },
+      "description": {
+        "fa": "بررسی ساختار DNA، ژن و کروموزوم، همانندسازی، رونویسی، ترجمه، تنظیم بیان ژن و ارتباط اطلاعات ژنتیکی با ویژگی‌های سلول.",
+        "en": "An introduction to DNA structure, genes and chromosomes, replication, transcription, translation, gene regulation, and the relationship between genetic information and cell traits."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "DNA مولکولی است که بخش بزرگی از اطلاعات وراثتی سلول‌های انسانی را ذخیره می‌کند.",
+          "ساختار DNA از دو رشته مکمل تشکیل شده که مارپیچ دوگانه می‌سازند.",
+          "هر نوکلئوتید DNA از قند دئوکسی‌ریبوز، گروه فسفات و یک باز نیتروژنی ساخته می‌شود.",
+          "چهار باز DNA آدنین، تیمین، سیتوزین و گوانین هستند.",
+          "آدنین معمولاً با تیمین و سیتوزین با گوانین جفت می‌شود.",
+          "ترتیب بازها اطلاعاتی را رمزگذاری می‌کند که می‌تواند در ساخت RNA یا پروتئین نقش داشته باشد.",
+          "ژن بخشی از DNA است که محصول کارکردی مانند RNA یا پروتئین را رمزگذاری یا تنظیم می‌کند.",
+          "ژنوم مجموعه کامل ماده ژنتیکی یک جاندار است.",
+          "در سلول‌های انسانی، DNA هسته‌ای در کروموزوم‌ها سازمان می‌یابد و DNA میتوکندریایی نیز وجود دارد.",
+          "کروموزوم شامل DNA و پروتئین‌هایی است که بسته‌بندی و تنظیم آن را ممکن می‌کنند.",
+          "آلل‌ها شکل‌های متفاوتی از یک جایگاه ژنی هستند.",
+          "ویژگی‌ها می‌توانند از تعامل چندین ژن و محیط حاصل شوند.",
+          "همانندسازی DNA پیش از تقسیم سلولی، نسخه‌ای از ماده ژنتیکی ایجاد می‌کند.",
+          "در همانندسازی، هر رشته قدیمی الگویی برای ساخت رشته مکمل جدید است.",
+          "آنزیم‌ها در بازکردن مارپیچ، افزودن نوکلئوتید و اتصال قطعات نقش دارند.",
+          "دقت همانندسازی با جفت‌شدن مکمل و سازوکارهای بازبینی افزایش می‌یابد.",
+          "جهش تغییر در توالی DNA است و می‌تواند پیامدهای متفاوتی داشته باشد.",
+          "همه جهش‌ها زیان‌آور نیستند؛ برخی بی‌اثر، برخی سودمند در محیط خاص و برخی زیان‌آورند.",
+          "رونویسی فرایندی است که در آن اطلاعات یک بخش DNA به RNA منتقل می‌شود.",
+          "در سلول یوکاریوتی، رونویسی بسیاری از ژن‌ها در هسته انجام می‌شود.",
+          "RNA از قند ریبوز و بازهای A، U، C و G ساخته شده است.",
+          "در RNA، اوراسیل معمولاً جایگزین تیمین می‌شود.",
+          "RNA پیام‌رسان اطلاعات لازم برای ساخت پروتئین را به ریبوزوم می‌رساند.",
+          "RNA ناقل اسیدهای آمینه مناسب را در فرایند ترجمه جابه‌جا می‌کند.",
+          "RNA ریبوزومی بخشی ساختاری و عملکردی از ریبوزوم است.",
+          "ترجمه فرایندی است که توالی رمزهای RNA را به توالی اسیدهای آمینه تبدیل می‌کند.",
+          "هر سه نوکلئوتید متوالی در RNA پیام‌رسان معمولاً یک کدون را تشکیل می‌دهند.",
+          "کدون‌ها با کمک RNA ناقل و ریبوزوم به اسیدهای آمینه مرتبط می‌شوند.",
+          "پروتئین ساخته‌شده ممکن است تاخورده و اصلاح شود تا عملکرد مناسب پیدا کند.",
+          "بیان ژن به روشن‌شدن، خاموش‌شدن و میزان فعالیت ژن در سلول اشاره دارد.",
+          "سلول‌های متفاوت می‌توانند DNA مشابه داشته باشند اما مجموعه ژن‌های متفاوتی را فعال کنند.",
+          "تنظیم ژن در سطوح کروماتین، رونویسی، پردازش RNA، ترجمه و پس از ترجمه رخ می‌دهد.",
+          "عوامل رونویسی می‌توانند به توالی‌های DNA متصل شوند و فعالیت ژن را تغییر دهند.",
+          "نشان‌گذاری‌های اپی‌ژنتیکی می‌توانند دسترسی به DNA را تغییر دهند، بی‌آنکه توالی بازها عوض شود.",
+          "محیط، پیام‌های سلولی و مرحله رشد می‌توانند الگوی بیان ژن را تحت تأثیر قرار دهند.",
+          "در جانداران پروکاریوتی و یوکاریوتی، زمان و مکان رونویسی و ترجمه تفاوت‌هایی دارد.",
+          "اطلاعات ژنتیکی به‌تنهایی همه ویژگی‌های پیچیده را تعیین نمی‌کند و برهم‌کنش‌ها مهم‌اند.",
+          "آزمایش‌های ژنتیکی باید با توجه به هدف، محدودیت روش و حریم خصوصی تفسیر شوند.",
+          "نمودارهای مسیر DNA به RNA و پروتئین، خلاصه آموزشی‌اند و تمام استثناها را نشان نمی‌دهند.",
+          "فهم DNA و بیان ژن پایه‌ای برای ژنتیک، زیست‌فناوری و پزشکی مولکولی است."
+        ],
+        "en": [
+          "DNA is a molecule that stores much of the hereditary information in human cells.",
+          "DNA consists of two complementary strands arranged as a double helix.",
+          "Each DNA nucleotide contains deoxyribose sugar, a phosphate group, and a nitrogenous base.",
+          "The four DNA bases are adenine, thymine, cytosine, and guanine.",
+          "Adenine usually pairs with thymine, while cytosine pairs with guanine.",
+          "The order of bases encodes information that can contribute to RNA or protein production.",
+          "A gene is a segment of DNA that encodes or regulates a functional product such as RNA or protein.",
+          "The genome is the complete set of genetic material in an organism.",
+          "In human cells, nuclear DNA is organized into chromosomes, and mitochondrial DNA is also present.",
+          "A chromosome contains DNA and proteins that enable its packaging and regulation.",
+          "Alleles are different forms of a gene at a particular locus.",
+          "Traits may result from interactions among multiple genes and environmental influences.",
+          "DNA replication produces a copy of genetic material before cell division.",
+          "During replication, each original strand serves as a template for a new complementary strand.",
+          "Enzymes help unwind the helix, add nucleotides, and join newly made fragments.",
+          "Complementary base pairing and proofreading mechanisms improve replication accuracy.",
+          "A mutation is a change in a DNA sequence and can have different consequences.",
+          "Not all mutations are harmful; some are neutral, some may be beneficial in a particular environment, and others may be harmful.",
+          "Transcription is the process of transferring information from a DNA region into RNA.",
+          "In eukaryotic cells, transcription of many genes takes place in the nucleus.",
+          "RNA is built from ribose sugar and the bases A, U, C, and G.",
+          "In RNA, uracil usually replaces thymine.",
+          "Messenger RNA carries information needed for protein production to a ribosome.",
+          "Transfer RNA brings appropriate amino acids into the translation process.",
+          "Ribosomal RNA is a structural and functional component of ribosomes.",
+          "Translation converts the sequence of RNA codons into a sequence of amino acids.",
+          "Each group of three consecutive nucleotides in messenger RNA generally forms a codon.",
+          "Codons are matched with amino acids through transfer RNA and the ribosome.",
+          "A newly produced protein may fold and undergo modifications to become functional.",
+          "Gene expression refers to whether and how strongly a gene is active in a cell.",
+          "Different cell types can share similar DNA while activating different sets of genes.",
+          "Gene regulation occurs at chromatin, transcriptional, RNA-processing, translational, and post-translational levels.",
+          "Transcription factors can bind DNA sequences and alter gene activity.",
+          "Epigenetic marks can change DNA accessibility without changing the base sequence itself.",
+          "Environmental conditions, cell signals, and developmental stages can influence gene-expression patterns.",
+          "The timing and location of transcription and translation differ between prokaryotes and eukaryotes.",
+          "Genetic information alone does not determine every complex trait; interactions also matter.",
+          "Genetic tests should be interpreted in light of their purpose, method limitations, and privacy considerations.",
+          "The DNA-to-RNA-to-protein diagram is a teaching summary and does not display every exception.",
+          "Understanding DNA and gene expression provides a foundation for genetics, biotechnology, and molecular medicine."
+        ]
+      },
+      "example": {
+        "fa": "در سلول‌های ماهیچه‌ای و عصبی بسیاری از ژن‌های مشترک وجود دارند، اما الگوی بیان آن‌ها متفاوت است. همین تفاوت در تولید RNA و پروتئین‌ها به شکل‌گیری ساختار و کارکرد تخصصی هر سلول کمک می‌کند.",
+        "en": "Muscle and nerve cells share many genes, yet their patterns of gene expression differ. These differences in RNA and protein production help establish each cell type’s specialized structure and function."
+      },
+      "learningObjectives": {
+        "fa": [
+          "ساختار نوکلئوتید و جفت‌شدن بازهای DNA را توضیح بده.",
+          "تفاوت ژن، آلل، کروموزوم و ژنوم را بیان کن.",
+          "همانندسازی، رونویسی و ترجمه را از هم متمایز کن.",
+          "نقش RNA پیام‌رسان، ناقل و ریبوزومی را توضیح بده.",
+          "تنظیم بیان ژن و اثر عوامل محیطی را به‌صورت مفهومی شرح بده."
+        ],
+        "en": [
+          "Explain nucleotide structure and complementary DNA base pairing.",
+          "Distinguish a gene, allele, chromosome, and genome.",
+          "Differentiate replication, transcription, and translation.",
+          "Describe the roles of messenger, transfer, and ribosomal RNA.",
+          "Explain gene regulation and environmental influences conceptually."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا رشته‌های DNA مکمل یکدیگرند؟",
+          "تفاوت رونویسی و ترجمه چیست؟",
+          "چگونه سلول‌های بدن با DNA مشابه، پروتئین‌های متفاوت تولید می‌کنند؟",
+          "جهش چرا لزوماً به معنای بیماری یا پیامد زیان‌آور نیست؟"
+        ],
+        "en": [
+          "Why are DNA strands complementary to one another?",
+          "How do transcription and translation differ?",
+          "How can body cells with similar DNA produce different proteins?",
+          "Why does a mutation not necessarily cause disease or a harmful outcome?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "مسیر ساده اطلاعات ژنتیکی",
+          "en": "A Simplified Flow of Genetic Information"
+        },
+        "alt": {
+          "fa": "نمایش آموزشی ارتباط DNA، RNA و پروتئین",
+          "en": "An educational diagram connecting DNA, RNA, and protein."
+        },
+        "caption": {
+          "fa": "این مدل مسیر رایج بیان ژن را خلاصه می‌کند؛ همه ژن‌ها الزاماً پروتئین رمزگذاری نمی‌کنند.",
+          "en": "This model summarizes a common gene-expression pathway; not every gene encodes a protein."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkEgU2ltcGxpZmllZCBGbG93IG9mIEdlbmV0aWMgSW5mb3JtYXRpb248L3RleHQ+PHRleHQgeD0iNTAiIHk9IjExMiIgZm9udC1zaXplPSIxOCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlRoaXMgbW9kZWwgc3VtbWFyaXplcyBhIGNvbW1vbiBnZW5lLWV4cHJlc3Npb24gcGF0aHdheTsgbm90IGV2ZXJ5IGdlbmUgZW5jb2RlcyBhIHByb3RlaW4uPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzNGQzOTkiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjU4LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzRkMzk5Ii8+PHRleHQgeD0iNTguMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjEzOS4yIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkROQTwvdGV4dD48cGF0aCBkPSJNMjUyLjUgMjA5IEgyNjQuNSBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjI2OC41IiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzRkMzk5IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIyOTguNSIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzNGQzOTkiLz48dGV4dCB4PSIyOTguNSIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4yPC90ZXh0Pjx0ZXh0IHg9IjM3OS44IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlRyYW5zY3JpcHRpb248L3RleHQ+PHBhdGggZD0iTTQ5My4wIDIwOSBINTA1LjAgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI1MDkuMCIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM0ZDM5OSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTM5LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzRkMzk5Ii8+PHRleHQgeD0iNTM5LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI2MjAuMiIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5STkE8L3RleHQ+PHBhdGggZD0iTTczMy41IDIwOSBINzQ1LjUgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI3NDkuNSIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM0ZDM5OSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNzc5LjUiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzRkMzk5Ii8+PHRleHQgeD0iNzc5LjUiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI4NjAuOCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5UcmFuc2xhdGlvbiAvIHByb3RlaW48L3RleHQ+PHRleHQgeD0iNTAiIHk9IjM0MCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSDigKIgQ29uY2VwdHVhbCBsZWFybmluZyBkaWFncmFtPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-biology-2e",
+        "openstax-gene-regulation"
+      ]
+    },
+    {
+      "id": "human-body-systems",
+      "title": {
+        "fa": "دستگاه‌های بدن انسان",
+        "en": "Human Body Systems"
+      },
+      "description": {
+        "fa": "مروری یکپارچه بر دستگاه‌های اصلی بدن انسان، همکاری اندام‌ها و نقش بازخورد در حفظ هم‌ایستایی و پاسخ به نیازهای بدن.",
+        "en": "An integrated overview of the major human body systems, organ cooperation, and feedback processes that maintain homeostasis and respond to the body’s needs."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "بدن انسان سامانه‌ای سازمان‌یافته از سلول‌ها، بافت‌ها، اندام‌ها و دستگاه‌های هماهنگ است.",
+          "دستگاه اسکلتی از استخوان‌ها و مفاصل تشکیل شده و پشتیبانی و حفاظت فراهم می‌کند.",
+          "اسکلت همراه با ماهیچه‌ها در حرکت و حفظ وضعیت بدن مشارکت دارد.",
+          "دستگاه ماهیچه‌ای با انقباض عضله‌های اسکلتی، صاف و قلبی نیرو تولید می‌کند.",
+          "دستگاه عصبی پیام‌های الکتریکی و شیمیایی را برای ارتباط سریع و هماهنگی به کار می‌گیرد.",
+          "مغز و نخاع دستگاه عصبی مرکزی را تشکیل می‌دهند.",
+          "اعصاب محیطی پیام‌ها را میان دستگاه عصبی مرکزی و بخش‌های بدن جابه‌جا می‌کنند.",
+          "دستگاه درون‌ریز با هورمون‌ها فعالیت اندام‌ها را در بازه‌های زمانی متفاوت تنظیم می‌کند.",
+          "غده‌های درون‌ریز هورمون‌ها را به مایع میان‌بافتی و سپس خون آزاد می‌کنند.",
+          "دستگاه گردش خون از قلب، خون و رگ‌ها برای جابه‌جایی مواد استفاده می‌کند.",
+          "قلب با انقباض هماهنگ، خون را در گردش ریوی و عمومی به حرکت درمی‌آورد.",
+          "سرخرگ‌ها خون را از قلب دور می‌کنند و سیاهرگ‌ها آن را به قلب بازمی‌گردانند.",
+          "مویرگ‌ها محل مهم تبادل گازها، مواد غذایی و فرآورده‌های زائد با بافت‌ها هستند.",
+          "دستگاه تنفس اکسیژن را وارد بدن و دی‌اکسیدکربن را از آن خارج می‌کند.",
+          "تبادل گاز در آلوئول‌های ریه و در امتداد سطوح نازک میان هوا و خون رخ می‌دهد.",
+          "حرکت دیافراگم و ماهیچه‌های بین‌دنده‌ای به تهویه ریه کمک می‌کند.",
+          "دستگاه گوارش غذا را به مولکول‌های قابل جذب تبدیل می‌کند.",
+          "بخش عمده جذب مواد غذایی در روده باریک انجام می‌شود.",
+          "روده بزرگ در جذب آب و شکل‌گیری مدفوع نقش دارد.",
+          "کبد در پردازش مواد، تولید صفرا و چندین کارکرد متابولیکی مشارکت می‌کند.",
+          "دستگاه ادراری خون را پالایش و به تنظیم آب، یون‌ها و تعادل اسید و باز کمک می‌کند.",
+          "کلیه‌ها واحدهای عملکردی به نام نفرون دارند که در تشکیل ادرار مشارکت می‌کنند.",
+          "دستگاه لنفاوی مایع میان‌بافتی را به گردش خون بازمی‌گرداند و در دفاع ایمنی نقش دارد.",
+          "دستگاه تولیدمثل سلول‌های جنسی و هورمون‌های مرتبط با تولیدمثل را فراهم می‌کند.",
+          "پوست و ضمائم آن دستگاه پوششی را می‌سازند و سد محافظ بدن محسوب می‌شوند.",
+          "دستگاه پوششی در تنظیم دما، حس و کاهش از دست‌رفتن آب مشارکت دارد.",
+          "هر دستگاه وظایف اختصاصی دارد، اما عملکرد آن از دستگاه‌های دیگر جدا نیست.",
+          "هم‌ایستایی به حفظ شرایط داخلی مانند دما، فشار و ترکیب مایعات در محدوده مناسب اشاره دارد.",
+          "بازخورد منفی تغییر یک متغیر را در جهت بازگشت به محدوده تنظیم‌شده کاهش می‌دهد.",
+          "بازخورد مثبت یک فرایند را تا رسیدن به رویداد پایان‌دهنده تقویت می‌کند.",
+          "تنظیم دمای بدن نمونه‌ای از همکاری دستگاه عصبی، گردش خون، پوست و ماهیچه‌هاست.",
+          "تنظیم قند خون به تعامل هورمون‌ها، کبد، ماهیچه‌ها و بافت چربی وابسته است.",
+          "تنفس و گردش خون با همکاری یکدیگر اکسیژن را به سلول‌ها می‌رسانند.",
+          "دستگاه گوارش مواد خام را فراهم می‌کند و دستگاه گردش خون آن‌ها را در بدن توزیع می‌کند.",
+          "کلیه‌ها با تنظیم حجم و ترکیب مایعات بر فشار خون و تعادل داخلی اثر می‌گذارند.",
+          "ساختار اندام‌ها با وظیفه آن‌ها ارتباط دارد، اما عملکرد واقعی در سطح کل سامانه فهمیده می‌شود.",
+          "نقشه‌های آناتومی رابطه ساختارها را نشان می‌دهند و جایگزین مشاهده و مطالعه دقیق نیستند.",
+          "تغییر در یک دستگاه می‌تواند از راه بازخورد یا زنجیره اثرها دستگاه‌های دیگر را تحت تأثیر قرار دهد.",
+          "دانش دستگاه‌های بدن پایه‌ای برای فهم فیزیولوژی، سلامت و ارتباط میان اندام‌هاست.",
+          "تنظیم کلسیم و فسفات نمونه‌ای از ارتباط استخوان، کلیه، روده و هورمون‌هاست."
+        ],
+        "en": [
+          "The human body is an organized system of cells, tissues, organs, and cooperating organ systems.",
+          "The skeletal system consists of bones and joints and provides support and protection.",
+          "The skeleton works with muscles to produce movement and maintain posture.",
+          "The muscular system produces force through contractions of skeletal, smooth, and cardiac muscle.",
+          "The nervous system uses electrical and chemical signals for rapid communication and coordination.",
+          "The brain and spinal cord form the central nervous system.",
+          "Peripheral nerves carry signals between the central nervous system and the rest of the body.",
+          "The endocrine system uses hormones to regulate organ activity over different time scales.",
+          "Endocrine glands release hormones into interstitial fluid and then into the bloodstream.",
+          "The cardiovascular system uses the heart, blood, and vessels to transport materials.",
+          "Coordinated heart contractions move blood through pulmonary and systemic circulation.",
+          "Arteries carry blood away from the heart, while veins return blood toward it.",
+          "Capillaries are major sites of exchange of gases, nutrients, and wastes with tissues.",
+          "The respiratory system brings oxygen into the body and removes carbon dioxide.",
+          "Gas exchange occurs in lung alveoli across thin surfaces between air and blood.",
+          "Movement of the diaphragm and intercostal muscles helps ventilate the lungs.",
+          "The digestive system breaks food into molecules that can be absorbed.",
+          "Most nutrient absorption takes place in the small intestine.",
+          "The large intestine contributes to water absorption and stool formation.",
+          "The liver participates in processing substances, producing bile, and many metabolic functions.",
+          "The urinary system filters blood and helps regulate water, ions, and acid-base balance.",
+          "The kidneys contain functional units called nephrons that participate in urine formation.",
+          "The lymphatic system returns interstitial fluid to the circulation and contributes to immune defense.",
+          "The reproductive system produces gametes and hormones involved in reproduction.",
+          "The skin and its associated structures form the integumentary system and act as a protective barrier.",
+          "The integumentary system contributes to temperature regulation, sensation, and reduced water loss.",
+          "Each system has specialized roles, but its function is not independent of other systems.",
+          "Homeostasis is the maintenance of internal conditions such as temperature, pressure, and fluid composition within suitable ranges.",
+          "Negative feedback reduces a change in a variable and tends to return it toward a regulated range.",
+          "Positive feedback amplifies a process until a terminating event occurs.",
+          "Body-temperature regulation involves cooperation among the nervous system, circulation, skin, and muscles.",
+          "Blood-glucose regulation depends on interactions among hormones, the liver, muscles, and adipose tissue.",
+          "Respiration and circulation work together to deliver oxygen to cells.",
+          "The digestive system supplies raw materials, while the cardiovascular system distributes them throughout the body.",
+          "The kidneys influence blood pressure and internal balance by regulating fluid volume and composition.",
+          "Organ structure relates to function, but actual performance is understood at the level of the whole system.",
+          "Anatomical diagrams show relationships among structures but do not replace careful study and observation.",
+          "A change in one system can affect others through feedback or chains of physiological effects.",
+          "Knowledge of body systems provides a foundation for physiology, health, and understanding organ interactions.",
+          "Calcium and phosphate regulation illustrates interactions among bone, kidneys, intestines, and hormones."
+        ]
+      },
+      "example": {
+        "fa": "هنگام افزایش دمای محیط، گیرنده‌های دمایی و مراکز تنظیم دما پاسخ‌هایی مانند افزایش تعریق و تغییر جریان خون پوست را هماهنگ می‌کنند. این مثال همکاری چند دستگاه برای حفظ هم‌ایستایی را نشان می‌دهد.",
+        "en": "When environmental temperature rises, temperature receptors and regulatory centers coordinate responses such as sweating and changes in skin blood flow. This illustrates cooperation among several systems to maintain homeostasis."
+      },
+      "learningObjectives": {
+        "fa": [
+          "دستگاه‌های اصلی بدن و وظیفه عمومی آن‌ها را معرفی کن.",
+          "تفاوت دستگاه عصبی و درون‌ریز را از نظر نوع پیام و زمان پاسخ توضیح بده.",
+          "همکاری دستگاه تنفس و گردش خون را شرح بده.",
+          "بازخورد منفی و مثبت را با مثال مقایسه کن.",
+          "هم‌ایستایی را به‌عنوان ویژگی یک سامانه یکپارچه تحلیل کن."
+        ],
+        "en": [
+          "Identify the major body systems and their general functions.",
+          "Compare nervous and endocrine signaling in message type and response timing.",
+          "Describe cooperation between respiratory and cardiovascular systems.",
+          "Compare negative and positive feedback with examples.",
+          "Analyze homeostasis as a property of an integrated system."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا دستگاه‌های بدن را نمی‌توان کاملاً مستقل از هم بررسی کرد؟",
+          "مویرگ‌ها چه نقشی در تبادل مواد دارند؟",
+          "بازخورد منفی چگونه به حفظ هم‌ایستایی کمک می‌کند؟",
+          "تنظیم دمای بدن نمونه همکاری کدام دستگاه‌هاست؟"
+        ],
+        "en": [
+          "Why can body systems not be understood as completely independent units?",
+          "What role do capillaries play in exchange?",
+          "How does negative feedback support homeostasis?",
+          "Which systems cooperate in body-temperature regulation?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "همکاری دستگاه‌های بدن",
+          "en": "Cooperation Among Body Systems"
+        },
+        "alt": {
+          "fa": "نمایش مفهومی ارتباط چند دستگاه برای حفظ هم‌ایستایی",
+          "en": "A conceptual view of several organ systems working together to maintain homeostasis."
+        },
+        "caption": {
+          "fa": "بدن از شبکه‌ای از دستگاه‌ها تشکیل شده است؛ این نمودار تنها چند ارتباط نمونه را نشان می‌دهد.",
+          "en": "The body is a network of interacting systems; this diagram shows only selected relationships."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNvb3BlcmF0aW9uIEFtb25nIEJvZHkgU3lzdGVtczwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE4IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+VGhlIGJvZHkgaXMgYSBuZXR3b3JrIG9mIGludGVyYWN0aW5nIHN5c3RlbXM7IHRoaXMgZGlhZ3JhbSBzaG93cyBvbmx5IHNlbGVjdGVkIHJlbGF0aW9uc2hpcHMuPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzNGQzOTkiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjU4LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzRkMzk5Ii8+PHRleHQgeD0iNTguMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjEzOS4yIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlJlc3BpcmF0aW9uPC90ZXh0PjxwYXRoIGQ9Ik0yNTIuNSAyMDkgSDI2NC41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjY4LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzNGQzOTkiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjI5OC41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM0ZDM5OSIvPjx0ZXh0IHg9IjI5OC41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzc5LjgiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+Q2lyY3VsYXRpb248L3RleHQ+PHBhdGggZD0iTTQ5My4wIDIwOSBINTA1LjAgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI1MDkuMCIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM0ZDM5OSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTM5LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzRkMzk5Ii8+PHRleHQgeD0iNTM5LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI2MjAuMiIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5DZWxsczwvdGV4dD48cGF0aCBkPSJNNzMzLjUgMjA5IEg3NDUuNSBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc0OS41IiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzRkMzk5IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI3NzkuNSIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzNGQzOTkiLz48dGV4dCB4PSI3NzkuNSIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij40PC90ZXh0Pjx0ZXh0IHg9Ijg2MC44IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkludGVybmFsIHJlZ3VsYXRpb248L3RleHQ+PHRleHQgeD0iNTAiIHk9IjM0MCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSDigKIgQ29uY2VwdHVhbCBsZWFybmluZyBkaWFncmFtPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-anatomy-physiology-2e",
+        "openstax-biology-2e"
+      ]
+    },
+    {
+      "id": "immune-system",
+      "title": {
+        "fa": "دستگاه ایمنی",
+        "en": "The Immune System"
+      },
+      "description": {
+        "fa": "مروری بر سدهای دفاعی، ایمنی ذاتی و اکتسابی، سلول‌های ایمنی، پادتن‌ها، حافظه ایمنی و اصول واکسیناسیون.",
+        "en": "An overview of barrier defenses, innate and adaptive immunity, immune cells, antibodies, immune memory, and the principles of vaccination."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "دستگاه ایمنی شبکه‌ای از سلول‌ها، بافت‌ها، اندام‌ها و مولکول‌ها برای شناسایی و پاسخ به تهدیدهای زیستی است.",
+          "سدهای فیزیکی مانند پوست و لایه‌های مخاطی ورود بسیاری از عوامل بیماری‌زا را دشوار می‌کنند.",
+          "ترشحات مخاطی، اسید معده و برخی آنزیم‌ها بخشی از دفاع شیمیایی و فیزیکی بدن هستند.",
+          "میکروبیوم طبیعی بدن می‌تواند با اشغال جایگاه‌ها و رقابت غذایی در دفاع نقش داشته باشد.",
+          "ایمنی ذاتی پاسخی سریع و عمومی است که از آغاز زندگی وجود دارد.",
+          "ایمنی اکتسابی یا تطبیقی پاسخ اختصاصی‌تری است که با شناسایی آنتی‌ژن شکل می‌گیرد.",
+          "التهاب یکی از پاسخ‌های ایمنی ذاتی است و به جذب سلول‌ها و مولکول‌های دفاعی کمک می‌کند.",
+          "گرمی، قرمزی، تورم و درد از نشانه‌های شناخته‌شده التهاب‌اند، اما شدت آن‌ها همیشه یکسان نیست.",
+          "فاگوسیت‌ها می‌توانند ذرات و میکروب‌ها را در فرایندی به نام فاگوسیتوز درون‌گیری کنند.",
+          "نوتروفیل‌ها از سلول‌های مهم پاسخ سریع به برخی عفونت‌ها هستند.",
+          "ماکروفاژها در پاک‌سازی، ارائه آنتی‌ژن و هماهنگی پاسخ‌های ایمنی نقش دارند.",
+          "سلول‌های دندریتیک می‌توانند آنتی‌ژن را به سلول‌های لنفاوی ارائه کنند.",
+          "سلول‌های کشنده طبیعی در شناسایی و کنترل برخی سلول‌های آلوده یا غیرعادی نقش دارند.",
+          "پروتئین‌های مکمل می‌توانند به علامت‌گذاری یا آسیب به برخی عوامل بیماری‌زا کمک کنند.",
+          "ایمنی اکتسابی شامل بازوی سلولی و بازوی وابسته به پادتن است.",
+          "لنفوسیت‌های B می‌توانند به سلول‌های پلاسما تبدیل شوند و پادتن بسازند.",
+          "پادتن‌ها به شکل اختصاصی به آنتی‌ژن‌های متناظر متصل می‌شوند.",
+          "لنفوسیت‌های T کمکی با پیام‌رسانی، هماهنگی بخش‌هایی از پاسخ ایمنی را بر عهده دارند.",
+          "برخی لنفوسیت‌های T می‌توانند سلول‌های آلوده را شناسایی و حذف کنند.",
+          "سلول‌های حافظه پس از پاسخ اولیه باقی می‌مانند و می‌توانند پاسخ بعدی را سریع‌تر کنند.",
+          "آنتی‌ژن ساختاری است که توسط اجزای ایمنی شناسایی می‌شود و می‌تواند پاسخ اختصاصی را فعال کند.",
+          "پادتن یک پروتئین ایمنی است و با آنتی‌ژن یکسان نیست.",
+          "ایمنی فعال زمانی شکل می‌گیرد که دستگاه ایمنی خود فرد پاسخ ایجاد کند.",
+          "ایمنی غیرفعال با دریافت پادتن آماده از منبع دیگر ایجاد می‌شود و معمولاً ماندگاری محدودتری دارد.",
+          "واکسن‌ها دستگاه ایمنی را با آنتی‌ژن یا دستور ساخت آن آشنا می‌کنند تا آمادگی دفاعی ایجاد شود.",
+          "واکسن‌ها می‌توانند شدت یا احتمال برخی بیماری‌ها را کاهش دهند، اما هیچ واکسنی حفاظت صددرصدی تضمین نمی‌کند.",
+          "برنامه‌های واکسیناسیون بر پایه شواهد، سن، شرایط سلامت و توصیه‌های نهادهای مسئول تنظیم می‌شوند.",
+          "حساسیت زمانی رخ می‌دهد که پاسخ ایمنی به ماده‌ای معمولاً بی‌ضرر بیش از حد یا نامتناسب باشد.",
+          "خودایمنی زمانی مطرح است که دستگاه ایمنی به اجزای خود بدن واکنش نشان دهد.",
+          "نقص ایمنی می‌تواند توان پاسخ به برخی عوامل عفونی را کاهش دهد.",
+          "پاسخ ایمنی باید میان دفاع مؤثر و جلوگیری از آسیب بیش از حد به بافت‌ها تعادل برقرار کند.",
+          "تب می‌تواند بخشی از پاسخ بدن باشد، اما علت و اهمیت آن به شرایط بستگی دارد.",
+          "آنتی‌بیوتیک‌ها بر باکتری‌ها اثر می‌گذارند و برای درمان عفونت‌های ویروسی کارایی ندارند.",
+          "پاسخ ایمنی پیچیده است و یک نشانه منفرد برای تشخیص بیماری خاص کافی نیست.",
+          "آزمایش‌های ایمنی باید با توجه به نوع آزمون و زمینه بالینی تفسیر شوند.",
+          "شستن دست‌ها و رعایت بهداشت می‌تواند احتمال انتقال برخی عوامل عفونی را کاهش دهد.",
+          "تهویه مناسب و رفتارهای بهداشتی در محیط‌های جمعی به کاهش انتقال برخی عفونت‌های تنفسی کمک می‌کند.",
+          "خواب، تغذیه کافی و وضعیت عمومی سلامت با عملکرد طبیعی دستگاه ایمنی ارتباط دارند.",
+          "مقاله آموزشی ایمنی‌شناسی جایگزین نظر پزشک یا تشخیص پزشکی نیست.",
+          "فهم ایمنی ذاتی، تطبیقی و حافظه ایمنی برای درک واکسن‌ها و سلامت عمومی ضروری است."
+        ],
+        "en": [
+          "The immune system is a network of cells, tissues, organs, and molecules that detects and responds to biological threats.",
+          "Physical barriers such as skin and mucosal surfaces make entry difficult for many disease-causing agents.",
+          "Mucus, stomach acid, and certain enzymes contribute to the body's chemical and physical defenses.",
+          "The body's normal microbiome can contribute to defense by occupying niches and competing for resources.",
+          "Innate immunity is a rapid, broadly acting response present from the beginning of life.",
+          "Adaptive immunity is more specific and develops through recognition of antigens.",
+          "Inflammation is an innate response that helps recruit defensive cells and molecules.",
+          "Heat, redness, swelling, and pain are familiar signs of inflammation, although their intensity varies.",
+          "Phagocytes can engulf particles and microbes through a process called phagocytosis.",
+          "Neutrophils are important rapid-response cells in many infections.",
+          "Macrophages contribute to cleanup, antigen presentation, and coordination of immune responses.",
+          "Dendritic cells can present antigens to lymphocytes.",
+          "Natural killer cells help recognize and control some infected or abnormal cells.",
+          "Complement proteins can help mark or damage certain disease-causing agents.",
+          "Adaptive immunity includes cellular responses and antibody-mediated responses.",
+          "B lymphocytes can become plasma cells that produce antibodies.",
+          "Antibodies bind specifically to corresponding antigens.",
+          "Helper T cells coordinate parts of immune responses through signaling.",
+          "Some T cells can recognize and remove infected cells.",
+          "Memory cells remain after an initial response and can support a faster later response.",
+          "An antigen is a structure recognized by immune components and may activate a specific response.",
+          "An antibody is an immune protein and is not the same thing as an antigen.",
+          "Active immunity develops when a person’s own immune system produces a response.",
+          "Passive immunity results from receiving ready-made antibodies from another source and is often more temporary.",
+          "Vaccines introduce an antigen or instructions for making it so the immune system can develop preparedness.",
+          "Vaccines can reduce the likelihood or severity of some diseases, but no vaccine guarantees complete protection.",
+          "Vaccination schedules are based on evidence, age, health circumstances, and guidance from responsible authorities.",
+          "An allergy occurs when the immune system responds excessively or inappropriately to a usually harmless substance.",
+          "Autoimmunity involves an immune response directed against components of the body's own tissues.",
+          "Immunodeficiency can reduce the ability to respond to certain infectious threats.",
+          "An immune response must balance effective defense with avoiding excessive tissue damage.",
+          "Fever can be part of a body response, but its cause and significance depend on the context.",
+          "Antibiotics act against bacteria and are not effective treatments for viral infections.",
+          "Immune responses are complex, and one symptom alone is not enough to diagnose a specific disease.",
+          "Immune tests must be interpreted according to the test type and clinical context.",
+          "Handwashing and hygiene can reduce the chance of transmission of some infectious agents.",
+          "Good ventilation and health practices in shared spaces can reduce transmission of some respiratory infections.",
+          "Sleep, adequate nutrition, and general health are related to normal immune function.",
+          "An educational overview of immunology does not replace medical evaluation or diagnosis.",
+          "Understanding innate, adaptive, and memory immunity is essential for learning about vaccines and public health."
+        ]
+      },
+      "example": {
+        "fa": "پس از مواجهه با یک آنتی‌ژن، برخی سلول‌های B می‌توانند پادتن تولید کنند و گروهی از سلول‌های حافظه باقی بمانند. واکسیناسیون از همین توانایی یادگیری ایمنی برای آماده‌سازی پاسخ بعدی بهره می‌گیرد.",
+        "en": "After exposure to an antigen, some B cells can produce antibodies while memory cells remain. Vaccination uses this capacity for immune learning to prepare for a later response."
+      },
+      "learningObjectives": {
+        "fa": [
+          "تفاوت ایمنی ذاتی و تطبیقی را توضیح بده.",
+          "نقش سلول‌های B، سلول‌های T و پادتن‌ها را بیان کن.",
+          "ایمنی فعال و غیرفعال را مقایسه کن.",
+          "هدف کلی واکسیناسیون و نقش حافظه ایمنی را شرح بده.",
+          "حساسیت، خودایمنی و نقص ایمنی را از هم متمایز کن."
+        ],
+        "en": [
+          "Explain the difference between innate and adaptive immunity.",
+          "Describe the roles of B cells, T cells, and antibodies.",
+          "Compare active and passive immunity.",
+          "Explain the general purpose of vaccination and immune memory.",
+          "Distinguish allergy, autoimmunity, and immunodeficiency."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا ایمنی ذاتی را سریع اما کمتر اختصاصی توصیف می‌کنند؟",
+          "پادتن چگونه با آنتی‌ژن ارتباط دارد؟",
+          "سلول‌های حافظه چه مزیتی در مواجهه بعدی فراهم می‌کنند؟",
+          "چرا آنتی‌بیوتیک برای عفونت ویروسی درمان مناسبی نیست؟"
+        ],
+        "en": [
+          "Why is innate immunity described as rapid but less specific?",
+          "How does an antibody relate to an antigen?",
+          "What advantage do memory cells provide during later exposure?",
+          "Why is an antibiotic not an appropriate treatment for a viral infection?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "دو بازوی اصلی پاسخ ایمنی",
+          "en": "Two Main Arms of Immune Response"
+        },
+        "alt": {
+          "fa": "نمودار ساده ارتباط دفاع ذاتی، ارائه آنتی‌ژن و پاسخ تطبیقی",
+          "en": "A simplified relationship among innate defense, antigen presentation, and adaptive response."
+        },
+        "caption": {
+          "fa": "این مدل ساده‌شده است؛ پاسخ ایمنی از شبکه‌ای از سلول‌ها و پیام‌رسان‌ها تشکیل می‌شود.",
+          "en": "This is a simplified model; immune responses involve networks of cells and signaling molecules."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPlR3byBNYWluIEFybXMgb2YgSW1tdW5lIFJlc3BvbnNlPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIxMTIiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5UaGlzIGlzIGEgc2ltcGxpZmllZCBtb2RlbDsgaW1tdW5lIHJlc3BvbnNlcyBpbnZvbHZlIG5ldHdvcmtzIG9mIGNlbGxzIGFuZCBzaWduYWxpbmcgbW9sZWN1bGVzLjwvdGV4dD48cmVjdCB4PSIyOC4wIiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzRkMzk5IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1OC4wIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM0ZDM5OSIvPjx0ZXh0IHg9IjU4LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MTwvdGV4dD48dGV4dCB4PSIxMzkuMiIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5CYXJyaWVycyAvIGlubmF0ZTwvdGV4dD48cGF0aCBkPSJNMjUyLjUgMjA5IEgyNjQuNSBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjI2OC41IiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzRkMzk5IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIyOTguNSIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzNGQzOTkiLz48dGV4dCB4PSIyOTguNSIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4yPC90ZXh0Pjx0ZXh0IHg9IjM3OS44IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkFudGlnZW4gcmVjb2duaXRpb248L3RleHQ+PHBhdGggZD0iTTQ5My4wIDIwOSBINTA1LjAgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI1MDkuMCIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM0ZDM5OSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTM5LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzRkMzk5Ii8+PHRleHQgeD0iNTM5LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI2MjAuMiIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5BZGFwdGl2ZSByZXNwb25zZTwvdGV4dD48cGF0aCBkPSJNNzMzLjUgMjA5IEg3NDUuNSBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc0OS41IiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzRkMzk5IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI3NzkuNSIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzNGQzOTkiLz48dGV4dCB4PSI3NzkuNSIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij40PC90ZXh0Pjx0ZXh0IHg9Ijg2MC44IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkltbXVuZSBtZW1vcnk8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjM0MCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSDigKIgQ29uY2VwdHVhbCBsZWFybmluZyBkaWFncmFtPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-anatomy-physiology-2e",
+        "openstax-immune-innate",
+        "openstax-biology-2e"
+      ]
+    },
+    {
+      "id": "microorganisms",
+      "title": {
+        "fa": "ریزاندامگان",
+        "en": "Microorganisms"
+      },
+      "description": {
+        "fa": "آشنایی با باکتری‌ها، آرکی‌ها، قارچ‌ها، پروتیست‌ها و ویروس‌ها و نقش آن‌ها در بوم‌سازگان، بدن انسان، بیماری و زیست‌فناوری.",
+        "en": "An introduction to bacteria, archaea, fungi, protists, and viruses and their roles in ecosystems, the human body, disease, and biotechnology."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "ریزاندامگان جانداران یا عامل‌های زیستی بسیار کوچکی‌اند که بیشتر آن‌ها با چشم غیرمسلح دیده نمی‌شوند.",
+          "ریزاندامگان گروهی بسیار متنوع‌اند و از نظر ساختار، سوخت‌وساز و تکامل با هم تفاوت دارند.",
+          "باکتری‌ها جانداران تک‌سلولی پروکاریوتی‌اند و هسته غشادار ندارند.",
+          "آرکی‌ها نیز پروکاریوت‌اند، اما از نظر ویژگی‌های مولکولی و زیست‌شیمیایی با باکتری‌ها تفاوت دارند.",
+          "باکتری‌ها می‌توانند در خاک، آب، بدن جانداران و محیط‌های بسیار متفاوت زندگی کنند.",
+          "برخی باکتری‌ها برای انسان مفیدند و در گوارش، چرخه مواد و تولید برخی ترکیبات نقش دارند.",
+          "برخی گونه‌های باکتری بیماری‌زا هستند، اما بیماری‌زایی ویژگی همه باکتری‌ها نیست.",
+          "قارچ‌ها یوکاریوت‌اند و شامل مخمرها، کپک‌ها و قارچ‌های پرسلولی می‌شوند.",
+          "مخمرها معمولاً تک‌سلولی‌اند و برخی از آن‌ها در تخمیر کاربرد دارند.",
+          "کپک‌ها با شبکه‌ای از رشته‌های سلولی به نام هیف رشد می‌کنند.",
+          "قارچ‌ها در تجزیه مواد آلی و بازگرداندن مواد مغذی به بوم‌سازگان اهمیت دارند.",
+          "پروتیست‌ها گروهی متنوع از یوکاریوت‌ها هستند و یک شاخه تکاملی واحد و ساده را تشکیل نمی‌دهند.",
+          "برخی پروتیست‌ها فتوسنتز می‌کنند و برخی دیگر شکارگر یا انگل‌اند.",
+          "ویروس‌ها ساختارهای زیستی غیرسلولی‌اند و برای تکثیر به سلول میزبان وابسته‌اند.",
+          "ویروس معمولاً از ماده ژنتیکی و پوشش پروتئینی تشکیل می‌شود و بعضی ویروس‌ها پوشش غشایی نیز دارند.",
+          "ویروس‌ها خودشان دستگاه سوخت‌وساز مستقل و ریبوزوم ندارند.",
+          "باکتری‌ها و ویروس‌ها یکسان نیستند و تفاوت آن‌ها بر روش‌های پیشگیری و درمان اثر می‌گذارد.",
+          "آنتی‌بیوتیک‌ها ساختارها یا فرایندهای باکتریایی را هدف می‌گیرند و ویروس را از بین نمی‌برند.",
+          "مقاومت میکروبی زمانی افزایش می‌یابد که میکروب‌های حساس حذف شوند و انواع مقاوم باقی بمانند و گسترش یابند.",
+          "مقاومت آنتی‌میکروبی مسئله‌ای مرتبط با سلامت انسان، جانوران و محیط زیست است.",
+          "میکروبیوم به اجتماع میکروب‌ها و ماده ژنتیکی آن‌ها در یک محیط مشخص گفته می‌شود.",
+          "میکروبیوم روده می‌تواند در هضم برخی مواد و تعامل با دستگاه ایمنی نقش داشته باشد.",
+          "همه میکروب‌های ساکن بدن بیماری‌زا نیستند و بسیاری از آن‌ها بی‌ضرر یا مفیدند.",
+          "در بوم‌شناسی، ریزاندامگان مواد آلی را تجزیه و چرخه کربن و نیتروژن را پشتیبانی می‌کنند.",
+          "برخی باکتری‌ها نیتروژن جو را به شکل‌های قابل استفاده برای برخی جانداران تبدیل می‌کنند.",
+          "فتوسنتز میکروبی در آب‌ها و برخی محیط‌های دیگر به تولید اکسیژن و چرخه کربن کمک می‌کند.",
+          "تخمیر فرایندی متابولیکی است که در نبود یا محدودیت اکسیژن می‌تواند انرژی فراهم کند.",
+          "انسان از مخمرها و برخی باکتری‌ها در تولید نان، ماست و مواد تخمیری استفاده می‌کند.",
+          "زیست‌فناوری از سلول‌ها یا مولکول‌های زیستی برای تولید محصول یا حل مسئله بهره می‌گیرد.",
+          "کشت سلولی و مطالعه میکروب‌ها در آزمایشگاه به روش‌های استاندارد و کنترل کیفیت نیاز دارد.",
+          "نمونه‌های زیستی می‌توانند حاوی عوامل ناشناخته باشند و باید تنها در محیط مجاز و تحت نظارت آموزشی بررسی شوند.",
+          "شناسایی میکروب‌ها می‌تواند از روش‌های میکروسکوپی، زیست‌شیمیایی و مولکولی بهره بگیرد.",
+          "رنگ‌آمیزی گرم برخی تفاوت‌های ساختاری دیواره باکتری‌ها را آشکار می‌کند.",
+          "توالی‌یابی DNA و RNA در پژوهش برای بررسی خویشاوندی و تنوع میکروبی کاربرد دارد.",
+          "انتقال عوامل عفونی می‌تواند از راه تماس، قطره، هوا، غذا، آب یا ناقل‌های زیستی رخ دهد.",
+          "بهداشت دست و ایمنی غذا می‌تواند احتمال انتقال برخی عوامل را کاهش دهد.",
+          "واکسن‌ها برای بعضی بیماری‌های عفونی، پیشگیری اختصاصی فراهم می‌کنند.",
+          "وجود یک میکروب در نمونه الزاماً به معنای بیماری فعال یا نیاز به درمان نیست.",
+          "نتایج آزمایش میکروبی باید همراه با نشانه‌ها، محل نمونه و روش آزمایش تفسیر شود.",
+          "شناخت ریزاندامگان برای پزشکی، کشاورزی، صنایع غذایی، بوم‌شناسی و زیست‌فناوری مهم است."
+        ],
+        "en": [
+          "Microorganisms are very small organisms or biological agents, most of which cannot be seen unaided.",
+          "Microorganisms are highly diverse and differ in structure, metabolism, and evolutionary history.",
+          "Bacteria are single-celled prokaryotes and do not have a membrane-bound nucleus.",
+          "Archaea are also prokaryotic, but differ from bacteria in molecular and biochemical features.",
+          "Bacteria occur in soil, water, living bodies, and many different environments.",
+          "Some bacteria benefit humans through digestion, nutrient cycles, and the production of useful compounds.",
+          "Some bacterial species cause disease, but pathogenicity is not a property of all bacteria.",
+          "Fungi are eukaryotes and include yeasts, molds, and multicellular forms.",
+          "Yeasts are usually single-celled, and some are used in fermentation.",
+          "Molds grow as networks of cellular filaments called hyphae.",
+          "Fungi are important decomposers that return nutrients to ecosystems.",
+          "Protists are a diverse collection of eukaryotes and do not form one simple, uniform evolutionary branch.",
+          "Some protists photosynthesize, while others are predators or parasites.",
+          "Viruses are non-cellular biological entities that depend on host cells for replication.",
+          "A virus usually consists of genetic material and a protein coat; some viruses also have a membrane envelope.",
+          "Viruses do not have an independent metabolic system or their own ribosomes.",
+          "Bacteria and viruses are not the same, and their differences affect prevention and treatment approaches.",
+          "Antibiotics target bacterial structures or processes and do not eliminate viruses.",
+          "Antimicrobial resistance can increase when susceptible microbes are removed while resistant variants survive and spread.",
+          "Antimicrobial resistance is a health issue connected to humans, animals, and the environment.",
+          "A microbiome is the community of microbes and their genetic material in a particular environment.",
+          "The gut microbiome can contribute to digestion of some substances and interactions with the immune system.",
+          "Not all microbes living in the human body are harmful; many are harmless or beneficial.",
+          "In ecology, microorganisms decompose organic matter and support carbon and nitrogen cycles.",
+          "Some bacteria convert atmospheric nitrogen into forms that certain organisms can use.",
+          "Microbial photosynthesis contributes to oxygen production and carbon cycling in aquatic and other environments.",
+          "Fermentation is a metabolic process that can provide energy when oxygen is absent or limited.",
+          "Humans use yeasts and some bacteria to produce bread, yogurt, and other fermented foods.",
+          "Biotechnology uses cells or biological molecules to produce useful products or address problems.",
+          "Cell culture and laboratory study of microbes require standardized methods and quality control.",
+          "Biological samples may contain unknown agents and should be handled only in approved, supervised educational settings.",
+          "Microbes can be identified through microscopy, biochemical approaches, and molecular methods.",
+          "Gram staining reveals selected structural differences in bacterial cell walls.",
+          "DNA and RNA sequencing are used in research to examine microbial relationships and diversity.",
+          "Infectious agents can spread through contact, droplets, air, food, water, or biological vectors.",
+          "Hand hygiene and food safety can reduce the likelihood of transmission of some agents.",
+          "Vaccines provide specific prevention for some infectious diseases.",
+          "Finding a microbe in a sample does not automatically mean active disease or a need for treatment.",
+          "Microbiology test results must be interpreted with symptoms, sample location, and the testing method.",
+          "Understanding microorganisms matters in medicine, agriculture, food systems, ecology, and biotechnology."
+        ]
+      },
+      "example": {
+        "fa": "مخمرهای مورد استفاده در تهیه نان قندهای موجود در خمیر را تخمیر می‌کنند و گاز دی‌اکسیدکربن تولید می‌شود. حباب‌های گاز در ساختار خمیر باقی می‌مانند و به افزایش حجم آن کمک می‌کنند.",
+        "en": "Yeasts used in breadmaking ferment sugars in dough and release carbon dioxide. Gas bubbles become trapped in the dough structure and help it expand."
+      },
+      "learningObjectives": {
+        "fa": [
+          "گروه‌های اصلی ریزاندامگان را از نظر ساختار مقایسه کن.",
+          "تفاوت سلول پروکاریوتی و یوکاریوتی را شرح بده.",
+          "نقش میکروب‌ها در بدن و بوم‌سازگان را با مثال توضیح بده.",
+          "تفاوت باکتری و ویروس و علت بی‌اثر بودن آنتی‌بیوتیک بر ویروس را بیان کن.",
+          "اهمیت ایمنی زیستی و تفسیر محتاطانه نتایج آزمایش را توضیح بده."
+        ],
+        "en": [
+          "Compare major groups of microorganisms by structure.",
+          "Explain the difference between prokaryotic and eukaryotic cells.",
+          "Describe microbial roles in the human body and ecosystems with examples.",
+          "Explain how bacteria differ from viruses and why antibiotics do not act on viruses.",
+          "Describe the importance of biosafety and cautious interpretation of test results."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا ویروس‌ها برای تکثیر به سلول میزبان نیاز دارند؟",
+          "همه باکتری‌ها بیماری‌زا هستند؟ چرا؟",
+          "مقاومت آنتی‌میکروبی چگونه می‌تواند گسترش پیدا کند؟",
+          "چرا وجود یک میکروب در نمونه به‌تنهایی تشخیص بیماری نیست؟"
+        ],
+        "en": [
+          "Why do viruses depend on host cells for replication?",
+          "Are all bacteria pathogenic? Why or why not?",
+          "How can antimicrobial resistance spread?",
+          "Why is the presence of a microbe in a sample alone not a diagnosis?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "تنوع گروه‌های میکروبی",
+          "en": "Diversity of Microbial Groups"
+        },
+        "alt": {
+          "fa": "دسته‌بندی شماتیک چند گروه مهم میکروبی",
+          "en": "A schematic classification of several major microbial groups."
+        },
+        "caption": {
+          "fa": "این دسته‌بندی آموزشی است؛ گروه‌های نام‌برده از نظر خویشاوندی تکاملی و ساختار یکسان نیستند.",
+          "en": "This is an educational overview; the groups shown differ in evolutionary relationships and structure."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkRpdmVyc2l0eSBvZiBNaWNyb2JpYWwgR3JvdXBzPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIxMTIiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5UaGlzIGlzIGFuIGVkdWNhdGlvbmFsIG92ZXJ2aWV3OyB0aGUgZ3JvdXBzIHNob3duIGRpZmZlciBpbiBldm9sdXRpb25hcnkgcmVsYXRpb25zaGlwcyBhbmQgc3RydWN0dXJlLjwvdGV4dD48cmVjdCB4PSIyOC4wIiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzRkMzk5IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1OC4wIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM0ZDM5OSIvPjx0ZXh0IHg9IjU4LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MTwvdGV4dD48dGV4dCB4PSIxMzkuMiIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5CYWN0ZXJpYSAvIEFyY2hhZWE8L3RleHQ+PHBhdGggZD0iTTI1Mi41IDIwOSBIMjY0LjUgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSIyNjguNSIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM0ZDM5OSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iMjk4LjUiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzRkMzk5Ii8+PHRleHQgeD0iMjk4LjUiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MjwvdGV4dD48dGV4dCB4PSIzNzkuOCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5GdW5naTwvdGV4dD48cGF0aCBkPSJNNDkzLjAgMjA5IEg1MDUuMCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjUwOS4wIiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzRkMzk5IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1MzkuMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzNGQzOTkiLz48dGV4dCB4PSI1MzkuMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4zPC90ZXh0Pjx0ZXh0IHg9IjYyMC4yIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlByb3Rpc3RzPC90ZXh0PjxwYXRoIGQ9Ik03MzMuNSAyMDkgSDc0NS41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzQ5LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzNGQzOTkiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9Ijc3OS41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM0ZDM5OSIvPjx0ZXh0IHg9Ijc3OS41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjQ8L3RleHQ+PHRleHQgeD0iODYwLjgiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+VmlydXNlczwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMzQwIiBmb250LXNpemU9IjE2IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIOKAoiBDb25jZXB0dWFsIGxlYXJuaW5nIGRpYWdyYW08L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-biology-2e",
+        "openstax-anatomy-physiology-2e"
+      ]
+    },
+    {
+      "id": "nutrition-science",
+      "title": {
+        "fa": "علم تغذیه",
+        "en": "Nutrition Science"
+      },
+      "description": {
+        "fa": "مروری علمی بر مواد مغذی، نقش آن‌ها در بدن، الگوهای غذایی متنوع، کفایت و تعادل تغذیه، ایمنی غذا و سواد تغذیه‌ای.",
+        "en": "A scientific overview of nutrients, their roles in the body, dietary diversity, nutritional adequacy and balance, food safety, and nutrition literacy."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "علم تغذیه بررسی می‌کند بدن چگونه مواد غذایی را دریافت، هضم، جذب و برای کارکردهای زیستی استفاده می‌کند.",
+          "غذا علاوه بر انرژی، مواد اولیه لازم برای رشد، ترمیم و تنظیم فرایندهای بدن را فراهم می‌کند.",
+          "مواد مغذی درشت شامل کربوهیدرات‌ها، پروتئین‌ها و چربی‌ها هستند.",
+          "مواد مغذی ریز شامل ویتامین‌ها و مواد معدنی‌اند که در مقدارهای متفاوت برای بدن ضروری‌اند.",
+          "آب نیز برای انتقال مواد، تنظیم دما و انجام واکنش‌های زیستی اهمیت اساسی دارد.",
+          "کربوهیدرات‌ها یکی از منابع اصلی انرژی بدن هستند.",
+          "فیبر غذایی نوعی کربوهیدرات قابل هضم کامل نیست و در سلامت دستگاه گوارش نقش دارد.",
+          "غلات کامل، حبوبات، میوه و سبزی می‌توانند منابع فیبر باشند.",
+          "پروتئین‌ها از زنجیره‌های اسید آمینه ساخته شده‌اند و در ساختار و عملکرد سلول‌ها مشارکت دارند.",
+          "بدن برای ساخت پروتئین‌های خود به اسیدهای آمینه ضروری از غذا نیاز دارد.",
+          "چربی‌ها در ذخیره انرژی، ساخت غشا، پیام‌رسانی و جذب برخی ویتامین‌ها نقش دارند.",
+          "انواع چربی از نظر ساختار و اثر زیستی یکسان نیستند.",
+          "ویتامین‌ها ترکیبات آلی‌اند که در فرایندهای متابولیکی و تنظیمی به مقدار مناسب نیازند.",
+          "مواد معدنی مانند کلسیم، آهن، ید و روی نقش‌های ساختاری و تنظیمی متفاوتی دارند.",
+          "کلسیم در ساختار استخوان و کارکرد ماهیچه و عصب مشارکت دارد.",
+          "آهن در هموگلوبین و انتقال اکسیژن نقش دارد.",
+          "تنوع غذایی به فراهم‌شدن طیف گسترده‌تری از مواد مغذی کمک می‌کند.",
+          "سازمان جهانی بهداشت اصول کفایت، تعادل، اعتدال و تنوع را پایه الگوی غذایی سالم می‌داند.",
+          "کفایت یعنی الگوی غذا نیازهای مواد مغذی را تأمین کند و از کمبود جلوگیری شود.",
+          "تعادل به تناسب میان گروه‌های غذایی و نیازهای فردی و فعالیت روزانه مربوط است.",
+          "اعتدال یعنی مقدار و دفعات مصرف مواد و خوراکی‌های خاص در چارچوب کلی الگو سنجیده شود.",
+          "تنوع یعنی انتخاب خوراکی‌های گوناگون از گروه‌های غذایی و منابع مختلف.",
+          "نیازهای تغذیه‌ای در طول زندگی و با رشد، فعالیت، وضعیت سلامت و شرایط فردی تغییر می‌کنند.",
+          "نوجوانی دوره رشد است و دریافت کافی و متنوع مواد مغذی برای رشد و یادگیری اهمیت دارد.",
+          "هیچ الگوی غذایی واحدی برای همه افراد و همه فرهنگ‌ها مناسب نیست.",
+          "دسترسی اقتصادی، فرهنگ، عادت‌ها، محیط و دسترس‌پذیری غذا بر انتخاب‌های غذایی اثر می‌گذارند.",
+          "هضم فرایند مکانیکی و شیمیایی تبدیل غذا به اجزای کوچک‌تر است.",
+          "جذب انتقال مواد حاصل از هضم از روده به خون یا لنف است.",
+          "میکروبیوم روده با برخی فرایندهای گوارشی و تعامل با دستگاه ایمنی ارتباط دارد.",
+          "برچسب تغذیه‌ای می‌تواند اطلاعاتی درباره اندازه سهم، انرژی و ترکیب مواد غذایی ارائه کند.",
+          "اندازه سهم روی برچسب، الزاماً مقدار توصیه‌شده برای هر فرد نیست.",
+          "ادعاهای بازاریابی غذایی همیشه معادل شواهد علمی درباره سلامت نیستند.",
+          "ایمنی غذا بخشی از تغذیه سالم است و به جلوگیری از آلودگی میکروبی و شیمیایی وابسته است.",
+          "شست‌وشوی مناسب دست و رعایت اصول نگهداری و پخت، خطر برخی بیماری‌های ناشی از غذا را کاهش می‌دهد.",
+          "مکمل غذایی جایگزین خودکار یک الگوی غذایی متنوع نیست و مصرف آن باید متناسب با نیاز باشد.",
+          "توصیه‌های تغذیه‌ای تخصصی باید با سن، شرایط سلامت و نظر متخصص واجد صلاحیت هماهنگ شوند.",
+          "تغذیه سالم به معنای حذف کامل یک گروه غذایی یا پیروی از رژیم سخت‌گیرانه نیست.",
+          "تمرکز بر انرژی، رشد، تمرکز، عملکرد بدن و رابطه متعادل با غذا از نگاه‌های سازنده‌تر است.",
+          "پژوهش تغذیه از مطالعات جمعیتی، آزمایش‌های کنترل‌شده و ارزیابی‌های زیستی استفاده می‌کند.",
+          "همبستگی میان یک خوراکی و پیامد سلامت به‌تنهایی علت را اثبات نمی‌کند."
+        ],
+        "en": [
+          "Nutrition science studies how the body obtains, digests, absorbs, and uses food substances for biological functions.",
+          "Food provides energy as well as materials needed for growth, repair, and regulation.",
+          "The major macronutrients are carbohydrates, proteins, and fats.",
+          "Micronutrients include vitamins and minerals that are essential in varying amounts.",
+          "Water is also essential for transport, temperature regulation, and biological reactions.",
+          "Carbohydrates are one of the body's main sources of energy.",
+          "Dietary fiber is a type of carbohydrate that is not fully digested and contributes to digestive health.",
+          "Whole grains, legumes, fruits, and vegetables can provide dietary fiber.",
+          "Proteins are made of amino-acid chains and contribute to cell structure and function.",
+          "The body needs essential amino acids from food to build its own proteins.",
+          "Fats contribute to energy storage, membranes, signaling, and the absorption of some vitamins.",
+          "Different types of fat are not identical in structure or biological effects.",
+          "Vitamins are organic compounds needed in suitable amounts for metabolic and regulatory processes.",
+          "Minerals such as calcium, iron, iodine, and zinc have different structural and regulatory roles.",
+          "Calcium contributes to bone structure and muscle and nerve function.",
+          "Iron is part of hemoglobin and supports oxygen transport.",
+          "Dietary diversity helps provide a broader range of nutrients.",
+          "The World Health Organization identifies adequacy, balance, moderation, and diversity as foundations of healthy diets.",
+          "Adequacy means a dietary pattern meets nutrient needs and helps prevent deficiencies.",
+          "Balance concerns the fit among food groups, individual needs, and daily activity.",
+          "Moderation considers amounts and frequency of particular ingredients within the overall dietary pattern.",
+          "Diversity means choosing a variety of foods from different groups and sources.",
+          "Nutritional needs change across life stages and with growth, activity, health, and individual circumstances.",
+          "Adolescence is a period of growth, making adequate and varied nutrient intake important for development and learning.",
+          "No single dietary pattern is suitable for every person and every culture.",
+          "Affordability, culture, habits, environment, and food availability influence food choices.",
+          "Digestion is the mechanical and chemical breakdown of food into smaller components.",
+          "Absorption is the movement of digested substances from the intestine into blood or lymph.",
+          "The gut microbiome is related to some digestive processes and interactions with the immune system.",
+          "A nutrition label can provide information about serving size, energy, and nutrient composition.",
+          "A labeled serving size is not automatically a recommended amount for every individual.",
+          "Food marketing claims are not always equivalent to scientific evidence about health.",
+          "Food safety is part of healthy nutrition and depends on preventing microbial and chemical contamination.",
+          "Appropriate handwashing and safe storage and cooking practices reduce the risk of some foodborne illnesses.",
+          "A dietary supplement is not an automatic substitute for a varied dietary pattern, and its use should match a genuine need.",
+          "Specialized nutrition advice should account for age, health circumstances, and qualified professional guidance.",
+          "Healthy eating does not require eliminating an entire food group or following a rigid diet.",
+          "Focusing on energy, growth, concentration, body function, and a balanced relationship with food is more constructive.",
+          "Nutrition research uses population studies, controlled trials, and biological assessments.",
+          "An association between a food and a health outcome does not by itself prove causation."
+        ]
+      },
+      "example": {
+        "fa": "یک وعده متنوع می‌تواند از یک منبع غله، سبزی، میوه و منبع پروتئینی تشکیل شود؛ انتخاب دقیق به فرهنگ، دسترسی، نیازها و ترجیح فرد بستگی دارد. اصل مهم، کفایت و تنوع در الگوی کلی است، نه یک غذای کامل و جادویی.",
+        "en": "A varied meal may include a grain source, vegetables, fruit, and a protein source; the exact choices depend on culture, access, needs, and preferences. The key principle is adequacy and diversity across the overall pattern, not a single perfect or magical food."
+      },
+      "learningObjectives": {
+        "fa": [
+          "مواد مغذی درشت و ریز و نقش عمومی آن‌ها را معرفی کن.",
+          "هضم، جذب و نقش آب و فیبر را توضیح بده.",
+          "چهار اصل کفایت، تعادل، اعتدال و تنوع را شرح بده.",
+          "اهمیت ایمنی غذا و سواد ارزیابی برچسب‌ها را بیان کن.",
+          "تفاوت اطلاعات عمومی تغذیه و توصیه تخصصی فردی را تشخیص بده."
+        ],
+        "en": [
+          "Identify macronutrients and micronutrients and describe their general roles.",
+          "Explain digestion, absorption, and the roles of water and fiber.",
+          "Describe the four principles of adequacy, balance, moderation, and diversity.",
+          "Explain the importance of food safety and nutrition-label literacy.",
+          "Distinguish general nutrition information from individualized professional advice."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "تفاوت مواد مغذی درشت و ریز چیست؟",
+          "چرا تنوع غذایی در یک الگوی کلی اهمیت دارد؟",
+          "چرا اندازه سهم روی برچسب با نیاز هر فرد یکسان نیست؟",
+          "چرا ادعای تبلیغاتی درباره غذا باید با شواهد بررسی شود؟"
+        ],
+        "en": [
+          "How do macronutrients differ from micronutrients?",
+          "Why does dietary diversity matter within an overall eating pattern?",
+          "Why is a serving size on a label not the same as every person’s needs?",
+          "Why should food marketing claims be checked against evidence?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "چهار اصل الگوی غذایی سالم",
+          "en": "Four Principles of a Healthy Dietary Pattern"
+        },
+        "alt": {
+          "fa": "نمایش چهار اصل کفایت، تعادل، اعتدال و تنوع",
+          "en": "A diagram showing adequacy, balance, moderation, and diversity."
+        },
+        "caption": {
+          "fa": "این چهار اصل چارچوب کلی‌اند؛ نیازها و انتخاب‌های غذایی با سن، فرهنگ، دسترسی و وضعیت فرد تغییر می‌کنند.",
+          "en": "These are broad principles; food needs and choices vary with age, culture, access, and individual circumstances."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkZvdXIgUHJpbmNpcGxlcyBvZiBhIEhlYWx0aHkgRGlldGFyeSBQYXR0ZXJuPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIxMTIiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5UaGVzZSBhcmUgYnJvYWQgcHJpbmNpcGxlczsgZm9vZCBuZWVkcyBhbmQgY2hvaWNlcyB2YXJ5IHdpdGggYWdlLCBjdWx0dXJlLCBhY2Nlc3MsIGFuZCBpbmRpdmlkdWFsIGNpcmN1bXN0YW5jZXMuPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzNGQzOTkiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjU4LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzRkMzk5Ii8+PHRleHQgeD0iNTguMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjEzOS4yIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkFkZXF1YWN5PC90ZXh0PjxwYXRoIGQ9Ik0yNTIuNSAyMDkgSDI2NC41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjY4LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzNGQzOTkiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjI5OC41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM0ZDM5OSIvPjx0ZXh0IHg9IjI5OC41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzc5LjgiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+QmFsYW5jZTwvdGV4dD48cGF0aCBkPSJNNDkzLjAgMjA5IEg1MDUuMCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjUwOS4wIiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzRkMzk5IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1MzkuMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzNGQzOTkiLz48dGV4dCB4PSI1MzkuMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4zPC90ZXh0Pjx0ZXh0IHg9IjYyMC4yIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPk1vZGVyYXRpb248L3RleHQ+PHBhdGggZD0iTTczMy41IDIwOSBINzQ1LjUgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI3NDkuNSIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM0ZDM5OSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNzc5LjUiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzRkMzk5Ii8+PHRleHQgeD0iNzc5LjUiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI4NjAuOCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5EaXZlcnNpdHk8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjM0MCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSDigKIgQ29uY2VwdHVhbCBsZWFybmluZyBkaWFncmFtPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "who-healthy-diet-2026",
+        "openstax-biology-2e"
+      ]
+    },
+    {
+      "id": "sleep-health",
+      "title": {
+        "fa": "خواب و سلامت",
+        "en": "Sleep and Health"
+      },
+      "description": {
+        "fa": "آشنایی با چرخه‌های خواب، ساعت زیستی، نقش خواب در سلامت و یادگیری، عوامل مؤثر بر کیفیت خواب و اصول عمومی بهداشت خواب.",
+        "en": "An introduction to sleep stages, biological timing, the role of sleep in health and learning, factors affecting sleep quality, and general sleep-health practices."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "خواب حالتی زیستی و فعال است که با تغییر آگاهی، پاسخ‌دهی و الگوهای فعالیت مغز همراه می‌شود.",
+          "خواب صرفاً خاموش‌شدن مغز نیست و در آن فرایندهای تنظیمی و بازسازی رخ می‌دهند.",
+          "چرخه خواب شامل مراحل غیر REM و REM است که در طول شب چند بار تکرار می‌شوند.",
+          "خواب غیر REM شامل مرحله‌های سبک‌تر و مرحله خواب عمیق‌تر است.",
+          "خواب عمیق در ترمیم و بازیابی جسمی و تنظیم برخی فرایندهای بدن نقش دارد.",
+          "خواب REM با فعالیت مغزی ویژه و رؤیاهای زنده‌تر در بسیاری از افراد همراه است.",
+          "چرخه شبانه خواب در طول شب ثابت نمی‌ماند و نسبت مرحله‌ها تغییر می‌کند.",
+          "ساعت زیستی یا ریتم شبانه‌روزی بسیاری از فرایندهای بدن را در چرخه نزدیک به ۲۴ ساعت هماهنگ می‌کند.",
+          "نور مهم‌ترین نشانه محیطی برای تنظیم ساعت زیستی انسان است.",
+          "ملاتونین هورمونی است که در تاریکی معمولاً افزایش می‌یابد و در تنظیم زمان‌بندی خواب نقش دارد.",
+          "زمان طبیعی خواب‌آلودگی در افراد متفاوت است و در نوجوانی ممکن است به ساعات دیرتر گرایش یابد.",
+          "نیاز خواب با سن تغییر می‌کند و یک عدد واحد برای همه گروه‌های سنی مناسب نیست.",
+          "برای نوجوانان ۱۳ تا ۱۷ سال، راهنمای CDC بازه ۸ تا ۱۰ ساعت خواب در شبانه‌روز را بیان می‌کند.",
+          "مدت کافی خواب و کیفیت مناسب آن هر دو در خواب سالم اهمیت دارند.",
+          "خواب کافی با توجه، حافظه و آمادگی برای فعالیت‌های روزانه ارتباط دارد.",
+          "کمبود خواب می‌تواند تمرکز، خلق، تصمیم‌گیری و تنظیم هیجان را دشوار کند.",
+          "خواب در تثبیت برخی خاطرات و پردازش اطلاعات یادگرفته‌شده نقش دارد.",
+          "ارتباط خواب و یادگیری دوطرفه است؛ یادگیری و تجربه روزانه نیز بر محتوای خواب اثر می‌گذارند.",
+          "زمان خواب و بیداری نسبتاً منظم به تنظیم ریتم شبانه‌روزی کمک می‌کند.",
+          "تغییرهای بزرگ در برنامه خواب آخر هفته ممکن است بازگشت به برنامه روزهای مدرسه را دشوار کند.",
+          "نور صبحگاهی می‌تواند به تثبیت زمان بیداری و تنظیم ساعت زیستی کمک کند.",
+          "نور شدید و استفاده طولانی از صفحه‌نمایش نزدیک زمان خواب ممکن است زمان خواب را عقب بیندازد.",
+          "فضای خواب آرام، تاریک و با دمای راحت برای بسیاری از افراد مناسب‌تر است.",
+          "فعالیت بدنی منظم در طول روز می‌تواند با خواب بهتر ارتباط داشته باشد.",
+          "مصرف کافئین در ساعات پایانی روز ممکن است خواب برخی افراد را مختل کند.",
+          "وعده سنگین نزدیک خواب برای بعضی افراد موجب ناراحتی و اختلال در خواب می‌شود.",
+          "خواب نیمروزی کوتاه ممکن است برای برخی افراد مفید باشد، اما زمان و مدت آن اهمیت دارد.",
+          "خواب طولانی یا بی‌نظم همیشه کمبود خواب شبانه را جبران نمی‌کند.",
+          "خرخر شدید، وقفه تنفسی یا خواب‌آلودگی شدید روزانه می‌تواند نیازمند بررسی تخصصی باشد.",
+          "بی‌خوابی پایدار ممکن است با عوامل رفتاری، محیطی، روانی یا جسمی مرتبط باشد.",
+          "اختلالات خواب تشخیص پزشکی دارند و نباید تنها بر پایه یک علامت خودتشخیصی شوند.",
+          "برخی داروها، بیماری‌ها و مواد می‌توانند ساختار خواب را تغییر دهند.",
+          "خواب و سلامت روان با یکدیگر ارتباط دارند و مشکل در هر یک می‌تواند دیگری را تحت تأثیر قرار دهد.",
+          "درک خواب باید تفاوت‌های فردی، شرایط خانوادگی و برنامه مدرسه را در نظر بگیرد.",
+          "راهبردهای بهداشت خواب جایگزین ارزیابی متخصص در مشکلات پایدار نیستند.",
+          "ثبت زمان خواب و بیداری می‌تواند به مشاهده الگوها کمک کند، اما دفترچه خواب تشخیص قطعی نمی‌دهد.",
+          "در نوجوانی حمایت خانواده و برنامه‌ریزی مناسب مدرسه می‌تواند فرصت خواب کافی را تقویت کند.",
+          "خواب کافی بخشی از سلامت عمومی است و نباید به‌عنوان پاداش یا امتیاز اختیاری تلقی شود.",
+          "علم خواب از روش‌هایی مانند ثبت فعالیت مغز، حرکت چشم و تنفس برای مطالعه مراحل خواب استفاده می‌کند.",
+          "دانش خواب برای فهم حافظه، سلامت جسمی، سلامت روان و یادگیری روزانه اهمیت دارد."
+        ],
+        "en": [
+          "Sleep is an active biological state accompanied by changes in awareness, responsiveness, and patterns of brain activity.",
+          "Sleep is not simply the brain switching off; regulatory and restorative processes occur during it.",
+          "The sleep cycle includes non-REM and REM stages that repeat several times during a night.",
+          "Non-REM sleep includes lighter stages and a deeper stage of sleep.",
+          "Deep sleep contributes to physical restoration and regulation of several body processes.",
+          "REM sleep is associated with distinctive brain activity and, for many people, vivid dreaming.",
+          "The organization of sleep cycles is not constant throughout the night, and stage proportions change.",
+          "The biological clock, or circadian rhythm, coordinates many body processes over a cycle close to 24 hours.",
+          "Light is the most important environmental signal for adjusting the human biological clock.",
+          "Melatonin is a hormone that usually rises in darkness and contributes to the timing of sleep.",
+          "Natural sleep timing varies among individuals and may shift later during adolescence.",
+          "Sleep needs change with age, so one duration is not appropriate for every age group.",
+          "For teenagers aged 13–17, CDC guidance gives a range of 8–10 hours of sleep per 24 hours.",
+          "Both sufficient duration and good quality matter for healthy sleep.",
+          "Adequate sleep is associated with attention, memory, and readiness for daily activities.",
+          "Insufficient sleep can make concentration, mood, decision-making, and emotional regulation more difficult.",
+          "Sleep contributes to the consolidation of some memories and the processing of learned information.",
+          "The relationship between sleep and learning works in both directions; daily experiences can also influence sleep content.",
+          "A relatively regular sleep and wake schedule supports circadian timing.",
+          "Large shifts in sleep schedules on weekends can make returning to school-day routines more difficult.",
+          "Morning light can help stabilize wake time and adjust the biological clock.",
+          "Bright light and prolonged screen use close to bedtime may delay sleep timing.",
+          "A quiet, dark, and comfortably cool sleep environment is helpful for many people.",
+          "Regular physical activity during the day can be associated with better sleep.",
+          "Caffeine later in the day may disrupt sleep for some individuals.",
+          "A heavy meal close to bedtime may cause discomfort and disturb sleep for some people.",
+          "A short nap may help some people, but its timing and duration matter.",
+          "Long or irregular naps do not always compensate for insufficient nighttime sleep.",
+          "Loud snoring, pauses in breathing, or severe daytime sleepiness may require professional evaluation.",
+          "Persistent insomnia can be related to behavioral, environmental, psychological, or physical factors.",
+          "Sleep disorders require clinical assessment and should not be self-diagnosed from one symptom.",
+          "Some medicines, illnesses, and substances can change sleep patterns.",
+          "Sleep and mental health are connected, and difficulties in either can affect the other.",
+          "Understanding sleep requires attention to individual differences, family circumstances, and school schedules.",
+          "Sleep-hygiene practices do not replace professional evaluation for persistent problems.",
+          "Recording sleep and wake times can help reveal patterns, but a sleep diary is not a diagnosis.",
+          "Family support and thoughtful school schedules can help adolescents obtain sufficient sleep.",
+          "Adequate sleep is part of general health and should not be treated as an optional reward.",
+          "Sleep science uses methods such as recording brain activity, eye movements, and breathing to study sleep stages.",
+          "Knowledge of sleep is important for understanding memory, physical health, mental health, and everyday learning."
+        ]
+      },
+      "example": {
+        "fa": "دانش‌آموزی که زمان بیداری ثابتی دارد و شب‌ها فرصت خواب کافی فراهم می‌کند، ممکن است در روز بعد توجه و آمادگی بهتری برای یادگیری داشته باشد. برای نوجوانان ۱۳ تا ۱۷ سال، CDC بازه ۸ تا ۱۰ ساعت را راهنمای عمومی معرفی می‌کند.",
+        "en": "A student with a regular wake time and sufficient opportunity for sleep may be better prepared to focus and learn the next day. For ages 13–17, the CDC lists 8–10 hours as general guidance."
+      },
+      "learningObjectives": {
+        "fa": [
+          "مراحل اصلی خواب و ریتم شبانه‌روزی را به‌صورت کلی توضیح بده.",
+          "نقش نور و ملاتونین در زمان‌بندی خواب را شرح بده.",
+          "ارتباط خواب با توجه، حافظه و سلامت را بیان کن.",
+          "نیاز خواب نوجوانان را با ارجاع به راهنمای معتبر گزارش کن.",
+          "تفاوت راهبردهای عمومی بهداشت خواب و تشخیص اختلال خواب را تشخیص بده."
+        ],
+        "en": [
+          "Describe the main sleep stages and circadian rhythm in general terms.",
+          "Explain the roles of light and melatonin in sleep timing.",
+          "Describe relationships between sleep, attention, memory, and health.",
+          "Report adolescent sleep guidance using a reliable source.",
+          "Distinguish general sleep-health practices from diagnosing a sleep disorder."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرخه خواب چه تفاوتی میان REM و غیر REM دارد؟",
+          "نور چگونه بر ساعت زیستی اثر می‌گذارد؟",
+          "راهنمای CDC برای نوجوانان ۱۳ تا ۱۷ سال چه بازه‌ای را بیان می‌کند؟",
+          "چرا یک علامت به‌تنهایی برای تشخیص اختلال خواب کافی نیست؟"
+        ],
+        "en": [
+          "How do REM and non-REM sleep differ in the sleep cycle?",
+          "How does light influence the biological clock?",
+          "What range does CDC guidance give for teenagers aged 13–17?",
+          "Why is one symptom alone insufficient to diagnose a sleep disorder?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "عوامل مرتبط با خواب سالم",
+          "en": "Factors Related to Healthy Sleep"
+        },
+        "alt": {
+          "fa": "نمایش مفهومی ساعت زیستی، عادت‌ها و کیفیت خواب",
+          "en": "A conceptual view of biological timing, daily habits, and sleep quality."
+        },
+        "caption": {
+          "fa": "نمودار عوامل عمومی را نشان می‌دهد؛ نیاز و پاسخ خواب در افراد متفاوت است و مشکلات پایدار به بررسی تخصصی نیاز دارند.",
+          "en": "The diagram shows general factors; sleep needs and responses vary, and persistent problems need professional assessment."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkZhY3RvcnMgUmVsYXRlZCB0byBIZWFsdGh5IFNsZWVwPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIxMTIiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5UaGUgZGlhZ3JhbSBzaG93cyBnZW5lcmFsIGZhY3RvcnM7IHNsZWVwIG5lZWRzIGFuZCByZXNwb25zZXMgdmFyeSwgYW5kIHBlcnNpc3RlbnQgcHJvYmxlbXMgbmVlZCBwcm9mZXNzaW9uYWwgYXNzZXNzbWVudC48L3RleHQ+PHJlY3QgeD0iMjguMCIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM0ZDM5OSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTguMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzNGQzOTkiLz48dGV4dCB4PSI1OC4wIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjE8L3RleHQ+PHRleHQgeD0iMTM5LjIiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+Q2lyY2FkaWFuIGNsb2NrPC90ZXh0PjxwYXRoIGQ9Ik0yNTIuNSAyMDkgSDI2NC41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjY4LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzNGQzOTkiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjI5OC41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM0ZDM5OSIvPjx0ZXh0IHg9IjI5OC41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzc5LjgiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+TGlnaHQgLyBlbnZpcm9ubWVudDwvdGV4dD48cGF0aCBkPSJNNDkzLjAgMjA5IEg1MDUuMCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjUwOS4wIiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzRkMzk5IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1MzkuMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzNGQzOTkiLz48dGV4dCB4PSI1MzkuMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4zPC90ZXh0Pjx0ZXh0IHg9IjYyMC4yIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkRhaWx5IGhhYml0czwvdGV4dD48cGF0aCBkPSJNNzMzLjUgMjA5IEg3NDUuNSBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc0OS41IiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzRkMzk5IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI3NzkuNSIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzNGQzOTkiLz48dGV4dCB4PSI3NzkuNSIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij40PC90ZXh0Pjx0ZXh0IHg9Ijg2MC44IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkhlYWx0aHkgc2xlZXA8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjM0MCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSDigKIgQ29uY2VwdHVhbCBsZWFybmluZyBkaWFncmFtPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "cdc-about-sleep",
+        "openstax-anatomy-physiology-2e"
+      ]
+    },
+    {
+      "id": "public-health",
+      "title": {
+        "fa": "مبانی سلامت عمومی",
+        "en": "Public Health Fundamentals"
+      },
+      "description": {
+        "fa": "آشنایی با سلامت جمعیت، پیشگیری، ارتقای سلامت، اپیدمیولوژی، تعیین‌کننده‌های اجتماعی سلامت، مراقبت اولیه و عدالت در سلامت.",
+        "en": "An introduction to population health, prevention, health promotion, epidemiology, social determinants of health, primary care, and health equity."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "سلامت عمومی علم و عمل حفاظت و بهبود سلامت مردم و جوامع است.",
+          "برخلاف مراقبت فردی، سلامت عمومی الگوهای سلامت را در سطح گروه‌ها و جمعیت‌ها بررسی می‌کند.",
+          "سلامت فقط نبود بیماری نیست و ابعاد جسمی، روانی و اجتماعی را در بر می‌گیرد.",
+          "پیشگیری اولیه برای کاهش احتمال رخداد بیماری یا آسیب پیش از آغاز آن انجام می‌شود.",
+          "پیشگیری ثانویه به شناسایی زودهنگام و اقدام به‌موقع در مراحل اولیه مربوط است.",
+          "پیشگیری ثالثیه برای کاهش پیامدها و محدودیت‌های بیماری تثبیت‌شده و حمایت از توان‌بخشی به کار می‌رود.",
+          "ارتقای سلامت به افراد و جوامع کمک می‌کند کنترل بیشتری بر عوامل مؤثر بر سلامت داشته باشند.",
+          "ارتقای سلامت تنها به انتخاب فردی محدود نیست و محیط و سیاست‌های عمومی را نیز در نظر می‌گیرد.",
+          "اپیدمیولوژی الگوها، فراوانی و عوامل مرتبط با رخدادهای سلامت را در جمعیت مطالعه می‌کند.",
+          "نرخ بروز تعداد موارد جدید یک پیامد در جمعیت در معرض خطر طی بازه مشخص را توصیف می‌کند.",
+          "شیوع سهم افرادی را نشان می‌دهد که در یک زمان یا دوره مشخص دارای وضعیت موردنظرند.",
+          "بروز و شیوع به پرسش‌های متفاوت پاسخ می‌دهند و جایگزین یکدیگر نیستند.",
+          "مطالعات توصیفی توزیع یک پیامد را بر حسب شخص، مکان و زمان بررسی می‌کنند.",
+          "مطالعات تحلیلی رابطه میان مواجهه‌ها و پیامدهای سلامت را می‌سنجند.",
+          "مطالعه مشاهده‌ای بدون تخصیص مداخله توسط پژوهشگر انجام می‌شود.",
+          "کارآزمایی مداخله‌ای اثر یک اقدام را با مقایسه گروه‌ها بررسی می‌کند.",
+          "سوگیری انتخاب و اندازه‌گیری می‌تواند اعتبار نتیجه پژوهش سلامت را کاهش دهد.",
+          "عامل مخدوش‌گر با مواجهه و پیامد ارتباط دارد و ممکن است رابطه مشاهده‌شده را توضیح دهد.",
+          "همبستگی آماری لزوماً رابطه علت و معلولی را نشان نمی‌دهد.",
+          "تعیین‌کننده‌های اجتماعی سلامت شرایطی مانند درآمد، آموزش، مسکن، کار و حمایت اجتماعی‌اند.",
+          "محیط فیزیکی شامل کیفیت هوا، آب، حمل‌ونقل، فضای سبز و ایمنی محل زندگی است.",
+          "شرایط اقتصادی و اجتماعی می‌توانند دسترسی به خدمات و فرصت‌های سلامت را تغییر دهند.",
+          "عدالت در سلامت به کاهش تفاوت‌های قابل پیشگیری و ناعادلانه میان گروه‌ها توجه دارد.",
+          "برابری در ارائه یکسان خدمات همیشه به معنای عدالت نیست، زیرا نیازها و موانع افراد متفاوت‌اند.",
+          "مراقبت اولیه سلامت نقطه تماس نزدیک و پیوسته با نیازهای رایج افراد و خانواده‌ها فراهم می‌کند.",
+          "مراقبت اولیه بخشی از رویکرد گسترده‌تر مراقبت‌های سلامت اولیه است.",
+          "مراقبت‌های سلامت اولیه می‌تواند پیشگیری، ارتقای سلامت، درمان، توان‌بخشی و تسکین را در بر گیرد.",
+          "ارجاع مناسب میان سطوح خدمات به پیوستگی مراقبت کمک می‌کند.",
+          "واکسیناسیون نمونه‌ای از مداخله پیشگیرانه در سطح جمعیت است.",
+          "پایش سلامت عمومی روندها و تغییرهای بیماری یا عامل خطر را در گذر زمان دنبال می‌کند.",
+          "نظام مراقبت بیماری‌ها به داده‌های دقیق، به‌موقع و قابل اعتماد نیاز دارد.",
+          "حفظ حریم خصوصی و محرمانگی افراد در گردآوری داده‌های سلامت ضروری است.",
+          "ارتباط خطر باید روشن، شفاف و متناسب با سطح شواهد و عدم قطعیت باشد.",
+          "سواد سلامت توانایی دسترسی، فهم، ارزیابی و استفاده از اطلاعات خدمات سلامت است.",
+          "سیاست‌های سلامت می‌توانند از راه آموزش، قانون، محیط و توزیع منابع بر جمعیت اثر بگذارند.",
+          "همکاری بخش‌های آموزش، حمل‌ونقل، محیط زیست و خدمات درمانی برای برخی مسائل سلامت ضروری است.",
+          "بحران‌های سلامت نیازمند هماهنگی، ارتباط قابل اعتماد و توجه به گروه‌های آسیب‌پذیر هستند.",
+          "شاخص‌های سلامت مانند امید زندگی یا مرگ‌ومیر باید با توجه به زمینه و روش محاسبه تفسیر شوند.",
+          "نتایج یک مطالعه جمعیتی را نباید بدون بررسی به هر فرد تعمیم داد.",
+          "سلامت عمومی با ترکیب علم، مشارکت جامعه و تصمیم‌گیری مبتنی بر شواهد به بهبود شرایط زندگی کمک می‌کند."
+        ],
+        "en": [
+          "Public health is the science and practice of protecting and improving the health of people and communities.",
+          "Unlike individual clinical care, public health examines health patterns across groups and populations.",
+          "Health is more than the absence of disease and includes physical, mental, and social dimensions.",
+          "Primary prevention aims to reduce the chance of disease or injury before it begins.",
+          "Secondary prevention focuses on early detection and timely action during early stages.",
+          "Tertiary prevention reduces consequences and limitations of established conditions and supports rehabilitation.",
+          "Health promotion helps people and communities gain greater control over factors that influence health.",
+          "Health promotion is not limited to individual choices; it also considers environments and public policies.",
+          "Epidemiology studies patterns, frequency, and factors associated with health events in populations.",
+          "Incidence describes the number of new cases of an outcome in an at-risk population over a defined period.",
+          "Prevalence describes the proportion of people who have a condition at a specified time or during a period.",
+          "Incidence and prevalence answer different questions and are not interchangeable.",
+          "Descriptive studies examine the distribution of an outcome by person, place, and time.",
+          "Analytical studies assess relationships between exposures and health outcomes.",
+          "An observational study is conducted without the researcher assigning an intervention.",
+          "An intervention trial examines the effect of an action by comparing groups.",
+          "Selection and measurement bias can weaken the validity of health research findings.",
+          "A confounder is related to both an exposure and an outcome and may help explain an observed association.",
+          "Statistical correlation does not necessarily indicate a causal relationship.",
+          "Social determinants of health include conditions such as income, education, housing, work, and social support.",
+          "The physical environment includes air and water quality, transport, green space, and neighborhood safety.",
+          "Economic and social conditions can change access to services and opportunities for health.",
+          "Health equity focuses on reducing avoidable and unfair differences among groups.",
+          "Providing identical services does not always create equity because people’s needs and barriers differ.",
+          "Primary care provides a nearby and continuous first point of contact for common individual and family needs.",
+          "Primary care is one component of the broader primary health care approach.",
+          "Primary health care can include prevention, health promotion, treatment, rehabilitation, and palliation.",
+          "Appropriate referral across service levels helps maintain continuity of care.",
+          "Vaccination is an example of a preventive intervention at the population level.",
+          "Public health surveillance follows trends and changes in diseases or risk factors over time.",
+          "Disease surveillance systems require accurate, timely, and reliable data.",
+          "Privacy and confidentiality are essential when collecting health information.",
+          "Risk communication should be clear, transparent, and appropriate to the evidence and uncertainty.",
+          "Health literacy is the ability to access, understand, evaluate, and use health information and services.",
+          "Health policies can influence populations through education, law, environments, and resource distribution.",
+          "Cooperation among education, transport, environmental, and health sectors is necessary for some health challenges.",
+          "Health emergencies require coordination, trustworthy communication, and attention to vulnerable groups.",
+          "Health indicators such as life expectancy or mortality must be interpreted in their context and measurement methods.",
+          "Findings from a population study should not be applied to every individual without careful consideration.",
+          "Public health combines science, community participation, and evidence-informed decisions to improve living conditions."
+        ]
+      },
+      "example": {
+        "fa": "در برنامه‌ای برای کاهش بیماری‌های منتقله از آب، پایش کیفیت آب، دسترسی به آب سالم، آموزش بهداشت و هماهنگی خدمات محلی کنار هم قرار می‌گیرند. این نمونه نشان می‌دهد سلامت عمومی فقط به درمان فرد بیمار محدود نیست.",
+        "en": "A program to reduce waterborne illness may combine water-quality monitoring, access to safe water, hygiene education, and coordination of local services. This illustrates that public health is not limited to treating an individual who is already ill."
+      },
+      "learningObjectives": {
+        "fa": [
+          "سلامت عمومی را از مراقبت بالینی فردی متمایز کن.",
+          "پیشگیری اولیه، ثانویه و ثالثیه را با مثال توضیح بده.",
+          "تفاوت بروز و شیوع را بیان کن.",
+          "نقش تعیین‌کننده‌های اجتماعی و عدالت در سلامت را تحلیل کن.",
+          "اهمیت مراقبت اولیه، پایش و حریم خصوصی داده‌ها را توضیح بده."
+        ],
+        "en": [
+          "Distinguish public health from individual clinical care.",
+          "Explain primary, secondary, and tertiary prevention with examples.",
+          "Describe the difference between incidence and prevalence.",
+          "Analyze the roles of social determinants and health equity.",
+          "Explain the importance of primary care, surveillance, and data privacy."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "تفاوت بروز و شیوع چیست؟",
+          "چرا پیشگیری ثالثیه با پیشگیری اولیه فرق دارد؟",
+          "چگونه شرایط مسکن و آموزش می‌توانند بر سلامت اثر بگذارند؟",
+          "چرا حریم خصوصی در پایش سلامت عمومی اهمیت دارد؟"
+        ],
+        "en": [
+          "What is the difference between incidence and prevalence?",
+          "How does tertiary prevention differ from primary prevention?",
+          "How can housing and education conditions affect health?",
+          "Why is privacy important in public health surveillance?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "سطوح پیشگیری و ارتقای سلامت",
+          "en": "Levels of Prevention and Health Promotion"
+        },
+        "alt": {
+          "fa": "مسیر ساده از پیشگیری تا مراقبت و بازتوانی",
+          "en": "A simplified pathway from prevention through care and rehabilitation."
+        },
+        "caption": {
+          "fa": "سطوح پیشگیری می‌توانند در یک برنامه سلامت واحد مکمل هم باشند و مراحل آن‌ها در عمل همیشه جدا از هم نیست.",
+          "en": "Prevention levels can complement one another in a single health program and are not always separate in practice."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkxldmVscyBvZiBQcmV2ZW50aW9uIGFuZCBIZWFsdGggUHJvbW90aW9uPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIxMTIiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5QcmV2ZW50aW9uIGxldmVscyBjYW4gY29tcGxlbWVudCBvbmUgYW5vdGhlciBpbiBhIHNpbmdsZSBoZWFsdGggcHJvZ3JhbSBhbmQgYXJlIG5vdCBhbHdheXMgc2VwYXJhdGUgaW4gcHJhY3RpY2UuPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzNGQzOTkiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjU4LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzRkMzk5Ii8+PHRleHQgeD0iNTguMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjEzOS4yIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlByZXZlbnQ8L3RleHQ+PHBhdGggZD0iTTI1Mi41IDIwOSBIMjY0LjUgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSIyNjguNSIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM0ZDM5OSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iMjk4LjUiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzRkMzk5Ii8+PHRleHQgeD0iMjk4LjUiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MjwvdGV4dD48dGV4dCB4PSIzNzkuOCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5EZXRlY3QgZWFybHk8L3RleHQ+PHBhdGggZD0iTTQ5My4wIDIwOSBINTA1LjAgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI1MDkuMCIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM0ZDM5OSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTM5LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzRkMzk5Ii8+PHRleHQgeD0iNTM5LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI2MjAuMiIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5DYXJlPC90ZXh0PjxwYXRoIGQ9Ik03MzMuNSAyMDkgSDc0NS41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzQ5LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzNGQzOTkiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9Ijc3OS41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM0ZDM5OSIvPjx0ZXh0IHg9Ijc3OS41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjQ8L3RleHQ+PHRleHQgeD0iODYwLjgiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+UmVoYWJpbGl0YXRlPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIzNDAiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5TdHVkeU1hdGUg4oCiIENvbmNlcHR1YWwgbGVhcm5pbmcgZGlhZ3JhbTwvdGV4dD48L3N2Zz4=",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "who-primary-health-care",
+        "who-health-promotion-2026",
+        "openstax-anatomy-physiology-2e"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "openstax-biology-2e",
+      "authors": "Mary Ann Clark, Jung Choi, and Matthew Douglas",
+      "year": 2018,
+      "title": "Biology 2e",
+      "type": "Open textbook",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/details/books/biology-2e",
+      "supports": [
+        "cell biology",
+        "DNA",
+        "gene expression",
+        "microorganisms",
+        "biology foundations"
+      ]
+    },
+    {
+      "id": "openstax-anatomy-physiology-2e",
+      "authors": "J. Gordon Betts et al.",
+      "year": 2022,
+      "title": "Anatomy and Physiology 2e",
+      "type": "Open textbook",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "supports": [
+        "human body systems",
+        "immune system",
+        "homeostasis",
+        "human physiology"
+      ]
+    },
+    {
+      "id": "who-healthy-diet-2026",
+      "authors": "World Health Organization",
+      "year": 2026,
+      "title": "Healthy diet",
+      "type": "Fact sheet",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+      "supports": [
+        "nutrition science",
+        "dietary diversity",
+        "food safety",
+        "lifelong health"
+      ]
+    },
+    {
+      "id": "cdc-about-sleep",
+      "authors": "Centers for Disease Control and Prevention",
+      "year": 2026,
+      "title": "About Sleep",
+      "type": "Public health guidance",
+      "publisher": "CDC",
+      "url": "https://www.cdc.gov/sleep/about/index.html",
+      "supports": [
+        "sleep duration",
+        "sleep quality",
+        "sleep and health"
+      ]
+    },
+    {
+      "id": "who-primary-health-care",
+      "authors": "World Health Organization",
+      "year": 2022,
+      "title": "Primary health care",
+      "type": "Question and answer resource",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/primary-health-care",
+      "supports": [
+        "public health",
+        "prevention",
+        "health promotion",
+        "continuity of care"
+      ]
+    },
+    {
+      "id": "who-health-promotion-2026",
+      "authors": "World Health Organization",
+      "year": 2026,
+      "title": "Health promotion",
+      "type": "Question and answer resource",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/health-promotion",
+      "supports": [
+        "health promotion",
+        "social determinants",
+        "community health"
+      ]
+    },
+    {
+      "id": "openstax-immune-innate",
+      "authors": "J. Gordon Betts et al.",
+      "year": 2022,
+      "title": "Barrier Defenses and the Innate Immune Response",
+      "type": "Open textbook chapter",
+      "publisher": "OpenStax, Anatomy and Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-2-barrier-defenses-and-the-innate-immune-response",
+      "supports": [
+        "innate immunity",
+        "barrier defenses",
+        "inflammation"
+      ]
+    },
+    {
+      "id": "openstax-gene-regulation",
+      "authors": "Mary Ann Clark, Jung Choi, and Matthew Douglas",
+      "year": 2018,
+      "title": "Regulation of Gene Expression",
+      "type": "Open textbook chapter",
+      "publisher": "OpenStax, Biology 2e",
+      "url": "https://openstax.org/books/biology-2e/pages/16-1-regulation-of-gene-expression",
+      "supports": [
+        "gene expression",
+        "transcription",
+        "translation",
+        "gene regulation"
+      ]
+    }
+  ],
+  "editorialNotes": {
+    "fa": [
+      "این فایل دسته سوم دانشنامه عمومی و مطابق شناسه‌های نقشه راه علوم زیستی و سلامت تدوین شده است.",
+      "هر یک از هشت مقاله دقیقاً ۴۰ واحد محتوایی فارسی و ۴۰ واحد محتوایی انگلیسی دارد.",
+      "مطالب سلامت ماهیت آموزشی عمومی دارند و برای تشخیص، درمان یا جایگزینی مشاوره تخصصی طراحی نشده‌اند.",
+      "مقاله تغذیه بر کفایت، تعادل، اعتدال و تنوع تأکید دارد و توصیه محدودکننده یا مبتنی بر ظاهر بدن ارائه نمی‌کند.",
+      "مقاله خواب، راهنمای عمومی ۸ تا ۱۰ ساعت برای نوجوانان ۱۳ تا ۱۷ سال را با ارجاع به CDC ذکر می‌کند.",
+      "نمودارهای SVG درون JSON جاسازی شده‌اند و فایل تصویری جداگانه‌ای لازم نیست."
+    ],
+    "en": [
+      "This is the third general encyclopedia category and follows the Life Sciences and Health roadmap identifiers.",
+      "Each of the eight articles contains exactly 40 Persian and 40 English content units.",
+      "Health material is general education and is not designed for diagnosis, treatment, or replacement of professional advice.",
+      "The nutrition article emphasizes adequacy, balance, moderation, and diversity and avoids restrictive or appearance-based advice.",
+      "The sleep article cites CDC general guidance of 8–10 hours for teenagers aged 13–17.",
+      "SVG diagrams are embedded in the JSON, so separate image files are not required."
+    ]
+  }
+}
