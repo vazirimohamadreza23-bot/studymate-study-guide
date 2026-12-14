@@ -1,0 +1,1394 @@
+{
+  "schemaVersion": "1.0.0",
+  "packId": "geography-environment-v1",
+  "categoryId": "geography-environment",
+  "category": {
+    "title": {
+      "fa": "جغرافیا و محیط زیست",
+      "en": "Geography & Environment"
+    },
+    "description": {
+      "fa": "بررسی زمین، صفحه‌های زمین‌ساختی، هوا و اقلیم، چرخه آب، جمعیت، شهرها، تنوع زیستی و شواهد تغییر اقلیم.",
+      "en": "An introduction to Earth systems, plate tectonics, weather and climate, the water cycle, population, cities, biodiversity, and climate evidence."
+    },
+    "icon": "🌍"
+  },
+  "editorialStandard": {
+    "contentLanguages": [
+      "fa",
+      "en"
+    ],
+    "unitsPerArticlePerLanguage": 40,
+    "articlePurpose": {
+      "fa": "آشنایی میان‌رشته‌ای و ساختن بنیان مفهومی؛ نه جایگزین آموزش تخصصی.",
+      "en": "Interdisciplinary orientation and conceptual foundations; not a substitute for specialist instruction."
+    },
+    "contentPrinciples": [
+      "evidence-informed",
+      "original-paraphrase",
+      "conceptual-accuracy",
+      "limitations-explicit",
+      "bilingual-equivalence"
+    ]
+  },
+  "articles": [
+    {
+      "id": "earth-structure",
+      "title": {
+        "fa": "ساختار زمین",
+        "en": "Earth's Structure"
+      },
+      "description": {
+        "fa": "لایه‌های درونی زمین، ترکیب مواد و روش‌هایی را معرفی می‌کند که دانشمندان برای شناخت بخش‌های غیرقابل دسترس سیاره به کار می‌برند.",
+        "en": "Introduces Earth’s internal layers, material composition, and the methods scientists use to study inaccessible parts of the planet."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "زمین سیاره‌ای سنگی با ساختار درونی لایه‌لایه است.",
+          "تقسیم‌بندی مکانیکی زمین با تقسیم‌بندی شیمیایی آن یکسان نیست.",
+          "پوسته بیرونی‌ترین لایه جامد و نسبتاً نازک زمین است.",
+          "پوسته قاره‌ای معمولاً ضخیم‌تر و کم‌چگال‌تر از پوسته اقیانوسی است.",
+          "پوسته اقیانوسی بیشتر از سنگ‌های بازالتی تشکیل شده و در چرخه زمین‌ساختی بازیافت می‌شود.",
+          "سنگ‌کره شامل پوسته و بخش سخت بالایی گوشته است.",
+          "سنگ‌کره به صفحه‌های بزرگ و کوچک تقسیم می‌شود.",
+          "گوشته زیر سنگ‌کره قرار دارد و بخش بزرگی از حجم زمین را می‌سازد.",
+          "گوشته عمدتاً جامد است، اما در زمان‌های زمین‌شناختی طولانی می‌تواند تغییر شکل دهد.",
+          "جریان‌های همرفتی و انتقال گرما در پویایی گوشته نقش دارند.",
+          "گوشته بالایی و پایینی از نظر فشار، دما و رفتار ماده تفاوت دارند.",
+          "ناحیه‌ای با ویژگی‌های مکانیکی نرم‌تر در گوشته بالایی به حرکت صفحه‌ها کمک می‌کند.",
+          "هسته زمین عمدتاً از آهن و نیکل تشکیل شده است.",
+          "هسته بیرونی مایع است و جریان فلز رسانا در آن به میدان مغناطیسی زمین کمک می‌کند.",
+          "هسته درونی با وجود دمای بسیار بالا به دلیل فشار عظیم جامد است.",
+          "مرز میان هسته و گوشته یک ناپیوستگی مهم در ساختار درونی زمین است.",
+          "امواج لرزه‌ای در اثر زلزله یا انفجارهای کنترل‌شده در زمین منتشر می‌شوند.",
+          "سرعت و مسیر امواج لرزه‌ای به جنس، چگالی و حالت ماده وابسته است.",
+          "امواج برشی از مایع عبور نمی‌کنند و این ویژگی به شناسایی هسته بیرونی مایع کمک کرد.",
+          "ثبت امواج در ایستگاه‌های مختلف امکان برآورد ساختار عمقی را فراهم می‌کند.",
+          "توموگرافی لرزه‌ای از تغییر سرعت موج برای ساخت تصویر سه‌بعدی تقریبی استفاده می‌کند.",
+          "تصاویر لرزه‌ای مانند عکس مستقیم نیستند و به مدل‌سازی و فرض‌های علمی وابسته‌اند.",
+          "گرانش و میدان مغناطیسی نیز سرنخ‌هایی درباره توزیع جرم و مواد درون زمین می‌دهند.",
+          "چگالی متوسط زمین از چگالی بسیاری از سنگ‌های سطحی بیشتر است.",
+          "این تفاوت نشان می‌دهد مواد چگال‌تر در عمق سیاره متمرکز شده‌اند.",
+          "فشار با افزایش عمق بالا می‌رود و بر رفتار مواد اثر می‌گذارد.",
+          "دما نیز در بیشتر بخش‌های درونی با عمق افزایش می‌یابد.",
+          "گرمای درونی از بقایای شکل‌گیری زمین و واپاشی عناصر پرتوزا تأمین می‌شود.",
+          "انتقال گرما از راه رسانش و همرفت در لایه‌های مختلف رخ می‌دهد.",
+          "مواد مذاب در برخی نواحی گوشته و پوسته می‌توانند ماگما بسازند.",
+          "فوران آتشفشان راهی برای انتقال مواد درونی به سطح است.",
+          "پوسته زمین از نظر سن، ترکیب و ضخامت در مناطق مختلف یکسان نیست.",
+          "سنگ‌های بسیار قدیمی در بخش‌هایی از قاره‌ها حفظ شده‌اند.",
+          "کف اقیانوس معمولاً جوان‌تر از بسیاری از بخش‌های پایدار قاره‌ای است.",
+          "ساختار درونی زمین با زمین‌لرزه‌ها، آتشفشان‌ها و حرکت صفحه‌ها ارتباط دارد.",
+          "مطالعه زمین نیازمند همکاری زمین‌شناسی، ژئوفیزیک، ژئوشیمی و علوم مواد است.",
+          "نمونه‌های مستقیم حفاری تنها بخش کوچکی از عمق زمین را پوشش می‌دهند.",
+          "بخش بزرگی از شناخت هسته و گوشته از شواهد غیرمستقیم به دست آمده است.",
+          "مدل لایه‌های زمین ساده‌سازی مفیدی است، اما تنوع ساختاری و ترکیبی بیشتری وجود دارد.",
+          "دانش ساختار زمین با داده‌های جدید لرزه‌ای و محاسباتی به‌روزرسانی می‌شود."
+        ],
+        "en": [
+          "Earth is a rocky planet with a layered internal structure.",
+          "Mechanical divisions of Earth are not identical to its chemical divisions.",
+          "The crust is the outermost solid and relatively thin layer.",
+          "Continental crust is generally thicker and less dense than oceanic crust.",
+          "Oceanic crust is largely basaltic and is recycled through tectonic processes.",
+          "The lithosphere includes the crust and the rigid uppermost mantle.",
+          "The lithosphere is divided into large and small plates.",
+          "The mantle lies beneath the lithosphere and makes up most of Earth's volume.",
+          "The mantle is mostly solid, yet it can deform over geological time.",
+          "Convection and heat transfer help drive mantle dynamics.",
+          "The upper and lower mantle differ in pressure, temperature, and material behavior.",
+          "A mechanically weaker region in the upper mantle helps plates move.",
+          "Earth's core consists mainly of iron and nickel.",
+          "The liquid outer core contains moving conductive metal that contributes to Earth's magnetic field.",
+          "The inner core is solid despite its high temperature because of immense pressure.",
+          "The core-mantle boundary is a major discontinuity in Earth's interior.",
+          "Seismic waves travel through Earth after earthquakes or controlled sources.",
+          "Wave speeds and paths depend on material, density, and physical state.",
+          "Shear waves do not travel through liquids, helping reveal the liquid outer core.",
+          "Records from many seismic stations allow estimates of deep structure.",
+          "Seismic tomography uses variations in wave speed to create approximate three-dimensional images.",
+          "Seismic images are not direct photographs; they depend on models and scientific assumptions.",
+          "Gravity and magnetic fields also provide clues about the distribution of mass and materials.",
+          "Earth's average density is greater than that of many surface rocks.",
+          "This difference indicates that denser materials are concentrated deeper inside the planet.",
+          "Pressure increases with depth and affects material behavior.",
+          "Temperature also generally rises through much of Earth's interior.",
+          "Internal heat comes from the planet's formation and radioactive decay.",
+          "Heat moves by conduction and convection in different regions.",
+          "Molten material in some mantle and crustal settings can form magma.",
+          "Volcanic eruptions provide a pathway for internal material to reach the surface.",
+          "The crust differs in age, composition, and thickness from place to place.",
+          "Very old rocks are preserved in parts of the continents.",
+          "The ocean floor is generally younger than many stable continental regions.",
+          "Earth's internal structure is connected to earthquakes, volcanoes, and plate motion.",
+          "Earth science draws on geology, geophysics, geochemistry, and materials science.",
+          "Direct drilling samples cover only a small fraction of Earth's depth.",
+          "Much knowledge of the core and mantle comes from indirect evidence.",
+          "The layered-Earth model is useful but simplifies greater structural and compositional diversity.",
+          "Models of Earth's interior are refined with new seismic data and computation."
+        ]
+      },
+      "example": {
+        "fa": "دانشمندان نمی‌توانند به هسته زمین دسترسی مستقیم داشته باشند. آن‌ها با مقایسه زمان رسیدن امواج لرزه‌ای به ایستگاه‌های مختلف و بررسی موج‌هایی که از مایع عبور نمی‌کنند، درباره مرزهای داخلی و حالت مواد استنباط می‌کنند.",
+        "en": "Scientists cannot directly reach Earth’s core. By comparing seismic arrival times at many stations and studying waves that cannot pass through liquids, they infer internal boundaries and material states."
+      },
+      "learningObjectives": {
+        "fa": [
+          "لایه‌های اصلی زمین را از نظر ترکیب و رفتار مقایسه کن.",
+          "توضیح بده چگونه امواج لرزه‌ای ساختار درونی را آشکار می‌کنند.",
+          "نقش هسته بیرونی را در میدان مغناطیسی بیان کن.",
+          "میان شاهد مستقیم و استنباط ژئوفیزیکی تمایز بگذار.",
+          "ارتباط گرمای درونی با پویایی زمین را شرح بده."
+        ],
+        "en": [
+          "Compare Earth’s main layers by composition and behavior.",
+          "Explain how seismic waves reveal internal structure.",
+          "Describe the outer core’s role in the magnetic field.",
+          "Distinguish direct evidence from geophysical inference.",
+          "Explain how internal heat relates to Earth dynamics."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا امواج برشی از هسته بیرونی عبور نمی‌کنند؟",
+          "چرا سنگ‌کره با پوسته یکسان نیست؟",
+          "چه منابعی گرمای درونی زمین را تأمین می‌کنند؟",
+          "چرا مدل لایه‌ای ساده‌سازی محسوب می‌شود؟"
+        ],
+        "en": [
+          "Why do shear waves not pass through the outer core?",
+          "Why is the lithosphere not identical to the crust?",
+          "What sources supply Earth’s internal heat?",
+          "Why is the layered model a simplification?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی ساختار زمین",
+          "en": "Concept Map: Earth's Structure"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی درباره ساختار زمین و پیوند میان عناصر اصلی آن.",
+          "en": "A conceptual diagram of Earth's Structure and relationships among its major elements."
+        },
+        "caption": {
+          "fa": "این نمودار گزیده‌ای از رابطه‌های اصلی ساختار زمین را خلاصه می‌کند؛ برای جزئیات به متن مقاله رجوع کن.",
+          "en": "This diagram summarizes selected relationships in Earth's Structure; consult the article for detail."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIiByb2xlPSJpbWciPjx0aXRsZT5FYXJ0aCYjeDI3O3MgU3RydWN0dXJlPC90aXRsZT48ZGVzYz5TdHVkeU1hdGUgRW5jeWNsb3BlZGlhIOKAoiBFYXJ0aCYjeDI3O3MgU3RydWN0dXJlPC9kZXNjPjxyZWN0IHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgcng9IjI2IiBmaWxsPSIjMDcxNDI2Ii8+PHRleHQgeD0iNTAiIHk9IjcyIiBmb250LXNpemU9IjMxIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+RWFydGgmI3gyNztzIFN0cnVjdHVyZTwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE3IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIEVuY3ljbG9wZWRpYSDigKIgRWFydGgmI3gyNztzIFN0cnVjdHVyZTwvdGV4dD48cmVjdCB4PSIyOC4wIiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1OC4wIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjU4LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MTwvdGV4dD48dGV4dCB4PSIxMzkuMiIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5DcnVzdDwvdGV4dD48cGF0aCBkPSJNMjUyLjUgMjA5IEgyNjQuNSBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjI2OC41IiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIyOTguNSIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSIyOTguNSIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4yPC90ZXh0Pjx0ZXh0IHg9IjM3OS44IiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPk1hbnRsZTwvdGV4dD48cGF0aCBkPSJNNDkzLjAgMjA5IEg1MDUuMCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjUwOS4wIiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1MzkuMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI1MzkuMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4zPC90ZXh0Pjx0ZXh0IHg9IjYyMC4yIiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkNvcmU8L3RleHQ+PHBhdGggZD0iTTczMy41IDIwOSBINzQ1LjUgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI3NDkuNSIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNzc5LjUiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNzc5LjUiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI4NjAuOCIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5XYXZlczwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMzQwIiBmb250LXNpemU9IjE2IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIOKAoiBDb25jZXB0dWFsIGxlYXJuaW5nIGRpYWdyYW08L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "usgs-earth-interior"
+      ]
+    },
+    {
+      "id": "plate-tectonics",
+      "title": {
+        "fa": "زمین‌ساخت صفحه‌ای",
+        "en": "Plate Tectonics"
+      },
+      "description": {
+        "fa": "حرکت صفحه‌های سنگ‌کره و ارتباط آن با زلزله، آتشفشان، کوه‌زایی و گسترش کف اقیانوس را توضیح می‌دهد.",
+        "en": "Explains lithospheric plate motion and its relationships with earthquakes, volcanoes, mountain building, and seafloor spreading."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "زمین‌ساخت صفحه‌ای نظریه‌ای بنیادی برای توضیح پویایی سطح زمین است.",
+          "سنگ‌کره به صفحه‌هایی تقسیم شده که روی ناحیه‌ای شکل‌پذیرتر حرکت می‌کنند.",
+          "صفحه‌ها می‌توانند شامل پوسته اقیانوسی، قاره‌ای یا ترکیبی از هر دو باشند.",
+          "سرعت حرکت صفحه‌ها معمولاً چند سانتی‌متر در سال است.",
+          "این سرعت کم در بازه میلیون‌ها سال جابه‌جایی بزرگی ایجاد می‌کند.",
+          "گرمای درونی زمین و نیروهای گرانشی در حرکت صفحه‌ها نقش دارند.",
+          "کشش صفحه در نواحی فرورانش و فشار پشته‌ای از نیروهای مطرح در مدل‌ها هستند.",
+          "مرز واگرا جایی است که صفحه‌ها از یکدیگر دور می‌شوند.",
+          "در پشته‌های میان‌اقیانوسی، ماگما بالا می‌آید و پوسته اقیانوسی جدید می‌سازد.",
+          "گسترش کف اقیانوس با الگوهای مغناطیسی متقارن در سنگ‌ها پشتیبانی می‌شود.",
+          "مرز همگرا جایی است که صفحه‌ها به سوی یکدیگر حرکت می‌کنند.",
+          "در برخی مرزهای همگرا، صفحه اقیانوسی به زیر صفحه دیگر فرومی‌رود.",
+          "فرورانش می‌تواند گودال اقیانوسی، زلزله و فعالیت آتشفشانی ایجاد کند.",
+          "وقتی دو قاره به هم نزدیک شوند، برخورد می‌تواند رشته‌کوه بسازد.",
+          "هیمالیا نمونه‌ای از کوه‌زایی مرتبط با برخورد صفحه‌های قاره‌ای است.",
+          "مرز امتدادلغز جایی است که صفحه‌ها عمدتاً در کنار هم می‌لغزند.",
+          "گسل‌های امتدادلغز می‌توانند زلزله‌های بزرگ ایجاد کنند.",
+          "زمین‌لرزه زمانی رخ می‌دهد که تنش ذخیره‌شده در سنگ‌ها به‌طور ناگهانی آزاد شود.",
+          "همه مرزهای صفحه‌ای به یک شکل زلزله یا آتشفشان تولید نمی‌کنند.",
+          "توزیع زلزله‌ها و آتشفشان‌ها به شناسایی مرزهای صفحه‌ای کمک می‌کند.",
+          "آلفرد وگنر شواهدی برای جابه‌جایی قاره‌ها گردآوری کرد.",
+          "شکل حاشیه قاره‌ها تنها یکی از چندین شاهد جابه‌جایی قاره‌ای بود.",
+          "تطبیق سنگ‌ها، فسیل‌ها و آثار اقلیمی شواهد تکمیلی فراهم کردند.",
+          "پذیرش کامل نظریه صفحه‌ای پس از شواهد اقیانوس‌شناسی و ژئوفیزیکی گسترش یافت.",
+          "داده‌های مغناطیسی کف اقیانوس و سن پوسته برای این پذیرش مهم بودند.",
+          "نقشه صفحه‌ها مرزهای اصلی را ساده نمایش می‌دهد و همه تغییرات محلی را نشان نمی‌دهد.",
+          "برخی مناطق درون صفحه‌ای نیز گسل و فعالیت زمین‌ساختی دارند.",
+          "حرکت صفحه‌ها بر شکل قاره‌ها و اقیانوس‌ها در گذشته اثر گذاشته است.",
+          "بازسازی ابرقاره‌هایی مانند پانگه‌آ به شواهد سنگ‌شناسی و دیرینه‌زیستی وابسته است.",
+          "زمین‌ساخت صفحه‌ای به توضیح توزیع منابع معدنی و برخی حوضه‌های رسوبی کمک می‌کند.",
+          "کوه‌زایی می‌تواند بر الگوی بارش و فرسایش منطقه‌ای اثر بگذارد.",
+          "فرسایش، رسوب‌گذاری و زمین‌ساخت در چرخه بلندمدت شکل زمین تعامل دارند.",
+          "صفحه‌ها صلب مطلق نیستند و تغییر شکل درون آن‌ها نیز رخ می‌دهد.",
+          "اندازه و شکل صفحه‌ها در طول زمان تغییر می‌کند.",
+          "زمین‌ساخت صفحه‌ای چارچوبی پویا است که با داده‌های جدید آزموده می‌شود.",
+          "نباید نقشه‌های صفحه‌ای را پیش‌بینی دقیق زمان زلزله دانست.",
+          "علم امروز می‌تواند خطر لرزه‌ای را ارزیابی کند، اما زمان و مکان دقیق هر زلزله را تعیین نمی‌کند.",
+          "شناخت مرز صفحه‌ها برای برنامه‌ریزی ایمن زیرساخت‌ها مفید است.",
+          "این نظریه نمونه‌ای از قدرت یک چارچوب یکپارچه در توضیح پدیده‌های متعدد زمین است.",
+          "در تحلیل زمین‌ساخت صفحه‌ای باید شواهد، زمینه تاریخی یا علمی و محدودیت‌های هر نتیجه را در کنار هم سنجید."
+        ],
+        "en": [
+          "Plate tectonics is a foundational theory for explaining the dynamic surface of Earth.",
+          "The lithosphere is divided into plates that move over a more deformable region.",
+          "A plate may contain oceanic crust, continental crust, or both.",
+          "Plate speeds are commonly a few centimeters per year.",
+          "Slow motion produces large displacements over millions of years.",
+          "Earth's internal heat and gravitational forces contribute to plate motion.",
+          "Slab pull near subduction zones and ridge push are forces considered in models.",
+          "A divergent boundary is where plates move apart.",
+          "At mid-ocean ridges, magma rises and forms new oceanic crust.",
+          "Seafloor spreading is supported by symmetrical magnetic patterns in oceanic rocks.",
+          "A convergent boundary is where plates move toward one another.",
+          "At some convergent boundaries, oceanic lithosphere descends beneath another plate.",
+          "Subduction can produce ocean trenches, earthquakes, and volcanic activity.",
+          "When continents converge, collision can build mountain ranges.",
+          "The Himalaya are an example of mountain building related to continental collision.",
+          "A transform boundary is where plates mainly slide past each other.",
+          "Transform faults can generate large earthquakes.",
+          "An earthquake occurs when stored stress in rocks is released suddenly.",
+          "Not all plate boundaries produce earthquakes or volcanoes in the same way.",
+          "The distribution of earthquakes and volcanoes helps identify plate boundaries.",
+          "Alfred Wegener gathered evidence for continental drift.",
+          "The fit of continental margins was only one of several lines of evidence.",
+          "Matching rocks, fossils, and past climate indicators provided additional support.",
+          "The modern plate-tectonic theory gained acceptance after oceanographic and geophysical evidence expanded.",
+          "Magnetic data from the ocean floor and crustal ages were important to that acceptance.",
+          "Plate maps simplify major boundaries and do not show every local variation.",
+          "Some intraplate regions also contain faults and tectonic activity.",
+          "Plate motion has changed the shapes of continents and oceans through geological time.",
+          "Reconstructions of supercontinents such as Pangaea use geological and paleontological evidence.",
+          "Plate tectonics helps explain the distribution of mineral resources and some sedimentary basins.",
+          "Mountain building can influence regional rainfall and erosion patterns.",
+          "Erosion, deposition, and tectonics interact in the long-term shaping of landscapes.",
+          "Plates are not perfectly rigid, and deformation also occurs within them.",
+          "Plate sizes and shapes change over time.",
+          "Plate tectonics is a dynamic framework tested with new observations.",
+          "Plate maps should not be treated as tools for predicting the exact time of an earthquake.",
+          "Science can assess seismic hazard but cannot specify the exact time and place of every earthquake.",
+          "Understanding plate boundaries helps guide safer infrastructure planning.",
+          "The theory illustrates the value of one framework explaining many Earth processes.",
+          "A sound analysis of Plate Tectonics considers evidence, context, and the limitations of each conclusion together."
+        ]
+      },
+      "example": {
+        "fa": "در مرز واگرا، سنگ‌کره تازه در پشته میان‌اقیانوسی ساخته می‌شود؛ در مرز همگرا ممکن است پوسته اقیانوسی فرورود؛ و در مرز امتدادلغز، صفحه‌ها در کنار هم حرکت می‌کنند. این سه الگو پیامدهای متفاوتی دارند.",
+        "en": "At a divergent boundary, new lithosphere forms at a mid-ocean ridge; at a convergent boundary, oceanic crust may subduct; and at a transform boundary, plates slide past one another. These settings have different consequences."
+      },
+      "learningObjectives": {
+        "fa": [
+          "سه نوع اصلی مرز صفحه‌ای را تعریف کن.",
+          "شواهد گسترش کف اقیانوس را توضیح بده.",
+          "ارتباط فرورانش با زلزله و آتشفشان را تحلیل کن.",
+          "نقش نظریه وگنر را در تاریخ زمین‌ساخت صفحه‌ای بیان کن.",
+          "محدودیت پیش‌بینی زلزله را توضیح بده."
+        ],
+        "en": [
+          "Define the three main types of plate boundaries.",
+          "Explain evidence for seafloor spreading.",
+          "Analyze links between subduction, earthquakes, and volcanoes.",
+          "Describe Wegener’s role in the history of plate tectonics.",
+          "Explain the limits of earthquake prediction."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا مرزهای صفحه‌ای پدیده‌های متفاوتی ایجاد می‌کنند؟",
+          "چه شواهدی پذیرش نظریه صفحه‌ای را تقویت کرد؟",
+          "چرا نمی‌توان زمان دقیق زلزله را پیش‌بینی کرد؟",
+          "چگونه برخورد قاره‌ای کوه می‌سازد؟"
+        ],
+        "en": [
+          "Why do different plate boundaries produce different phenomena?",
+          "What evidence strengthened acceptance of plate tectonics?",
+          "Why can the exact time of an earthquake not be predicted?",
+          "How does continental collision build mountains?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی زمین‌ساخت صفحه‌ای",
+          "en": "Concept Map: Plate Tectonics"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی درباره زمین‌ساخت صفحه‌ای و پیوند میان عناصر اصلی آن.",
+          "en": "A conceptual diagram of Plate Tectonics and relationships among its major elements."
+        },
+        "caption": {
+          "fa": "این نمودار گزیده‌ای از رابطه‌های اصلی زمین‌ساخت صفحه‌ای را خلاصه می‌کند؛ برای جزئیات به متن مقاله رجوع کن.",
+          "en": "This diagram summarizes selected relationships in Plate Tectonics; consult the article for detail."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIiByb2xlPSJpbWciPjx0aXRsZT5QbGF0ZSBUZWN0b25pY3M8L3RpdGxlPjxkZXNjPlN0dWR5TWF0ZSBFbmN5Y2xvcGVkaWEg4oCiIFBsYXRlIFRlY3RvbmljczwvZGVzYz48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzMSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPlBsYXRlIFRlY3RvbmljczwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE3IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIEVuY3ljbG9wZWRpYSDigKIgUGxhdGUgVGVjdG9uaWNzPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjU4LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNTguMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjEzOS4yIiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkRpdmVyZ2VudDwvdGV4dD48cGF0aCBkPSJNMjUyLjUgMjA5IEgyNjQuNSBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjI2OC41IiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIyOTguNSIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSIyOTguNSIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4yPC90ZXh0Pjx0ZXh0IHg9IjM3OS44IiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkNvbnZlcmdlbnQ8L3RleHQ+PHBhdGggZD0iTTQ5My4wIDIwOSBINTA1LjAgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI1MDkuMCIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTM5LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNTM5LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI2MjAuMiIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5TdWJkdWN0aW9uPC90ZXh0PjxwYXRoIGQ9Ik03MzMuNSAyMDkgSDc0NS41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzQ5LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9Ijc3OS41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9Ijc3OS41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjQ8L3RleHQ+PHRleHQgeD0iODYwLjgiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+RmF1bHQ8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjM0MCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSDigKIgQ29uY2VwdHVhbCBsZWFybmluZyBkaWFncmFtPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "usgs-plate-tectonics",
+        "usgs-earth-interior"
+      ]
+    },
+    {
+      "id": "weather-climate",
+      "title": {
+        "fa": "هوا و اقلیم",
+        "en": "Weather and Climate"
+      },
+      "description": {
+        "fa": "تفاوت وضعیت کوتاه‌مدت جو با الگوهای بلندمدت اقلیمی و نقش انرژی خورشید، آب و گردش جو را بررسی می‌کند.",
+        "en": "Examines the difference between short-term atmospheric conditions and long-term climate patterns, including solar energy, water, and atmospheric circulation."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "هوا وضعیت جو در مکان و زمان مشخص است.",
+          "اقلیم الگوهای آماری هوا در یک منطقه و در بازه زمانی طولانی را توصیف می‌کند.",
+          "اقلیم فقط میانگین دما نیست و بارش، باد، رطوبت و فراوانی رخدادها را هم دربر می‌گیرد.",
+          "استانداردهای اقلیمی معمولاً با دوره‌های مرجع چندده‌ساله محاسبه می‌شوند.",
+          "سازمان جهانی هواشناسی برای نرمال‌های اقلیمی دوره مرجع ۳۰ساله را به کار می‌گیرد.",
+          "یک روز سرد به‌تنهایی روند گرمایش بلندمدت را رد نمی‌کند.",
+          "یک روز بسیار گرم نیز به‌تنهایی تغییر اقلیم را ثابت نمی‌کند.",
+          "برای شناخت اقلیم باید داده‌های طولانی و گسترده جغرافیایی را تحلیل کرد.",
+          "تابش خورشید منبع اصلی انرژی سامانه اقلیم زمین است.",
+          "زاویه تابش و طول روز با عرض جغرافیایی و فصل تغییر می‌کنند.",
+          "سطح زمین و آب اقیانوس‌ها انرژی را جذب و بازتاب می‌کنند.",
+          "آلبدو سهم بازتاب تابش از یک سطح را توصیف می‌کند.",
+          "سطح‌های روشن معمولاً انرژی بیشتری بازتاب می‌دهند.",
+          "گازهای گلخانه‌ای بخشی از تابش فروسرخ خروجی زمین را جذب می‌کنند.",
+          "اثر گلخانه‌ای طبیعی برای دمای قابل زیست زمین ضروری است.",
+          "افزایش غلظت برخی گازهای گلخانه‌ای به‌سبب فعالیت انسان تعادل انرژی را تغییر می‌دهد.",
+          "بخار آب، دی‌اکسید کربن، متان و اکسید نیتروژن از گازهای مهم گلخانه‌ای‌اند.",
+          "ابرها می‌توانند هم نور خورشید را بازتاب دهند و هم تابش فروسرخ را جذب کنند.",
+          "جریان‌های اقیانوسی گرما را میان مناطق جابه‌جا می‌کنند.",
+          "بادها از اختلاف فشار و چرخش زمین و ویژگی سطح اثر می‌گیرند.",
+          "گردش عمومی جو نواحی گرمسیری و عرض‌های بالاتر را به هم مرتبط می‌کند.",
+          "ارتفاع، فاصله از دریا و کوهستان می‌توانند آب‌وهوای محلی را تغییر دهند.",
+          "بارش به وجود رطوبت، صعود هوا و شرایط تشکیل قطره یا بلور یخ وابسته است.",
+          "جبهه‌های هوا مرز میان توده‌هایی با ویژگی‌های متفاوت‌اند.",
+          "سامانه‌های کم‌فشار معمولاً با صعود هوا و تغییرات آب‌وهوا همراه‌اند.",
+          "پیش‌بینی هوا از مشاهده، مدل‌های عددی و سنجش ماهواره‌ای استفاده می‌کند.",
+          "پیش‌بینی‌های کوتاه‌مدت معمولاً از پیش‌بینی‌های بسیار دوردست دقیق‌ترند.",
+          "عدم قطعیت به آشوب جو، محدودیت داده و مدل وابسته است.",
+          "اقلیم‌های جهان با الگوهای دما و بارش دسته‌بندی می‌شوند.",
+          "بیابان بر پایه کمبود بارش تعریف می‌شود، نه صرفاً دمای بالا.",
+          "اقلیم قطبی، خشک، معتدل و گرمسیری نمونه‌هایی از گروه‌های اقلیمی‌اند.",
+          "پدیده ال‌نینو و لانینا بر الگوهای اقیانوسی و جوی اثر می‌گذارند.",
+          "نوسان طبیعی اقلیم می‌تواند در کنار روندهای بلندمدت رخ دهد.",
+          "تغییر اقلیم به تغییر پایدار در ویژگی‌های آماری اقلیم اشاره دارد.",
+          "گرمایش جهانی بخش افزایش میانگین دمای سامانه زمین در تغییر اقلیم کنونی است.",
+          "ثبت‌های زمینی، دریایی، ماهواره‌ای و شواهد دیرینه‌اقلیمی منابع مکمل‌اند.",
+          "مقایسه داده‌ها نیازمند توجه به کالیبراسیون ابزار و پوشش جغرافیایی است.",
+          "خطرهای اقلیمی می‌توانند با آسیب‌پذیری اجتماعی و زیرساختی تشدید شوند.",
+          "سواد اقلیمی یعنی فهم تفاوت رویداد روزانه، نوسان طبیعی و روند بلندمدت.",
+          "در تحلیل هوا و اقلیم باید شواهد، زمینه تاریخی یا علمی و محدودیت‌های هر نتیجه را در کنار هم سنجید."
+        ],
+        "en": [
+          "Weather describes the state of the atmosphere at a particular place and time.",
+          "Climate describes statistical patterns of weather in a region over a long period.",
+          "Climate includes more than average temperature; it also includes precipitation, wind, humidity, and event frequency.",
+          "Climate normals are commonly calculated over multi-decade reference periods.",
+          "The World Meteorological Organization uses a 30-year reference period for climate normals.",
+          "One cold day alone does not disprove a long-term warming trend.",
+          "One very hot day alone does not prove climate change.",
+          "Climate requires analysis of long-term data across broad geographic areas.",
+          "Solar radiation is the main energy source for Earth's climate system.",
+          "Sun angle and day length vary with latitude and season.",
+          "Land and oceans absorb and reflect energy.",
+          "Albedo describes the fraction of incoming radiation reflected by a surface.",
+          "Bright surfaces generally reflect more energy.",
+          "Greenhouse gases absorb part of the outgoing infrared radiation from Earth.",
+          "The natural greenhouse effect is essential for habitable temperatures.",
+          "Rising concentrations of some greenhouse gases from human activity alter Earth's energy balance.",
+          "Water vapor, carbon dioxide, methane, and nitrous oxide are important greenhouse gases.",
+          "Clouds can both reflect sunlight and absorb infrared radiation.",
+          "Ocean currents transport heat between regions.",
+          "Winds are influenced by pressure differences, Earth's rotation, and surface features.",
+          "Global atmospheric circulation links the tropics with higher latitudes.",
+          "Elevation, distance from oceans, and mountains can modify local climate.",
+          "Precipitation depends on moisture, rising air, and conditions for droplets or ice crystals to form.",
+          "Weather fronts separate air masses with different properties.",
+          "Low-pressure systems often involve rising air and changing weather.",
+          "Weather forecasting combines observations, numerical models, and satellite measurements.",
+          "Short-range forecasts are generally more accurate than forecasts far into the future.",
+          "Uncertainty reflects atmospheric chaos, data limits, and model limitations.",
+          "World climates are classified using patterns of temperature and precipitation.",
+          "A desert is defined by low precipitation, not simply by high temperature.",
+          "Polar, dry, temperate, and tropical climates are examples of broad climate groups.",
+          "El Niño and La Niña influence oceanic and atmospheric patterns.",
+          "Natural climate variability can occur alongside long-term trends.",
+          "Climate change refers to sustained changes in statistical climate properties.",
+          "Global warming is the rising average temperature of the Earth system within current climate change.",
+          "Land, ocean, satellite, and paleoclimate records provide complementary evidence.",
+          "Comparing datasets requires attention to instrument calibration and geographic coverage.",
+          "Climate hazards can be intensified by social and infrastructure vulnerability.",
+          "Climate literacy means distinguishing daily events, natural variability, and long-term trends.",
+          "A sound analysis of Weather and Climate considers evidence, context, and the limitations of each conclusion together."
+        ]
+      },
+      "example": {
+        "fa": "گزارش یک روز بارانی درباره هواست، اما ارزیابی اینکه یک منطقه در دهه‌های اخیر پرباران‌تر شده یا نه به داده‌های چندده‌ساله نیاز دارد. میانگین، پراکندگی و تغییر فراوانی رخدادهای حدی باید جداگانه بررسی شوند.",
+        "en": "A report of a rainy day describes weather, while assessing whether a region has become wetter over recent decades requires multi-decade data. Means, variability, and changes in extreme-event frequency should be examined separately."
+      },
+      "learningObjectives": {
+        "fa": [
+          "هوا و اقلیم را تعریف و مقایسه کن.",
+          "نقش انرژی خورشید و اثر گلخانه‌ای را توضیح بده.",
+          "محدودیت پیش‌بینی هوا را بیان کن.",
+          "میان نوسان طبیعی و تغییر اقلیم بلندمدت تفاوت بگذار.",
+          "اهمیت داده‌های اقلیمی چندده‌ساله را شرح بده."
+        ],
+        "en": [
+          "Define and compare weather and climate.",
+          "Explain solar energy and the greenhouse effect.",
+          "Describe limitations of weather prediction.",
+          "Distinguish natural variability from long-term climate change.",
+          "Explain why multi-decade climate data matter."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا یک روز سرد روند اقلیمی را رد نمی‌کند؟",
+          "آلبدو چگونه بر جذب انرژی اثر می‌گذارد؟",
+          "ابرها چگونه می‌توانند دو اثر متفاوت بر انرژی داشته باشند؟",
+          "چه منابع داده‌ای برای شناخت اقلیم لازم‌اند؟"
+        ],
+        "en": [
+          "Why does one cold day not disprove a climate trend?",
+          "How does albedo affect energy absorption?",
+          "How can clouds have two different effects on energy?",
+          "What data sources are needed to understand climate?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی هوا و اقلیم",
+          "en": "Concept Map: Weather and Climate"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی درباره هوا و اقلیم و پیوند میان عناصر اصلی آن.",
+          "en": "A conceptual diagram of Weather and Climate and relationships among its major elements."
+        },
+        "caption": {
+          "fa": "این نمودار گزیده‌ای از رابطه‌های اصلی هوا و اقلیم را خلاصه می‌کند؛ برای جزئیات به متن مقاله رجوع کن.",
+          "en": "This diagram summarizes selected relationships in Weather and Climate; consult the article for detail."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIiByb2xlPSJpbWciPjx0aXRsZT5XZWF0aGVyIGFuZCBDbGltYXRlPC90aXRsZT48ZGVzYz5TdHVkeU1hdGUgRW5jeWNsb3BlZGlhIOKAoiBXZWF0aGVyIGFuZCBDbGltYXRlPC9kZXNjPjxyZWN0IHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgcng9IjI2IiBmaWxsPSIjMDcxNDI2Ii8+PHRleHQgeD0iNTAiIHk9IjcyIiBmb250LXNpemU9IjMxIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+V2VhdGhlciBhbmQgQ2xpbWF0ZTwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE3IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIEVuY3ljbG9wZWRpYSDigKIgV2VhdGhlciBhbmQgQ2xpbWF0ZTwvdGV4dD48cmVjdCB4PSIyOC4wIiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1OC4wIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjU4LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MTwvdGV4dD48dGV4dCB4PSIxMzkuMiIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5XZWF0aGVyPC90ZXh0PjxwYXRoIGQ9Ik0yNTIuNSAyMDkgSDI2NC41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjY4LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjI5OC41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjI5OC41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzc5LjgiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+RW5lcmd5PC90ZXh0PjxwYXRoIGQ9Ik00OTMuMCAyMDkgSDUwNS4wIG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNTA5LjAiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjUzOS4wIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjUzOS4wIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjM8L3RleHQ+PHRleHQgeD0iNjIwLjIiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+Q2lyY3VsYXRpb248L3RleHQ+PHBhdGggZD0iTTczMy41IDIwOSBINzQ1LjUgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI3NDkuNSIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNzc5LjUiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNzc5LjUiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI4NjAuOCIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5DbGltYXRlPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIzNDAiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5TdHVkeU1hdGUg4oCiIENvbmNlcHR1YWwgbGVhcm5pbmcgZGlhZ3JhbTwvdGV4dD48L3N2Zz4=",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "noaa-climate-weather",
+        "ipcc-ar6-synthesis"
+      ]
+    },
+    {
+      "id": "water-cycle",
+      "title": {
+        "fa": "چرخه آب",
+        "en": "The Water Cycle"
+      },
+      "description": {
+        "fa": "حرکت پیوسته آب میان جو، سطح زمین، خاک، آب‌های زیرزمینی و اقیانوس‌ها را توضیح می‌دهد.",
+        "en": "Explains the continuous movement of water among the atmosphere, land surface, soil, groundwater, and oceans."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "چرخه آب مجموعه فرایندهایی است که آب را میان مخزن‌های زمین جابه‌جا می‌کند.",
+          "اقیانوس‌ها بزرگ‌ترین مخزن آب سطحی زمین هستند.",
+          "آب دریاها با انرژی خورشید تبخیر می‌شود.",
+          "گیاهان نیز از راه تعرق بخار آب را به جو منتقل می‌کنند.",
+          "تبخیر و تعرق در مجموع به شار آب از سطح به جو کمک می‌کنند.",
+          "بخار آب با سردشدن هوا می‌تواند متراکم و به قطره‌های ریز تبدیل شود.",
+          "ابرها از قطره آب، بلور یخ یا ترکیبی از آن‌ها ساخته می‌شوند.",
+          "بارش آب را به شکل باران، برف، تگرگ یا دیگر شکل‌ها به سطح بازمی‌گرداند.",
+          "بخشی از بارش روی زمین جاری می‌شود و به رودخانه‌ها می‌رسد.",
+          "بخشی دیگر به درون خاک نفوذ می‌کند.",
+          "نفوذ آب به جنس خاک، پوشش گیاهی، شیب و شدت بارش وابسته است.",
+          "آب نفوذکرده می‌تواند در منافذ خاک ذخیره شود.",
+          "بخشی از آب به لایه‌های عمیق‌تر می‌رود و آب زیرزمینی را تغذیه می‌کند.",
+          "سطح ایستابی مرز تقریبی بخش اشباع خاک و سنگ را نشان می‌دهد.",
+          "آب زیرزمینی می‌تواند از چشمه‌ها بیرون بیاید یا به رود و دریاچه بپیوندد.",
+          "آبخوان لایه یا ساختاری است که آب زیرزمینی را ذخیره و منتقل می‌کند.",
+          "برداشت آب زیرزمینی بیش از تغذیه طبیعی می‌تواند سطح آب را کاهش دهد.",
+          "برخی آبخوان‌ها بسیار آهسته تجدید می‌شوند و در عمل محدودند.",
+          "برف و یخچال‌ها ذخیره فصلی یا بلندمدت آب شیرین‌اند.",
+          "ذوب برف در فصل گرم جریان رودخانه‌ها را تغییر می‌دهد.",
+          "یخچال‌ها در مقیاس زمانی طولانی رشد یا پس‌روی می‌کنند.",
+          "چرخه آب به گرمای نهان وابسته است؛ تغییر حالت آب انرژی جذب یا آزاد می‌کند.",
+          "تبخیر گرما را از سطح می‌گیرد و می‌تواند آن را خنک کند.",
+          "تراکم بخار گرما آزاد می‌کند و بر پویایی جو اثر دارد.",
+          "جریان سطحی پس از بارش شدید می‌تواند سیلاب ایجاد کند.",
+          "پوشش گیاهی و نفوذپذیری خاک بر مقدار رواناب اثر می‌گذارند.",
+          "شهرسازی با افزایش سطح نفوذناپذیر می‌تواند رواناب را بیشتر کند.",
+          "سدها و مخزن‌ها زمان و مسیر جریان آب را تغییر می‌دهند.",
+          "فعالیت کشاورزی، صنعت و شهرها برداشت و کیفیت آب را تحت تأثیر قرار می‌دهند.",
+          "آلودگی می‌تواند از سطح زمین به رودخانه یا آب زیرزمینی منتقل شود.",
+          "حوضه آبریز منطقه‌ای است که آب آن به یک خروجی مشترک جریان می‌یابد.",
+          "مرز حوضه آبریز معمولاً با خط‌الرأس‌های توپوگرافی مشخص می‌شود.",
+          "مدل‌های هیدرولوژیک از بارش، دما، خاک و پوشش زمین برای برآورد جریان استفاده می‌کنند.",
+          "اندازه‌گیری جریان رودخانه و سطح آب زیرزمینی برای مدیریت ضروری است.",
+          "چرخه آب در مقیاس جهانی پیوسته است، اما آب در هر منطقه به‌طور برابر توزیع نشده است.",
+          "کم‌آبی می‌تواند از اقلیم خشک، برداشت زیاد، آلودگی یا ضعف زیرساخت ناشی شود.",
+          "تغییر اقلیم بر تبخیر، بارش، برف و یخچال‌ها اثر می‌گذارد.",
+          "مدیریت پایدار باید آب سطحی و زیرزمینی را به‌صورت یک سامانه مرتبط ببیند.",
+          "چرخه آب پیوند میان انرژی خورشید، جو، سنگ‌کره و زیست‌کره را آشکار می‌کند.",
+          "حفاظت از کیفیت و کمیت آب به همکاری علمی و اجتماعی نیاز دارد."
+        ],
+        "en": [
+          "The water cycle includes processes that move water among Earth's reservoirs.",
+          "Oceans are Earth's largest surface-water reservoir.",
+          "Solar energy evaporates water from the seas.",
+          "Plants also transfer water vapor to the atmosphere through transpiration.",
+          "Evaporation and transpiration together move water from the surface to the air.",
+          "As air cools, water vapor can condense into tiny droplets.",
+          "Clouds contain water droplets, ice crystals, or a mixture of both.",
+          "Precipitation returns water to the surface as rain, snow, hail, or other forms.",
+          "Some precipitation flows over land and reaches streams and rivers.",
+          "Some water infiltrates into the soil.",
+          "Infiltration depends on soil type, vegetation, slope, and rainfall intensity.",
+          "Infiltrated water can be stored in soil pores.",
+          "Some water moves deeper and recharges groundwater.",
+          "The water table marks the approximate upper surface of saturated ground.",
+          "Groundwater may emerge at springs or feed rivers and lakes.",
+          "An aquifer is a layer or formation that stores and transmits groundwater.",
+          "Pumping groundwater faster than natural recharge can lower water levels.",
+          "Some aquifers recharge very slowly and are effectively limited resources.",
+          "Snow and glaciers store freshwater seasonally or over longer periods.",
+          "Snowmelt changes river flow during warmer seasons.",
+          "Glaciers grow or retreat over long time scales.",
+          "The water cycle involves latent heat; phase changes absorb or release energy.",
+          "Evaporation removes heat from a surface and can cool it.",
+          "Condensation releases heat and affects atmospheric dynamics.",
+          "Surface runoff after heavy rainfall can cause flooding.",
+          "Vegetation and soil permeability influence the amount of runoff.",
+          "Urbanization can increase runoff by expanding impermeable surfaces.",
+          "Dams and reservoirs change the timing and pathways of water flow.",
+          "Agriculture, industry, and cities affect water withdrawals and quality.",
+          "Pollutants can move from land into rivers or groundwater.",
+          "A watershed is an area whose water drains to a common outlet.",
+          "Watershed boundaries are often defined by topographic ridges.",
+          "Hydrologic models use rainfall, temperature, soil, and land cover to estimate flow.",
+          "River discharge and groundwater levels are important measurements for management.",
+          "The global water cycle is continuous, but water is unevenly distributed regionally.",
+          "Water scarcity can result from dry climate, overuse, pollution, or weak infrastructure.",
+          "Climate change affects evaporation, precipitation, snow, and glaciers.",
+          "Sustainable management should treat surface water and groundwater as connected.",
+          "The water cycle reveals links among solar energy, atmosphere, geosphere, and biosphere.",
+          "Protecting water quantity and quality requires scientific and social cooperation."
+        ]
+      },
+      "example": {
+        "fa": "پس از یک بارندگی، بخشی از آب از سطح خیابان به آبراهه می‌رود، بخشی در خاک نفوذ می‌کند و بخشی دوباره تبخیر می‌شود. نسبت این مسیرها به پوشش زمین، جنس خاک، شدت بارش و طراحی شهری وابسته است.",
+        "en": "After rainfall, some water runs from streets into drains, some infiltrates soil, and some later evaporates. The share following each pathway depends on land cover, soil, rainfall intensity, and urban design."
+      },
+      "learningObjectives": {
+        "fa": [
+          "مخزن‌ها و فرایندهای اصلی چرخه آب را نام ببر.",
+          "میان نفوذ، رواناب و تغذیه آبخوان تفاوت بگذار.",
+          "نقش پوشش گیاهی و شهرسازی را در رواناب تحلیل کن.",
+          "مفهوم حوضه آبریز و آبخوان را توضیح بده.",
+          "ارتباط چرخه آب و مدیریت پایدار را شرح بده."
+        ],
+        "en": [
+          "Name the main reservoirs and processes of the water cycle.",
+          "Distinguish infiltration, runoff, and aquifer recharge.",
+          "Analyze vegetation and urbanization effects on runoff.",
+          "Explain watersheds and aquifers.",
+          "Describe the link between the water cycle and sustainable management."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا آبخوان‌ها ممکن است سریع تجدید نشوند؟",
+          "چگونه شهرسازی می‌تواند خطر سیلاب را افزایش دهد؟",
+          "چرخه آب چگونه با انتقال انرژی پیوند دارد؟",
+          "چرا مدیریت آب سطحی و زیرزمینی باید هماهنگ باشد؟"
+        ],
+        "en": [
+          "Why may aquifers not recharge quickly?",
+          "How can urbanization increase flood risk?",
+          "How does the water cycle connect to energy transfer?",
+          "Why should surface-water and groundwater management be coordinated?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی چرخه آب",
+          "en": "Concept Map: The Water Cycle"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی درباره چرخه آب و پیوند میان عناصر اصلی آن.",
+          "en": "A conceptual diagram of The Water Cycle and relationships among its major elements."
+        },
+        "caption": {
+          "fa": "این نمودار گزیده‌ای از رابطه‌های اصلی چرخه آب را خلاصه می‌کند؛ برای جزئیات به متن مقاله رجوع کن.",
+          "en": "This diagram summarizes selected relationships in The Water Cycle; consult the article for detail."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIiByb2xlPSJpbWciPjx0aXRsZT5UaGUgV2F0ZXIgQ3ljbGU8L3RpdGxlPjxkZXNjPlN0dWR5TWF0ZSBFbmN5Y2xvcGVkaWEg4oCiIFRoZSBXYXRlciBDeWNsZTwvZGVzYz48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzMSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPlRoZSBXYXRlciBDeWNsZTwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE3IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIEVuY3ljbG9wZWRpYSDigKIgVGhlIFdhdGVyIEN5Y2xlPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjU4LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNTguMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjEzOS4yIiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkV2YXBvcmF0aW9uPC90ZXh0PjxwYXRoIGQ9Ik0yNTIuNSAyMDkgSDI2NC41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjY4LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjI5OC41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjI5OC41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzc5LjgiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+UHJlY2lwaXRhdGlvbjwvdGV4dD48cGF0aCBkPSJNNDkzLjAgMjA5IEg1MDUuMCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjUwOS4wIiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1MzkuMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI1MzkuMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4zPC90ZXh0Pjx0ZXh0IHg9IjYyMC4yIiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkluZmlsdHJhdGlvbjwvdGV4dD48cGF0aCBkPSJNNzMzLjUgMjA5IEg3NDUuNSBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc0OS41IiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI3NzkuNSIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI3NzkuNSIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij40PC90ZXh0Pjx0ZXh0IHg9Ijg2MC44IiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkFxdWlmZXI8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjM0MCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSDigKIgQ29uY2VwdHVhbCBsZWFybmluZyBkaWFncmFtPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "usgs-water-cycle",
+        "noaa-climate-weather"
+      ]
+    },
+    {
+      "id": "population-geography",
+      "title": {
+        "fa": "جغرافیای جمعیت",
+        "en": "Population Geography"
+      },
+      "description": {
+        "fa": "الگوهای پراکنش، ساختار، جابه‌جایی و تغییر جمعیت را در ارتباط با مکان و منابع بررسی می‌کند.",
+        "en": "Examines population distribution, structure, movement, and change in relation to place and resources."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "جغرافیای جمعیت بررسی می‌کند مردم کجا زندگی می‌کنند و چرا در مکان‌ها توزیع متفاوت دارند.",
+          "توزیع جمعیت را می‌توان با تعداد کل افراد یا تراکم جمعیت توصیف کرد.",
+          "تراکم جمعیت نسبت تعداد افراد به مساحت یک محدوده است.",
+          "تراکم متوسط ممکن است تفاوت‌های درون یک کشور یا شهر را پنهان کند.",
+          "نقشه‌های تراکم، خوشه‌های پرجمعیت و مناطق کم‌جمعیت را آشکار می‌کنند.",
+          "آب، خاک، اقلیم، منابع و مسیرهای حمل‌ونقل بر سکونت اثر می‌گذارند.",
+          "عوامل تاریخی، اقتصادی، سیاسی و فرهنگی نیز در الگوی جمعیت نقش دارند.",
+          "جمعیت در طول زمان با زاد و ولد، مرگ‌ومیر و مهاجرت تغییر می‌کند.",
+          "نرخ خام تولد و مرگ تعداد رویدادها را نسبت به جمعیت کل بیان می‌کنند.",
+          "نرخ‌های سنی و جنسی امکان مقایسه دقیق‌تر گروه‌های جمعیتی را فراهم می‌کنند.",
+          "ساختار سنی با نمودارهای جمعیتی یا هرم سنی نمایش داده می‌شود.",
+          "هرم جمعیتی پهن در پایه معمولاً نشان‌دهنده سهم بالاتر کودکان است.",
+          "ساختار سنی سالخورده نیازهای متفاوتی در سلامت، کار و حمایت اجتماعی ایجاد می‌کند.",
+          "امید زندگی شاخصی آماری است و پیش‌بینی قطعی عمر هر فرد نیست.",
+          "باروری به الگوهای خانوادگی، آموزش، سلامت، اقتصاد و دسترسی به خدمات وابسته است.",
+          "گذار جمعیتی الگویی نظری برای تغییر نرخ تولد و مرگ در فرایند توسعه است.",
+          "همه کشورها مراحل گذار جمعیتی را به‌صورت یکسان یا خطی تجربه نمی‌کنند.",
+          "مهاجرت جابه‌جایی محل زندگی در داخل کشور یا میان کشورهاست.",
+          "مهاجرت می‌تواند داوطلبانه، اجباری، موقت یا دائمی باشد.",
+          "مهاجران ممکن است به دلایل کار، تحصیل، خانواده، امنیت یا محیط جابه‌جا شوند.",
+          "پناهندگی و آوارگی اجباری با مهاجرت اختیاری تفاوت حقوقی و انسانی دارند.",
+          "آمار مهاجرت به تعریف، پوشش و روش جمع‌آوری داده وابسته است.",
+          "سرشماری جمعیت اطلاعات پایه‌ای درباره تعداد و ویژگی‌های ساکنان فراهم می‌کند.",
+          "نمونه‌گیری و پیمایش مکمل سرشماری‌اند و می‌توانند اطلاعات جزئی‌تری ارائه دهند.",
+          "برآوردهای جمعیت با فرض‌هایی درباره باروری، مرگ‌ومیر و مهاجرت ساخته می‌شوند.",
+          "پیش‌بینی جمعیت قطعیت ندارد و باید با سناریوها همراه باشد.",
+          "جمعیت‌پذیری یک منطقه به ظرفیت محیط و فناوری وابسته است.",
+          "دسترسی به منابع به‌تنهایی تعیین‌کننده کیفیت زندگی نیست؛ توزیع و نهادها نیز مهم‌اند.",
+          "نابرابری فضایی می‌تواند دسترسی به آموزش، سلامت و اشتغال را متفاوت کند.",
+          "جمعیت روستایی و شهری الگوهای متفاوتی از کار و خدمات دارند.",
+          "منطقه‌بندی جغرافیایی بر نتیجه مقایسه‌ها اثر می‌گذارد.",
+          "مرز اداری یکسان با ناحیه عملکردی اقتصادی یا رفت‌وآمد روزانه نیست.",
+          "مقیاس محلی، ملی و جهانی پرسش‌های متفاوتی درباره جمعیت ایجاد می‌کند.",
+          "تغییرات جمعیت بر تقاضای مسکن، آب، انرژی و حمل‌ونقل اثر می‌گذارد.",
+          "سیاست جمعیتی باید حقوق فردی، عدالت و شواهد علمی را در نظر بگیرد.",
+          "تحلیل جمعیت نباید گروه‌ها را با کلیشه‌های قومی یا فرهنگی توصیف کند.",
+          "داده‌های جمعیت ممکن است به حریم خصوصی و حفاظت اطلاعات نیاز داشته باشند.",
+          "جغرافیای جمعیت به برنامه‌ریزی مدرسه، بیمارستان و زیرساخت کمک می‌کند.",
+          "برای تحلیل درست باید شاخص، محدوده مکانی و سال داده مشخص باشد.",
+          "جمعیت پدیده‌ای پویا است و با محیط، اقتصاد و سیاست در تعامل قرار دارد."
+        ],
+        "en": [
+          "Population geography examines where people live and why their distribution differs across places.",
+          "Population distribution can be described by total counts or population density.",
+          "Population density is the number of people relative to the area of a place.",
+          "An average density can hide differences within a country or city.",
+          "Density maps reveal clusters of population and sparsely settled areas.",
+          "Water, soils, climate, resources, and transport routes influence settlement.",
+          "Historical, economic, political, and cultural factors also shape population patterns.",
+          "Population changes through births, deaths, and migration.",
+          "Crude birth and death rates relate events to the total population.",
+          "Age-specific and sex-specific rates allow more detailed comparisons.",
+          "Age structure is often displayed with a population pyramid.",
+          "A broad base often indicates a larger share of children.",
+          "An older age structure creates different needs for health, work, and social support.",
+          "Life expectancy is a statistical measure, not a guaranteed lifespan for an individual.",
+          "Fertility patterns relate to family circumstances, education, health, economics, and access to services.",
+          "The demographic transition is a theoretical pattern of changing birth and death rates during development.",
+          "Countries do not all experience demographic transition in the same linear sequence.",
+          "Migration is a change of usual residence within or between countries.",
+          "Migration can be voluntary, forced, temporary, or permanent.",
+          "People may move for work, education, family, safety, or environmental reasons.",
+          "Refugee status and forced displacement have legal and humanitarian distinctions from voluntary migration.",
+          "Migration statistics depend on definitions, coverage, and collection methods.",
+          "A census provides baseline information about the number and characteristics of residents.",
+          "Sampling and surveys complement censuses and can provide more detailed information.",
+          "Population projections use assumptions about fertility, mortality, and migration.",
+          "Population projections are uncertain and should be presented as scenarios.",
+          "The capacity of a region to support people depends on environment and technology.",
+          "Access to resources alone does not determine well-being; distribution and institutions matter.",
+          "Spatial inequality can produce unequal access to education, health, and employment.",
+          "Rural and urban populations have different patterns of work and services.",
+          "Geographic zoning affects the results of comparisons.",
+          "An administrative boundary is not necessarily the same as a functional economic or commuting region.",
+          "Local, national, and global scales create different population questions.",
+          "Population change affects demand for housing, water, energy, and transport.",
+          "Population policy should consider individual rights, equity, and scientific evidence.",
+          "Population analysis should avoid stereotypes about ethnic or cultural groups.",
+          "Population data may require privacy protections and careful information governance.",
+          "Population geography supports planning for schools, hospitals, and infrastructure.",
+          "Sound analysis specifies the indicator, geographic area, and year of the data.",
+          "Population is dynamic and interacts with environment, economy, and politics."
+        ]
+      },
+      "example": {
+        "fa": "برای برنامه‌ریزی مدرسه، جمعیت کل شهر کافی نیست. باید تعداد کودکان در محله‌ها، روند ساخت‌وساز، فاصله تا مدرسه و تغییرات جمعیت در چند سال بررسی شود تا نیاز واقعی هر منطقه مشخص شود.",
+        "en": "For school planning, a city’s total population is not enough. Planners need neighborhood-level child counts, housing trends, distance to schools, and changes over several years to estimate local needs."
+      },
+      "learningObjectives": {
+        "fa": [
+          "تراکم جمعیت را تعریف کن و محدودیت آن را توضیح بده.",
+          "سه عامل اصلی تغییر جمعیت را نام ببر.",
+          "میان مهاجرت داوطلبانه و جابه‌جایی اجباری تفاوت بگذار.",
+          "کاربرد هرم سنی و سرشماری را بیان کن.",
+          "اهمیت تعیین سال و مقیاس مکانی داده را توضیح بده."
+        ],
+        "en": [
+          "Define population density and explain its limitations.",
+          "Name the three main components of population change.",
+          "Distinguish voluntary migration from forced displacement.",
+          "Describe the uses of population pyramids and censuses.",
+          "Explain why data year and geographic scale must be specified."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا میانگین تراکم جمعیت ممکن است گمراه‌کننده باشد؟",
+          "چه عواملی بر برآوردهای جمعیتی اثر می‌گذارند؟",
+          "چرا سن و ساختار جمعیت برای برنامه‌ریزی مهم است؟",
+          "چگونه نابرابری فضایی بر دسترسی به خدمات اثر می‌گذارد؟"
+        ],
+        "en": [
+          "Why can average population density be misleading?",
+          "What factors influence population projections?",
+          "Why does population age structure matter for planning?",
+          "How does spatial inequality affect access to services?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی جغرافیای جمعیت",
+          "en": "Concept Map: Population Geography"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی درباره جغرافیای جمعیت و پیوند میان عناصر اصلی آن.",
+          "en": "A conceptual diagram of Population Geography and relationships among its major elements."
+        },
+        "caption": {
+          "fa": "این نمودار گزیده‌ای از رابطه‌های اصلی جغرافیای جمعیت را خلاصه می‌کند؛ برای جزئیات به متن مقاله رجوع کن.",
+          "en": "This diagram summarizes selected relationships in Population Geography; consult the article for detail."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIiByb2xlPSJpbWciPjx0aXRsZT5Qb3B1bGF0aW9uIEdlb2dyYXBoeTwvdGl0bGU+PGRlc2M+U3R1ZHlNYXRlIEVuY3ljbG9wZWRpYSDigKIgUG9wdWxhdGlvbiBHZW9ncmFwaHk8L2Rlc2M+PHJlY3Qgd2lkdGg9IjEwMDAiIGhlaWdodD0iMzkwIiByeD0iMjYiIGZpbGw9IiMwNzE0MjYiLz48dGV4dCB4PSI1MCIgeT0iNzIiIGZvbnQtc2l6ZT0iMzEiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5Qb3B1bGF0aW9uIEdlb2dyYXBoeTwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE3IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIEVuY3ljbG9wZWRpYSDigKIgUG9wdWxhdGlvbiBHZW9ncmFwaHk8L3RleHQ+PHJlY3QgeD0iMjguMCIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTguMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI1OC4wIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjE8L3RleHQ+PHRleHQgeD0iMTM5LjIiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+RGlzdHJpYnV0aW9uPC90ZXh0PjxwYXRoIGQ9Ik0yNTIuNSAyMDkgSDI2NC41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjY4LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjI5OC41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjI5OC41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzc5LjgiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+QWdlIFN0cnVjdHVyZTwvdGV4dD48cGF0aCBkPSJNNDkzLjAgMjA5IEg1MDUuMCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjUwOS4wIiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1MzkuMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI1MzkuMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4zPC90ZXh0Pjx0ZXh0IHg9IjYyMC4yIiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPk1pZ3JhdGlvbjwvdGV4dD48cGF0aCBkPSJNNzMzLjUgMjA5IEg3NDUuNSBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc0OS41IiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI3NzkuNSIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI3NzkuNSIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij40PC90ZXh0Pjx0ZXh0IHg9Ijg2MC44IiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlByb2plY3Rpb248L3RleHQ+PHRleHQgeD0iNTAiIHk9IjM0MCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSDigKIgQ29uY2VwdHVhbCBsZWFybmluZyBkaWFncmFtPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "undesa-wup-2025"
+      ]
+    },
+    {
+      "id": "urbanization",
+      "title": {
+        "fa": "شهرنشینی",
+        "en": "Urbanization"
+      },
+      "description": {
+        "fa": "رشد جمعیت و گسترش فیزیکی شهرها، شبکه‌های شهری، برنامه‌ریزی و چالش‌های زیست‌پذیری را بررسی می‌کند.",
+        "en": "Examines urban population growth, physical expansion, city networks, planning, and challenges of urban livability."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "شهرنشینی فرایندی است که در آن سهم جمعیت ساکن مناطق شهری افزایش می‌یابد.",
+          "رشد جمعیت شهری می‌تواند از افزایش طبیعی جمعیت و مهاجرت ناشی شود.",
+          "گسترش فیزیکی شهر با افزایش جمعیت یکسان نیست.",
+          "برخی شهرها بدون رشد سریع جمعیت، سطح ساخته‌شده خود را گسترش می‌دهند.",
+          "تعریف «شهری» در کشورها یکسان نیست و مقایسه بین‌المللی را دشوار می‌کند.",
+          "تعریف‌های آماری ممکن است بر اندازه، تراکم یا ساختار اقتصادی سکونتگاه تکیه کنند.",
+          "شهرها مراکز اشتغال، آموزش، خدمات، فرهنگ و نوآوری‌اند.",
+          "تمرکز فعالیت‌ها می‌تواند بهره‌وری و دسترسی به خدمات را افزایش دهد.",
+          "تراکم مناسب می‌تواند استفاده از حمل‌ونقل عمومی را کارآمدتر کند.",
+          "تراکم بسیار بالا بدون زیرساخت و خدمات کافی می‌تواند فشار ایجاد کند.",
+          "شهرهای پراکنده به مسیرهای طولانی‌تر و مصرف زمین بیشتر نیاز دارند.",
+          "گسترش حاشیه‌ای شهر ممکن است زمین کشاورزی و زیستگاه‌ها را کاهش دهد.",
+          "برنامه‌ریزی کاربری زمین مکان مسکن، صنعت، فضای سبز و خدمات را هماهنگ می‌کند.",
+          "حمل‌ونقل عمومی با اتصال محل سکونت و کار می‌تواند دسترسی را بهبود دهد.",
+          "پیاده‌راه‌ها و مسیرهای دوچرخه بر ایمنی و سلامت شهری اثر می‌گذارند.",
+          "زیرساخت آب، فاضلاب و برق پایه عملکرد شهر است.",
+          "مدیریت پسماند و زهکشی برای سلامت محیط شهری ضروری است.",
+          "مسکن مقرون‌به‌صرفه یکی از مسائل مهم بسیاری از شهرهاست.",
+          "بازار زمین و مسکن می‌تواند گروه‌های کم‌درآمد را به حاشیه براند.",
+          "بهسازی شهری باید از جابه‌جایی اجباری و حذف ساکنان آسیب‌پذیر پرهیز کند.",
+          "محله‌های غیررسمی اغلب نتیجه ترکیب کمبود مسکن، نابرابری و ضعف برنامه‌ریزی‌اند.",
+          "سیاست شهری باید خدمات پایه و مشارکت ساکنان را در نظر بگیرد.",
+          "شهرها گرما را به دلیل سطوح ساخته‌شده و کمبود پوشش گیاهی نگه می‌دارند.",
+          "جزیره گرمایی شهری اختلاف دمای شهر و پیرامون را در شرایط مشخص توصیف می‌کند.",
+          "درختان، سایه، مصالح مناسب و طراحی خیابان می‌توانند گرما را کاهش دهند.",
+          "سیلاب شهری با سطوح نفوذناپذیر و زهکشی ناکافی تشدید می‌شود.",
+          "خطر زلزله، سیل و موج گرما به میزان مواجهه و آسیب‌پذیری وابسته است.",
+          "تاب‌آوری شهری توان آمادگی، پاسخ و بازسازی در برابر شوک‌ها و تنش‌هاست.",
+          "شهرها شبکه‌ای از پیوندهای اقتصادی و رفت‌وآمدی با پیرامون خود دارند.",
+          "حومه‌نشینی، شهرهای اقماری و کلان‌شهرها شکل‌های متفاوت سازمان شهری‌اند.",
+          "حکمرانی شهری میان نهادهای محلی، منطقه‌ای و ملی تقسیم می‌شود.",
+          "زیرساخت‌های شهری عمر طولانی دارند و تصمیم‌های امروز پیامدهای آینده می‌سازند.",
+          "برنامه‌ریزی باید دسترسی افراد دارای معلولیت و گروه‌های مختلف سنی را لحاظ کند.",
+          "فضاهای عمومی امکان تعامل اجتماعی، تفریح و مشارکت مدنی فراهم می‌کنند.",
+          "شهر پایدار باید عدالت اجتماعی، کیفیت محیط و پایداری اقتصادی را هم‌زمان بسنجد.",
+          "شاخص‌های شهر پایدار باید با داده‌های روشن و قابل مقایسه محاسبه شوند.",
+          "شهرنشینی خودبه‌خود به معنای رفاه بیشتر برای همه ساکنان نیست.",
+          "سیاست‌گذاری شهری مؤثر به شناخت محله‌ها و تفاوت نیازهای آن‌ها وابسته است.",
+          "داده‌های مکانی و مشارکت عمومی کیفیت تصمیم‌های شهری را تقویت می‌کنند.",
+          "آینده شهرها به انتخاب‌های زیرساختی، اقلیمی و اجتماعی امروز وابسته است."
+        ],
+        "en": [
+          "Urbanization is a process in which the share of people living in urban areas increases.",
+          "Urban population growth can result from natural increase and migration.",
+          "Physical expansion of a city is not identical to population growth.",
+          "Some cities expand their built-up area without rapid population growth.",
+          "The definition of “urban” differs among countries and complicates international comparison.",
+          "Statistical definitions may use settlement size, density, or economic structure.",
+          "Cities are centers of employment, education, services, culture, and innovation.",
+          "Concentrated activity can increase productivity and access to services.",
+          "Appropriate density can make public transport more efficient.",
+          "Very high density without adequate infrastructure and services can create pressure.",
+          "Low-density sprawl requires longer trips and consumes more land.",
+          "Urban expansion may reduce agricultural land and natural habitats.",
+          "Land-use planning coordinates the location of housing, industry, green space, and services.",
+          "Public transport connects homes and workplaces and can improve access.",
+          "Safe walking and cycling routes affect mobility and urban health.",
+          "Water, wastewater, and electricity infrastructure are basic urban systems.",
+          "Waste management and drainage are essential for environmental health.",
+          "Affordable housing is a major issue in many cities.",
+          "Land and housing markets can push lower-income groups to the margins.",
+          "Urban upgrading should avoid forced displacement and the exclusion of vulnerable residents.",
+          "Informal settlements often reflect housing shortages, inequality, and weak planning together.",
+          "Urban policy should consider basic services and resident participation.",
+          "Cities retain heat because of built surfaces and limited vegetation.",
+          "The urban heat island describes a temperature difference between a city and its surroundings under certain conditions.",
+          "Trees, shade, suitable materials, and street design can reduce heat.",
+          "Urban flooding can worsen with impermeable surfaces and inadequate drainage.",
+          "Risks from earthquakes, floods, and heat waves depend on exposure and vulnerability.",
+          "Urban resilience is the ability to prepare, respond, and recover from shocks and stresses.",
+          "Cities form networks of economic and commuting relationships with surrounding areas.",
+          "Suburbanization, satellite towns, and metropolitan regions are different urban forms.",
+          "Urban governance is shared across local, regional, and national institutions.",
+          "Urban infrastructure lasts for decades, so today's choices shape future outcomes.",
+          "Planning should consider access for people with disabilities and different age groups.",
+          "Public spaces enable social interaction, recreation, and civic participation.",
+          "A sustainable city considers social equity, environmental quality, and economic durability together.",
+          "Urban sustainability indicators need clear and comparable data.",
+          "Urbanization does not automatically produce greater well-being for every resident.",
+          "Effective urban policy depends on understanding neighborhoods and their different needs.",
+          "Spatial data and public participation strengthen urban decisions.",
+          "The future of cities depends on present infrastructure, climate, and social choices."
+        ]
+      },
+      "example": {
+        "fa": "برای کاهش گرمای محله، فقط افزایش تعداد درختان کافی نیست؛ محل سایه، پیوستگی مسیرهای پیاده، جنس سطح‌ها، جریان باد و دسترسی گروه‌های آسیب‌پذیر نیز باید بررسی شود.",
+        "en": "To reduce neighborhood heat, simply counting trees is not enough. Planners should examine shade locations, connected walking routes, surface materials, airflow, and the needs of vulnerable residents."
+      },
+      "learningObjectives": {
+        "fa": [
+          "شهرنشینی را از گسترش فیزیکی شهر جدا کن.",
+          "مزایا و فشارهای تراکم شهری را تحلیل کن.",
+          "نقش کاربری زمین و حمل‌ونقل را توضیح بده.",
+          "جزیره گرمایی و تاب‌آوری شهری را تعریف کن.",
+          "عدالت فضایی را در برنامه‌ریزی شهری به کار ببر."
+        ],
+        "en": [
+          "Distinguish urbanization from physical urban expansion.",
+          "Analyze benefits and pressures of urban density.",
+          "Explain the roles of land use and transport.",
+          "Define the urban heat island and urban resilience.",
+          "Apply spatial equity to urban planning."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا تعریف شهر در کشورها متفاوت است؟",
+          "چگونه طراحی شهری بر گرمای محلی اثر می‌گذارد؟",
+          "چرا بهسازی شهری باید از جابه‌جایی اجباری پرهیز کند؟",
+          "تاب‌آوری شهری چه ابعادی دارد؟"
+        ],
+        "en": [
+          "Why do definitions of cities differ among countries?",
+          "How does urban design affect local heat?",
+          "Why should urban upgrading avoid forced displacement?",
+          "What dimensions does urban resilience include?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی شهرنشینی",
+          "en": "Concept Map: Urbanization"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی درباره شهرنشینی و پیوند میان عناصر اصلی آن.",
+          "en": "A conceptual diagram of Urbanization and relationships among its major elements."
+        },
+        "caption": {
+          "fa": "این نمودار گزیده‌ای از رابطه‌های اصلی شهرنشینی را خلاصه می‌کند؛ برای جزئیات به متن مقاله رجوع کن.",
+          "en": "This diagram summarizes selected relationships in Urbanization; consult the article for detail."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIiByb2xlPSJpbWciPjx0aXRsZT5VcmJhbml6YXRpb248L3RpdGxlPjxkZXNjPlN0dWR5TWF0ZSBFbmN5Y2xvcGVkaWEg4oCiIFVyYmFuaXphdGlvbjwvZGVzYz48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzMSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPlVyYmFuaXphdGlvbjwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE3IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIEVuY3ljbG9wZWRpYSDigKIgVXJiYW5pemF0aW9uPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjU4LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNTguMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjEzOS4yIiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkdyb3d0aDwvdGV4dD48cGF0aCBkPSJNMjUyLjUgMjA5IEgyNjQuNSBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjI2OC41IiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIyOTguNSIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSIyOTguNSIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4yPC90ZXh0Pjx0ZXh0IHg9IjM3OS44IiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkRlbnNpdHk8L3RleHQ+PHBhdGggZD0iTTQ5My4wIDIwOSBINTA1LjAgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI1MDkuMCIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTM5LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNTM5LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI2MjAuMiIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5JbmZyYXN0cnVjdHVyZTwvdGV4dD48cGF0aCBkPSJNNzMzLjUgMjA5IEg3NDUuNSBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc0OS41IiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI3NzkuNSIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI3NzkuNSIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij40PC90ZXh0Pjx0ZXh0IHg9Ijg2MC44IiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlJlc2lsaWVuY2U8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjM0MCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSDigKIgQ29uY2VwdHVhbCBsZWFybmluZyBkaWFncmFtPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "undesa-wup-2025",
+        "un-habitat-wcr"
+      ]
+    },
+    {
+      "id": "biodiversity",
+      "title": {
+        "fa": "تنوع زیستی",
+        "en": "Biodiversity"
+      },
+      "description": {
+        "fa": "تنوع ژنتیکی، گونه‌ای و بوم‌سازگانی، نقش آن در پایداری زیست‌کره و روش‌های حفاظت را معرفی می‌کند.",
+        "en": "Introduces genetic, species, and ecosystem diversity, their roles in biosphere resilience, and conservation approaches."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "تنوع زیستی تنوع زندگی در ژن‌ها، گونه‌ها و بوم‌سازگان‌ها را دربر می‌گیرد.",
+          "تنوع ژنتیکی تفاوت‌های وراثتی میان افراد یک گونه یا جمعیت را نشان می‌دهد.",
+          "تنوع ژنتیکی می‌تواند توان سازگاری جمعیت با تغییر محیط را افزایش دهد.",
+          "تنوع گونه‌ای تعداد گونه‌ها و الگوهای فراوانی آن‌ها را توصیف می‌کند.",
+          "تنوع بوم‌سازگانی به گوناگونی زیستگاه‌ها و فرایندهای اکولوژیک مربوط است.",
+          "تنوع زیستی در خشکی، آب شیرین و اقیانوس‌ها الگوهای متفاوتی دارد.",
+          "گرادیان عرض جغرافیایی یکی از الگوهای شناخته‌شده در تنوع گونه‌ای است.",
+          "زیستگاه‌های گرمسیری در بسیاری از گروه‌ها غنای گونه‌ای بالایی دارند.",
+          "غنای گونه‌ای با یکنواختی فراوانی گونه‌ها یکسان نیست.",
+          "یک زیستگاه می‌تواند گونه‌های زیادی داشته باشد اما فراوانی آن‌ها بسیار نامتوازن باشد.",
+          "گونه‌های بومی به محدوده جغرافیایی خاصی محدودند.",
+          "گونه‌های مهاجم می‌توانند پس از ورود به محیط جدید بر گونه‌های محلی اثر بگذارند.",
+          "هر گونه غیربومی الزاماً مهاجم یا زیان‌آور نیست.",
+          "تعامل شکارچی، طعمه، رقابت و همزیستی ساختار جوامع زیستی را شکل می‌دهد.",
+          "گرده‌افشانی، تجزیه و چرخه مواد از فرایندهای اکوسیستمی مهم‌اند.",
+          "تنوع زیستی به خدماتی مانند غذا، آب پاک، گرده‌افشانی و تنظیم اقلیم کمک می‌کند.",
+          "خدمات اکوسیستمی می‌توانند تأمین‌کننده، تنظیمی، فرهنگی و پشتیبان باشند.",
+          "ارزش طبیعت فقط به سود اقتصادی مستقیم محدود نیست.",
+          "از دست رفتن زیستگاه یکی از عوامل اصلی کاهش تنوع زیستی در جهان است.",
+          "تغییر کاربری زمین می‌تواند زیستگاه‌ها را تخریب یا تکه‌تکه کند.",
+          "بهره‌برداری بیش از اندازه از گونه‌ها فشار جمعیتی ایجاد می‌کند.",
+          "آلودگی آب، خاک و هوا بر سلامت گونه‌ها و شبکه‌های غذایی اثر می‌گذارد.",
+          "تغییر اقلیم محدوده پراکنش و زمان‌بندی چرخه‌های زیستی را تغییر می‌دهد.",
+          "گونه‌های مختلف توان یکسانی برای جابه‌جایی یا سازگاری ندارند.",
+          "بیماری‌ها و گونه‌های مهاجم نیز می‌توانند تنوع زیستی را تهدید کنند.",
+          "حفاظت در محل زیستگاه طبیعی به حفظ روابط اکولوژیک کمک می‌کند.",
+          "حفاظت برون‌زیستگاهی مانند باغ گیاه‌شناسی و بانک بذر مکمل حفاظت در طبیعت است.",
+          "مناطق حفاظت‌شده باید به‌درستی مدیریت و به زیستگاه‌های پیرامونی متصل شوند.",
+          "راهروهای اکولوژیک حرکت جمعیت‌ها را میان زیستگاه‌های جداشده تسهیل می‌کنند.",
+          "پایش تنوع زیستی به داده‌های بلندمدت و روش‌های نمونه‌برداری سازگار نیاز دارد.",
+          "شمارش گونه‌ها به‌تنهایی وضعیت اکوسیستم را کامل نشان نمی‌دهد.",
+          "دانش بومی و تجربه جوامع محلی می‌تواند به حفاظت کمک کند.",
+          "حفاظت مؤثر باید حقوق و معیشت جوامع محلی را به رسمیت بشناسد.",
+          "بازسازی اکوسیستم باید بر پایه شرایط بوم‌شناختی و شواهد انجام شود.",
+          "احیای یک زیستگاه لزوماً همه ترکیب تاریخی گونه‌ها را بازنمی‌گرداند.",
+          "تنوع زیستی در برابر آشفتگی‌ها می‌تواند نقش پایداری و بازیابی داشته باشد.",
+          "تاب‌آوری اکوسیستم به تعامل گونه‌ها، ساختار و شرایط محیطی وابسته است.",
+          "برآورد انقراض به تعریف گونه، گستره داده و روش ارزیابی وابسته است.",
+          "گزارش‌های علمی باید عدم قطعیت و شکاف داده را آشکار کنند.",
+          "حفاظت تنوع زیستی نیازمند همکاری محلی، ملی و بین‌المللی است."
+        ],
+        "en": [
+          "Biodiversity includes variation in genes, species, and ecosystems.",
+          "Genetic diversity describes inherited differences among individuals within a species or population.",
+          "Genetic variation can increase a population's capacity to adapt to environmental change.",
+          "Species diversity describes the number of species and their abundance patterns.",
+          "Ecosystem diversity concerns the variety of habitats and ecological processes.",
+          "Biodiversity shows different patterns on land, in freshwater, and in oceans.",
+          "The latitudinal gradient is a well-known pattern in species diversity.",
+          "Tropical habitats have high species richness in many groups.",
+          "Species richness is not the same as evenness in species abundance.",
+          "A habitat may contain many species whose populations are very unequal in size.",
+          "Endemic species are restricted to a particular geographic range.",
+          "Invasive species can affect local species after introduction into a new environment.",
+          "Not every non-native species is invasive or harmful.",
+          "Predator-prey relations, competition, and mutualism shape ecological communities.",
+          "Pollination, decomposition, and nutrient cycling are important ecosystem processes.",
+          "Biodiversity supports services such as food, clean water, pollination, and climate regulation.",
+          "Ecosystem services are often grouped as provisioning, regulating, cultural, and supporting services.",
+          "Nature's value is not limited to direct economic benefits.",
+          "Habitat loss is one of the major drivers of global biodiversity decline.",
+          "Land-use change can destroy or fragment habitats.",
+          "Overexploitation creates pressure on species populations.",
+          "Water, soil, and air pollution affect species health and food webs.",
+          "Climate change shifts species ranges and the timing of biological cycles.",
+          "Different species have unequal capacities to move or adapt.",
+          "Disease and invasive species can also threaten biodiversity.",
+          "In-situ conservation protects species within their natural habitats.",
+          "Ex-situ approaches such as botanical gardens and seed banks complement conservation in nature.",
+          "Protected areas need effective management and connections with surrounding habitats.",
+          "Ecological corridors support movement among separated habitats.",
+          "Biodiversity monitoring requires long-term data and consistent sampling methods.",
+          "Species counts alone do not fully describe ecosystem condition.",
+          "Indigenous and local knowledge can contribute to conservation.",
+          "Effective conservation should recognize local communities' rights and livelihoods.",
+          "Ecosystem restoration should be guided by ecological conditions and evidence.",
+          "Restoration does not necessarily recreate every element of a historical species assemblage.",
+          "Biodiversity can contribute to ecosystem stability and recovery after disturbance.",
+          "Ecosystem resilience depends on species interactions, structure, and environmental conditions.",
+          "Extinction estimates depend on species definitions, data coverage, and assessment methods.",
+          "Scientific reports should make uncertainty and data gaps clear.",
+          "Biodiversity conservation requires local, national, and international cooperation."
+        ]
+      },
+      "example": {
+        "fa": "برای ارزیابی یک جنگل، تنها فهرست گونه‌های درختی کافی نیست. باید تنوع ژنتیکی، جانوران، قارچ‌ها، کیفیت خاک، جریان آب، ارتباط زیستگاه‌ها و فشارهای انسانی نیز بررسی شوند.",
+        "en": "To assess a forest, a list of tree species is not enough. Researchers should also examine genetic variation, animals, fungi, soil quality, water flow, habitat connectivity, and human pressures."
+      },
+      "learningObjectives": {
+        "fa": [
+          "سه سطح تنوع زیستی را توضیح بده.",
+          "میان غنای گونه‌ای و یکنواختی تفاوت بگذار.",
+          "عوامل اصلی تهدید تنوع زیستی را نام ببر.",
+          "حفاظت درون‌زیستگاهی و برون‌زیستگاهی را مقایسه کن.",
+          "نقش جوامع محلی در حفاظت را شرح بده."
+        ],
+        "en": [
+          "Explain the three levels of biodiversity.",
+          "Distinguish species richness from evenness.",
+          "Name major drivers of biodiversity loss.",
+          "Compare in-situ and ex-situ conservation.",
+          "Describe the role of local communities in conservation."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا تنوع ژنتیکی برای سازگاری مهم است؟",
+          "چرا هر گونه غیربومی الزاماً مهاجم نیست؟",
+          "خدمات اکوسیستمی چه انواعی دارند؟",
+          "چرا شمارش گونه‌ها به‌تنهایی کافی نیست؟"
+        ],
+        "en": [
+          "Why is genetic diversity important for adaptation?",
+          "Why is not every non-native species invasive?",
+          "What types of ecosystem services are there?",
+          "Why are species counts alone insufficient?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی تنوع زیستی",
+          "en": "Concept Map: Biodiversity"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی درباره تنوع زیستی و پیوند میان عناصر اصلی آن.",
+          "en": "A conceptual diagram of Biodiversity and relationships among its major elements."
+        },
+        "caption": {
+          "fa": "این نمودار گزیده‌ای از رابطه‌های اصلی تنوع زیستی را خلاصه می‌کند؛ برای جزئیات به متن مقاله رجوع کن.",
+          "en": "This diagram summarizes selected relationships in Biodiversity; consult the article for detail."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIiByb2xlPSJpbWciPjx0aXRsZT5CaW9kaXZlcnNpdHk8L3RpdGxlPjxkZXNjPlN0dWR5TWF0ZSBFbmN5Y2xvcGVkaWEg4oCiIEJpb2RpdmVyc2l0eTwvZGVzYz48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzMSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkJpb2RpdmVyc2l0eTwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE3IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIEVuY3ljbG9wZWRpYSDigKIgQmlvZGl2ZXJzaXR5PC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjU4LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNTguMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjEzOS4yIiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkdlbmVzPC90ZXh0PjxwYXRoIGQ9Ik0yNTIuNSAyMDkgSDI2NC41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjY4LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjI5OC41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjI5OC41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzc5LjgiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+U3BlY2llczwvdGV4dD48cGF0aCBkPSJNNDkzLjAgMjA5IEg1MDUuMCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjUwOS4wIiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1MzkuMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI1MzkuMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4zPC90ZXh0Pjx0ZXh0IHg9IjYyMC4yIiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkhhYml0YXQ8L3RleHQ+PHBhdGggZD0iTTczMy41IDIwOSBINzQ1LjUgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI3NDkuNSIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNzc5LjUiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNzc5LjUiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI4NjAuOCIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5Db25zZXJ2YXRpb248L3RleHQ+PHRleHQgeD0iNTAiIHk9IjM0MCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSDigKIgQ29uY2VwdHVhbCBsZWFybmluZyBkaWFncmFtPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "ipbes-global-assessment"
+      ]
+    },
+    {
+      "id": "climate-change-evidence",
+      "title": {
+        "fa": "تغییر اقلیم و شواهد آن",
+        "en": "Climate Change and Evidence"
+      },
+      "description": {
+        "fa": "خطوط شواهد، سازوکارهای فیزیکی، پیامدها و پاسخ‌های سازگاری و کاهش تغییر اقلیم را بررسی می‌کند.",
+        "en": "Examines lines of evidence, physical mechanisms, impacts, and adaptation and mitigation responses to climate change."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "تغییر اقلیم به دگرگونی پایدار در ویژگی‌های آماری اقلیم در دهه‌ها یا بازه‌های طولانی اشاره دارد.",
+          "گرمایش جهانی به افزایش میانگین دمای سامانه زمین اشاره می‌کند و بخشی از تغییر اقلیم است.",
+          "سنجش دمای هوا و اقیانوس‌ها یکی از خطوط اصلی شواهد تغییر اقلیم است.",
+          "داده‌های ایستگاه‌های زمینی با اندازه‌گیری‌های دریایی و ماهواره‌ای ترکیب می‌شوند.",
+          "یخچال‌ها و صفحات یخی در بسیاری از مناطق در حال از دست دادن جرم هستند.",
+          "افزایش سطح متوسط دریا با انبساط آب گرم‌شده و افزودن آب ناشی از ذوب یخ‌های خشکی مرتبط است.",
+          "اسیدی‌شدن اقیانوس‌ها با جذب بخشی از دی‌اکسید کربن جو ارتباط دارد.",
+          "تغییر در زمان گل‌دهی، مهاجرت جانوران و گستره زیستگاه‌ها شواهد زیستی مکمل‌اند.",
+          "داده‌های دیرینه‌اقلیمی از هسته یخ، رسوب، حلقه درخت و مرجان به دست می‌آیند.",
+          "دیرینه‌اقلیم امکان مقایسه تغییرات کنونی با تغییرات طبیعی گذشته را می‌دهد.",
+          "اثر گلخانه‌ای طبیعی دمای زمین را در محدوده مناسب برای زندگی نگه می‌دارد.",
+          "افزایش دی‌اکسید کربن، متان و دیگر گازها اثر گلخانه‌ای را تقویت می‌کند.",
+          "سوزاندن سوخت‌های فسیلی منبع اصلی افزایش دی‌اکسید کربن ناشی از انسان است.",
+          "تغییر کاربری زمین و جنگل‌زدایی نیز به انتشار گازها و تغییر چرخه کربن کمک می‌کنند.",
+          "اثر انگشت ایزوتوپی کربن در جو بخشی از شواهد منشأ فسیلی افزایش دی‌اکسید کربن است.",
+          "مدل‌های اقلیمی قوانین فیزیکی جو، اقیانوس، خشکی و یخ را شبیه‌سازی می‌کنند.",
+          "مدل‌ها برای بررسی سناریوهای انتشار و پاسخ سامانه زمین به کار می‌روند.",
+          "سناریو نتیجه قطعی آینده نیست و به مسیرهای اجتماعی و اقتصادی وابسته است.",
+          "انتساب رویداد بررسی می‌کند تغییر اقلیم احتمال یا شدت یک رخداد را چگونه تغییر داده است.",
+          "هر رخداد حدی به‌تنهایی با تغییر اقلیم توضیح داده نمی‌شود.",
+          "گرمایش می‌تواند احتمال برخی موج‌های گرما را افزایش دهد.",
+          "تأثیر بر بارش، خشکسالی و توفان‌ها از نظر منطقه‌ای و نوع رخداد متفاوت است.",
+          "مواجهه و آسیب‌پذیری تعیین می‌کنند یک خطر اقلیمی چه خسارتی ایجاد می‌کند.",
+          "گروه‌های کم‌درآمد و جوامع وابسته به منابع طبیعی ممکن است آسیب‌پذیری بیشتری داشته باشند.",
+          "امنیت غذایی به دما، آب، خاک، آفات و دسترسی اقتصادی به غذا وابسته است.",
+          "گرمایش می‌تواند اکوسیستم‌های دریایی و خشکی را تحت فشار قرار دهد.",
+          "سازگاری اقدام برای کاهش آسیب‌پذیری و مدیریت پیامدهای کنونی یا آینده است.",
+          "کاهش انتشار به کم‌کردن منابع گازهای گلخانه‌ای یا افزایش جذب آن‌ها می‌پردازد.",
+          "انرژی کم‌کربن، بهره‌وری و حفاظت از زیست‌بوم‌ها از گزینه‌های کاهش انتشارند.",
+          "سازگاری و کاهش انتشار مکمل یکدیگرند و جایگزین هم نیستند.",
+          "برخی تغییرات مانند افزایش سطح دریا ممکن است برای مدت طولانی ادامه یابند.",
+          "عدالت اقلیمی به توزیع نابرابر مسئولیت، آسیب و ظرفیت پاسخ توجه می‌کند.",
+          "تاریخ انتشار کشورها و ظرفیت اقتصادی آن‌ها در بحث‌های سیاستی اهمیت دارند.",
+          "ارزیابی علمی میان مشاهده، مدل‌سازی و قضاوت کارشناسی تمایز می‌گذارد.",
+          "اجماع علمی به معنای نبود هرگونه عدم قطعیت درباره جزئیات نیست.",
+          "عدم قطعیت در اندازه منطقه‌ای اثرها وجود دارد، اما اصل گرمایش انسانی پشتوانه شواهد قوی دارد.",
+          "ارتباطات اقلیمی باید مقیاس زمانی، محدوده مکانی و سطح اطمینان را روشن کند.",
+          "سیاست مؤثر به داده‌های محلی، برنامه‌ریزی بلندمدت و مشارکت عمومی نیاز دارد.",
+          "آموزش اقلیمی می‌تواند درک خطر و تصمیم‌گیری آگاهانه را تقویت کند.",
+          "تغییر اقلیم مسئله‌ای فیزیکی، زیست‌محیطی، اقتصادی و اجتماعی به‌هم‌پیوسته است."
+        ],
+        "en": [
+          "Climate change refers to sustained changes in the statistical properties of climate over decades or longer.",
+          "Global warming describes the rise in Earth's average temperature and is one part of climate change.",
+          "Measurements of air and ocean temperatures are a central line of climate evidence.",
+          "Land stations are combined with ocean and satellite measurements.",
+          "Glaciers and ice sheets are losing mass in many regions.",
+          "Sea-level rise is linked to the expansion of warming water and the addition of water from melting land ice.",
+          "Ocean acidification is related to the absorption of some atmospheric carbon dioxide.",
+          "Changes in flowering time, animal migration, and habitat ranges provide complementary biological evidence.",
+          "Paleoclimate data come from ice cores, sediments, tree rings, and corals.",
+          "Paleoclimate records allow comparison of current changes with natural changes in the past.",
+          "The natural greenhouse effect keeps Earth's temperature within a range suitable for life.",
+          "Rising carbon dioxide, methane, and other gases strengthen the greenhouse effect.",
+          "Burning fossil fuels is the main source of the human-caused increase in carbon dioxide.",
+          "Land-use change and deforestation also affect emissions and the carbon cycle.",
+          "Carbon isotope signatures in the atmosphere provide evidence about the fossil origin of rising carbon dioxide.",
+          "Climate models simulate physical laws governing the atmosphere, ocean, land, and ice.",
+          "Models examine emissions scenarios and the response of the Earth system.",
+          "A scenario is not a certain forecast; it depends on social and economic pathways.",
+          "Event attribution examines how climate change altered the likelihood or intensity of an event.",
+          "A single extreme event cannot be explained by climate change alone.",
+          "Warming can increase the likelihood of some heat waves.",
+          "Effects on precipitation, drought, and storms vary by region and event type.",
+          "Exposure and vulnerability determine how much damage a climate hazard causes.",
+          "Low-income groups and communities dependent on natural resources may face greater vulnerability.",
+          "Food security depends on temperature, water, soil, pests, and economic access to food.",
+          "Warming can place pressure on marine and terrestrial ecosystems.",
+          "Adaptation reduces vulnerability and manages present or future impacts.",
+          "Mitigation reduces sources of greenhouse gases or increases their removal.",
+          "Low-carbon energy, efficiency, and ecosystem protection are mitigation options.",
+          "Adaptation and mitigation complement each other; neither replaces the other.",
+          "Some changes, such as sea-level rise, may continue for a long time.",
+          "Climate justice considers unequal distributions of responsibility, harm, and response capacity.",
+          "Countries' historical emissions and economic capacity matter in policy debates.",
+          "Scientific assessment distinguishes observations, modeling, and expert judgment.",
+          "Scientific agreement does not mean that every detail is free of uncertainty.",
+          "Regional impact estimates contain uncertainty, while strong evidence supports human-caused warming.",
+          "Climate communication should specify time scale, geographic range, and confidence level.",
+          "Effective policy needs local data, long-term planning, and public participation.",
+          "Climate education can strengthen risk understanding and informed decisions.",
+          "Climate change is an interconnected physical, environmental, economic, and social issue."
+        ]
+      },
+      "example": {
+        "fa": "برای تحلیل موج گرما باید داده دما، رطوبت، پوشش شهری، وضعیت سلامت جمعیت و الگوی چندده‌ساله بررسی شود. سپس می‌توان با روش انتساب رویداد برآورد کرد تغییر اقلیم چه اندازه احتمال یا شدت آن را تغییر داده است.",
+        "en": "To analyze a heat wave, researchers examine temperature, humidity, urban cover, population health, and long-term patterns. Event-attribution methods can then estimate how climate change altered its likelihood or intensity."
+      },
+      "learningObjectives": {
+        "fa": [
+          "خطوط اصلی شواهد تغییر اقلیم را نام ببر.",
+          "اثر گلخانه‌ای و منابع انسانی انتشار را توضیح بده.",
+          "میان سازگاری و کاهش انتشار تفاوت بگذار.",
+          "نقش آسیب‌پذیری و عدالت اقلیمی را تحلیل کن.",
+          "عدم قطعیت علمی را بدون انکار شواهد توضیح بده."
+        ],
+        "en": [
+          "Name major lines of evidence for climate change.",
+          "Explain the greenhouse effect and human emission sources.",
+          "Distinguish adaptation from mitigation.",
+          "Analyze vulnerability and climate justice.",
+          "Explain scientific uncertainty without dismissing evidence."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا برای بررسی تغییر اقلیم به چند نوع داده نیاز داریم؟",
+          "سناریوهای اقلیمی چه تفاوتی با پیش‌بینی قطعی دارند؟",
+          "چگونه آسیب‌پذیری اجتماعی خسارت اقلیمی را تغییر می‌دهد؟",
+          "چرا سازگاری و کاهش انتشار هر دو لازم‌اند؟"
+        ],
+        "en": [
+          "Why are multiple types of data needed to study climate change?",
+          "How do climate scenarios differ from certain predictions?",
+          "How does social vulnerability change climate impacts?",
+          "Why are both adaptation and mitigation necessary?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی تغییر اقلیم و شواهد آن",
+          "en": "Concept Map: Climate Change and Evidence"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی درباره تغییر اقلیم و شواهد آن و پیوند میان عناصر اصلی آن.",
+          "en": "A conceptual diagram of Climate Change and Evidence and relationships among its major elements."
+        },
+        "caption": {
+          "fa": "این نمودار گزیده‌ای از رابطه‌های اصلی تغییر اقلیم و شواهد آن را خلاصه می‌کند؛ برای جزئیات به متن مقاله رجوع کن.",
+          "en": "This diagram summarizes selected relationships in Climate Change and Evidence; consult the article for detail."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIiByb2xlPSJpbWciPjx0aXRsZT5DbGltYXRlIENoYW5nZSBhbmQgRXZpZGVuY2U8L3RpdGxlPjxkZXNjPlN0dWR5TWF0ZSBFbmN5Y2xvcGVkaWEg4oCiIENsaW1hdGUgQ2hhbmdlIGFuZCBFdmlkZW5jZTwvZGVzYz48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzMSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNsaW1hdGUgQ2hhbmdlIGFuZCBFdmlkZW5jZTwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE3IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIEVuY3ljbG9wZWRpYSDigKIgQ2xpbWF0ZSBDaGFuZ2UgYW5kIEV2aWRlbmNlPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjU4LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNTguMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjEzOS4yIiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPk9ic2VydmF0aW9uPC90ZXh0PjxwYXRoIGQ9Ik0yNTIuNSAyMDkgSDI2NC41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjY4LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjI5OC41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjI5OC41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzc5LjgiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+R3JlZW5ob3VzZSBHYXM8L3RleHQ+PHBhdGggZD0iTTQ5My4wIDIwOSBINTA1LjAgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI1MDkuMCIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTM5LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNTM5LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI2MjAuMiIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5WdWxuZXJhYmlsaXR5PC90ZXh0PjxwYXRoIGQ9Ik03MzMuNSAyMDkgSDc0NS41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzQ5LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9Ijc3OS41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9Ijc3OS41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjQ8L3RleHQ+PHRleHQgeD0iODYwLjgiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+UmVzcG9uc2U8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjM0MCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSDigKIgQ29uY2VwdHVhbCBsZWFybmluZyBkaWFncmFtPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "ipcc-ar6-synthesis",
+        "noaa-climate-weather",
+        "ipbes-global-assessment"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "usgs-earth-interior",
+      "authors": "U.S. Geological Survey",
+      "year": 2024,
+      "title": "Earth's Interior: Structure and Composition",
+      "type": "Science education resource",
+      "publisher": "USGS",
+      "url": "https://www.usgs.gov/special-topics/earthquakes/science/earths-interior",
+      "supports": [
+        "Earth structure",
+        "crust",
+        "mantle",
+        "core",
+        "geophysics"
+      ]
+    },
+    {
+      "id": "usgs-plate-tectonics",
+      "authors": "U.S. Geological Survey",
+      "year": 2024,
+      "title": "Plate Tectonics",
+      "type": "Educational resource",
+      "publisher": "USGS",
+      "url": "https://www.usgs.gov/educational-resources/plate-tectonics",
+      "supports": [
+        "plate tectonics",
+        "continental drift",
+        "earthquakes",
+        "mountains",
+        "seafloor spreading"
+      ]
+    },
+    {
+      "id": "noaa-climate-weather",
+      "authors": "National Oceanic and Atmospheric Administration",
+      "year": 2026,
+      "title": "Climate vs. Weather",
+      "type": "Science explainer",
+      "publisher": "NOAA",
+      "url": "https://www.noaa.gov/jetstream/global/climate-vs-weather",
+      "supports": [
+        "weather",
+        "climate",
+        "climate normals",
+        "atmosphere"
+      ]
+    },
+    {
+      "id": "usgs-water-cycle",
+      "authors": "U.S. Geological Survey",
+      "year": 2024,
+      "title": "The Water Cycle",
+      "type": "Science education resource",
+      "publisher": "USGS Water Science School",
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/water-cycle",
+      "supports": [
+        "water cycle",
+        "evaporation",
+        "precipitation",
+        "groundwater",
+        "watersheds"
+      ]
+    },
+    {
+      "id": "undesa-wup-2025",
+      "authors": "United Nations Department of Economic and Social Affairs",
+      "year": 2025,
+      "title": "World Urbanization Prospects 2025: Summary of Results",
+      "type": "Global statistical report",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/development/desa/pd/content/world-urbanization-prospects-2025-summary-results",
+      "supports": [
+        "population geography",
+        "urbanization",
+        "settlement patterns",
+        "demography"
+      ]
+    },
+    {
+      "id": "un-habitat-wcr",
+      "authors": "United Nations Human Settlements Programme",
+      "year": 2024,
+      "title": "World Cities Report 2024",
+      "type": "Global report",
+      "publisher": "UN-Habitat",
+      "url": "https://unhabitat.org/wcr/",
+      "supports": [
+        "urbanization",
+        "cities",
+        "urban planning",
+        "housing",
+        "urban resilience"
+      ]
+    },
+    {
+      "id": "ipbes-global-assessment",
+      "authors": "Intergovernmental Science-Policy Platform on Biodiversity and Ecosystem Services",
+      "year": 2019,
+      "title": "Global Assessment Report on Biodiversity and Ecosystem Services",
+      "type": "Global scientific assessment",
+      "publisher": "IPBES",
+      "url": "https://ipbes.net/global-assessment",
+      "supports": [
+        "biodiversity",
+        "ecosystems",
+        "ecosystem services",
+        "conservation"
+      ]
+    },
+    {
+      "id": "ipcc-ar6-synthesis",
+      "authors": "Intergovernmental Panel on Climate Change",
+      "year": 2023,
+      "title": "AR6 Synthesis Report: Climate Change 2023",
+      "type": "International scientific assessment",
+      "publisher": "IPCC",
+      "url": "https://www.ipcc.ch/report/ar6/syr/",
+      "supports": [
+        "climate change",
+        "observed warming",
+        "causes",
+        "impacts",
+        "adaptation",
+        "mitigation"
+      ]
+    }
+  ],
+  "editorialNotes": {
+    "fa": [
+      "این فایل دسته هشتم دانشنامه عمومی و مطابق شناسه رسمی geography-environment و هشت شناسه موضوعی نقشه راه تدوین شده است.",
+      "هر مقاله دقیقاً ۴۰ واحد محتوایی فارسی و ۴۰ واحد انگلیسی دارد.",
+      "مفاهیم زمین، جو، جمعیت و محیط‌زیست با تفکیک مقیاس‌های مکانی و زمانی توضیح داده شده‌اند.",
+      "آمارهای جاری فقط همراه با سال و منبع مشخص باید به‌روزرسانی شوند؛ متن مفهومی از آمارهای ناپایدار پرهیز می‌کند.",
+      "نمودارهای SVG درون JSON جاسازی شده‌اند و فایل تصویری جداگانه لازم نیست."
+    ],
+    "en": [
+      "This is the eighth general encyclopedia category and follows the official geography-environment identifier and eight roadmap topic IDs.",
+      "Each article contains exactly 40 Persian and 40 English content units.",
+      "Earth, atmosphere, population, and environmental concepts are explained with attention to spatial and temporal scales.",
+      "Current statistics should be updated only with a clearly stated year and source; conceptual content avoids unstable figures.",
+      "SVG diagrams are embedded in the JSON, so no separate image files are required."
+    ]
+  }
+}

@@ -1,0 +1,1393 @@
+{
+  "schemaVersion": "1.0.0",
+  "packId": "history-civilizations-v1",
+  "categoryId": "history-civilizations",
+  "category": {
+    "title": {
+      "fa": "تاریخ و تمدن‌ها",
+      "en": "History & Civilizations"
+    },
+    "description": {
+      "fa": "آشنایی با روش تاریخ‌پژوهی، تمدن‌های باستانی، تاریخ ایران، دگرگونی‌های دانش و روش‌های باستان‌شناسی.",
+      "en": "An introduction to historical inquiry, ancient civilizations, Iranian history, changes in knowledge, and archaeological methods."
+    },
+    "icon": "🏛️"
+  },
+  "editorialStandard": {
+    "contentLanguages": [
+      "fa",
+      "en"
+    ],
+    "unitsPerArticlePerLanguage": 40,
+    "articlePurpose": {
+      "fa": "آشنایی میان‌رشته‌ای و ساختن بنیان مفهومی؛ نه جایگزین آموزش تخصصی.",
+      "en": "Interdisciplinary orientation and conceptual foundations; not a substitute for specialist instruction."
+    },
+    "contentPrinciples": [
+      "evidence-informed",
+      "original-paraphrase",
+      "conceptual-accuracy",
+      "limitations-explicit",
+      "bilingual-equivalence"
+    ]
+  },
+  "articles": [
+    {
+      "id": "historical-evidence",
+      "title": {
+        "fa": "چگونگی استفاده تاریخ‌نگاران از شواهد",
+        "en": "How Historians Use Evidence"
+      },
+      "description": {
+        "fa": "روش‌های پرسش‌گری، ارزیابی منابع و ساختن تفسیرهای تاریخی بر پایه شواهد متنوع را معرفی می‌کند.",
+        "en": "Introduces how historians ask questions, assess sources, and construct historical interpretations from diverse evidence."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "تاریخ‌نگاری مطالعه نظام‌مند گذشته انسان‌ها بر پایه شواهد و پرسش‌های روشن است.",
+          "تاریخ‌نگار گذشته را مستقیماً مشاهده نمی‌کند و باید آن را از آثار باقی‌مانده بازسازی کند.",
+          "منابع اولیه در زمان رویداد یا از سوی افراد و نهادهای نزدیک به آن پدید آمده‌اند.",
+          "نامه، سند اداری، سکه، ابزار، عکس و روایت شفاهی می‌توانند منبع اولیه باشند.",
+          "منابع ثانویه پس از رویداد و با تحلیل یا ترکیب شواهد قبلی نوشته می‌شوند.",
+          "هیچ نوع منبعی به‌تنهایی پاسخ همه پرسش‌های تاریخی را فراهم نمی‌کند.",
+          "ارزش یک منبع به پرسش پژوهش، زمان تولید و زمینه استفاده آن وابسته است.",
+          "تاریخ‌نگار ابتدا پرسشی محدود و قابل بررسی طرح می‌کند.",
+          "پرسش خوب فقط «چه رخ داد؟» نیست و می‌تواند علت، پیامد یا تجربه گروه‌های مختلف را بررسی کند.",
+          "نویسنده، مخاطب و هدف تولید منبع بر محتوای آن اثر می‌گذارند.",
+          "سند رسمی ممکن است دیدگاه حکومت را نشان دهد، نه تجربه همه ساکنان را.",
+          "دفتر خاطرات شخصی جزئیات زندگی روزمره را ثبت می‌کند، اما دیدگاهی گزینشی دارد.",
+          "منبع باید از نظر زمان، مکان، اصالت و تاریخچه نگهداری بررسی شود.",
+          "اصالت سند با درستی همه ادعاهای آن یکسان نیست.",
+          "مقایسه چند منبع مستقل می‌تواند خطا یا جانبداری یک روایت را آشکار کند.",
+          "هم‌سنجی منابع را در تاریخ‌پژوهی «تطبیق شواهد» می‌نامند.",
+          "سکوت منابع نیز مهم است؛ نبودن سند لزوماً به معنی نبودن یک تجربه نیست.",
+          "بسیاری از آرشیوهای تاریخی بیشتر دیدگاه نخبگان و گروه‌های باسواد را حفظ کرده‌اند.",
+          "تاریخ اجتماعی می‌کوشد زندگی روزمره، کار، خانواده و تجربه گروه‌های کم‌صدا را بررسی کند.",
+          "تاریخ شفاهی می‌تواند خاطرات افرادی را ثبت کند که در اسناد رسمی کمتر دیده می‌شوند.",
+          "حافظه شاهدان ارزشمند است، اما ممکن است با گذر زمان یا پرسش‌های مصاحبه تغییر کند.",
+          "تاریخ‌نگار باید میان مشاهده مستقیم، خاطره و تفسیر بعدی تمایز بگذارد.",
+          "متن تاریخی در زبان و مفاهیم دوره خودش نوشته شده است.",
+          "معنای واژه‌ها ممکن است در طول زمان تغییر کند.",
+          "گاه یک شیء باستانی بدون زمینه کشف، معنای مبهمی دارد.",
+          "محل یافتن شیء و ارتباط آن با اشیای دیگر اطلاعات مهمی فراهم می‌کند.",
+          "تاریخ‌نگاری یا هیستوریوگرافی بررسی شیوه‌هایی است که تاریخ‌نگاران گذشته را نوشته‌اند.",
+          "تفسیرهای تاریخی ممکن است با کشف منابع تازه اصلاح شوند.",
+          "اختلاف میان تاریخ‌نگاران همیشه نشانه خطا نیست و گاهی از پرسش یا روش متفاوت ناشی می‌شود.",
+          "علیت تاریخی معمولاً چندعاملی است و به یک علت منفرد فروکاستنی نیست.",
+          "باید میان علت‌های نزدیک، زمینه‌های بلندمدت و محرک رویداد تفاوت گذاشت.",
+          "هم‌زمانی دو رویداد به‌تنهایی رابطه علت و معلولی را ثابت نمی‌کند.",
+          "نقشه، جدول زمانی و داده‌های جمعیتی می‌توانند تحلیل متن را تکمیل کنند.",
+          "تصاویر و آثار هنری نیز باید از نظر سفارش‌دهنده، مخاطب و قراردادهای تصویری بررسی شوند.",
+          "مقایسه منطقه‌ای نشان می‌دهد جوامع در انزوا رشد نکرده‌اند.",
+          "تجارت، مهاجرت، جنگ و تبادل دانش مسیرهای ارتباط تاریخی بوده‌اند.",
+          "تاریخ جهانی بر پیوند مناطق و جریان‌های فرامرزی تأکید می‌کند.",
+          "بازنمایی گذشته باید تفاوت میان واقعیت مستند و حدس پژوهشگر را آشکار کند.",
+          "گزارش تاریخی مسئولانه شواهد مخالف و محدودیت‌های پژوهش را نیز بیان می‌کند.",
+          "هدف تاریخ‌پژوهی حفظ روایت‌های ثابت نیست، بلکه فهم انتقادی و قابل بازبینی گذشته است."
+        ],
+        "en": [
+          "Historical inquiry is the systematic study of the human past through evidence and clearly framed questions.",
+          "Historians cannot observe the past directly and reconstruct it from surviving traces.",
+          "Primary sources were produced during an event or by people and institutions close to it.",
+          "Letters, administrative records, coins, tools, photographs, and oral testimony can be primary sources.",
+          "Secondary sources are created later through analysis or synthesis of earlier evidence.",
+          "No single type of source can answer every historical question.",
+          "A source's value depends on the research question, its production date, and its context.",
+          "Historians begin by formulating a focused question that evidence can address.",
+          "A useful question asks not only what happened but may examine causes, consequences, or diverse experiences.",
+          "An author's identity, audience, and purpose shape the content of a source.",
+          "An official document may represent a government's perspective rather than every resident's experience.",
+          "A personal diary can record daily life but still presents a selective viewpoint.",
+          "Sources should be assessed for date, place, authenticity, and history of preservation.",
+          "The authenticity of a document does not make every statement in it accurate.",
+          "Comparing independent sources can expose errors or bias in one account.",
+          "Corroboration is the comparison of evidence across sources.",
+          "Silences in the record matter; missing documentation does not prove that an experience did not occur.",
+          "Many archives preserve elite and literate viewpoints more often than others.",
+          "Social history investigates everyday life, work, family, and the experiences of less-heard groups.",
+          "Oral history can record memories of people rarely represented in official archives.",
+          "Witness memory is valuable but can change over time or through interview framing.",
+          "Historians distinguish direct observation, remembered experience, and later interpretation.",
+          "Historical texts use the language and concepts of their own periods.",
+          "The meaning of words can change across centuries.",
+          "An archaeological object may be ambiguous without its discovery context.",
+          "The object's location and association with other finds provide essential information.",
+          "Historiography examines how historians have written and interpreted the past.",
+          "Historical interpretations can be revised when new evidence becomes available.",
+          "Disagreement among historians may reflect different questions or methods rather than simple error.",
+          "Historical causation is usually multiple and cannot be reduced to one factor.",
+          "Immediate causes, long-term conditions, and triggers should be distinguished.",
+          "The fact that two events occurred together does not by itself prove causation.",
+          "Maps, timelines, and demographic data can complement textual analysis.",
+          "Images and artworks also require attention to patronage, audience, and visual conventions.",
+          "Regional comparison shows that societies did not develop in isolation.",
+          "Trade, migration, conflict, and knowledge exchange connected historical communities.",
+          "Global history emphasizes connections and cross-regional processes.",
+          "Responsible interpretation distinguishes documented facts from a researcher's inference.",
+          "A sound historical account acknowledges contrary evidence and research limitations.",
+          "The goal is not to preserve fixed narratives but to understand the past critically and revisably."
+        ]
+      },
+      "example": {
+        "fa": "برای بررسی دگرگونی یک شهر، پژوهشگر می‌تواند نقشه‌های دوره‌های مختلف، اسناد مالیاتی، نامه‌های شهروندان و یافته‌های باستان‌شناسی را کنار هم بگذارد. هر منبع بخشی از واقعیت را نشان می‌دهد و مقایسه آن‌ها تصویر دقیق‌تری می‌سازد.",
+        "en": "To study the transformation of a city, a historian might compare maps from different periods, tax records, residents’ letters, and archaeological finds. Each source reveals only part of the past; comparing them produces a more defensible interpretation."
+      },
+      "learningObjectives": {
+        "fa": [
+          "میان منبع اولیه و ثانویه تمایز بگذار.",
+          "اعتبار و محدودیت یک سند تاریخی را ارزیابی کن.",
+          "شواهد مستقل را برای آزمودن یک ادعا مقایسه کن.",
+          "میان هم‌زمانی، همبستگی و علیت تاریخی تفاوت بگذار.",
+          "یک تفسیر تاریخی را همراه با محدودیت‌هایش بیان کن."
+        ],
+        "en": [
+          "Distinguish primary from secondary sources.",
+          "Evaluate the credibility and limits of a historical document.",
+          "Compare independent evidence to test a claim.",
+          "Differentiate coincidence, correlation, and historical causation.",
+          "Present an interpretation together with its limitations."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا منبع اولیه لزوماً بی‌طرف نیست؟",
+          "چگونه می‌توان سکوت آرشیو را تفسیر کرد؟",
+          "چرا تطبیق چند منبع مستقل اهمیت دارد؟",
+          "چه تفاوتی میان علت نزدیک و زمینه بلندمدت وجود دارد؟"
+        ],
+        "en": [
+          "Why is a primary source not necessarily neutral?",
+          "How can historians interpret archival silence?",
+          "Why is corroboration across independent sources important?",
+          "How do immediate causes differ from long-term conditions?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی چگونگی استفاده تاریخ‌نگاران از شواهد",
+          "en": "Concept Map: How Historians Use Evidence"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی درباره چگونگی استفاده تاریخ‌نگاران از شواهد و پیوند میان عناصر اصلی آن.",
+          "en": "A conceptual diagram of How Historians Use Evidence and relationships among its major elements."
+        },
+        "caption": {
+          "fa": "این نمودار گزیده‌ای از رابطه‌های اصلی چگونگی استفاده تاریخ‌نگاران از شواهد را خلاصه می‌کند؛ برای جزئیات به متن مقاله رجوع کن.",
+          "en": "This diagram summarizes selected relationships in How Historians Use Evidence; consult the article for detail."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIiByb2xlPSJpbWciPjx0aXRsZT5Ib3cgSGlzdG9yaWFucyBVc2UgRXZpZGVuY2U8L3RpdGxlPjxkZXNjPlN0dWR5TWF0ZSBFbmN5Y2xvcGVkaWEg4oCiIEhvdyBIaXN0b3JpYW5zIFVzZSBFdmlkZW5jZTwvZGVzYz48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzMSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkhvdyBIaXN0b3JpYW5zIFVzZSBFdmlkZW5jZTwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE3IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIEVuY3ljbG9wZWRpYSDigKIgSG93IEhpc3RvcmlhbnMgVXNlIEV2aWRlbmNlPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjU4LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNTguMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjEzOS4yIiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlNvdXJjZTwvdGV4dD48cGF0aCBkPSJNMjUyLjUgMjA5IEgyNjQuNSBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjI2OC41IiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIyOTguNSIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSIyOTguNSIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4yPC90ZXh0Pjx0ZXh0IHg9IjM3OS44IiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkNvbnRleHQ8L3RleHQ+PHBhdGggZD0iTTQ5My4wIDIwOSBINTA1LjAgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI1MDkuMCIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTM5LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNTM5LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI2MjAuMiIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5Db3Jyb2JvcmF0aW9uPC90ZXh0PjxwYXRoIGQ9Ik03MzMuNSAyMDkgSDc0NS41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzQ5LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9Ijc3OS41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9Ijc3OS41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjQ8L3RleHQ+PHRleHQgeD0iODYwLjgiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+SW50ZXJwcmV0YXRpb248L3RleHQ+PHRleHQgeD0iNTAiIHk9IjM0MCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSDigKIgQ29uY2VwdHVhbCBsZWFybmluZyBkaWFncmFtPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-world-history-v1",
+        "openstax-world-history-v2"
+      ]
+    },
+    {
+      "id": "ancient-mesopotamia",
+      "title": {
+        "fa": "میان‌رودان باستان",
+        "en": "Ancient Mesopotamia"
+      },
+      "description": {
+        "fa": "پیدایش شهرها، نوشتار، حکومت‌ها و شبکه‌های اقتصادی در سرزمین میان دجله و فرات را بررسی می‌کند.",
+        "en": "Examines the emergence of cities, writing, states, and economic networks in the lands between the Tigris and Euphrates."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "میان‌رودان نام جغرافیایی سرزمین‌های پیرامون رودهای دجله و فرات است.",
+          "این منطقه در بخش‌هایی از عراق امروزی و مناطق پیرامونی قرار می‌گیرد.",
+          "رودها آب و رسوب فراهم می‌کردند، اما سیلاب آن‌ها همیشه قابل پیش‌بینی نبود.",
+          "کشاورزی آبی به کانال‌ها، نگهداری و همکاری اجتماعی نیاز داشت.",
+          "شهرهای جنوب میان‌رودان در هزاره چهارم پیش از میلاد رشد چشمگیری یافتند.",
+          "اوروک یکی از مراکز مهم شهرنشینی اولیه بود.",
+          "شهرها جمعیت و فعالیت‌های تخصصی بیشتری نسبت به روستاهای کوچک داشتند.",
+          "افزایش تولید کشاورزی امکان شکل‌گیری گروه‌های پیشه‌ور و مدیران را فراهم کرد.",
+          "معبدها و مجموعه‌های اداری در سازمان اقتصادی شهرها نقش داشتند.",
+          "خط میخی از نشانه‌های اولیه ثبت کالا و حسابداری رشد کرد.",
+          "نوشتار بعدها برای نامه، قانون، ادبیات و ثبت دانش نیز به کار رفت.",
+          "لوح‌های گِلی به دلیل دوام نسبی، بخش مهمی از شواهد مکتوب را حفظ کرده‌اند.",
+          "زبان سومری در جنوب و اکدی در بخش‌های گسترده‌ای از منطقه به کار می‌رفتند.",
+          "تنوع زبانی و فرهنگی میان‌رودان در طول زمان تغییر کرد.",
+          "شهرـدولت‌های سومری هرکدام مرکز سیاسی و نهادهای محلی داشتند.",
+          "رقابت و همکاری میان شهرها بر مسیرهای آب و منابع اثر می‌گذاشت.",
+          "شبکه‌های تجارت مواد خامی را جابه‌جا می‌کردند که در همه مناطق در دسترس نبود.",
+          "فلز، چوب و سنگ از راه ارتباط با مناطق دورتر تأمین می‌شدند.",
+          "حاکمان با ساخت معبد، دیوار و کانال قدرت خود را نمایش می‌دادند.",
+          "قدرت سیاسی در دوره‌های مختلف میان شهرها و دودمان‌ها جابه‌جا شد.",
+          "امپراتوری اکد از نخستین ساختارهای سیاسی گسترده منطقه بود.",
+          "دوره بابل باستان با گسترش قانون‌نویسی و ادبیات همراه شد.",
+          "قانون حمورابی یکی از مجموعه‌های شناخته‌شده قوانین سلطنتی است.",
+          "این مجموعه را نباید قانون‌نامه‌ای برابر با قوانین اساسی مدرن دانست.",
+          "متون اسطوره‌ای مانند حماسه گیلگمش درباره مرگ، قدرت و روابط انسانی پرسش می‌کنند.",
+          "دانش ریاضی میان‌رودان در محاسبه، اندازه‌گیری و ثبت زمان کاربرد داشت.",
+          "نظام عددی شصت‌گانی بر شیوه‌های تاریخی سنجش زمان و زاویه اثر گذاشته است.",
+          "رصد آسمان در تقویم‌سازی و پیش‌بینی پدیده‌های نجومی اهمیت داشت.",
+          "دین با زندگی شهری، کشاورزی و مشروعیت سیاسی پیوند داشت.",
+          "معماری زیگورات‌ها بخشی از چشم‌انداز مذهبی و شهری بود.",
+          "باستان‌شناسان از لایه‌های سکونت و اشیای روزمره برای بازسازی زندگی مردم استفاده می‌کنند.",
+          "شواهد فقط پادشاهان را نشان نمی‌دهند؛ سفال، ابزار و بقایای خانه‌ها زندگی عادی را آشکار می‌کنند.",
+          "دگرگونی محیط رودخانه‌ای بر کشاورزی و جابه‌جایی سکونتگاه‌ها اثر گذاشت.",
+          "میان‌رودان یک تمدن یکپارچه و بی‌تغییر نبود، بلکه مجموعه‌ای از جوامع متنوع بود.",
+          "دوره‌های سومری، اکدی، بابلی و آشوری تفاوت‌های تاریخی مهمی داشتند.",
+          "مبادله فرهنگی میان‌رودان با ایران، آناتولی، شام و خلیج فارس برقرار بود.",
+          "دستاوردهای نوشتاری و اداری منطقه بر جوامع بعدی اثر گذاشتند.",
+          "تاریخ میان‌رودان از ترکیب متون، معماری، محیط و آثار مادی شناخته می‌شود.",
+          "نباید مرزهای کشورهای امروزی را بدون توضیح به جهان باستان تعمیم داد.",
+          "مطالعه میان‌رودان نشان می‌دهد شهرنشینی نتیجه تعامل محیط، فناوری و سازمان اجتماعی بود."
+        ],
+        "en": [
+          "Mesopotamia is a geographical term for lands around the Tigris and Euphrates rivers.",
+          "The region includes parts of modern Iraq and neighboring areas.",
+          "The rivers supplied water and fertile sediment, but their floods were not always predictable.",
+          "Irrigated agriculture required canals, maintenance, and collective coordination.",
+          "Cities in southern Mesopotamia expanded markedly during the fourth millennium BCE.",
+          "Uruk was one of the major centers of early urbanization.",
+          "Cities contained larger populations and more specialized activities than small villages.",
+          "Increased agricultural production supported craft specialists and administrators.",
+          "Temples and administrative compounds played roles in urban economies.",
+          "Cuneiform writing developed from early systems for recording goods and accounts.",
+          "Writing later served letters, laws, literature, and the preservation of knowledge.",
+          "Clay tablets preserved a substantial part of the written record because of their durability.",
+          "Sumerian was used in the south, while Akkadian was used across large parts of the region.",
+          "Linguistic and cultural diversity changed across Mesopotamian periods.",
+          "Sumerian city-states each had political centers and local institutions.",
+          "Competition and cooperation among cities affected access to waterways and resources.",
+          "Trade networks moved raw materials unavailable in every locality.",
+          "Metals, timber, and stone came through connections with distant regions.",
+          "Rulers displayed authority through temples, walls, and canals.",
+          "Political power shifted among cities and dynasties over time.",
+          "The Akkadian Empire was among the region's early large-scale political formations.",
+          "Old Babylonian history included influential legal and literary traditions.",
+          "The Code of Hammurabi is a well-known collection of royal laws.",
+          "It should not be treated as equivalent to a modern constitutional code.",
+          "Literary works such as the Epic of Gilgamesh explore mortality, power, and human relationships.",
+          "Mesopotamian mathematics supported calculation, measurement, and administration.",
+          "The sexagesimal system influenced historical ways of measuring time and angles.",
+          "Sky observation mattered for calendars and tracking celestial events.",
+          "Religion was connected with urban life, agriculture, and political legitimacy.",
+          "Ziggurat architecture formed part of the religious and urban landscape.",
+          "Archaeologists use settlement layers and everyday objects to reconstruct life.",
+          "Evidence reveals more than rulers; pottery, tools, and house remains illuminate ordinary communities.",
+          "Changes in river environments affected agriculture and settlement patterns.",
+          "Mesopotamia was not one unchanging civilization but a diverse set of societies.",
+          "Sumerian, Akkadian, Babylonian, and Assyrian periods had important differences.",
+          "Cultural exchange connected Mesopotamia with Iran, Anatolia, the Levant, and the Gulf.",
+          "The region's writing and administrative practices influenced later societies.",
+          "Mesopotamian history is reconstructed through texts, architecture, environment, and material remains.",
+          "Modern national borders should not be projected onto the ancient world without explanation.",
+          "The region shows how urbanization emerged through interactions among environment, technology, and social organization."
+        ]
+      },
+      "example": {
+        "fa": "برای مطالعه یک شهر میان‌رودانی، پژوهشگر می‌تواند لوح‌های حسابداری، بقایای خانه‌ها، کانال‌های آبیاری و مهرهای اداری را مقایسه کند. چنین ترکیبی نشان می‌دهد تولید، تجارت و حکومت چگونه با زندگی روزمره ارتباط داشتند.",
+        "en": "A study of a Mesopotamian city can compare accounting tablets, house remains, irrigation canals, and administrative seals. Together, these sources reveal how production, trade, and government were connected to everyday life."
+      },
+      "learningObjectives": {
+        "fa": [
+          "موقعیت جغرافیایی میان‌رودان را توضیح بده.",
+          "نقش آبیاری و تولید کشاورزی را در شهرنشینی تحلیل کن.",
+          "کاربردهای اولیه نوشتار میخی را شرح بده.",
+          "میان شهرـدولت و امپراتوری تفاوت بگذار.",
+          "از شواهد مادی برای بازسازی زندگی روزمره استفاده کن."
+        ],
+        "en": [
+          "Describe the geographical setting of Mesopotamia.",
+          "Analyze the role of irrigation and agricultural production in urbanization.",
+          "Explain early uses of cuneiform writing.",
+          "Differentiate a city-state from an empire.",
+          "Use material evidence to reconstruct everyday life."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا رودهای میان‌رودان هم فرصت و هم چالش ایجاد می‌کردند؟",
+          "نوشتار چگونه از حسابداری فراتر رفت؟",
+          "چه نوع شواهدی زندگی مردم عادی را آشکار می‌کند؟",
+          "چرا میان‌رودان را نباید تمدنی یکدست دانست؟"
+        ],
+        "en": [
+          "Why did Mesopotamian rivers create both opportunities and challenges?",
+          "How did writing develop beyond accounting?",
+          "What kinds of evidence reveal ordinary people’s lives?",
+          "Why should Mesopotamia not be treated as a uniform civilization?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی میان‌رودان باستان",
+          "en": "Concept Map: Ancient Mesopotamia"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی درباره میان‌رودان باستان و پیوند میان عناصر اصلی آن.",
+          "en": "A conceptual diagram of Ancient Mesopotamia and relationships among its major elements."
+        },
+        "caption": {
+          "fa": "این نمودار گزیده‌ای از رابطه‌های اصلی میان‌رودان باستان را خلاصه می‌کند؛ برای جزئیات به متن مقاله رجوع کن.",
+          "en": "This diagram summarizes selected relationships in Ancient Mesopotamia; consult the article for detail."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIiByb2xlPSJpbWciPjx0aXRsZT5BbmNpZW50IE1lc29wb3RhbWlhPC90aXRsZT48ZGVzYz5TdHVkeU1hdGUgRW5jeWNsb3BlZGlhIOKAoiBBbmNpZW50IE1lc29wb3RhbWlhPC9kZXNjPjxyZWN0IHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgcng9IjI2IiBmaWxsPSIjMDcxNDI2Ii8+PHRleHQgeD0iNTAiIHk9IjcyIiBmb250LXNpemU9IjMxIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+QW5jaWVudCBNZXNvcG90YW1pYTwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE3IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIEVuY3ljbG9wZWRpYSDigKIgQW5jaWVudCBNZXNvcG90YW1pYTwvdGV4dD48cmVjdCB4PSIyOC4wIiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1OC4wIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjU4LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MTwvdGV4dD48dGV4dCB4PSIxMzkuMiIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5SaXZlcnM8L3RleHQ+PHBhdGggZD0iTTI1Mi41IDIwOSBIMjY0LjUgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSIyNjguNSIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iMjk4LjUiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iMjk4LjUiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MjwvdGV4dD48dGV4dCB4PSIzNzkuOCIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5DaXRpZXM8L3RleHQ+PHBhdGggZD0iTTQ5My4wIDIwOSBINTA1LjAgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI1MDkuMCIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTM5LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNTM5LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI2MjAuMiIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5Xcml0aW5nPC90ZXh0PjxwYXRoIGQ9Ik03MzMuNSAyMDkgSDc0NS41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzQ5LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9Ijc3OS41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9Ijc3OS41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjQ8L3RleHQ+PHRleHQgeD0iODYwLjgiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+TmV0d29ya3M8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjM0MCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSDigKIgQ29uY2VwdHVhbCBsZWFybmluZyBkaWFncmFtPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-world-history-v1",
+        "met-mesopotamia"
+      ]
+    },
+    {
+      "id": "ancient-egypt",
+      "title": {
+        "fa": "مصر باستان",
+        "en": "Ancient Egypt"
+      },
+      "description": {
+        "fa": "جغرافیای نیل، دولت فرعونی، ساختارهای اجتماعی، باورهای دینی و میراث فرهنگی مصر باستان را معرفی می‌کند.",
+        "en": "Introduces the Nile environment, pharaonic state, social structures, religious beliefs, and cultural legacy of ancient Egypt."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "تمدن مصر باستان در امتداد رود نیل و در پیوند با محیط خشک شمال آفریقا شکل گرفت.",
+          "نیل آب، رسوب حاصلخیز و مسیر ارتباطی فراهم می‌کرد.",
+          "سیلاب سالانه نیل در دوره‌های تاریخی الگوی مهم کشاورزی بود.",
+          "شدت و زمان سیلاب‌ها می‌توانست بر محصول و سازمان اقتصادی اثر بگذارد.",
+          "دره باریک نیل و دلتای گسترده آن دو چشم‌انداز متفاوت ایجاد می‌کردند.",
+          "مصر علیا در جنوب و مصر سفلی در شمال، به‌سوی دلتای نیل، قرار داشتند.",
+          "یکپارچگی سیاسی مصر در حدود اواخر هزاره چهارم پیش از میلاد شکل گرفت.",
+          "فرعون در ایدئولوژی سلطنتی جایگاهی دینی و سیاسی داشت.",
+          "قدرت واقعی پادشاه در عمل به مدیران، کاتبان و نهادهای محلی نیز وابسته بود.",
+          "دولت برای مالیات‌گیری، ذخیره غله و سازمان‌دهی پروژه‌های عمومی به نوشتار نیاز داشت.",
+          "خط هیروگلیف یکی از نظام‌های نوشتاری مصر بود.",
+          "کاتبان در اداره، ثبت منابع و تولید متون تخصص داشتند.",
+          "پاپیروس و سنگ دو سطح متفاوت از ماندگاری اسناد را نشان می‌دهند.",
+          "بقایای سنگی بناها به پژوهشگران شناختی نامتوازن از جامعه می‌دهند.",
+          "اهرام مجموعه‌های تدفینی سلطنتی بودند و ساخت آن‌ها نیروی کار و برنامه‌ریزی گسترده می‌خواست.",
+          "پژوهش جدید ساخت بناها را تنها با روایت ساده برده‌داری توضیح نمی‌دهد.",
+          "شواهد سکونت کارگران و سازمان تغذیه برای فهم نیروی کار اهمیت دارند.",
+          "باور به زندگی پس از مرگ بر تدفین، هنر و آیین‌ها اثر گذاشت.",
+          "مومیایی‌سازی در دوره‌ها و جایگاه‌های اجتماعی مختلف به شکل یکسان انجام نمی‌شد.",
+          "متون تدفینی مجموعه‌ای متنوع از راهنماها، دعاها و باورها بودند.",
+          "خدایان مصری با نیروهای طبیعی، نظم کیهانی و نهادهای سیاسی پیوند داشتند.",
+          "مفهوم ماعت به نظم، تعادل و عدالت در کیهان و جامعه اشاره می‌کرد.",
+          "هنر مصر باستان از قواعد تصویری و قراردادهای نمادین پیروی می‌کرد.",
+          "اندازه بزرگ پیکره‌ها اغلب جایگاه اجتماعی یا دینی را بازتاب می‌داد.",
+          "تصویرهای دیواری می‌توانند درباره کشاورزی، پیشه‌ها و آیین‌ها اطلاعات بدهند.",
+          "جامعه مصر شامل کشاورزان، صنعتگران، سربازان، کاتبان، کاهنان و نخبگان بود.",
+          "نقش زنان در مالکیت، خانواده و مناسبات اقتصادی در دوره‌ها و طبقات متفاوت بود.",
+          "مصر با نوبه، شام، مدیترانه و سرزمین‌های دیگر تبادل کالا و فرهنگ داشت.",
+          "طلا، سنگ، چوب و کالاهای لوکس از شبکه‌های دوردست می‌رسیدند.",
+          "پادشاهی کهن، میانه و نو دوره‌هایی با ساختار سیاسی و فرهنگی متفاوت بودند.",
+          "دوره‌های میانابین نشان می‌دهند تمرکز سیاسی همیشه پایدار نبود.",
+          "مصر در دوره نوین با قدرت‌های منطقه‌ای مانند هیتی‌ها تعامل و رقابت داشت.",
+          "زبان و خط مصری در طول هزاران سال تحول یافتند.",
+          "سنگ روزتا در رمزگشایی هیروگلیف به پژوهشگران کمک کرد.",
+          "باستان‌شناسی مصر فقط بر مقبره‌ها تمرکز ندارد و سکونتگاه‌ها و کارگاه‌ها نیز مهم‌اند.",
+          "حفظ آثار به آب‌وهوا، مواد سازنده و شیوه دفن وابسته است.",
+          "تفسیر آثار باید با پرهیز از دیدگاه‌های امروزیِ بی‌زمینه انجام شود.",
+          "مصر باستان جامعه‌ای ثابت نبود و با همسایگان و محیط خود تغییر می‌کرد.",
+          "میراث مصر در مطالعه دولت، معماری، نوشتار و تاریخ ادیان اهمیت دارد.",
+          "شناخت مصر از ترکیب متون، اشیا، بناها و داده‌های محیطی به دست می‌آید."
+        ],
+        "en": [
+          "Ancient Egyptian civilization developed along the Nile in the environment of arid northeastern Africa.",
+          "The Nile supplied water, fertile sediment, and a route for communication.",
+          "The river's annual inundation was an important agricultural pattern in many periods.",
+          "The timing and strength of floods could affect harvests and economic organization.",
+          "The narrow Nile Valley and broad delta formed distinct landscapes.",
+          "Upper Egypt lay to the south, while Lower Egypt lay to the north toward the delta.",
+          "Political unification took shape around the late fourth millennium BCE.",
+          "The pharaoh held a religious and political position in royal ideology.",
+          "Practical royal power also depended on administrators, scribes, and local institutions.",
+          "The state needed writing for taxation, grain storage, and large public projects.",
+          "Hieroglyphs were one of ancient Egypt's writing systems.",
+          "Scribes managed administration, resource records, and specialized texts.",
+          "Papyrus and stone preserve different kinds of documentary evidence.",
+          "Monumental remains provide an uneven view of ancient society.",
+          "Pyramids were royal funerary complexes requiring extensive labor and planning.",
+          "Current research does not explain pyramid construction through a simple story of enslaved labor alone.",
+          "Workers' settlements and food provisioning help researchers understand labor organization.",
+          "Beliefs about the afterlife influenced burial, art, and ritual practice.",
+          "Mummification varied across periods and social positions.",
+          "Funerary texts included diverse guides, prayers, and beliefs.",
+          "Egyptian deities were associated with natural forces, cosmic order, and political institutions.",
+          "The concept of ma'at referred to order, balance, and justice in the cosmos and society.",
+          "Ancient Egyptian art followed visual conventions and symbolic rules.",
+          "The large scale of a figure often reflected its social or religious status.",
+          "Wall paintings provide information about farming, crafts, and ritual life.",
+          "Egyptian society included farmers, craftspeople, soldiers, scribes, priests, and elites.",
+          "Women's roles in property, family, and economic relations varied by period and status.",
+          "Egypt exchanged goods and ideas with Nubia, the Levant, the Mediterranean, and other regions.",
+          "Gold, stone, timber, and luxury goods moved through long-distance networks.",
+          "The Old, Middle, and New Kingdoms had different political and cultural conditions.",
+          "Intermediate periods show that political centralization was not always stable.",
+          "During the New Kingdom, Egypt interacted and competed with regional powers such as the Hittites.",
+          "Egyptian language and scripts changed over thousands of years.",
+          "The Rosetta Stone helped scholars decipher hieroglyphic writing.",
+          "Egyptian archaeology studies settlements and workshops as well as tombs.",
+          "Preservation depends on climate, material, and burial conditions.",
+          "Interpretation should avoid projecting modern assumptions without historical context.",
+          "Ancient Egypt was not static; it changed through relations with neighbors and its environment.",
+          "Its legacy matters for studying states, architecture, writing, and religious history.",
+          "Knowledge of Egypt comes from combining texts, objects, buildings, and environmental evidence."
+        ]
+      },
+      "example": {
+        "fa": "برای فهم ساخت اهرام، تنها به خود بنا نگاه نمی‌کنیم؛ محل زندگی کارگران، ابزارها، کتیبه‌ها، مسیرهای حمل سنگ و داده‌های تغذیه نیز اطلاعاتی درباره سازمان کار و قدرت دولت فراهم می‌کنند.",
+        "en": "To understand pyramid construction, researchers study more than the monuments. Workers’ settlements, tools, inscriptions, stone transport routes, and food evidence reveal labor organization and state capacity."
+      },
+      "learningObjectives": {
+        "fa": [
+          "نقش رود نیل را در شکل‌گیری مصر توضیح بده.",
+          "کارکرد کاتبان و نوشتار را شرح بده.",
+          "میان دوره‌های اصلی تاریخ مصر تفاوت بگذار.",
+          "از شواهد تدفینی و سکونتی برای تحلیل جامعه استفاده کن.",
+          "باورهای دینی را در زمینه تاریخی و اجتماعی بررسی کن."
+        ],
+        "en": [
+          "Explain the role of the Nile in Egyptian civilization.",
+          "Describe the work of scribes and writing systems.",
+          "Differentiate major periods of Egyptian history.",
+          "Use funerary and settlement evidence to analyze society.",
+          "Interpret religious beliefs in historical and social context."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا سیلاب نیل برای اقتصاد مصر اهمیت داشت؟",
+          "چرا بناهای عظیم به‌تنهایی تصویر کاملی از جامعه نمی‌دهند؟",
+          "سنگ روزتا چه نقشی در شناخت مصر داشت؟",
+          "مفهوم ماعت چه پیوندی با حکومت و نظم اجتماعی داشت؟"
+        ],
+        "en": [
+          "Why did the Nile inundation matter to Egypt’s economy?",
+          "Why do monuments alone not provide a complete picture of society?",
+          "What role did the Rosetta Stone play in understanding Egypt?",
+          "How was ma’at connected to government and social order?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی مصر باستان",
+          "en": "Concept Map: Ancient Egypt"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی درباره مصر باستان و پیوند میان عناصر اصلی آن.",
+          "en": "A conceptual diagram of Ancient Egypt and relationships among its major elements."
+        },
+        "caption": {
+          "fa": "این نمودار گزیده‌ای از رابطه‌های اصلی مصر باستان را خلاصه می‌کند؛ برای جزئیات به متن مقاله رجوع کن.",
+          "en": "This diagram summarizes selected relationships in Ancient Egypt; consult the article for detail."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIiByb2xlPSJpbWciPjx0aXRsZT5BbmNpZW50IEVneXB0PC90aXRsZT48ZGVzYz5TdHVkeU1hdGUgRW5jeWNsb3BlZGlhIOKAoiBBbmNpZW50IEVneXB0PC9kZXNjPjxyZWN0IHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgcng9IjI2IiBmaWxsPSIjMDcxNDI2Ii8+PHRleHQgeD0iNTAiIHk9IjcyIiBmb250LXNpemU9IjMxIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+QW5jaWVudCBFZ3lwdDwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE3IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIEVuY3ljbG9wZWRpYSDigKIgQW5jaWVudCBFZ3lwdDwvdGV4dD48cmVjdCB4PSIyOC4wIiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1OC4wIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjU4LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MTwvdGV4dD48dGV4dCB4PSIxMzkuMiIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5OaWxlPC90ZXh0PjxwYXRoIGQ9Ik0yNTIuNSAyMDkgSDI2NC41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjY4LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjI5OC41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjI5OC41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzc5LjgiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+UGhhcmFvaDwvdGV4dD48cGF0aCBkPSJNNDkzLjAgMjA5IEg1MDUuMCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjUwOS4wIiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1MzkuMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI1MzkuMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4zPC90ZXh0Pjx0ZXh0IHg9IjYyMC4yIiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPldyaXRpbmc8L3RleHQ+PHBhdGggZD0iTTczMy41IDIwOSBINzQ1LjUgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI3NDkuNSIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNzc5LjUiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNzc5LjUiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI4NjAuOCIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5SaXR1YWw8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjM0MCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSDigKIgQ29uY2VwdHVhbCBsZWFybmluZyBkaWFncmFtPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-world-history-v1",
+        "met-ancient-egypt"
+      ]
+    },
+    {
+      "id": "classical-greece",
+      "title": {
+        "fa": "یونان کلاسیک",
+        "en": "Classical Greece"
+      },
+      "description": {
+        "fa": "شهرـدولت‌های یونانی، دگرگونی‌های سیاسی، اندیشه، نمایش، هنر و ارتباطات جهان مدیترانه‌ای را بررسی می‌کند.",
+        "en": "Explores Greek city-states, political change, philosophy, drama, art, and connections across the Mediterranean world."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "یونان باستان مجموعه‌ای از جوامع و شهرـدولت‌ها بود، نه یک کشور یکپارچه به معنای امروزی.",
+          "کوهستان‌ها و جزیره‌ها به شکل‌گیری اجتماعات محلی و مسیرهای دریایی کمک کردند.",
+          "دریای اژه و مدیترانه شبکه‌های تجارت و مهاجرت را به هم پیوند می‌دادند.",
+          "پولیس یا شهرـدولت واحدی سیاسی با نهادها و شهروندان تعریف‌شده بود.",
+          "آتن و اسپارت دو نمونه مشهور با ساختارهای سیاسی و اجتماعی متفاوت بودند.",
+          "شهروندی در بیشتر پولیس‌ها به همه ساکنان تعلق نداشت.",
+          "زنان، بردگان و بیگانگان مقیم معمولاً از حقوق سیاسی شهروندان مرد برخوردار نبودند.",
+          "دموکراسی آتن شکل مستقیم و محدود مشارکت شهروندان واجد شرایط بود.",
+          "مجلس شهروندان در برخی تصمیم‌های عمومی نقش مستقیم داشت.",
+          "نهادهای قضایی و شوراها بخشی از سازوکار سیاسی آتن بودند.",
+          "اصطلاح دموکراسی با الگوهای امروزی نمایندگی و برابری حقوقی یکسان نیست.",
+          "اسپارت جامعه‌ای نظامی‌محور با ساختارهای شهروندی و وابستگی ویژه بود.",
+          "جنگ‌های ایران و یونان در قرن پنجم پیش از میلاد نقطه عطفی در تاریخ منطقه شدند.",
+          "این جنگ‌ها را باید در متن رقابت‌های سیاسی و اتحادهای یونانی بررسی کرد.",
+          "جنگ پلوپونزی میان آتن و اسپارت و متحدانشان قدرت یونان را دگرگون کرد.",
+          "تاریخ‌نگاران باستان مانند هرودوت و توسیدید شیوه‌های متفاوت روایت رویدادها را نشان می‌دهند.",
+          "اسطوره و دین در آیین‌های عمومی، هنر و هویت فرهنگی حضور گسترده داشتند.",
+          "خدایان یونانی در روایت‌ها با ویژگی‌های انسانی و روابط پیچیده توصیف می‌شدند.",
+          "پرستشگاه‌ها و جشنواره‌ها پیوند میان شهرها و اجتماعات را تقویت می‌کردند.",
+          "فلسفه یونانی به پرسش درباره طبیعت، معرفت، اخلاق و سیاست پرداخت.",
+          "سقراط از گفت‌وگوی پرسش‌محور برای آزمودن باورها استفاده می‌کرد.",
+          "افلاطون درباره عدالت، معرفت و ساختار جامعه بحث کرد.",
+          "ارسطو منطق، زیست‌شناسی، سیاست و اخلاق را در آثار گوناگون بررسی کرد.",
+          "این متفکران نماینده تمام اندیشه یونانی نبودند و دیدگاه‌های رقیب نیز وجود داشت.",
+          "تئاتر تراژدی و کمدی در جشنواره‌های شهری اجرا می‌شد.",
+          "نمایشنامه‌ها مسائل قدرت، سرنوشت، قانون و مسئولیت را بررسی می‌کردند.",
+          "هنر و معماری یونان در دوره‌ها و مناطق مختلف سبک‌های متنوعی داشتند.",
+          "ستون‌های دوریک، ایونیک و کورینتیان سه قرارداد شناخته‌شده معماری‌اند.",
+          "مجسمه‌سازی نسبت بدن، حرکت و آرمان‌های زیبایی‌شناختی را به شیوه‌های گوناگون بازنمایی کرد.",
+          "بازی‌های المپیک با آیین و رقابت ورزشی پیوند داشتند.",
+          "مستعمره‌سازی و ایجاد سکونتگاه‌های یونانی در مدیترانه و دریای سیاه گسترش یافت.",
+          "این گسترش با مبادله کالا و ایده همراه بود و نباید تنها به مهاجرت یک‌طرفه تقلیل یابد.",
+          "فتوحات اسکندر مقدونی فرهنگ هلنیستی را در مناطق وسیعی گسترش داد.",
+          "جهان هلنیستی آمیزه‌ای از سنت‌های یونانی و فرهنگ‌های محلی بود.",
+          "علوم ریاضی، نجوم و پزشکی در مراکز گوناگون جهان یونانی رشد کردند.",
+          "کتابخانه‌ها و نهادهای علمی دوره هلنیستی به گردآوری و بررسی دانش کمک کردند.",
+          "منابع باقی‌مانده بیشتر دیدگاه مردان آزاد و نخبگان را بازتاب می‌دهند.",
+          "باستان‌شناسی، کتیبه‌ها و سفال‌ها روایت‌های متنی را تکمیل می‌کنند.",
+          "یونان کلاسیک بخشی از شبکه گسترده‌تر مدیترانه باستان بود.",
+          "میراث آن در فلسفه، سیاست، هنر و آموزش بعدی اثر گذاشت، اما این میراث همواره بازتفسیر شده است."
+        ],
+        "en": [
+          "Ancient Greece consisted of diverse communities and city-states, not one unified modern-style country.",
+          "Mountains and islands encouraged local communities as well as maritime routes.",
+          "The Aegean and Mediterranean connected networks of trade and migration.",
+          "A polis was a political community with defined institutions and citizen status.",
+          "Athens and Sparta are famous examples with different political and social structures.",
+          "Citizenship in most poleis did not extend to every resident.",
+          "Women, enslaved people, and resident foreigners generally lacked the political rights of male citizens.",
+          "Athenian democracy was a direct but restricted form of citizen participation.",
+          "The citizen assembly took part directly in some public decisions.",
+          "Courts and councils formed part of Athens' political arrangements.",
+          "Democracy in Athens was not identical to modern representative systems or equal citizenship.",
+          "Sparta had a militarized social order and distinctive forms of citizenship and dependency.",
+          "The Greco-Persian Wars in the fifth century BCE were a turning point in regional history.",
+          "These conflicts should be studied within political rivalries and Greek alliances.",
+          "The Peloponnesian War between Athens, Sparta, and their allies reshaped Greek power.",
+          "Ancient historians such as Herodotus and Thucydides demonstrate different approaches to narrative.",
+          "Myth and religion were prominent in public ritual, art, and cultural identity.",
+          "Greek deities were depicted in stories with human traits and complex relationships.",
+          "Sanctuaries and festivals strengthened ties among cities and communities.",
+          "Greek philosophy addressed nature, knowledge, ethics, and politics.",
+          "Socrates used questioning dialogue to test assumptions.",
+          "Plato discussed justice, knowledge, and the structure of society.",
+          "Aristotle examined logic, biology, politics, and ethics across several works.",
+          "These thinkers did not represent all Greek thought; rival traditions also existed.",
+          "Tragedy and comedy were performed at civic festivals.",
+          "Plays explored power, fate, law, and responsibility.",
+          "Greek art and architecture varied across periods and regions.",
+          "Doric, Ionic, and Corinthian are three well-known architectural orders.",
+          "Sculpture represented the body, movement, and aesthetic ideals in changing ways.",
+          "The Olympic Games were connected to ritual and athletic competition.",
+          "Greek settlements spread across the Mediterranean and Black Sea through colonization.",
+          "This expansion involved exchanges of goods and ideas and was not simply one-way migration.",
+          "The conquests of Alexander of Macedon spread Hellenistic culture across wide regions.",
+          "The Hellenistic world combined Greek traditions with local cultures.",
+          "Mathematics, astronomy, and medicine developed in several Greek-speaking centers.",
+          "Libraries and scholarly institutions in the Hellenistic period supported the collection and study of knowledge.",
+          "Surviving written sources often reflect the views of free men and elites.",
+          "Archaeology, inscriptions, and pottery supplement literary accounts.",
+          "Classical Greece was part of a wider ancient Mediterranean network.",
+          "Its legacies affected later philosophy, politics, art, and education, but they have continually been reinterpreted."
+        ]
+      },
+      "example": {
+        "fa": "برای تحلیل دموکراسی آتن باید متن قوانین، سخنرانی‌های سیاسی، آثار تاریخ‌نگاران و شواهد باستان‌شناسی را با هم خواند. این شواهد هم مشارکت شهروندان را نشان می‌دهند و هم محدودیت شدید دایره شهروندی را.",
+        "en": "To analyze Athenian democracy, historians compare laws, political speeches, historical accounts, and archaeological evidence. The sources reveal citizen participation as well as the narrow boundaries of citizenship."
+      },
+      "learningObjectives": {
+        "fa": [
+          "پولیس را به‌عنوان یک واحد سیاسی تعریف کن.",
+          "محدودیت‌های شهروندی در آتن را توضیح بده.",
+          "میان ساختارهای آتن و اسپارت مقایسه انجام بده.",
+          "نقش فلسفه، نمایش و آیین را در زندگی یونانی بررسی کن.",
+          "تأثیر گسترش هلنیستی را با توجه به تبادل فرهنگی توضیح بده."
+        ],
+        "en": [
+          "Define the polis as a political community.",
+          "Explain the limits of citizenship in Athens.",
+          "Compare political structures in Athens and Sparta.",
+          "Examine the roles of philosophy, drama, and ritual in Greek life.",
+          "Explain Hellenistic expansion in terms of cultural exchange."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا دموکراسی آتن با دموکراسی امروزی یکسان نبود؟",
+          "چه محدودیت‌هایی در منابع مکتوب یونان وجود دارد؟",
+          "چگونه جنگ پلوپونزی توازن قدرت را تغییر داد؟",
+          "جهان هلنیستی چگونه سنت‌های محلی و یونانی را درهم آمیخت؟"
+        ],
+        "en": [
+          "Why was Athenian democracy different from modern democracy?",
+          "What limitations affect surviving written sources about Greece?",
+          "How did the Peloponnesian War change the balance of power?",
+          "How did the Hellenistic world combine local and Greek traditions?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی یونان کلاسیک",
+          "en": "Concept Map: Classical Greece"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی درباره یونان کلاسیک و پیوند میان عناصر اصلی آن.",
+          "en": "A conceptual diagram of Classical Greece and relationships among its major elements."
+        },
+        "caption": {
+          "fa": "این نمودار گزیده‌ای از رابطه‌های اصلی یونان کلاسیک را خلاصه می‌کند؛ برای جزئیات به متن مقاله رجوع کن.",
+          "en": "This diagram summarizes selected relationships in Classical Greece; consult the article for detail."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIiByb2xlPSJpbWciPjx0aXRsZT5DbGFzc2ljYWwgR3JlZWNlPC90aXRsZT48ZGVzYz5TdHVkeU1hdGUgRW5jeWNsb3BlZGlhIOKAoiBDbGFzc2ljYWwgR3JlZWNlPC9kZXNjPjxyZWN0IHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgcng9IjI2IiBmaWxsPSIjMDcxNDI2Ii8+PHRleHQgeD0iNTAiIHk9IjcyIiBmb250LXNpemU9IjMxIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+Q2xhc3NpY2FsIEdyZWVjZTwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE3IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIEVuY3ljbG9wZWRpYSDigKIgQ2xhc3NpY2FsIEdyZWVjZTwvdGV4dD48cmVjdCB4PSIyOC4wIiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1OC4wIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjU4LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MTwvdGV4dD48dGV4dCB4PSIxMzkuMiIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5Qb2xpczwvdGV4dD48cGF0aCBkPSJNMjUyLjUgMjA5IEgyNjQuNSBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjI2OC41IiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIyOTguNSIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSIyOTguNSIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4yPC90ZXh0Pjx0ZXh0IHg9IjM3OS44IiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkNpdGl6ZW5zaGlwPC90ZXh0PjxwYXRoIGQ9Ik00OTMuMCAyMDkgSDUwNS4wIG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNTA5LjAiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjUzOS4wIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjUzOS4wIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjM8L3RleHQ+PHRleHQgeD0iNjIwLjIiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+VGhvdWdodDwvdGV4dD48cGF0aCBkPSJNNzMzLjUgMjA5IEg3NDUuNSBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc0OS41IiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI3NzkuNSIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI3NzkuNSIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij40PC90ZXh0Pjx0ZXh0IHg9Ijg2MC44IiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkhlbGxlbmlzdGljPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIzNDAiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5TdHVkeU1hdGUg4oCiIENvbmNlcHR1YWwgbGVhcm5pbmcgZGlhZ3JhbTwvdGV4dD48L3N2Zz4=",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-world-history-v1"
+      ]
+    },
+    {
+      "id": "roman-world",
+      "title": {
+        "fa": "جهان روم",
+        "en": "The Roman World"
+      },
+      "description": {
+        "fa": "تحول روم از شهرـجمهوری تا امپراتوری، نهادهای سیاسی، حقوق، اقتصاد، دین و ارتباطات آن را بررسی می‌کند.",
+        "en": "Examines Rome’s transformation from city-republic to empire, including political institutions, law, economy, religion, and connectivity."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "روم از یک سکونتگاه در شبه‌جزیره ایتالیا به قدرتی گسترده در مدیترانه تبدیل شد.",
+          "تاریخ روم معمولاً به دوره پادشاهی، جمهوری و امپراتوری تقسیم می‌شود.",
+          "این تقسیم‌بندی برای آموزش سودمند است، اما گذارهای تاریخی پیچیده‌تر بودند.",
+          "جمهوری روم نهادهایی مانند سنا، مجامع شهروندی و مقام‌های سالانه داشت.",
+          "کنسول‌ها از مقام‌های اجرایی مهم جمهوری بودند و معمولاً به‌صورت دونفره انتخاب می‌شدند.",
+          "سنا نفوذ گسترده‌ای در سیاست و امور مالی داشت، هرچند نقش آن در دوره‌ها تغییر کرد.",
+          "منازعات میان گروه‌های اشرافی و عوام به دگرگونی‌های حقوقی و سیاسی انجامید.",
+          "قانون دوازده لوح یکی از نقاط مهم ثبت حقوق روم بود.",
+          "مفهوم شهروندی رومی در طول زمان تغییر کرد و گسترش یافت.",
+          "ارتش روم در توسعه قلمرو و حفاظت از مرزها نقش محوری داشت.",
+          "سربازان، فرماندهان و منابع مالی به ساختار توسعه‌طلبی روم وابسته بودند.",
+          "جنگ‌های پونیک رقابت روم و کارتاژ را بر سر قدرت مدیترانه‌ای نشان داد.",
+          "گسترش قلمرو با ادغام، مذاکره، شورش و مقاومت همراه بود.",
+          "استان‌های روم از نظر زبان، فرهنگ و ساختار اجتماعی بسیار متنوع بودند.",
+          "راه‌ها، پل‌ها و بندرها حرکت ارتش، کالا و پیام را آسان می‌کردند.",
+          "شبکه جاده‌ای به معنای کنترل یکسان و کامل همه مناطق نبود.",
+          "اقتصاد روم بر کشاورزی، مالیات، تجارت، کار آزاد و کار اجباری تکیه داشت.",
+          "برده‌داری بخشی از ساختار اقتصادی و اجتماعی روم بود و تجربه بردگان یکسان نبود.",
+          "شهرهای رومی دارای فضاهای عمومی، حمام‌ها، بازارها و بناهای اداری بودند.",
+          "آب‌رسانی با قنات‌ها و مجراها در برخی شهرها کیفیت زندگی شهری را تغییر داد.",
+          "معماری رومی از طاق، گنبد و بتن در مقیاس‌های گوناگون بهره برد.",
+          "حقوق روم در دوره‌های بعد بر سنت‌های حقوقی بسیاری از مناطق اثر گذاشت.",
+          "باید میان حقوق روم باستان و نظام‌های حقوقی امروزی تمایز گذاشت.",
+          "جمهوری در قرن نخست پیش از میلاد با جنگ‌های داخلی و تمرکز قدرت تضعیف شد.",
+          "آگوستوس ساختار سیاسی جدیدی ایجاد کرد که آغاز دوره امپراتوری شمرده می‌شود.",
+          "امپراتوران از راه ارتش، اداره، مشروعیت دینی و شبکه نخبگان حکومت می‌کردند.",
+          "صلح رومی به دوره‌هایی از ثبات نسبی اشاره دارد و نبود جنگ در همه مرزها را معنی نمی‌دهد.",
+          "تجارت دوربرد کالاهایی مانند غله، روغن، شراب، فلز و منسوجات را جابه‌جا می‌کرد.",
+          "دین رومی چندخدایی بود و آیین‌های محلی در مناطق مختلف ادامه داشتند.",
+          "مسیحیت در دل امپراتوری شکل گرفت و سپس به جریان مهمی تبدیل شد.",
+          "تبدیل مسیحیت به دین مورد حمایت امپراتوری فرایندی تاریخی بود، نه یک رویداد منفرد.",
+          "بخش غربی امپراتوری در قرن پنجم میلادی از ساختار امپراتوری جدا شد.",
+          "امپراتوری روم شرقی با مرکزیت قسطنطنیه برای قرن‌ها ادامه یافت.",
+          "سال ۴۷۶ میلادی نماد رایج پایان امپراتوری غربی است، نه پایان همه نهادهای رومی.",
+          "زبان لاتین و یونانی در بخش‌های متفاوت امپراتوری جایگاه‌های مهمی داشتند.",
+          "نقشه‌های تاریخی باید مرزها و تغییرات قلمرو را در زمان مشخص نشان دهند.",
+          "کتیبه‌ها، سکه‌ها و اسناد اداری منابع مهم شناخت حکومت و اقتصاد روم‌اند.",
+          "زندگی روزمره در شهر، روستا و مرزها تفاوت‌های فراوانی داشت.",
+          "تاریخ روم را باید با توجه به تنوع منطقه‌ای، نابرابری و تبادل فرهنگی فهمید.",
+          "در تحلیل جهان روم باید شواهد، زمینه تاریخی یا علمی و محدودیت‌های هر نتیجه را در کنار هم سنجید."
+        ],
+        "en": [
+          "Rome grew from a settlement on the Italian peninsula into a major Mediterranean power.",
+          "Roman history is commonly divided into monarchy, republic, and empire.",
+          "This division is useful for learning, although historical transitions were more complex.",
+          "The Roman Republic had institutions such as the Senate, citizen assemblies, and annual magistracies.",
+          "Consuls were major executive officials and were usually elected in pairs.",
+          "The Senate held substantial influence in politics and finance, although its role changed over time.",
+          "Conflicts between elite groups and plebeians produced legal and political change.",
+          "The Twelve Tables were an important step in recording Roman law.",
+          "Roman citizenship changed and expanded over time.",
+          "The Roman army was central to territorial expansion and frontier defense.",
+          "Soldiers, commanders, and public resources were tied to Rome's expansion.",
+          "The Punic Wars illustrate Rome's competition with Carthage for Mediterranean power.",
+          "Expansion involved incorporation, negotiation, revolt, and resistance.",
+          "Roman provinces differed widely in language, culture, and social structure.",
+          "Roads, bridges, and harbors facilitated the movement of armies, goods, and messages.",
+          "The road network did not mean uniform or complete control of every region.",
+          "The Roman economy relied on agriculture, taxation, trade, free labor, and coerced labor.",
+          "Slavery was part of Roman social and economic structures, and enslaved people's experiences varied.",
+          "Roman cities contained public spaces, baths, markets, and administrative buildings.",
+          "Aqueducts and water channels changed urban life in some cities.",
+          "Roman architecture used arches, vaults, and concrete at many scales.",
+          "Roman law influenced numerous later legal traditions.",
+          "Ancient Roman law should be distinguished from modern legal systems.",
+          "The Republic weakened through civil wars and concentrated power in the first century BCE.",
+          "Augustus established a new political order commonly treated as the beginning of the Empire.",
+          "Emperors governed through armies, administration, religious legitimacy, and elite networks.",
+          "The Pax Romana refers to periods of relative stability, not the absence of all frontier conflict.",
+          "Long-distance trade moved grain, oil, wine, metals, textiles, and other goods.",
+          "Roman religion was polytheistic, and local rituals continued in different regions.",
+          "Christianity emerged within the Empire and later became a major tradition.",
+          "The imperial support of Christianity was a historical process rather than a single event.",
+          "The western imperial structure fragmented during the fifth century CE.",
+          "The Eastern Roman Empire, centered on Constantinople, continued for many centuries.",
+          "The year 476 CE is a conventional marker for the western empire's end, not the end of every Roman institution.",
+          "Latin and Greek held important positions in different parts of the Empire.",
+          "Historical maps should specify borders and territorial changes for a particular date.",
+          "Inscriptions, coins, and administrative records are important sources for Roman government and economy.",
+          "Everyday life differed greatly across cities, countryside, and frontier regions.",
+          "Roman history must be understood through regional diversity, inequality, and cultural exchange.",
+          "A sound analysis of The Roman World considers evidence, context, and the limitations of each conclusion together."
+        ]
+      },
+      "example": {
+        "fa": "برای تحلیل زندگی یک شهر رومی، نقشه خیابان‌ها، بقایای حمام عمومی، کتیبه‌ها، سکه‌ها و زباله‌های خانگی را کنار هم می‌گذاریم. این شواهد از موضوعاتی مانند آب‌رسانی، تجارت، طبقه اجتماعی و عادت‌های روزمره خبر می‌دهند.",
+        "en": "To study a Roman town, researchers combine street plans, bath remains, inscriptions, coins, and household refuse. Together, these sources illuminate water supply, trade, social status, and everyday habits."
+      },
+      "learningObjectives": {
+        "fa": [
+          "سه دوره متداول تاریخ روم را نام ببر و ویژگی هرکدام را بیان کن.",
+          "نقش نهادهای جمهوری را توضیح بده.",
+          "پیوند ارتش، اقتصاد و گسترش قلمرو را تحلیل کن.",
+          "تفاوت امپراتوری غربی و شرقی را بیان کن.",
+          "از سکه و کتیبه به‌عنوان منابع تاریخی استفاده کن."
+        ],
+        "en": [
+          "Name the three conventional periods of Roman history and describe each.",
+          "Explain the roles of republican institutions.",
+          "Analyze links among the army, economy, and territorial expansion.",
+          "Distinguish the western and eastern imperial structures.",
+          "Use coins and inscriptions as historical evidence."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا سال ۴۷۶ پایان همه میراث رومی نیست؟",
+          "راه‌های رومی چه کاربردهایی فراتر از حرکت ارتش داشتند؟",
+          "گسترش شهروندی چه پیامدهای سیاسی داشت؟",
+          "چگونه منابع باستان‌شناسی زندگی روزمره را آشکار می‌کنند؟"
+        ],
+        "en": [
+          "Why does 476 not mark the end of all Roman legacies?",
+          "What purposes did Roman roads serve beyond moving armies?",
+          "What political consequences followed the expansion of citizenship?",
+          "How can archaeological sources reveal everyday life?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی جهان روم",
+          "en": "Concept Map: The Roman World"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی درباره جهان روم و پیوند میان عناصر اصلی آن.",
+          "en": "A conceptual diagram of The Roman World and relationships among its major elements."
+        },
+        "caption": {
+          "fa": "این نمودار گزیده‌ای از رابطه‌های اصلی جهان روم را خلاصه می‌کند؛ برای جزئیات به متن مقاله رجوع کن.",
+          "en": "This diagram summarizes selected relationships in The Roman World; consult the article for detail."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIiByb2xlPSJpbWciPjx0aXRsZT5UaGUgUm9tYW4gV29ybGQ8L3RpdGxlPjxkZXNjPlN0dWR5TWF0ZSBFbmN5Y2xvcGVkaWEg4oCiIFRoZSBSb21hbiBXb3JsZDwvZGVzYz48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzMSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPlRoZSBSb21hbiBXb3JsZDwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE3IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIEVuY3ljbG9wZWRpYSDigKIgVGhlIFJvbWFuIFdvcmxkPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjU4LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNTguMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjEzOS4yIiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlJlcHVibGljPC90ZXh0PjxwYXRoIGQ9Ik0yNTIuNSAyMDkgSDI2NC41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjY4LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjI5OC41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjI5OC41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzc5LjgiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+TGF3PC90ZXh0PjxwYXRoIGQ9Ik00OTMuMCAyMDkgSDUwNS4wIG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNTA5LjAiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjUzOS4wIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjUzOS4wIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjM8L3RleHQ+PHRleHQgeD0iNjIwLjIiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+QXJteTwvdGV4dD48cGF0aCBkPSJNNzMzLjUgMjA5IEg3NDUuNSBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc0OS41IiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI3NzkuNSIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI3NzkuNSIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij40PC90ZXh0Pjx0ZXh0IHg9Ijg2MC44IiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkVtcGlyZTwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMzQwIiBmb250LXNpemU9IjE2IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIOKAoiBDb25jZXB0dWFsIGxlYXJuaW5nIGRpYWdyYW08L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-world-history-v1",
+        "openstax-world-history-v2"
+      ]
+    },
+    {
+      "id": "history-of-iran",
+      "title": {
+        "fa": "تاریخ ایران",
+        "en": "History of Iran"
+      },
+      "description": {
+        "fa": "مروری بر تداوم‌ها و دگرگونی‌های سیاسی، فرهنگی و اجتماعی ایران از دوران باستان تا دوره‌های بعدی ارائه می‌کند.",
+        "en": "Surveys political, cultural, and social continuities and changes in Iranian history from antiquity into later periods."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "تاریخ ایران در محدوده مرزهای امروز خلاصه نمی‌شود و باید پیوندهای منطقه‌ای آن را نیز دید.",
+          "فلات ایران مسیر ارتباطی میان آسیای مرکزی، بین‌النهرین، قفقاز و جنوب آسیا بوده است.",
+          "تنوع اقلیمی و جغرافیایی بر شیوه‌های سکونت و اقتصاد مناطق گوناگون اثر گذاشته است.",
+          "پیش از تشکیل امپراتوری‌های بزرگ، جوامع و حکومت‌های محلی متعددی در این ناحیه وجود داشتند.",
+          "مادها در فرایندهای سیاسی غرب فلات ایران در هزاره نخست پیش از میلاد نقش داشتند.",
+          "درباره ساختار دقیق حکومت مادها منابع محدود و تفسیرپذیر است.",
+          "هخامنشیان در قرن ششم پیش از میلاد امپراتوری بزرگی را شکل دادند.",
+          "کوروش دوم در گسترش قدرت هخامنشی و بنیان‌گذاری دودمان نقش محوری داشت.",
+          "داریوش یکم سازمان اداری و نظام مالیاتی امپراتوری را توسعه داد.",
+          "راه شاهی و مسیرهای ارتباطی به جابه‌جایی پیام و کالا کمک می‌کردند.",
+          "ساتراپی‌ها واحدهایی برای اداره مناطق امپراتوری بودند و اختیارات آن‌ها یکسان نبود.",
+          "کتیبه‌های سلطنتی مشروعیت و تصویر رسمی پادشاهی را بازتاب می‌دهند.",
+          "کتیبه بیستون منبع مهمی برای بررسی زبان‌ها، سیاست و ادعای سلطنت داریوش است.",
+          "امپراتوری هخامنشی جوامع، زبان‌ها و سنت‌های دینی متنوعی را دربر می‌گرفت.",
+          "سیاست اداره مناطق تابع زمان، مکان و شرایط سیاسی بود.",
+          "فتح اسکندر در قرن چهارم پیش از میلاد ساختار سیاسی هخامنشی را پایان داد.",
+          "دوره هلنیستی در ایران با ترکیب و رقابت سنت‌های محلی و یونانی همراه بود.",
+          "اشکانیان از حدود میانه قرن سوم پیش از میلاد قدرت گرفتند.",
+          "حکومت اشکانی ساختاری چندمرکزی داشت و خاندان‌های محلی نفوذ مهمی داشتند.",
+          "ارتباط اشکانیان با روم بر تجارت و سیاست مرزی اثر گذاشت.",
+          "ساسانیان در قرن سوم میلادی قدرت را تثبیت و دولت متمرکزتری ایجاد کردند.",
+          "دین زرتشتی در دولت ساسانی جایگاهی مهم داشت، اما جامعه از تنوع دینی خالی نبود.",
+          "شهرها، راه‌ها و نظام مالیاتی در اقتصاد ساسانی نقش داشتند.",
+          "جنگ‌های طولانی با روم شرقی منابع دو امپراتوری را فرسوده کرد.",
+          "فتح عربی در قرن هفتم میلادی به پایان دولت ساسانی انجامید.",
+          "اسلامی‌شدن جامعه ایران تدریجی و منطقه‌به‌منطقه متفاوت بود.",
+          "زبان فارسی نو در دوره‌های بعدی به زبان مهم ادبی و اداری تبدیل شد.",
+          "دودمان‌های محلی و منطقه‌ای در شکل‌گیری سیاست ایران پس از سده‌های نخست اسلامی نقش داشتند.",
+          "حکومت‌های سامانی، آل‌بویه، غزنوی و سلجوقی در دوره‌ها و مناطق متفاوت اثر گذاشتند.",
+          "مغولان در قرن سیزدهم ساختارهای سیاسی و جمعیتی بخش‌هایی از ایران را دگرگون کردند.",
+          "دوره ایلخانی با بازسازی اداری و تبادل گسترده فرهنگی همراه شد.",
+          "صفویان در آغاز قرن شانزدهم دولت متمرکز تازه‌ای پدید آوردند.",
+          "رسمی‌شدن تشیع دوازده‌امامی در دوره صفوی بر نهادهای دینی و سیاسی اثر عمیقی گذاشت.",
+          "ارتباط صفویان با عثمانی، آسیای مرکزی و اروپا ابعاد منطقه‌ای داشت.",
+          "قاجاریه با فشارهای خارجی، اصلاحات داخلی و رقابت بر سر قدرت روبه‌رو بود.",
+          "انقلاب مشروطه در اوایل قرن بیستم مفاهیم قانون، مجلس و محدودیت قدرت را برجسته کرد.",
+          "تاریخ معاصر ایران باید با تنوع دیدگاه‌ها و بررسی منابع مختلف مطالعه شود.",
+          "اسناد دولتی، سفرنامه‌ها، مطبوعات، آثار ادبی و یافته‌های باستان‌شناسی منابع مکمل‌اند.",
+          "پرهیز از روایت خطی و تک‌علتی به فهم دقیق‌تر دگرگونی‌های ایران کمک می‌کند.",
+          "تاریخ ایران حاصل پیوند حکومت‌ها، جوامع محلی، شبکه‌های تجاری و تبادل فرهنگی بوده است."
+        ],
+        "en": [
+          "Iranian history cannot be confined to today's borders; its regional connections also matter.",
+          "The Iranian plateau connected Central Asia, Mesopotamia, the Caucasus, and South Asia.",
+          "Geographical and climatic diversity shaped settlement and economic practices in different regions.",
+          "Before large empires, many local communities and polities existed across the area.",
+          "The Medes played a role in political developments in western Iran during the first millennium BCE.",
+          "Evidence about the precise structure of Median rule is limited and open to interpretation.",
+          "The Achaemenids established a large empire in the sixth century BCE.",
+          "Cyrus II played a central role in the expansion of Achaemenid power and the dynasty's foundation.",
+          "Darius I developed imperial administration and systems of taxation.",
+          "The Royal Road and other routes helped move messages and goods.",
+          "Satrapies were administrative units, but their authority varied by region and period.",
+          "Royal inscriptions reflect official claims about kingship and legitimacy.",
+          "The Behistun Inscription is a major source for languages, politics, and Darius's claims to rule.",
+          "The Achaemenid Empire included diverse communities, languages, and religious traditions.",
+          "Imperial administration varied according to time, place, and political conditions.",
+          "Alexander's conquest in the fourth century BCE ended Achaemenid rule.",
+          "The Hellenistic period in Iran involved interaction and competition between local and Greek traditions.",
+          "The Parthians rose to power around the middle of the third century BCE.",
+          "Parthian rule was decentralized, with influential local dynasties.",
+          "Parthian relations with Rome shaped trade and frontier politics.",
+          "The Sasanians consolidated power in the third century CE and built a more centralized state.",
+          "Zoroastrianism held an important place in the Sasanian state, but society was not religiously uniform.",
+          "Cities, roads, and taxation were important to the Sasanian economy.",
+          "Long wars with the Eastern Roman Empire strained both states.",
+          "The Arab conquests in the seventh century CE brought the Sasanian state to an end.",
+          "The Islamization of Iranian society was gradual and varied by region.",
+          "New Persian later became an important literary and administrative language.",
+          "Local and regional dynasties shaped Iranian politics after the first Islamic centuries.",
+          "The Samanids, Buyids, Ghaznavids, and Seljuks mattered in different periods and regions.",
+          "Mongol invasions in the thirteenth century transformed political and demographic structures in parts of Iran.",
+          "The Ilkhanid period included administrative reconstruction and wide cultural exchange.",
+          "The Safavids established a new centralized state in the early sixteenth century.",
+          "The official adoption of Twelver Shi'ism under the Safavids deeply affected religious and political institutions.",
+          "Safavid relations with the Ottomans, Central Asia, and Europe had regional dimensions.",
+          "The Qajar period faced external pressure, internal reform, and struggles over authority.",
+          "The Constitutional Revolution of the early twentieth century emphasized law, parliament, and limits on power.",
+          "Modern Iranian history should be studied through diverse perspectives and varied sources.",
+          "State documents, travel accounts, newspapers, literary works, and archaeology complement one another.",
+          "Avoiding linear and single-cause narratives supports a more precise understanding of Iran's transformations.",
+          "Iranian history emerged through interactions among states, local societies, trade networks, and cultural exchange."
+        ]
+      },
+      "example": {
+        "fa": "برای مطالعه دوره هخامنشی، کتیبه بیستون را باید با آثار باستان‌شناسی، سکه‌ها و گزارش‌های نویسندگان بیرونی مقایسه کرد. هیچ‌یک به‌تنهایی تصویر کامل امپراتوری را نمی‌دهد و هر منبع هدف و محدودیت خاصی دارد.",
+        "en": "To study the Achaemenid period, the Behistun Inscription should be compared with archaeology, coins, and accounts by outside writers. No source alone provides a complete picture; each has its own purpose and limitations."
+      },
+      "learningObjectives": {
+        "fa": [
+          "تأثیر جغرافیای فلات ایران بر ارتباطات منطقه‌ای را شرح بده.",
+          "ویژگی‌های کلی دولت هخامنشی، اشکانی و ساسانی را مقایسه کن.",
+          "تغییرات فرهنگی و دینی ایران را فرایندی تدریجی تحلیل کن.",
+          "نقش انقلاب مشروطه در تحول نهادهای سیاسی را توضیح بده.",
+          "از چند نوع منبع برای بررسی تاریخ ایران استفاده کن."
+        ],
+        "en": [
+          "Explain how the geography of the Iranian plateau shaped regional connections.",
+          "Compare broad features of Achaemenid, Parthian, and Sasanian rule.",
+          "Analyze cultural and religious change in Iran as a gradual process.",
+          "Explain the Constitutional Revolution’s role in political institutions.",
+          "Use multiple kinds of sources to study Iranian history."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا تاریخ ایران را نباید به مرزهای امروزی محدود کرد؟",
+          "چه محدودیت‌هایی در استفاده از کتیبه‌های سلطنتی وجود دارد؟",
+          "اسلامی‌شدن ایران چرا فرایندی یکسان و فوری نبود؟",
+          "چگونه می‌توان تاریخ معاصر را با منابع متنوع تحلیل کرد؟"
+        ],
+        "en": [
+          "Why should Iranian history not be limited to modern borders?",
+          "What limitations affect the use of royal inscriptions?",
+          "Why was the Islamization of Iran neither uniform nor immediate?",
+          "How can diverse sources be used to analyze modern history?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی تاریخ ایران",
+          "en": "Concept Map: History of Iran"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی درباره تاریخ ایران و پیوند میان عناصر اصلی آن.",
+          "en": "A conceptual diagram of History of Iran and relationships among its major elements."
+        },
+        "caption": {
+          "fa": "این نمودار گزیده‌ای از رابطه‌های اصلی تاریخ ایران را خلاصه می‌کند؛ برای جزئیات به متن مقاله رجوع کن.",
+          "en": "This diagram summarizes selected relationships in History of Iran; consult the article for detail."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIiByb2xlPSJpbWciPjx0aXRsZT5IaXN0b3J5IG9mIElyYW48L3RpdGxlPjxkZXNjPlN0dWR5TWF0ZSBFbmN5Y2xvcGVkaWEg4oCiIEhpc3Rvcnkgb2YgSXJhbjwvZGVzYz48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzMSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkhpc3Rvcnkgb2YgSXJhbjwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE3IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIEVuY3ljbG9wZWRpYSDigKIgSGlzdG9yeSBvZiBJcmFuPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjU4LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNTguMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjEzOS4yIiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPklyYW5pYW4gUGxhdGVhdTwvdGV4dD48cGF0aCBkPSJNMjUyLjUgMjA5IEgyNjQuNSBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjI2OC41IiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIyOTguNSIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSIyOTguNSIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4yPC90ZXh0Pjx0ZXh0IHg9IjM3OS44IiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkVtcGlyZTwvdGV4dD48cGF0aCBkPSJNNDkzLjAgMjA5IEg1MDUuMCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjUwOS4wIiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1MzkuMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI1MzkuMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4zPC90ZXh0Pjx0ZXh0IHg9IjYyMC4yIiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkR5bmFzdHk8L3RleHQ+PHBhdGggZD0iTTczMy41IDIwOSBINzQ1LjUgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI3NDkuNSIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNzc5LjUiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNzc5LjUiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI4NjAuOCIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5Db25zdGl0dXRpb25hbDwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMzQwIiBmb250LXNpemU9IjE2IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIOKAoiBDb25jZXB0dWFsIGxlYXJuaW5nIGRpYWdyYW08L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-world-history-v1",
+        "openstax-world-history-v2",
+        "iranica-preislamic"
+      ]
+    },
+    {
+      "id": "scientific-revolution",
+      "title": {
+        "fa": "انقلاب علمی",
+        "en": "The Scientific Revolution"
+      },
+      "description": {
+        "fa": "تحول روش‌ها و نهادهای دانش طبیعی در اروپای اوایل دوران مدرن و ارتباط آن با سنت‌های علمی گسترده‌تر را بررسی می‌کند.",
+        "en": "Examines changes in methods and institutions of natural knowledge in early modern Europe and their wider intellectual connections."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "اصطلاح انقلاب علمی به دگرگونی‌های مهم دانش طبیعی در اروپا طی سده‌های شانزدهم و هفدهم اشاره دارد.",
+          "این اصطلاح به معنی آن نیست که همه دانش در یک زمان یا در یک مکان ناگهان تغییر کرد.",
+          "دانش پیش از این دوره در جهان اسلامی، هند، چین و دیگر مناطق نیز رشد کرده بود.",
+          "متون یونانی و سنت‌های قرون وسطایی بخشی از میراث علمی اروپای جدید بودند.",
+          "ترجمه، تجارت و ارتباط میان فرهنگ‌ها در انتقال دانش نقش داشتند.",
+          "چاپ با حروف متحرک گردش کتاب‌ها و تصاویر علمی را گسترش داد.",
+          "افزایش دسترسی به متن، امکان مقایسه و نقد ادعاها را بیشتر کرد.",
+          "نیکلاس کوپرنیک الگویی خورشیدمرکز برای سامان کیهانی پیشنهاد کرد.",
+          "مدل کوپرنیکی به‌سرعت همه پرسش‌های نجومی را حل نکرد و بحث‌های تازه‌ای ایجاد کرد.",
+          "تیکو براهه داده‌های دقیق رصدی گردآوری کرد.",
+          "یوهانس کپلر با استفاده از داده‌ها قوانین ریاضی حرکت سیاره‌ها را صورت‌بندی کرد.",
+          "گالیله از تلسکوپ برای مشاهده ماه، قمرهای مشتری و پدیده‌های آسمانی استفاده کرد.",
+          "ابزارهای تازه امکان دیدن و اندازه‌گیری چیزهایی را فراهم کردند که پیش‌تر مشاهده‌پذیر نبودند.",
+          "فرانسیس بیکن بر تجربه، مشاهده و سازمان‌دهی پژوهش تأکید کرد.",
+          "رنه دکارت بر استدلال نظام‌مند و روش‌شناسی فلسفی تأکید داشت.",
+          "روش علمی جدید از یک دستورالعمل واحد و تغییرناپذیر تشکیل نشده است.",
+          "مشاهده، آزمایش، ریاضیات و استدلال در رشته‌های مختلف به نسبت‌های متفاوت به کار می‌روند.",
+          "رابرت بویل در شکل‌گیری شیمی آزمایشی و مطالعه گازها نقش داشت.",
+          "آیزاک نیوتن قوانین حرکت و گرانش را در چارچوبی ریاضی صورت‌بندی کرد.",
+          "نظریه نیوتن پدیده‌های زمینی و آسمانی را زیر قوانین مشترک توضیح می‌داد.",
+          "انجمن‌های علمی و مکاتبه میان پژوهشگران به نقد و بازتولید نتایج کمک کردند.",
+          "آکادمی‌ها و رصدخانه‌ها به نهادهای مهم پژوهش تبدیل شدند.",
+          "دانش علمی به ابزارها، منابع مالی و حمایت سیاسی نیز وابسته بود.",
+          "دریانوردی و نقشه‌برداری تقاضا برای نجوم، زمان‌سنجی و اندازه‌گیری را افزایش دادند.",
+          "رقابت دولت‌ها در توسعه برخی پروژه‌های علمی اثر گذاشت.",
+          "تغییرات علمی با تحولات فلسفی، دینی، اقتصادی و سیاسی پیوند داشتند.",
+          "تقابل ساده و همیشگی «علم و دین» پیچیدگی تجربه تاریخی را پنهان می‌کند.",
+          "دانشمندان دوره درون سنت‌های دینی و فلسفی متنوع فعالیت می‌کردند.",
+          "زنان در تولید و انتقال دانش نقش داشتند، اما اغلب از نهادهای رسمی کنار گذاشته شدند.",
+          "فهرست دانشمندان مشهور تصویر کاملی از مشارکت‌کنندگان علمی ارائه نمی‌دهد.",
+          "علم جدید با نظام‌های طبقه‌بندی، اندازه‌گیری و انتشار نتایج شکل گرفت.",
+          "تکرارپذیری و امکان نقد از معیارهای مهم ارزیابی ادعاهای تجربی شدند.",
+          "نتایج تاریخی را باید در چارچوب ابزار و واژگان زمان خود فهمید.",
+          "برخی ایده‌های قدیمی باقی ماندند و بعضی ایده‌های تازه به‌تدریج پذیرفته شدند.",
+          "انقلاب علمی دوره‌ای کاملاً جدا از گذشته نبود، بلکه تغییر و تداوم را هم‌زمان دربر داشت.",
+          "میراث آن در شکل‌گیری علوم مدرن و نهادهای پژوهشی اهمیت دارد.",
+          "تاریخ علم نشان می‌دهد دانش با تعامل افراد، ابزارها، نهادها و فرهنگ رشد می‌کند.",
+          "بررسی انتقادی این دوره از روایت ساده قهرمانان منفرد فراتر می‌رود.",
+          "در تحلیل انقلاب علمی باید شواهد، زمینه تاریخی یا علمی و محدودیت‌های هر نتیجه را در کنار هم سنجید.",
+          "در تحلیل انقلاب علمی باید شواهد، زمینه تاریخی یا علمی و محدودیت‌های هر نتیجه را در کنار هم سنجید."
+        ],
+        "en": [
+          "The term Scientific Revolution refers to major changes in European natural knowledge during the sixteenth and seventeenth centuries.",
+          "It does not mean that all knowledge changed suddenly in one place or at one moment.",
+          "Natural knowledge had also developed in the Islamic world, India, China, and other regions.",
+          "Greek texts and medieval traditions formed part of the inheritance of early modern European science.",
+          "Translation, trade, and intercultural contact helped knowledge circulate.",
+          "Movable-type printing expanded the circulation of books and scientific images.",
+          "Wider access to texts increased opportunities to compare and criticize claims.",
+          "Nicolaus Copernicus proposed a sun-centered model of the cosmos.",
+          "The Copernican model did not immediately solve every astronomical question and prompted new debates.",
+          "Tycho Brahe collected precise observational data.",
+          "Johannes Kepler used those data to formulate mathematical laws of planetary motion.",
+          "Galileo used the telescope to observe the Moon, Jupiter's moons, and celestial phenomena.",
+          "New instruments enabled observations and measurements that had previously been unavailable.",
+          "Francis Bacon emphasized experience, observation, and the organization of inquiry.",
+          "René Descartes emphasized systematic reasoning and philosophical method.",
+          "Modern scientific practice is not one fixed and unchanging recipe.",
+          "Observation, experiment, mathematics, and reasoning are combined differently across disciplines.",
+          "Robert Boyle contributed to experimental chemistry and the study of gases.",
+          "Isaac Newton formulated laws of motion and gravitation in a mathematical framework.",
+          "Newtonian theory explained terrestrial and celestial phenomena through shared laws.",
+          "Scientific societies and correspondence helped researchers criticize and reproduce results.",
+          "Academies and observatories became important research institutions.",
+          "Scientific knowledge also depended on instruments, funding, and political support.",
+          "Navigation and mapping increased demand for astronomy, timekeeping, and measurement.",
+          "Competition among states influenced some scientific projects.",
+          "Scientific change was connected to philosophical, religious, economic, and political developments.",
+          "A simple permanent conflict between science and religion hides historical complexity.",
+          "Scientists of the period worked within diverse religious and philosophical traditions.",
+          "Women contributed to producing and transmitting knowledge but were often excluded from formal institutions.",
+          "Lists of famous scientists do not represent every contributor to scientific work.",
+          "Modern science developed through classification, measurement, and the publication of results.",
+          "Reproducibility and criticism became important criteria for evaluating empirical claims.",
+          "Historical findings should be understood through the instruments and vocabulary of their time.",
+          "Some older ideas persisted while new ideas gained acceptance gradually.",
+          "The Scientific Revolution was not completely separated from the past; it combined change and continuity.",
+          "Its legacy matters for the development of modern sciences and research institutions.",
+          "The history of science shows knowledge growing through interactions among people, tools, institutions, and cultures.",
+          "Critical study of the period moves beyond a simple story of individual heroes.",
+          "A sound analysis of The Scientific Revolution considers evidence, context, and the limitations of each conclusion together.",
+          "A sound analysis of The Scientific Revolution considers evidence, context, and the limitations of each conclusion together."
+        ]
+      },
+      "example": {
+        "fa": "برای بررسی تحول نجوم، مدل کوپرنیک را باید با داده‌های رصدی تیکو براهه و محاسبات کپلر مقایسه کرد. پیشرفت نظری تنها با یک ایده رخ نداد؛ ابزار دقیق و داده قابل اعتماد نیز ضروری بودند.",
+        "en": "To examine changes in astronomy, compare Copernicus’s model with Tycho Brahe’s observations and Kepler’s calculations. Theoretical progress did not come from an idea alone; precise instruments and reliable data were also essential."
+      },
+      "learningObjectives": {
+        "fa": [
+          "محدوده زمانی و معنای اصطلاح انقلاب علمی را توضیح بده.",
+          "نقش مشاهده و ابزار در تحول نجوم را تحلیل کن.",
+          "میان روش‌های بیکن، دکارت و نیوتن تفاوت بگذار.",
+          "نقش نهادها و ارتباطات علمی را شرح بده.",
+          "از روایت تک‌علتی و قهرمان‌محور درباره تاریخ علم پرهیز کن."
+        ],
+        "en": [
+          "Explain the time frame and meaning of the term Scientific Revolution.",
+          "Analyze the role of observation and instruments in astronomy.",
+          "Distinguish the approaches of Bacon, Descartes, and Newton.",
+          "Describe the role of institutions and scientific communication.",
+          "Avoid single-cause and hero-only narratives of science history."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا اصطلاح انقلاب علمی به معنی قطع کامل با گذشته نیست؟",
+          "چگونه ابزار تلسکوپ پرسش‌های علمی را تغییر داد؟",
+          "چرا بازتولیدپذیری برای دانش تجربی اهمیت دارد؟",
+          "چه عواملی فراتر از ایده‌های فردی بر علم اثر گذاشتند؟"
+        ],
+        "en": [
+          "Why does the term Scientific Revolution not imply a complete break with the past?",
+          "How did the telescope change scientific questions?",
+          "Why is reproducibility important for empirical knowledge?",
+          "What factors beyond individual ideas influenced science?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی انقلاب علمی",
+          "en": "Concept Map: The Scientific Revolution"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی درباره انقلاب علمی و پیوند میان عناصر اصلی آن.",
+          "en": "A conceptual diagram of The Scientific Revolution and relationships among its major elements."
+        },
+        "caption": {
+          "fa": "این نمودار گزیده‌ای از رابطه‌های اصلی انقلاب علمی را خلاصه می‌کند؛ برای جزئیات به متن مقاله رجوع کن.",
+          "en": "This diagram summarizes selected relationships in The Scientific Revolution; consult the article for detail."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIiByb2xlPSJpbWciPjx0aXRsZT5UaGUgU2NpZW50aWZpYyBSZXZvbHV0aW9uPC90aXRsZT48ZGVzYz5TdHVkeU1hdGUgRW5jeWNsb3BlZGlhIOKAoiBUaGUgU2NpZW50aWZpYyBSZXZvbHV0aW9uPC9kZXNjPjxyZWN0IHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgcng9IjI2IiBmaWxsPSIjMDcxNDI2Ii8+PHRleHQgeD0iNTAiIHk9IjcyIiBmb250LXNpemU9IjMxIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+VGhlIFNjaWVudGlmaWMgUmV2b2x1dGlvbjwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE3IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIEVuY3ljbG9wZWRpYSDigKIgVGhlIFNjaWVudGlmaWMgUmV2b2x1dGlvbjwvdGV4dD48cmVjdCB4PSIyOC4wIiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1OC4wIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjU4LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MTwvdGV4dD48dGV4dCB4PSIxMzkuMiIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5PYnNlcnZhdGlvbjwvdGV4dD48cGF0aCBkPSJNMjUyLjUgMjA5IEgyNjQuNSBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjI2OC41IiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIyOTguNSIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSIyOTguNSIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4yPC90ZXh0Pjx0ZXh0IHg9IjM3OS44IiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkluc3RydW1lbnRzPC90ZXh0PjxwYXRoIGQ9Ik00OTMuMCAyMDkgSDUwNS4wIG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNTA5LjAiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjUzOS4wIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjUzOS4wIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjM8L3RleHQ+PHRleHQgeD0iNjIwLjIiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+SW5zdGl0dXRpb25zPC90ZXh0PjxwYXRoIGQ9Ik03MzMuNSAyMDkgSDc0NS41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzQ5LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9Ijc3OS41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9Ijc3OS41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjQ8L3RleHQ+PHRleHQgeD0iODYwLjgiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+Q3JpdGljaXNtPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIzNDAiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5TdHVkeU1hdGUg4oCiIENvbmNlcHR1YWwgbGVhcm5pbmcgZGlhZ3JhbTwvdGV4dD48L3N2Zz4=",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-world-history-v2",
+        "sep-scientific-revolution"
+      ]
+    },
+    {
+      "id": "archaeology-dating",
+      "title": {
+        "fa": "باستان‌شناسی و تاریخ‌گذاری",
+        "en": "Archaeology and Dating"
+      },
+      "description": {
+        "fa": "روش‌های مطالعه فرهنگ مادی، زمینه باستان‌شناختی و تعیین سن نسبی و مطلق آثار را معرفی می‌کند.",
+        "en": "Introduces the study of material culture, archaeological context, and methods for establishing relative and absolute dates."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "باستان‌شناسی مطالعه جوامع انسانی از راه آثار مادی و زمینه کشف آن‌هاست.",
+          "اشیای کوچک، بقایای ساختمان‌ها، استخوان‌ها و چشم‌اندازهای دست‌کاری‌شده همگی داده باستان‌شناختی‌اند.",
+          "باستان‌شناسی فقط به کشف اشیای زیبا یا گنجینه‌ها محدود نیست.",
+          "پرسش پژوهشی تعیین می‌کند کدام محل و کدام شواهد بررسی شوند.",
+          "پیمایش سطحی برای شناسایی آثار پراکنده و الگوهای سکونت به کار می‌رود.",
+          "کاوش باید با ثبت دقیق موقعیت، لایه و ارتباط یافته‌ها انجام شود.",
+          "زمینه یا کانتکست باستان‌شناختی رابطه شیء با محل و دیگر مواد هم‌زمان را نشان می‌دهد.",
+          "خارج کردن شیء از زمینه آن می‌تواند بخش مهمی از اطلاعات را از بین ببرد.",
+          "لایه‌نگاری ترتیب نسبی لایه‌های رسوب و فعالیت انسانی را بررسی می‌کند.",
+          "اصل روی‌هم‌گذاری معمولاً می‌گوید لایه زیرین از لایه بالایی قدیمی‌تر است، اگر آشفتگی رخ نداده باشد.",
+          "گودال‌ها، ریشه‌ها، حفاری‌های قدیمی و فعالیت جانوران ممکن است لایه‌ها را به هم بزنند.",
+          "تاریخ‌گذاری نسبی ترتیب آثار را مشخص می‌کند، نه الزاماً سال دقیق آن‌ها را.",
+          "گونه‌شناسی اشیا با مقایسه شکل و فن ساخت برای تعیین توالی نسبی مفید است.",
+          "تاریخ‌گذاری مطلق یا عددی بازه یا سن برآوردشده‌ای به سال ارائه می‌کند.",
+          "روش رادیوکربن برای مواد آلی حاوی کربن مناسب است.",
+          "رادیوکربن زمان مرگ موجود زنده را تقریب می‌زند، نه زمان ساخت هر شیء همراه آن را.",
+          "نتیجه رادیوکربن معمولاً با کالیبراسیون و بازه اطمینان گزارش می‌شود.",
+          "درخت‌گاه‌شماری از الگوی حلقه‌های رشد درخت برای تاریخ‌گذاری استفاده می‌کند.",
+          "روش‌های لومینسانس می‌توانند زمان آخرین قرارگیری برخی مواد معدنی در معرض نور یا گرما را برآورد کنند.",
+          "روش مناسب به جنس نمونه، بازه زمانی و شرایط نگهداری وابسته است.",
+          "یک نمونه آلوده یا جابه‌جا شده می‌تواند نتیجه گمراه‌کننده ایجاد کند.",
+          "تاریخ‌گذاری یک لایه لزوماً تاریخ تمام اشیای آن لایه نیست.",
+          "داده‌های آزمایشگاهی باید همراه با زمینه باستان‌شناختی تفسیر شوند.",
+          "سفال، ابزار سنگی و سکه‌ها برای ساخت توالی‌های منطقه‌ای مفیدند.",
+          "بقایای گیاهی و جانوری درباره غذا، کشاورزی و محیط اطلاعات می‌دهند.",
+          "تحلیل استخوان‌ها می‌تواند درباره سن، سلامت و رژیم غذایی شواهد فراهم کند.",
+          "DNA باستانی در برخی شرایط به بررسی خویشاوندی و جابه‌جایی جمعیت کمک می‌کند.",
+          "نباید داده ژنتیکی را به‌تنهایی معادل هویت فرهنگی یا زبانی دانست.",
+          "تصویربرداری هوایی و سنجش از دور برای شناسایی الگوهای مدفون و گسترده مفیدند.",
+          "سامانه اطلاعات جغرافیایی ارتباط محوطه‌ها با رود، زمین و راه‌ها را تحلیل می‌کند.",
+          "باستان‌شناسی محیطی رابطه انسان با خاک، آب‌وهوا و زیست‌بوم را بررسی می‌کند.",
+          "محوطه‌ها ممکن است با توسعه عمرانی، غارت یا تغییرات اقلیمی آسیب ببینند.",
+          "حفاظت میراث باید با مشارکت جوامع محلی و رعایت قوانین انجام شود.",
+          "برداشت غیرقانونی اشیا از زمینه علمی و حقوق فرهنگی جوامع می‌کاهد.",
+          "میراث باستانی فقط متعلق به پژوهشگران نیست و به جوامع و نسل‌های آینده مربوط است.",
+          "تفسیر باستان‌شناختی باید میان داده مشاهده‌شده و استنباط تفاوت بگذارد.",
+          "نتایج تازه می‌توانند تاریخ‌های قبلی را اصلاح کنند.",
+          "چند روش مستقل تاریخ‌گذاری اعتماد به بازسازی زمانی را افزایش می‌دهند.",
+          "باستان‌شناسی از ترکیب علوم طبیعی، تاریخ، انسان‌شناسی و فناوری بهره می‌گیرد.",
+          "هدف نهایی بازسازی دقیق‌تر زندگی انسان‌ها و تغییرات جوامع در طول زمان است."
+        ],
+        "en": [
+          "Archaeology studies human societies through material remains and their contexts.",
+          "Small objects, building remains, bones, and modified landscapes can all be archaeological data.",
+          "Archaeology is not limited to finding beautiful objects or treasure.",
+          "A research question determines which places and evidence should be studied.",
+          "Surface survey helps identify scattered finds and settlement patterns.",
+          "Excavation requires careful recording of location, layer, and associations.",
+          "Archaeological context describes an object's relationship to its location and other materials.",
+          "Removing an object from its context can destroy important information.",
+          "Stratigraphy studies the relative order of sediment layers and human activity.",
+          "The principle of superposition generally places lower layers before upper ones if no disturbance occurred.",
+          "Pits, roots, earlier digging, and animal activity can disturb layers.",
+          "Relative dating establishes sequence, not necessarily an exact calendar year.",
+          "Typology compares object forms and manufacturing techniques to build relative sequences.",
+          "Absolute or numerical dating provides an estimated age or range in years.",
+          "Radiocarbon dating is suitable for carbon-bearing organic materials.",
+          "Radiocarbon estimates when an organism died, not automatically when every associated object was made.",
+          "Radiocarbon results are commonly calibrated and reported with uncertainty ranges.",
+          "Dendrochronology uses patterns in tree growth rings for dating.",
+          "Luminescence methods can estimate when some minerals were last exposed to light or heat.",
+          "The appropriate method depends on sample material, time range, and preservation conditions.",
+          "A contaminated or displaced sample can produce misleading results.",
+          "Dating one layer does not necessarily date every object within it.",
+          "Laboratory dates must be interpreted alongside archaeological context.",
+          "Pottery, stone tools, and coins help build regional sequences.",
+          "Plant and animal remains provide evidence about food, agriculture, and environments.",
+          "Bone analysis can offer evidence about age, health, and diet.",
+          "Ancient DNA can help investigate kinship and population movements in suitable contexts.",
+          "Genetic data alone should not be equated with cultural or linguistic identity.",
+          "Aerial imaging and remote sensing help detect buried and large-scale patterns.",
+          "Geographic information systems analyze sites in relation to rivers, terrain, and routes.",
+          "Environmental archaeology studies human relationships with soil, climate, and ecosystems.",
+          "Sites can be damaged by development, looting, and environmental change.",
+          "Heritage protection should involve local communities and respect applicable laws.",
+          "Illegal removal of objects harms scientific context and communities' cultural rights.",
+          "Archaeological heritage is not only for researchers; it concerns communities and future generations.",
+          "Archaeological interpretation must distinguish observed data from inference.",
+          "New findings can revise earlier dates and interpretations.",
+          "Several independent dating methods can strengthen chronological reconstruction.",
+          "Archaeology combines natural sciences, history, anthropology, and technology.",
+          "Its central goal is a more accurate understanding of human lives and social change over time."
+        ]
+      },
+      "example": {
+        "fa": "در یک محوطه فرضی، لایه‌ای از خاکستر زیر دیواری قرار دارد که روی آن سکه‌ای پیدا شده است. لایه‌نگاری می‌تواند ترتیب نسبی را پیشنهاد کند؛ اما برای تاریخ دقیق، باید جنس نمونه و روش تاریخ‌گذاری مناسب بررسی شود.",
+        "en": "At a hypothetical site, an ash layer lies below a wall, and a coin is found above it. Stratigraphy can suggest a relative sequence, but exact dating requires choosing an appropriate method and sample."
+      },
+      "learningObjectives": {
+        "fa": [
+          "زمینه باستان‌شناختی را تعریف کن و اهمیت آن را توضیح بده.",
+          "میان تاریخ‌گذاری نسبی و عددی تفاوت بگذار.",
+          "محدودیت روش رادیوکربن را شرح بده.",
+          "نقش چند روش مستقل را در تقویت گاه‌نگاری توضیح بده.",
+          "اصول حفاظت مسئولانه از میراث را بیان کن."
+        ],
+        "en": [
+          "Define archaeological context and explain why it matters.",
+          "Distinguish relative from numerical dating.",
+          "Explain the limitations of radiocarbon dating.",
+          "Describe how independent methods can strengthen chronology.",
+          "State principles of responsible heritage protection."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا خارج کردن یک شیء از زمینه آن مشکل‌ساز است؟",
+          "چرا تاریخ یک نمونه با تاریخ یک شیء همراه آن همیشه برابر نیست؟",
+          "چه عواملی می‌توانند نتیجه تاریخ‌گذاری را مخدوش کنند؟",
+          "چرا مشارکت جوامع محلی در حفاظت میراث اهمیت دارد؟"
+        ],
+        "en": [
+          "Why is removing an object from its context problematic?",
+          "Why does a sample date not always equal the date of an associated object?",
+          "What factors can distort a dating result?",
+          "Why does local community participation matter in heritage protection?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی باستان‌شناسی و تاریخ‌گذاری",
+          "en": "Concept Map: Archaeology and Dating"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی درباره باستان‌شناسی و تاریخ‌گذاری و پیوند میان عناصر اصلی آن.",
+          "en": "A conceptual diagram of Archaeology and Dating and relationships among its major elements."
+        },
+        "caption": {
+          "fa": "این نمودار گزیده‌ای از رابطه‌های اصلی باستان‌شناسی و تاریخ‌گذاری را خلاصه می‌کند؛ برای جزئیات به متن مقاله رجوع کن.",
+          "en": "This diagram summarizes selected relationships in Archaeology and Dating; consult the article for detail."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIiByb2xlPSJpbWciPjx0aXRsZT5BcmNoYWVvbG9neSBhbmQgRGF0aW5nPC90aXRsZT48ZGVzYz5TdHVkeU1hdGUgRW5jeWNsb3BlZGlhIOKAoiBBcmNoYWVvbG9neSBhbmQgRGF0aW5nPC9kZXNjPjxyZWN0IHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgcng9IjI2IiBmaWxsPSIjMDcxNDI2Ii8+PHRleHQgeD0iNTAiIHk9IjcyIiBmb250LXNpemU9IjMxIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+QXJjaGFlb2xvZ3kgYW5kIERhdGluZzwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE3IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIEVuY3ljbG9wZWRpYSDigKIgQXJjaGFlb2xvZ3kgYW5kIERhdGluZzwvdGV4dD48cmVjdCB4PSIyOC4wIiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1OC4wIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjU4LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MTwvdGV4dD48dGV4dCB4PSIxMzkuMiIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5Db250ZXh0PC90ZXh0PjxwYXRoIGQ9Ik0yNTIuNSAyMDkgSDI2NC41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjY4LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjI5OC41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjI5OC41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzc5LjgiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+U3RyYXRpZ3JhcGh5PC90ZXh0PjxwYXRoIGQ9Ik00OTMuMCAyMDkgSDUwNS4wIG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNTA5LjAiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjUzOS4wIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjUzOS4wIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjM8L3RleHQ+PHRleHQgeD0iNjIwLjIiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+RGF0aW5nPC90ZXh0PjxwYXRoIGQ9Ik03MzMuNSAyMDkgSDc0NS41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzQ5LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9Ijc3OS41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9Ijc3OS41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjQ8L3RleHQ+PHRleHQgeD0iODYwLjgiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+UHJlc2VydmF0aW9uPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIzNDAiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5TdHVkeU1hdGUg4oCiIENvbmNlcHR1YWwgbGVhcm5pbmcgZGlhZ3JhbTwvdGV4dD48L3N2Zz4=",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-world-history-v1",
+        "smithsonian-archaeology",
+        "nps-dating-archaeology"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "openstax-world-history-v1",
+      "authors": "Ann Ryan Kordas et al.",
+      "year": 2023,
+      "title": "World History, Volume 1: to 1500",
+      "type": "Open textbook",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/details/books/world-history-volume-1",
+      "supports": [
+        "historical evidence",
+        "Mesopotamia",
+        "Egypt",
+        "Greece",
+        "Rome",
+        "archaeology"
+      ]
+    },
+    {
+      "id": "openstax-world-history-v2",
+      "authors": "Ann Ryan Kordas et al.",
+      "year": 2023,
+      "title": "World History, Volume 2: from 1400",
+      "type": "Open textbook",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/details/books/world-history-volume-2",
+      "supports": [
+        "early modern history",
+        "scientific revolution",
+        "global connections"
+      ]
+    },
+    {
+      "id": "met-mesopotamia",
+      "authors": "The Metropolitan Museum of Art",
+      "year": 2003,
+      "title": "Mesopotamia, 8000–2000 B.C.",
+      "type": "Museum timeline essay",
+      "publisher": "Heilbrunn Timeline of Art History",
+      "url": "https://www.metmuseum.org/toah/hd/m_w/hd_m_w.htm",
+      "supports": [
+        "Mesopotamia",
+        "Sumer",
+        "cities",
+        "writing",
+        "material culture"
+      ]
+    },
+    {
+      "id": "met-ancient-egypt",
+      "authors": "The Metropolitan Museum of Art",
+      "year": 2000,
+      "title": "Egypt in the Old Kingdom",
+      "type": "Museum timeline essay",
+      "publisher": "Heilbrunn Timeline of Art History",
+      "url": "https://www.metmuseum.org/toah/hd/oking/hd_oking.htm",
+      "supports": [
+        "Ancient Egypt",
+        "Old Kingdom",
+        "state formation",
+        "monuments"
+      ]
+    },
+    {
+      "id": "iranica-preislamic",
+      "authors": "Encyclopaedia Iranica Foundation",
+      "year": 2012,
+      "title": "Iran: Pre-Islamic Times",
+      "type": "Scholarly encyclopedia entry",
+      "publisher": "Encyclopaedia Iranica",
+      "url": "https://iranicaonline.org/articles/iran-ii1-pre-islamic-times",
+      "supports": [
+        "history of Iran",
+        "Achaemenid",
+        "Parthian",
+        "Sasanian",
+        "historical geography"
+      ]
+    },
+    {
+      "id": "sep-scientific-revolution",
+      "authors": "Peter Dear",
+      "year": 2023,
+      "title": "The Scientific Revolution",
+      "type": "Scholarly encyclopedia entry",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/scientific-revolution/",
+      "supports": [
+        "Scientific Revolution",
+        "history of science",
+        "early modern knowledge"
+      ]
+    },
+    {
+      "id": "smithsonian-archaeology",
+      "authors": "Smithsonian Institution",
+      "year": 2024,
+      "title": "Archaeology: What It Is and How It Works",
+      "type": "Museum educational resource",
+      "publisher": "Smithsonian Institution",
+      "url": "https://www.si.edu/spotlight/archaeology",
+      "supports": [
+        "archaeology",
+        "material evidence",
+        "excavation",
+        "heritage"
+      ]
+    },
+    {
+      "id": "nps-dating-archaeology",
+      "authors": "U.S. National Park Service",
+      "year": 2024,
+      "title": "Archaeology and Dating Methods",
+      "type": "Public heritage resource",
+      "publisher": "National Park Service",
+      "url": "https://www.nps.gov/subjects/archeology/index.htm",
+      "supports": [
+        "archaeological context",
+        "relative dating",
+        "chronology",
+        "heritage protection"
+      ]
+    }
+  ],
+  "editorialNotes": {
+    "fa": [
+      "این فایل دسته هفتم دانشنامه عمومی و مطابق شناسه رسمی history-civilizations و هشت شناسه موضوعی نقشه راه تدوین شده است.",
+      "هر مقاله دقیقاً ۴۰ واحد محتوایی فارسی و ۴۰ واحد انگلیسی دارد و دو زبان از نظر مفهومی هم‌ارزند.",
+      "مطالب تاریخ با تأکید بر تنوع منطقه‌ای، تبادل فرهنگی، محدودیت منابع و تفاوت میان شواهد و تفسیر نوشته شده‌اند.",
+      "در مقاله تاریخ ایران، دوره‌ها و دودمان‌ها در زمینه تاریخی خود معرفی شده‌اند و از تعمیم مرزهای کنونی به گذشته پرهیز شده است.",
+      "نمودارهای SVG درون JSON جاسازی شده‌اند و فایل تصویری جداگانه لازم نیست."
+    ],
+    "en": [
+      "This is the seventh general encyclopedia category and follows the official history-civilizations identifier and eight roadmap topic IDs.",
+      "Each article contains exactly 40 Persian and 40 English content units with conceptual equivalence across languages.",
+      "Historical material emphasizes regional diversity, cultural exchange, source limitations, and the distinction between evidence and interpretation.",
+      "The Iran history article presents periods and dynasties in historical context and avoids projecting modern borders onto the past.",
+      "SVG diagrams are embedded in the JSON, so no separate image files are required."
+    ]
+  }
+}

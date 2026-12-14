@@ -1,0 +1,1413 @@
+{
+  "schemaVersion": "1.0.0",
+  "packId": "humanities-philosophy-v1",
+  "categoryId": "humanities-philosophy",
+  "category": {
+    "title": {
+      "fa": "فلسفه و علوم انسانی",
+      "en": "Philosophy & Humanities"
+    },
+    "description": {
+      "fa": "کاوشی مقدماتی در فلسفه، منطق، اخلاق، تفکر انتقادی، نهادهای اجتماعی، فرهنگ، روش پژوهش و نظام‌های سیاسی.",
+      "en": "An introductory exploration of philosophy, logic, ethics, critical thinking, social institutions, culture, research methods, and political systems."
+    },
+    "icon": "📖"
+  },
+  "editorialStandard": {
+    "contentLanguages": [
+      "fa",
+      "en"
+    ],
+    "unitsPerArticlePerLanguage": 40,
+    "articlePurpose": {
+      "fa": "آشنایی میان‌رشته‌ای و ساختن بنیان مفهومی؛ نه جایگزین آموزش تخصصی.",
+      "en": "Interdisciplinary orientation and conceptual foundations; not a substitute for specialist instruction."
+    },
+    "contentPrinciples": [
+      "evidence-informed",
+      "original-paraphrase",
+      "conceptual-accuracy",
+      "limitations-explicit",
+      "bilingual-equivalence"
+    ]
+  },
+  "articles": [
+    {
+      "id": "what-is-philosophy",
+      "title": {
+        "fa": "فلسفه چیست؟",
+        "en": "What Is Philosophy?"
+      },
+      "description": {
+        "fa": "فلسفه را به‌عنوان پژوهش انتقادی درباره واقعیت، شناخت، ارزش، استدلال و زندگی انسانی معرفی می‌کند.",
+        "en": "Introduces philosophy as critical inquiry into reality, knowledge, value, reasoning, and human life."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "فلسفه پژوهشی انتقادی درباره پرسش‌های بنیادی و مفاهیم کلی است.",
+          "واژه فلسفه در سنت یونانی با عشق به دانایی پیوند دارد.",
+          "فلسفه فقط مجموعه‌ای از نظرهای قدیمی یا پاسخ‌های قطعی نیست.",
+          "بسیاری از پرسش‌های فلسفی به دلیل پیچیدگی مفهومی پاسخ ساده ندارند.",
+          "متافیزیک درباره ماهیت واقعیت، وجود و ساختار جهان پرسش می‌کند.",
+          "معرفت‌شناسی ماهیت شناخت، توجیه، باور و حدود دانستن را بررسی می‌کند.",
+          "منطق ساختار استدلال و معیارهای استنتاج درست را مطالعه می‌کند.",
+          "اخلاق درباره ارزش، وظیفه، فضیلت و داوری درباره عمل بحث می‌کند.",
+          "فلسفه سیاسی مشروعیت قدرت، عدالت، آزادی و نهادهای اجتماعی را بررسی می‌کند.",
+          "زیبایی‌شناسی به هنر، زیبایی و تجربه زیباشناختی می‌پردازد.",
+          "فلسفه علم ماهیت نظریه، شواهد، توضیح و تغییر علمی را می‌سنجد.",
+          "فلسفه ذهن درباره آگاهی، ادراک، هویت شخصی و رابطه ذهن و بدن پرسش می‌کند.",
+          "فلسفه زبان معنا، ارجاع، ارتباط و نقش زبان در اندیشه را بررسی می‌کند.",
+          "این شاخه‌ها مرزهای کاملاً جدا ندارند و اغلب به هم مربوط‌اند.",
+          "یک پرسش فلسفی معمولاً نیازمند روشن‌کردن واژه‌های کلیدی است.",
+          "تعریف عملیاتی در بحث فلسفی همیشه کافی نیست، اما ابهام را کاهش می‌دهد.",
+          "استدلال از مقدمات به نتیجه می‌رسد و باید پیوند میان آن‌ها ارزیابی شود.",
+          "فلسفه از مثال، ضد مثال، آزمایش فکری و تحلیل مفهومی استفاده می‌کند.",
+          "آزمایش فکری سناریویی خیالی برای روشن‌کردن یک مسئله یا اصل است.",
+          "مثال نقض می‌تواند نشان دهد یک ادعای کلی بیش از حد گسترده است.",
+          "پرسش سقراطی با پرسش‌های پی‌درپی فرض‌ها و تناقض‌ها را آشکار می‌کند.",
+          "گفت‌وگوی فلسفی زمانی سازنده است که طرف‌ها موضع یکدیگر را منصفانه بازگو کنند.",
+          "فلسفه در فرهنگ‌های گوناگون توسعه یافته و به سنت یونانی محدود نیست.",
+          "سنت‌های هندی، چینی، اسلامی، آفریقایی و دیگر سنت‌ها پرسش‌ها و روش‌های مهمی داشته‌اند.",
+          "ترجمه و تبادل فکری در شکل‌گیری تاریخ فلسفه نقش داشته‌اند.",
+          "تاریخ فلسفه مطالعه تغییر مسائل، مفاهیم و پاسخ‌ها در طول زمان است.",
+          "فیلسوفان درباره موضوع واحد ممکن است به نتایج متفاوت برسند.",
+          "اختلاف نظر باید با بررسی مقدمات و شواهد تحلیل شود، نه با برچسب‌زدن.",
+          "فلسفه می‌تواند مفاهیم روزمره مانند آزادی، شخص، حق و عدالت را دقیق‌تر کند.",
+          "پرسش فلسفی می‌تواند پیامد عملی برای قانون، فناوری، آموزش یا پزشکی داشته باشد.",
+          "اخلاق فناوری درباره حریم خصوصی، عدالت الگوریتمی و مسئولیت طراحی پرسش می‌کند.",
+          "فلسفه جایگزین روش تجربی در علوم طبیعی نیست.",
+          "علوم تجربی با مشاهده و آزمایش به پرسش‌های مشخص درباره جهان پاسخ می‌دهند.",
+          "فلسفه می‌تواند پیش‌فرض‌ها و مفاهیم مورد استفاده در علوم را تحلیل کند.",
+          "پرسش‌های فلسفی گاهی به داده تجربی نیاز دارند و گاهی ماهیتی هنجاری دارند.",
+          "استدلال قوی به صداقت فکری و آمادگی برای اصلاح نظر نیاز دارد.",
+          "عدم قطعیت به معنای بی‌ارزش بودن بحث یا برابری همه دیدگاه‌ها نیست.",
+          "برخی پاسخ‌ها از نظر انسجام، شواهد و پیامدها بهتر از پاسخ‌های دیگر پشتیبانی می‌شوند.",
+          "فلسفه مهارت پرسیدن، تعریف‌کردن و ارزیابی دلیل را تقویت می‌کند.",
+          "هدف مطالعه فلسفه صرفاً حفظ نام فیلسوفان نیست، بلکه تمرین اندیشه دقیق و مسئولانه است."
+        ],
+        "en": [
+          "Philosophy is critical inquiry into fundamental questions and general concepts.",
+          "The word philosophy is associated in Greek tradition with the love of wisdom.",
+          "Philosophy is not merely a collection of old opinions or final answers.",
+          "Many philosophical questions are complex because their concepts require careful analysis.",
+          "Metaphysics asks about the nature of reality, existence, and the structure of the world.",
+          "Epistemology examines knowledge, justification, belief, and the limits of knowing.",
+          "Logic studies the structure of arguments and standards of good inference.",
+          "Ethics discusses value, duty, virtue, and the evaluation of actions.",
+          "Political philosophy examines legitimate power, justice, freedom, and social institutions.",
+          "Aesthetics studies art, beauty, and aesthetic experience.",
+          "Philosophy of science examines theories, evidence, explanation, and scientific change.",
+          "Philosophy of mind asks about consciousness, perception, personal identity, and mind-body relations.",
+          "Philosophy of language studies meaning, reference, communication, and language in thought.",
+          "These areas do not have completely separate borders and often overlap.",
+          "A philosophical question usually requires clarification of key terms.",
+          "An operational definition is not always enough for philosophy but can reduce ambiguity.",
+          "Arguments move from premises to conclusions, and the links must be evaluated.",
+          "Philosophy uses examples, counterexamples, thought experiments, and conceptual analysis.",
+          "A thought experiment is an imagined scenario used to clarify a problem or principle.",
+          "A counterexample can show that a universal claim is too broad.",
+          "Socratic questioning uses successive questions to reveal assumptions and contradictions.",
+          "Philosophical dialogue is constructive when participants represent one another's views fairly.",
+          "Philosophy has developed in many cultures and is not limited to the Greek tradition.",
+          "Indian, Chinese, Islamic, African, and other traditions have important questions and methods.",
+          "Translation and intellectual exchange have shaped the history of philosophy.",
+          "The history of philosophy studies changing problems, concepts, and answers over time.",
+          "Philosophers may reach different conclusions about the same subject.",
+          "Disagreement should be analyzed through premises and evidence rather than labels.",
+          "Philosophy can clarify everyday concepts such as freedom, personhood, rights, and justice.",
+          "Philosophical questions can have practical consequences for law, technology, education, and medicine.",
+          "Technology ethics asks about privacy, algorithmic fairness, and design responsibility.",
+          "Philosophy does not replace empirical methods in the natural sciences.",
+          "Empirical sciences use observation and experiment to answer specific questions about the world.",
+          "Philosophy can analyze assumptions and concepts used in scientific practice.",
+          "Some philosophical questions need empirical data, while others are normative in character.",
+          "Strong reasoning requires intellectual honesty and a willingness to revise one's view.",
+          "Uncertainty does not make inquiry worthless or all positions equally defensible.",
+          "Some answers are better supported by coherence, evidence, and consequences than others.",
+          "Philosophy strengthens the skills of questioning, defining, and evaluating reasons.",
+          "The goal is not simply to memorize philosophers' names but to practice precise and responsible thought."
+        ]
+      },
+      "example": {
+        "fa": "در بحث «آیا یک تصمیم عادلانه است؟» ابتدا باید معنای عدالت را روشن کرد، سپس معیارهای پیشنهادی و پیامدهای هر معیار را بررسی کرد. دو نفر ممکن است بر سر واقعیت‌ها توافق داشته باشند اما درباره اصل اخلاقی اختلاف کنند.",
+        "en": "In asking whether a decision is fair, one should first clarify what fairness means, then examine proposed standards and their consequences. People may agree on the facts while disagreeing about the moral principle."
+      },
+      "learningObjectives": {
+        "fa": [
+          "شاخه‌های مهم فلسفه را نام ببر و موضوع هرکدام را شرح بده.",
+          "میان پرسش توصیفی و هنجاری تفاوت بگذار.",
+          "نقش تعریف مفاهیم و استدلال را در پژوهش فلسفی توضیح بده.",
+          "از مثال نقض و آزمایش فکری استفاده کن.",
+          "تنوع سنت‌های فلسفی را به رسمیت بشناس."
+        ],
+        "en": [
+          "Name major branches of philosophy and describe their subjects.",
+          "Distinguish descriptive from normative questions.",
+          "Explain the roles of conceptual definition and argument in philosophy.",
+          "Use counterexamples and thought experiments.",
+          "Recognize the diversity of philosophical traditions."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا فلسفه فقط مجموعه پاسخ‌های قدیمی نیست؟",
+          "فلسفه علم چه نسبتی با علوم تجربی دارد؟",
+          "مثال نقض چگونه یک ادعای کلی را می‌آزماید؟",
+          "چرا روشن‌کردن واژه‌ها در بحث فلسفی مهم است؟"
+        ],
+        "en": [
+          "Why is philosophy not merely a collection of old answers?",
+          "How does philosophy of science relate to empirical science?",
+          "How does a counterexample test a universal claim?",
+          "Why is clarifying terms important in philosophical discussion?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی فلسفه چیست؟",
+          "en": "Concept Map: What Is Philosophy?"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی درباره فلسفه چیست؟ و پیوند میان عناصر اصلی آن.",
+          "en": "A conceptual diagram of What Is Philosophy? and relationships among its major elements."
+        },
+        "caption": {
+          "fa": "این نمودار گزیده‌ای از رابطه‌های اصلی فلسفه چیست؟ را خلاصه می‌کند؛ برای جزئیات به متن مقاله رجوع کن.",
+          "en": "This diagram summarizes selected relationships in What Is Philosophy?; consult the article for detail."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIiByb2xlPSJpbWciPjx0aXRsZT5XaGF0IElzIFBoaWxvc29waHk/PC90aXRsZT48ZGVzYz5TdHVkeU1hdGUgRW5jeWNsb3BlZGlhIOKAoiBXaGF0IElzIFBoaWxvc29waHk/PC9kZXNjPjxyZWN0IHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgcng9IjI2IiBmaWxsPSIjMDcxNDI2Ii8+PHRleHQgeD0iNTAiIHk9IjcyIiBmb250LXNpemU9IjMxIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+V2hhdCBJcyBQaGlsb3NvcGh5PzwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE3IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIEVuY3ljbG9wZWRpYSDigKIgV2hhdCBJcyBQaGlsb3NvcGh5PzwvdGV4dD48cmVjdCB4PSIyOC4wIiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1OC4wIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjU4LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MTwvdGV4dD48dGV4dCB4PSIxMzkuMiIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5RdWVzdGlvbjwvdGV4dD48cGF0aCBkPSJNMjUyLjUgMjA5IEgyNjQuNSBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjI2OC41IiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIyOTguNSIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSIyOTguNSIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4yPC90ZXh0Pjx0ZXh0IHg9IjM3OS44IiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkNvbmNlcHQ8L3RleHQ+PHBhdGggZD0iTTQ5My4wIDIwOSBINTA1LjAgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI1MDkuMCIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTM5LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNTM5LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI2MjAuMiIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5Bcmd1bWVudDwvdGV4dD48cGF0aCBkPSJNNzMzLjUgMjA5IEg3NDUuNSBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc0OS41IiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI3NzkuNSIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI3NzkuNSIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij40PC90ZXh0Pjx0ZXh0IHg9Ijg2MC44IiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkNyaXRpY2lzbTwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMzQwIiBmb250LXNpemU9IjE2IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIOKAoiBDb25jZXB0dWFsIGxlYXJuaW5nIGRpYWdyYW08L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "apa-philosophy-guide",
+        "sep-critical-thinking"
+      ]
+    },
+    {
+      "id": "formal-informal-logic",
+      "title": {
+        "fa": "منطق صوری و غیرصوری",
+        "en": "Formal and Informal Logic"
+      },
+      "description": {
+        "fa": "ساختار استدلال، اعتبار قیاسی، قوت استقرایی و ارزیابی استدلال‌های روزمره را معرفی می‌کند.",
+        "en": "Introduces argument structure, deductive validity, inductive strength, and the evaluation of everyday reasoning."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "منطق مطالعه اصول ارزیابی استدلال و رابطه میان مقدمات و نتیجه است.",
+          "استدلال مجموعه‌ای از گزاره‌هاست که برخی نقش مقدمه و یکی نقش نتیجه دارند.",
+          "گزاره جمله‌ای است که می‌توان درباره صدق یا کذب آن پرسید.",
+          "اعتبار در منطق قیاسی به حفظ صدق از مقدمات تا نتیجه مربوط است.",
+          "اگر استدلال معتبر باشد، با صدق همه مقدمات امکان کذب نتیجه وجود ندارد.",
+          "درستی استدلال قیاسی علاوه بر اعتبار به صدق مقدمات نیز نیاز دارد.",
+          "استدلال معتبر با مقدمه نادرست ممکن است نتیجه‌ای نادرست داشته باشد.",
+          "استدلال استقرایی نتیجه را با درجه‌ای از احتمال یا حمایت توجیه می‌کند.",
+          "قوت استقرایی به کیفیت نمونه، داده و فرض‌های پشتیبان وابسته است.",
+          "تعمیم از نمونه کوچک یا نامتوازن می‌تواند گمراه‌کننده باشد.",
+          "منطق صوری از زبان نمادین و قواعد دقیق برای بررسی ساختار استفاده می‌کند.",
+          "نمادگذاری می‌تواند وابستگی استدلال به واژه‌های مبهم را کاهش دهد.",
+          "گزاره‌های شرطی، نفی، عطف و فصل از ساختارهای پایه منطق گزاره‌ها هستند.",
+          "جدول ارزش صدق حالت‌های ممکن صدق یک گزاره مرکب را نشان می‌دهد.",
+          "منطق محمول‌ها درباره افراد، ویژگی‌ها و رابطه‌ها نیز استدلال می‌کند.",
+          "قواعد استنتاج مسیرهای مجاز رسیدن از مقدمات به نتیجه را مشخص می‌کنند.",
+          "برهان صوری باید هر گام استنتاج را مطابق قاعده معتبر توجیه کند.",
+          "منطق غیرصوری استدلال‌های زبان طبیعی و گفت‌وگوهای واقعی را بررسی می‌کند.",
+          "در استدلال روزمره باید زمینه، مخاطب و هدف گفت‌وگو را شناخت.",
+          "یک استدلال ممکن است از نظر صوری معتبر باشد اما از نظر اطلاعاتی ناقص باشد.",
+          "مغالطه الگویی از استدلال است که ظاهر قانع‌کننده دارد اما پشتیبانی کافی فراهم نمی‌کند.",
+          "حمله شخصی به‌جای بررسی ادعا، به ویژگی‌های گوینده می‌پردازد.",
+          "مغالطه دوگانه کاذب گزینه‌های پیچیده را به دو انتخاب محدود می‌کند.",
+          "توسل ناموجه به مرجعیت جای شواهد را با عنوان یا شهرت فرد عوض می‌کند.",
+          "هم‌زمانی دو رخداد به‌تنهایی رابطه علّی را ثابت نمی‌کند.",
+          "مغالطه شیب لغزنده بدون زنجیره شواهد، پیامدهای دور را قطعی فرض می‌کند.",
+          "تشخیص مغالطه نیازمند توجه به ساختار و زمینه است، نه صرفاً حفظ نام آن.",
+          "مقدمه پنهان بخشی از استدلال است که گوینده آن را بیان نکرده است.",
+          "بازسازی منصفانه استدلال باید قوی‌ترین نسخه معقول آن را بررسی کند.",
+          "اصل خیرخواهانه از تحریف دیدگاه طرف مقابل جلوگیری می‌کند.",
+          "پرسش بارگذاری‌شده ممکن است فرضی را بی‌آنکه اثبات کند در خود جای دهد.",
+          "تعریف مبهم می‌تواند اختلاف لفظی را به اختلاف واقعی تبدیل کند.",
+          "شواهد آماری باید از نظر اندازه نمونه، روش انتخاب و عدم قطعیت ارزیابی شوند.",
+          "نمودار می‌تواند با انتخاب محور یا مقیاس برداشت نادرست ایجاد کند.",
+          "استدلال علّی به بررسی عامل‌های مخدوش‌گر و توضیح‌های جایگزین نیاز دارد.",
+          "منطق به‌تنهایی صدق مقدمات تجربی را تضمین نمی‌کند.",
+          "استدلال خوب باید هم ساختار درست و هم داده قابل اعتماد داشته باشد.",
+          "در گفت‌وگو، دلیل مرتبط باید به نتیجه مورد بحث وصل باشد.",
+          "منطق صوری و غیرصوری رقیب یکدیگر نیستند و یکدیگر را تکمیل می‌کنند.",
+          "هدف منطق پیروزی در بحث نیست، بلکه ارزیابی دقیق‌تر دلیل‌هاست."
+        ],
+        "en": [
+          "Logic studies principles for evaluating arguments and the relations between premises and conclusions.",
+          "An argument is a set of statements in which some serve as premises and one serves as a conclusion.",
+          "A proposition is a statement that can be assessed as true or false.",
+          "Deductive validity concerns the preservation of truth from premises to conclusion.",
+          "In a valid argument, if all premises are true, the conclusion cannot be false.",
+          "A sound deductive argument must be valid and have true premises.",
+          "A valid argument with a false premise can still have a false conclusion.",
+          "Inductive reasoning supports a conclusion with a degree of probability or strength.",
+          "Inductive strength depends on the quality of samples, data, and supporting assumptions.",
+          "Generalizing from a small or unbalanced sample can mislead.",
+          "Formal logic uses symbolic language and precise rules to examine structure.",
+          "Symbolic notation can reduce dependence on ambiguous wording.",
+          "Conditionals, negation, conjunction, and disjunction are basic propositional structures.",
+          "Truth tables display possible truth values of compound statements.",
+          "Predicate logic also reasons about individuals, properties, and relations.",
+          "Rules of inference identify permitted steps from premises to conclusions.",
+          "A formal proof must justify each inference according to a valid rule.",
+          "Informal logic examines natural-language arguments and real discussions.",
+          "Everyday reasoning requires attention to context, audience, and purpose.",
+          "An argument may be formally valid yet informationally incomplete.",
+          "A fallacy is a pattern of reasoning that appears persuasive but lacks adequate support.",
+          "An ad hominem attack targets a speaker's traits instead of addressing the claim.",
+          "A false dilemma reduces a complex issue to only two options.",
+          "An irrelevant appeal to authority substitutes a person's title or fame for evidence.",
+          "The fact that two events occur together does not establish causation.",
+          "A slippery-slope fallacy treats distant consequences as certain without a supported chain.",
+          "Identifying a fallacy requires attention to structure and context, not memorizing labels alone.",
+          "An implicit premise is part of an argument that the speaker has not stated.",
+          "Fair reconstruction examines the strongest reasonable version of an argument.",
+          "The principle of charity helps avoid distorting another person's position.",
+          "A loaded question may embed an unproved assumption.",
+          "An ambiguous definition can turn a verbal disagreement into a real one.",
+          "Statistical evidence should be assessed for sample size, selection method, and uncertainty.",
+          "Charts can mislead through choices of axes or scales.",
+          "Causal reasoning requires examination of confounders and alternative explanations.",
+          "Logic alone cannot guarantee the truth of empirical premises.",
+          "A good argument needs both sound structure and reliable information.",
+          "Relevant reasons must be connected to the conclusion under discussion.",
+          "Formal and informal logic are complementary rather than competing approaches.",
+          "The purpose of logic is not to win debates but to assess reasons more accurately."
+        ]
+      },
+      "example": {
+        "fa": "در استدلال «همه همکلاسی‌های من این برنامه را دوست دارند، پس همه دانش‌آموزان آن را دوست دارند»، نمونه فقط یک کلاس است. نتیجه ممکن است درست باشد، اما نمونه برای تعمیم به همه دانش‌آموزان کافی نیست.",
+        "en": "In the argument “all my classmates like this app, so all students like it,” the sample is only one class. The conclusion may happen to be true, but the sample is not enough to generalize to all students."
+      },
+      "learningObjectives": {
+        "fa": [
+          "مقدمه و نتیجه یک استدلال را شناسایی کن.",
+          "اعتبار و درستی استدلال قیاسی را از هم جدا کن.",
+          "قوت استقرایی را با توجه به نمونه ارزیابی کن.",
+          "چند مغالطه رایج را در متن واقعی تشخیص بده.",
+          "استدلال طرف مقابل را منصفانه بازسازی کن."
+        ],
+        "en": [
+          "Identify premises and conclusions in an argument.",
+          "Distinguish validity from soundness in deduction.",
+          "Evaluate inductive strength in light of the sample.",
+          "Recognize common fallacies in real text.",
+          "Reconstruct an opposing argument fairly."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا اعتبار قیاسی صدق مقدمات را تضمین نمی‌کند؟",
+          "چه چیزی یک نمونه را برای تعمیم مناسب می‌کند؟",
+          "تفاوت حمله شخصی و نقد مرتبط چیست؟",
+          "چرا منطق صوری و غیرصوری هر دو لازم‌اند؟"
+        ],
+        "en": [
+          "Why does deductive validity not guarantee true premises?",
+          "What makes a sample suitable for generalization?",
+          "How does an ad hominem attack differ from relevant criticism?",
+          "Why are both formal and informal logic useful?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی منطق صوری و غیرصوری",
+          "en": "Concept Map: Formal and Informal Logic"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی درباره منطق صوری و غیرصوری و پیوند میان عناصر اصلی آن.",
+          "en": "A conceptual diagram of Formal and Informal Logic and relationships among its major elements."
+        },
+        "caption": {
+          "fa": "این نمودار گزیده‌ای از رابطه‌های اصلی منطق صوری و غیرصوری را خلاصه می‌کند؛ برای جزئیات به متن مقاله رجوع کن.",
+          "en": "This diagram summarizes selected relationships in Formal and Informal Logic; consult the article for detail."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIiByb2xlPSJpbWciPjx0aXRsZT5Gb3JtYWwgYW5kIEluZm9ybWFsIExvZ2ljPC90aXRsZT48ZGVzYz5TdHVkeU1hdGUgRW5jeWNsb3BlZGlhIOKAoiBGb3JtYWwgYW5kIEluZm9ybWFsIExvZ2ljPC9kZXNjPjxyZWN0IHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgcng9IjI2IiBmaWxsPSIjMDcxNDI2Ii8+PHRleHQgeD0iNTAiIHk9IjcyIiBmb250LXNpemU9IjMxIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+Rm9ybWFsIGFuZCBJbmZvcm1hbCBMb2dpYzwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE3IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIEVuY3ljbG9wZWRpYSDigKIgRm9ybWFsIGFuZCBJbmZvcm1hbCBMb2dpYzwvdGV4dD48cmVjdCB4PSIyOC4wIiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1OC4wIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjU4LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MTwvdGV4dD48dGV4dCB4PSIxMzkuMiIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5QcmVtaXNlPC90ZXh0PjxwYXRoIGQ9Ik0yNTIuNSAyMDkgSDI2NC41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjY4LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjI5OC41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjI5OC41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzc5LjgiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+Q29uY2x1c2lvbjwvdGV4dD48cGF0aCBkPSJNNDkzLjAgMjA5IEg1MDUuMCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjUwOS4wIiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1MzkuMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI1MzkuMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4zPC90ZXh0Pjx0ZXh0IHg9IjYyMC4yIiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlZhbGlkaXR5PC90ZXh0PjxwYXRoIGQ9Ik03MzMuNSAyMDkgSDc0NS41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzQ5LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9Ijc3OS41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9Ijc3OS41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjQ8L3RleHQ+PHRleHQgeD0iODYwLjgiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+RmFsbGFjeTwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMzQwIiBmb250LXNpemU9IjE2IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIOKAoiBDb25jZXB0dWFsIGxlYXJuaW5nIGRpYWdyYW08L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "sep-classical-logic",
+        "sep-informal-logic"
+      ]
+    },
+    {
+      "id": "ethical-theories",
+      "title": {
+        "fa": "نظریه‌های اخلاقی",
+        "en": "Ethical Theories"
+      },
+      "description": {
+        "fa": "چارچوب‌های مهم اخلاق هنجاری و راه‌های تحلیل تعارض ارزش‌ها و مسئولیت‌ها را معرفی می‌کند.",
+        "en": "Introduces major frameworks in normative ethics and ways to analyze conflicts among values and responsibilities."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "اخلاق شاخه‌ای از فلسفه است که درباره ارزش‌گذاری رفتار و زندگی خوب پرسش می‌کند.",
+          "اخلاق توصیفی بررسی می‌کند مردم و فرهنگ‌ها عملاً چه باورهای اخلاقی دارند.",
+          "اخلاق هنجاری می‌پرسد چه کاری درست یا نادرست است و چرا.",
+          "فرااخلاق به معنا، جایگاه و امکان توجیه داوری‌های اخلاقی می‌پردازد.",
+          "اخلاق کاربردی اصول و استدلال‌های اخلاقی را در مسائل واقعی به کار می‌گیرد.",
+          "پیامدگرایی درستی عمل را با توجه به پیامدهای آن ارزیابی می‌کند.",
+          "فایده‌گرایی گونه‌ای پیامدگرایی است که رفاه یا فایده را معیار مهم می‌گیرد.",
+          "محاسبه پیامدها باید منافع و زیان گروه‌های مختلف را در نظر بگیرد.",
+          "پیامدگرایی با دشواری پیش‌بینی نتایج دور و ناخواسته روبه‌رو است.",
+          "وظیفه‌گرایی بر تکلیف‌ها، حقوق و محدودیت‌های اخلاقی تأکید می‌کند.",
+          "برخی نظریه‌های وظیفه‌گرا می‌گویند افراد نباید صرفاً ابزار دستیابی به هدف شوند.",
+          "وظیفه‌ها ممکن است با هم تعارض پیدا کنند و نیازمند داوری باشند.",
+          "اخلاق فضیلت به منش، عادت‌های خوب و خرد عملی توجه می‌کند.",
+          "فضیلت‌هایی مانند شجاعت، انصاف و صداقت در زمینه‌های گوناگون معنا می‌یابند.",
+          "اخلاق فضیلت می‌پرسد چه نوع انسانی باید شد، نه فقط چه عملی انجام شود.",
+          "رویکرد مراقبت بر وابستگی، رابطه و مسئولیت در برابر نیاز دیگران تأکید می‌کند.",
+          "نظریه‌های عدالت درباره توزیع منافع، فرصت‌ها، حقوق و بارهای اجتماعی بحث می‌کنند.",
+          "اصل برابری همیشه به معنای رفتار کاملاً یکسان در همه شرایط نیست.",
+          "عدالت رویه‌ای به منصفانه‌بودن فرایند تصمیم‌گیری توجه دارد.",
+          "رضایت آگاهانه در پژوهش و پزشکی نمونه‌ای از احترام به خودمختاری است.",
+          "خودمختاری یعنی توان تصمیم‌گیری آگاهانه در محدوده شرایط و حقوق.",
+          "اصل آسیب‌نرساندن می‌گوید باید از ایجاد آسیب قابل اجتناب پرهیز کرد.",
+          "اصل خیررسانی بر کمک به رفاه و کاهش رنج تأکید دارد.",
+          "محرمانگی و حفظ حریم خصوصی در بسیاری از روابط حرفه‌ای اهمیت اخلاقی دارند.",
+          "تعارض اخلاقی زمانی رخ می‌دهد که ارزش‌ها یا وظایف مهم با یکدیگر ناسازگار به نظر برسند.",
+          "تحلیل یک مسئله اخلاقی با شناسایی ذی‌نفعان و پیامدهای ممکن آغاز می‌شود.",
+          "واقعیت‌های مسئله باید از فرض‌ها و داوری‌های ارزشی جدا شوند.",
+          "یک نظریه اخلاقی ممکن است بخشی از مسئله را خوب توضیح دهد و در بخش دیگر محدودیت داشته باشد.",
+          "نظریه‌ها را باید بر اساس استدلال و پیامدهایشان سنجید، نه تنها نام آن‌ها.",
+          "مثال‌های فرضی برای آزمودن سازگاری اصول اخلاقی به کار می‌روند.",
+          "فرهنگ و قانون بر بحث اخلاق اثر دارند، اما قانونی‌بودن لزوماً به معنی درست‌بودن اخلاقی نیست.",
+          "همچنین تفاوت فرهنگی به‌تنهایی مانع نقد منطقی یک عمل نمی‌شود.",
+          "اخلاق فناوری مسائل حریم خصوصی، سوگیری، مسئولیت و شفافیت را بررسی می‌کند.",
+          "اخلاق محیط زیست مسئولیت انسان در برابر گونه‌ها و نسل‌های آینده را می‌سنجد.",
+          "اخلاق پژوهش بر صداقت داده، رضایت و جلوگیری از آسیب تأکید دارد.",
+          "در تصمیم اخلاقی باید صدای گروه‌هایی که قدرت کمتری دارند شنیده شود.",
+          "هیچ فرمول واحدی همه تعارض‌های اخلاقی را بدون داوری حل نمی‌کند.",
+          "گفت‌وگوی اخلاقی با ذکر دلایل و توجه به شواهد بهتر از حمله شخصی است.",
+          "مطالعه نظریه‌ها ابزار مقایسه و روشن‌سازی تصمیم‌های دشوار را فراهم می‌کند.",
+          "در تحلیل نظریه‌های اخلاقی باید شواهد، زمینه تاریخی یا علمی و محدودیت‌های هر نتیجه را در کنار هم سنجید."
+        ],
+        "en": [
+          "Ethics is a branch of philosophy that asks how actions and good lives should be evaluated.",
+          "Descriptive ethics studies what moral beliefs people and cultures actually hold.",
+          "Normative ethics asks what is right or wrong and why.",
+          "Metaethics examines the meaning, status, and justification of moral judgments.",
+          "Applied ethics uses moral principles and reasoning in real-world issues.",
+          "Consequentialism evaluates actions by considering their outcomes.",
+          "Utilitarianism is a form of consequentialism that treats welfare or utility as an important standard.",
+          "Evaluating consequences should consider benefits and harms for different groups.",
+          "Consequentialism faces difficulties in predicting distant and unintended outcomes.",
+          "Deontology emphasizes duties, rights, and moral constraints.",
+          "Some deontological theories argue that people should not be treated merely as tools for an end.",
+          "Duties may conflict and require judgment.",
+          "Virtue ethics emphasizes character, good habits, and practical wisdom.",
+          "Virtues such as courage, fairness, and honesty take meaning in particular contexts.",
+          "Virtue ethics asks what kind of person one should become, not only what action to perform.",
+          "Care ethics emphasizes dependence, relationships, and responsibility for others' needs.",
+          "Theories of justice discuss the distribution of benefits, opportunities, rights, and social burdens.",
+          "Equality does not always mean identical treatment in every circumstance.",
+          "Procedural justice focuses on fairness in decision-making processes.",
+          "Informed consent in research and medicine is an example of respecting autonomy.",
+          "Autonomy concerns informed decision-making within relevant conditions and rights.",
+          "The principle of nonmaleficence calls for avoiding preventable harm.",
+          "Beneficence emphasizes promoting well-being and reducing suffering.",
+          "Confidentiality and privacy have ethical importance in many professional relationships.",
+          "An ethical dilemma occurs when important values or duties appear to conflict.",
+          "Analyzing an ethical issue begins by identifying stakeholders and possible consequences.",
+          "The facts of a case should be separated from assumptions and value judgments.",
+          "An ethical theory may explain one part of a problem well and have limits elsewhere.",
+          "Theories should be assessed by their arguments and implications, not only their labels.",
+          "Hypothetical cases can test the consistency of moral principles.",
+          "Culture and law influence ethical debate, but legality does not automatically establish moral rightness.",
+          "Cultural difference alone also does not prevent reasoned criticism of an action.",
+          "Technology ethics examines privacy, bias, responsibility, and transparency.",
+          "Environmental ethics evaluates human responsibilities toward species and future generations.",
+          "Research ethics emphasizes data integrity, consent, and protection from harm.",
+          "Ethical decisions should consider the voices of groups with less power.",
+          "No single formula resolves every ethical conflict without judgment.",
+          "Ethical dialogue improves when reasons are offered and evidence is considered rather than attacking people.",
+          "Studying theories provides tools for comparing and clarifying difficult decisions.",
+          "A sound analysis of Ethical Theories considers evidence, context, and the limitations of each conclusion together."
+        ]
+      },
+      "example": {
+        "fa": "در یک پژوهش مدرسه‌ای، پژوهشگر می‌خواهد از دانش‌آموزان عکس بگیرد. تحلیل اخلاقی باید رضایت آگاهانه، هدف استفاده از تصاویر، حریم خصوصی، امکان انصراف و خطرهای انتشار را بررسی کند، نه فقط سود آموزشی پروژه را.",
+        "en": "In a school project, a researcher wants to photograph students. Ethical analysis should consider informed consent, the purpose of the images, privacy, the ability to withdraw, and risks of publication—not only the educational benefit."
+      },
+      "learningObjectives": {
+        "fa": [
+          "اخلاق توصیفی، هنجاری و فرااخلاق را تمایز بده.",
+          "پیامدگرایی، وظیفه‌گرایی و اخلاق فضیلت را مقایسه کن.",
+          "ذی‌نفعان و ارزش‌های متعارض را در یک مسئله شناسایی کن.",
+          "نقش خودمختاری، رضایت و محرمانگی را توضیح بده.",
+          "محدودیت یک نظریه اخلاقی را با مثال نشان بده."
+        ],
+        "en": [
+          "Distinguish descriptive ethics, normative ethics, and metaethics.",
+          "Compare consequentialism, deontology, and virtue ethics.",
+          "Identify stakeholders and conflicting values in a case.",
+          "Explain autonomy, consent, and confidentiality.",
+          "Use an example to show a limitation of an ethical theory."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چه تفاوتی میان قانونی‌بودن و درست‌بودن اخلاقی وجود دارد؟",
+          "چرا پیامدهای ناخواسته در پیامدگرایی مهم‌اند؟",
+          "اخلاق فضیلت چه پرسشی را در مرکز قرار می‌دهد؟",
+          "چگونه می‌توان یک تعارض اخلاقی را به‌صورت منصفانه تحلیل کرد؟"
+        ],
+        "en": [
+          "How can legality differ from moral rightness?",
+          "Why do unintended outcomes matter to consequentialism?",
+          "What question does virtue ethics place at the center?",
+          "How can an ethical conflict be analyzed fairly?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی نظریه‌های اخلاقی",
+          "en": "Concept Map: Ethical Theories"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی درباره نظریه‌های اخلاقی و پیوند میان عناصر اصلی آن.",
+          "en": "A conceptual diagram of Ethical Theories and relationships among its major elements."
+        },
+        "caption": {
+          "fa": "این نمودار گزیده‌ای از رابطه‌های اصلی نظریه‌های اخلاقی را خلاصه می‌کند؛ برای جزئیات به متن مقاله رجوع کن.",
+          "en": "This diagram summarizes selected relationships in Ethical Theories; consult the article for detail."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIiByb2xlPSJpbWciPjx0aXRsZT5FdGhpY2FsIFRoZW9yaWVzPC90aXRsZT48ZGVzYz5TdHVkeU1hdGUgRW5jeWNsb3BlZGlhIOKAoiBFdGhpY2FsIFRoZW9yaWVzPC9kZXNjPjxyZWN0IHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgcng9IjI2IiBmaWxsPSIjMDcxNDI2Ii8+PHRleHQgeD0iNTAiIHk9IjcyIiBmb250LXNpemU9IjMxIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+RXRoaWNhbCBUaGVvcmllczwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE3IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIEVuY3ljbG9wZWRpYSDigKIgRXRoaWNhbCBUaGVvcmllczwvdGV4dD48cmVjdCB4PSIyOC4wIiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1OC4wIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjU4LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MTwvdGV4dD48dGV4dCB4PSIxMzkuMiIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5Db25zZXF1ZW5jZXM8L3RleHQ+PHBhdGggZD0iTTI1Mi41IDIwOSBIMjY0LjUgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSIyNjguNSIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iMjk4LjUiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iMjk4LjUiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MjwvdGV4dD48dGV4dCB4PSIzNzkuOCIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5EdXR5PC90ZXh0PjxwYXRoIGQ9Ik00OTMuMCAyMDkgSDUwNS4wIG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNTA5LjAiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjUzOS4wIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjUzOS4wIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjM8L3RleHQ+PHRleHQgeD0iNjIwLjIiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+VmlydHVlPC90ZXh0PjxwYXRoIGQ9Ik03MzMuNSAyMDkgSDc0NS41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzQ5LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9Ijc3OS41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9Ijc3OS41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjQ8L3RleHQ+PHRleHQgeD0iODYwLjgiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+SnVzdGljZTwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMzQwIiBmb250LXNpemU9IjE2IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIOKAoiBDb25jZXB0dWFsIGxlYXJuaW5nIGRpYWdyYW08L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "sep-moral-theory",
+        "sep-critical-thinking",
+        "apa-philosophy-guide"
+      ]
+    },
+    {
+      "id": "critical-thinking",
+      "title": {
+        "fa": "تفکر انتقادی",
+        "en": "Critical Thinking"
+      },
+      "description": {
+        "fa": "توانایی پرسیدن پرسش‌های دقیق، ارزیابی شواهد و ساختن داوری‌های سنجیده را معرفی می‌کند.",
+        "en": "Introduces the ability to ask precise questions, evaluate evidence, and form well-reasoned judgments."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "تفکر انتقادی اندیشیدن هدفمند و سنجیده برای ارزیابی ادعاها و تصمیم‌هاست.",
+          "تفکر انتقادی به معنی مخالفت همیشگی یا بدبینی نسبت به همه چیز نیست.",
+          "هدف آن بررسی دلیل‌ها و میزان پشتیبانی شواهد از نتیجه است.",
+          "نخست باید ادعا یا پرسش اصلی را دقیق مشخص کرد.",
+          "واژه‌های مبهم و گزاره‌های چندمعنا می‌توانند بحث را منحرف کنند.",
+          "میان واقعیت قابل بررسی، تفسیر و داوری ارزشی باید تفاوت گذاشت.",
+          "یک ادعا ممکن است آزمون‌پذیر، هنجاری، پیش‌بینانه یا تعریفی باشد.",
+          "نوع ادعا تعیین می‌کند چه نوع شواهدی مناسب است.",
+          "منبع اطلاعات باید از نظر نویسنده، تخصص، تاریخ و هدف بررسی شود.",
+          "اعتبار یک منبع تنها به ظاهر حرفه‌ای یا محبوبیت آن وابسته نیست.",
+          "منابع اولیه و ثانویه هر دو می‌توانند مفید باشند، اما کاربرد متفاوت دارند.",
+          "تأیید مستقل از چند منبع معتبر اعتماد به یک ادعا را افزایش می‌دهد.",
+          "شواهد مخالف باید بررسی شوند، نه اینکه به‌طور خودکار کنار گذاشته شوند.",
+          "سوگیری تأییدی گرایش به توجه بیشتر به اطلاعات همسو با باور قبلی است.",
+          "دسترس‌پذیری ذهنی می‌تواند احتمال رویدادهای برجسته را بیش از اندازه نشان دهد.",
+          "لنگراندازی باعث می‌شود عدد یا اطلاعات اولیه بر برآوردهای بعدی اثر بگذارد.",
+          "سوگیری‌ها گرایش‌هایی انسانی‌اند و با روش‌های سنجش و بازبینی می‌توان آن‌ها را کاهش داد.",
+          "همبستگی نشان می‌دهد دو متغیر با هم تغییر می‌کنند.",
+          "همبستگی به‌تنهایی مشخص نمی‌کند کدام متغیر علت دیگری است.",
+          "متغیر سوم می‌تواند رابطه مشاهده‌شده را توضیح دهد.",
+          "نمونه‌گیری مناسب برای تعمیم نتیجه اهمیت اساسی دارد.",
+          "اندازه نمونه بزرگ به‌تنهایی کیفیت پژوهش را تضمین نمی‌کند.",
+          "میانگین، میانه و نما جنبه‌های متفاوتی از مرکز داده را نشان می‌دهند.",
+          "پراکندگی داده‌ها باید در کنار مقدار مرکزی گزارش شود.",
+          "نمودارها با انتخاب مقیاس یا حذف زمینه می‌توانند گمراه‌کننده شوند.",
+          "احتمال و عدم قطعیت باید با زبان دقیق بیان شوند.",
+          "عبارت «هیچ شواهدی پیدا نشد» با «ثابت شد که وجود ندارد» یکسان نیست.",
+          "استدلال قوی باید به پرسش مرتبط باشد و از مقدمات روشن استفاده کند.",
+          "مغالطه‌ها را باید در متن واقعی و با توجه به زمینه تشخیص داد.",
+          "دیدگاه مخالف را ابتدا به شکلی بیان کن که خود صاحب آن آن را منصفانه بداند.",
+          "تفکر انتقادی نیازمند توجه به پیامدهای عملی تصمیم نیز هست.",
+          "در فضای دیجیتال باید منبع تصویر، تاریخ انتشار و زمینه نقل‌قول بررسی شود.",
+          "عنوان هیجان‌انگیز الزاماً محتوای مقاله را دقیق بازنمایی نمی‌کند.",
+          "تصویر یا نمودار ممکن است بریده، ویرایش یا خارج از زمینه منتشر شده باشد.",
+          "مدیریت توجه و مکث پیش از بازنشر به کاهش انتشار اطلاعات نادرست کمک می‌کند.",
+          "تخصص حوزه‌ای مهم است؛ فرد متخصص در یک زمینه لزوماً در همه زمینه‌ها مرجع نیست.",
+          "بازبینی همتایان می‌تواند کیفیت کار علمی را بهبود دهد، اما خطاناپذیر نیست.",
+          "تفکر انتقادی شامل تشخیص زمانی است که اطلاعات کافی برای نتیجه‌گیری نداریم.",
+          "اصلاح نظر پس از مشاهده شواهد تازه نشانه ضعف فکری نیست.",
+          "هدف نهایی، تصمیم‌گیری مسئولانه و متناسب با قوت شواهد است."
+        ],
+        "en": [
+          "Critical thinking is purposeful and careful reasoning for evaluating claims and decisions.",
+          "It does not mean always disagreeing or being suspicious of everything.",
+          "Its goal is to examine reasons and how strongly evidence supports a conclusion.",
+          "A first step is to identify the main claim or question precisely.",
+          "Ambiguous words and multiple meanings can derail discussion.",
+          "Facts that can be checked should be distinguished from interpretation and value judgments.",
+          "A claim may be empirical, normative, predictive, or definitional.",
+          "The type of claim determines what evidence is relevant.",
+          "An information source should be assessed by author, expertise, date, and purpose.",
+          "A source's credibility does not depend only on professional appearance or popularity.",
+          "Primary and secondary sources can both be useful but serve different roles.",
+          "Independent confirmation from several reliable sources strengthens confidence.",
+          "Contrary evidence should be examined rather than automatically dismissed.",
+          "Confirmation bias is a tendency to give greater attention to information that supports prior beliefs.",
+          "Availability bias can make memorable events seem more common than they are.",
+          "Anchoring causes initial numbers or information to influence later estimates.",
+          "Biases are human tendencies that can be reduced through checking and review.",
+          "Correlation indicates that two variables change together.",
+          "Correlation alone does not establish which variable causes the other.",
+          "A third variable may explain an observed relationship.",
+          "Appropriate sampling is essential for generalizing findings.",
+          "A large sample alone does not guarantee good research.",
+          "Mean, median, and mode describe different aspects of a data center.",
+          "Data spread should be reported alongside a measure of center.",
+          "Charts can mislead through scale choices or missing context.",
+          "Probability and uncertainty should be expressed precisely.",
+          "“No evidence was found” is not the same as “it was proven not to exist.”",
+          "A strong argument is relevant and uses clear premises.",
+          "Fallacies should be identified in real context rather than by labels alone.",
+          "First state an opposing view in a way its holder would recognize as fair.",
+          "Critical thinking also considers practical consequences of a decision.",
+          "In digital spaces, check an image's source, publication date, and quotation context.",
+          "An emotional headline does not necessarily represent an article accurately.",
+          "An image or chart may be cropped, edited, or shared outside its context.",
+          "Pausing before reposting can reduce the spread of misinformation.",
+          "Expertise is domain-specific; an expert in one field is not automatically an authority in all fields.",
+          "Peer review can improve scientific work but does not make it infallible.",
+          "Critical thinking includes recognizing when information is insufficient for a conclusion.",
+          "Changing a view after new evidence appears is not an intellectual weakness.",
+          "The ultimate goal is responsible decision-making proportionate to the evidence."
+        ]
+      },
+      "example": {
+        "fa": "پیش از پذیرفتن ادعای «این روش مطالعه برای همه بهترین است»، باید پرسید چه گروهی بررسی شده، عملکرد چگونه سنجیده شده، چه روش‌های دیگری مقایسه شده‌اند و نتیجه در چه شرایطی قابل تعمیم است.",
+        "en": "Before accepting the claim “this is the best study method for everyone,” ask which group was studied, how performance was measured, what alternatives were compared, and under what conditions the result can be generalized."
+      },
+      "learningObjectives": {
+        "fa": [
+          "نوع ادعا و شواهد مناسب آن را تشخیص بده.",
+          "اعتبار منبع و تأیید مستقل را ارزیابی کن.",
+          "میان همبستگی و علیت تفاوت بگذار.",
+          "چند سوگیری شناختی و اثر آن‌ها را توضیح بده.",
+          "در صورت ناکافی‌بودن شواهد، عدم قطعیت را بیان کن."
+        ],
+        "en": [
+          "Identify the type of claim and the evidence appropriate to it.",
+          "Evaluate source credibility and independent corroboration.",
+          "Distinguish correlation from causation.",
+          "Explain several cognitive biases and their effects.",
+          "State uncertainty when the evidence is insufficient."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا نمونه بزرگ لزوماً نمونه نماینده نیست؟",
+          "سوگیری تأییدی چگونه بر جست‌وجوی اطلاعات اثر می‌گذارد؟",
+          "چرا یک نمودار می‌تواند گمراه‌کننده باشد؟",
+          "چگونه می‌توان ادعای دیجیتال را پیش از بازنشر بررسی کرد؟"
+        ],
+        "en": [
+          "Why is a large sample not necessarily representative?",
+          "How does confirmation bias affect information seeking?",
+          "How can a chart be misleading?",
+          "How can a digital claim be checked before reposting?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی تفکر انتقادی",
+          "en": "Concept Map: Critical Thinking"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی درباره تفکر انتقادی و پیوند میان عناصر اصلی آن.",
+          "en": "A conceptual diagram of Critical Thinking and relationships among its major elements."
+        },
+        "caption": {
+          "fa": "این نمودار گزیده‌ای از رابطه‌های اصلی تفکر انتقادی را خلاصه می‌کند؛ برای جزئیات به متن مقاله رجوع کن.",
+          "en": "This diagram summarizes selected relationships in Critical Thinking; consult the article for detail."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIiByb2xlPSJpbWciPjx0aXRsZT5Dcml0aWNhbCBUaGlua2luZzwvdGl0bGU+PGRlc2M+U3R1ZHlNYXRlIEVuY3ljbG9wZWRpYSDigKIgQ3JpdGljYWwgVGhpbmtpbmc8L2Rlc2M+PHJlY3Qgd2lkdGg9IjEwMDAiIGhlaWdodD0iMzkwIiByeD0iMjYiIGZpbGw9IiMwNzE0MjYiLz48dGV4dCB4PSI1MCIgeT0iNzIiIGZvbnQtc2l6ZT0iMzEiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5Dcml0aWNhbCBUaGlua2luZzwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE3IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIEVuY3ljbG9wZWRpYSDigKIgQ3JpdGljYWwgVGhpbmtpbmc8L3RleHQ+PHJlY3QgeD0iMjguMCIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTguMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI1OC4wIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjE8L3RleHQ+PHRleHQgeD0iMTM5LjIiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+Q2xhaW08L3RleHQ+PHBhdGggZD0iTTI1Mi41IDIwOSBIMjY0LjUgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSIyNjguNSIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iMjk4LjUiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iMjk4LjUiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MjwvdGV4dD48dGV4dCB4PSIzNzkuOCIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5FdmlkZW5jZTwvdGV4dD48cGF0aCBkPSJNNDkzLjAgMjA5IEg1MDUuMCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjUwOS4wIiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1MzkuMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI1MzkuMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4zPC90ZXh0Pjx0ZXh0IHg9IjYyMC4yIiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkJpYXM8L3RleHQ+PHBhdGggZD0iTTczMy41IDIwOSBINzQ1LjUgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI3NDkuNSIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNzc5LjUiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNzc5LjUiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI4NjAuOCIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5KdWRnbWVudDwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMzQwIiBmb250LXNpemU9IjE2IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIOKAoiBDb25jZXB0dWFsIGxlYXJuaW5nIGRpYWdyYW08L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "sep-critical-thinking",
+        "openstax-sociology-3e"
+      ]
+    },
+    {
+      "id": "social-institutions",
+      "title": {
+        "fa": "نهادهای اجتماعی",
+        "en": "Social Institutions"
+      },
+      "description": {
+        "fa": "نهادهای پایدار اجتماعی و نقش آن‌ها در سازمان‌دهی نیازها، قواعد، روابط و منابع را معرفی می‌کند.",
+        "en": "Introduces enduring social institutions and their roles in organizing needs, rules, relationships, and resources."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "نهاد اجتماعی مجموعه‌ای پایدار از قواعد، نقش‌ها و الگوهای رفتار برای پاسخ به نیازهای اجتماعی است.",
+          "نهاد با یک سازمان مشخص یکسان نیست؛ نهاد می‌تواند شامل چندین سازمان باشد.",
+          "خانواده، آموزش، اقتصاد، حکومت، قانون، دین و سلامت نمونه‌هایی از نهادهای اجتماعی‌اند.",
+          "نهاد خانواده در مراقبت، تربیت، خویشاوندی و انتقال منابع نقش دارد.",
+          "شکل و کارکرد خانواده در فرهنگ‌ها و دوره‌های تاریخی متفاوت است.",
+          "نهاد آموزش دانش، مهارت‌ها و هنجارهای اجتماعی را منتقل می‌کند.",
+          "مدرسه علاوه بر آموزش رسمی، قواعد همکاری و زمان‌بندی را نیز آموزش می‌دهد.",
+          "نهاد اقتصادی تولید، توزیع و مصرف کالاها و خدمات را سازمان می‌دهد.",
+          "بازار، مالکیت، کار و پول بخشی از سازوکارهای اقتصادی‌اند.",
+          "حکومت و نهادهای سیاسی درباره تصمیم‌های جمعی و توزیع قدرت نقش دارند.",
+          "نظام حقوقی قواعد رسمی و شیوه حل اختلاف را تعیین می‌کند.",
+          "نهادهای سلامت خدمات پیشگیری، مراقبت و درمان را سازمان می‌دهند.",
+          "نهادهای دینی می‌توانند معنا، آیین، اجتماع و کمک متقابل فراهم کنند.",
+          "رسانه‌ها جریان اطلاعات و بخشی از شکل‌گیری افکار عمومی را تحت تأثیر قرار می‌دهند.",
+          "نهادها از نقش‌ها و انتظارات نسبتاً پایدار تشکیل می‌شوند.",
+          "نقش اجتماعی مجموعه انتظاراتی است که به یک جایگاه مربوط می‌شود.",
+          "یک فرد می‌تواند هم‌زمان چند نقش مانند دانش‌آموز، فرزند و عضو گروه داشته باشد.",
+          "تعارض نقش زمانی رخ می‌دهد که انتظارهای دو نقش با هم ناسازگار شوند.",
+          "هنجارها رفتارهای مورد انتظار یا پذیرفته‌شده در یک گروه را مشخص می‌کنند.",
+          "قواعد رسمی در قانون یا آیین‌نامه نوشته می‌شوند.",
+          "هنجارهای غیررسمی از عادت، تعامل و انتظار مشترک شکل می‌گیرند.",
+          "جامعه‌پذیری فرایند یادگیری هنجارها و نقش‌های اجتماعی است.",
+          "خانواده، همسالان، مدرسه و رسانه از عوامل جامعه‌پذیری‌اند.",
+          "جامعه‌پذیری در سراسر زندگی ادامه دارد و محدود به کودکی نیست.",
+          "دیدگاه کارکردگرایی بر نقش هماهنگی و پاسخ‌گویی نهادها به نیازهای جمعی تأکید می‌کند.",
+          "دیدگاه تعارض بررسی می‌کند قدرت و منابع چگونه نابرابر توزیع می‌شوند.",
+          "کنش متقابل نمادین بر معناهایی تمرکز دارد که در تعامل روزمره ساخته می‌شوند.",
+          "هیچ دیدگاه نظری به‌تنهایی همه ابعاد نهادها را توضیح نمی‌دهد.",
+          "کارکرد آشکار هدفی است که سازمان یا نهاد به‌صراحت اعلام می‌کند.",
+          "کارکرد پنهان پیامدی است که ممکن است هدف اصلی اعلام‌شده نباشد.",
+          "نهادها می‌توانند هم فرصت ایجاد کنند و هم نابرابری را بازتولید کنند.",
+          "دسترسی به آموزش، سلامت و عدالت ممکن است میان گروه‌ها متفاوت باشد.",
+          "نهادها در پاسخ به فناوری، اقتصاد، قانون و جنبش‌های اجتماعی تغییر می‌کنند.",
+          "تغییر در یک نهاد می‌تواند بر نهادهای دیگر اثر بگذارد.",
+          "دیجیتالی‌شدن شیوه آموزش، کار، ارتباط و ارائه خدمات را تغییر داده است.",
+          "اعتماد عمومی بر همکاری مردم با نهادها اثر دارد.",
+          "شفافیت و پاسخ‌گویی می‌توانند اعتماد و امکان نظارت را تقویت کنند.",
+          "مطالعه نهادها باید تفاوت قوانین رسمی و رفتار واقعی را بررسی کند.",
+          "پژوهش اجتماعی از داده، مصاحبه و مشاهده برای شناخت نهادها بهره می‌گیرد.",
+          "نهادهای اجتماعی پویا هستند و با شرایط تاریخی و فرهنگی تغییر می‌کنند."
+        ],
+        "en": [
+          "A social institution is a durable set of rules, roles, and behavior patterns organized around social needs.",
+          "An institution is not the same as one particular organization; it can include many organizations.",
+          "Family, education, economy, government, law, religion, and health are examples of social institutions.",
+          "The family institution is involved in care, upbringing, kinship, and resource transfer.",
+          "Family forms and functions vary across cultures and historical periods.",
+          "Education transfers knowledge, skills, and social norms.",
+          "Schools teach cooperation and scheduling in addition to formal subjects.",
+          "Economic institutions organize the production, distribution, and consumption of goods and services.",
+          "Markets, property, labor, and money are parts of economic arrangements.",
+          "Government and political institutions shape collective decisions and the distribution of power.",
+          "Legal systems establish formal rules and processes for resolving disputes.",
+          "Health institutions organize prevention, care, and treatment services.",
+          "Religious institutions can provide meaning, ritual, community, and mutual support.",
+          "Media influence information flows and aspects of public opinion.",
+          "Institutions consist of relatively stable roles and expectations.",
+          "A social role is a set of expectations associated with a social position.",
+          "One person can hold several roles, such as student, child, and group member.",
+          "Role conflict occurs when expectations from two roles are incompatible.",
+          "Norms describe behavior expected or accepted within a group.",
+          "Formal rules are written in laws or regulations.",
+          "Informal norms develop through habits, interaction, and shared expectations.",
+          "Socialization is the process of learning social norms and roles.",
+          "Family, peers, school, and media are agents of socialization.",
+          "Socialization continues throughout life and is not limited to childhood.",
+          "Functionalist perspectives emphasize coordination and the response of institutions to collective needs.",
+          "Conflict perspectives examine how power and resources are unequally distributed.",
+          "Symbolic interactionism focuses on meanings created in everyday interaction.",
+          "No single theoretical perspective explains every dimension of institutions.",
+          "A manifest function is an outcome an institution openly intends.",
+          "A latent function is an outcome that may not be its stated purpose.",
+          "Institutions can create opportunities and also reproduce inequality.",
+          "Access to education, health, and justice may differ among groups.",
+          "Institutions change in response to technology, economics, law, and social movements.",
+          "Change in one institution can affect other institutions.",
+          "Digitalization has changed education, work, communication, and service delivery.",
+          "Public trust affects how people cooperate with institutions.",
+          "Transparency and accountability can strengthen trust and public oversight.",
+          "Institutional study should compare formal rules with actual behavior.",
+          "Social research uses data, interviews, and observation to understand institutions.",
+          "Social institutions are dynamic and change with historical and cultural conditions."
+        ]
+      },
+      "example": {
+        "fa": "برای مطالعه نقش مدرسه، فقط برنامه درسی رسمی را بررسی نمی‌کنیم. زمان‌بندی، قواعد همکاری، رابطه معلم و دانش‌آموز و فرصت‌های نابرابر دسترسی نیز بخشی از عملکرد اجتماعی مدرسه‌اند.",
+        "en": "To study a school’s role, researchers examine more than the formal curriculum. Scheduling, cooperation rules, teacher-student relations, and unequal access are also part of its social functions."
+      },
+      "learningObjectives": {
+        "fa": [
+          "نهاد اجتماعی را از سازمان مشخص تمایز بده.",
+          "چند نهاد اصلی و کارکرد آن‌ها را معرفی کن.",
+          "نقش هنجار، نقش اجتماعی و جامعه‌پذیری را توضیح بده.",
+          "سه دیدگاه نظری جامعه‌شناسی را مقایسه کن.",
+          "کارکرد آشکار و پنهان را با مثال مشخص کن."
+        ],
+        "en": [
+          "Distinguish a social institution from a specific organization.",
+          "Describe major institutions and their functions.",
+          "Explain norms, social roles, and socialization.",
+          "Compare three major sociological perspectives.",
+          "Illustrate manifest and latent functions with examples."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا مدرسه فقط محل انتقال دانش درسی نیست؟",
+          "تعارض نقش در چه شرایطی رخ می‌دهد؟",
+          "دیدگاه تعارض چه پرسشی درباره نهادها مطرح می‌کند؟",
+          "چگونه یک فناوری می‌تواند چند نهاد را هم‌زمان تغییر دهد؟"
+        ],
+        "en": [
+          "Why is a school more than a place for academic instruction?",
+          "Under what conditions does role conflict occur?",
+          "What question does conflict theory ask about institutions?",
+          "How can one technology change several institutions at once?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی نهادهای اجتماعی",
+          "en": "Concept Map: Social Institutions"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی درباره نهادهای اجتماعی و پیوند میان عناصر اصلی آن.",
+          "en": "A conceptual diagram of Social Institutions and relationships among its major elements."
+        },
+        "caption": {
+          "fa": "این نمودار گزیده‌ای از رابطه‌های اصلی نهادهای اجتماعی را خلاصه می‌کند؛ برای جزئیات به متن مقاله رجوع کن.",
+          "en": "This diagram summarizes selected relationships in Social Institutions; consult the article for detail."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIiByb2xlPSJpbWciPjx0aXRsZT5Tb2NpYWwgSW5zdGl0dXRpb25zPC90aXRsZT48ZGVzYz5TdHVkeU1hdGUgRW5jeWNsb3BlZGlhIOKAoiBTb2NpYWwgSW5zdGl0dXRpb25zPC9kZXNjPjxyZWN0IHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgcng9IjI2IiBmaWxsPSIjMDcxNDI2Ii8+PHRleHQgeD0iNTAiIHk9IjcyIiBmb250LXNpemU9IjMxIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+U29jaWFsIEluc3RpdHV0aW9uczwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE3IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIEVuY3ljbG9wZWRpYSDigKIgU29jaWFsIEluc3RpdHV0aW9uczwvdGV4dD48cmVjdCB4PSIyOC4wIiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1OC4wIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjU4LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MTwvdGV4dD48dGV4dCB4PSIxMzkuMiIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5JbnN0aXR1dGlvbjwvdGV4dD48cGF0aCBkPSJNMjUyLjUgMjA5IEgyNjQuNSBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjI2OC41IiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIyOTguNSIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSIyOTguNSIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4yPC90ZXh0Pjx0ZXh0IHg9IjM3OS44IiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlJvbGU8L3RleHQ+PHBhdGggZD0iTTQ5My4wIDIwOSBINTA1LjAgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI1MDkuMCIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTM5LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNTM5LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI2MjAuMiIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5Ob3JtPC90ZXh0PjxwYXRoIGQ9Ik03MzMuNSAyMDkgSDc0NS41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzQ5LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9Ijc3OS41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9Ijc3OS41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjQ8L3RleHQ+PHRleHQgeD0iODYwLjgiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+U29jaWFsaXphdGlvbjwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMzQwIiBmb250LXNpemU9IjE2IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIOKAoiBDb25jZXB0dWFsIGxlYXJuaW5nIGRpYWdyYW08L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-sociology-3e"
+      ]
+    },
+    {
+      "id": "culture-identity",
+      "title": {
+        "fa": "فرهنگ و هویت",
+        "en": "Culture and Identity"
+      },
+      "description": {
+        "fa": "رابطه فرهنگ، زبان، ارزش‌ها، هنجارها و شکل‌گیری هویت فردی و جمعی را بررسی می‌کند.",
+        "en": "Examines the relationships among culture, language, values, norms, and the formation of individual and collective identity."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "فرهنگ مجموعه‌ای از معناها، ارزش‌ها، باورها، هنجارها و شیوه‌های زندگی مشترک است.",
+          "فرهنگ مادی شامل اشیا و فناوری‌هایی است که انسان‌ها تولید و استفاده می‌کنند.",
+          "فرهنگ غیرمادی شامل زبان، نمادها، باورها، ارزش‌ها و قواعد اجتماعی است.",
+          "جامعه گروهی از افراد است که در شبکه‌ای از روابط و نهادها زندگی می‌کنند.",
+          "فرهنگ و جامعه به هم وابسته‌اند، اما مفاهیم یکسانی نیستند.",
+          "ارزش‌ها معیارهایی‌اند که یک گروه آن‌ها را مهم یا مطلوب می‌داند.",
+          "باورها برداشت‌هایی‌اند که افراد یا گروه‌ها درست می‌پندارند.",
+          "هنجارها انتظارهای رفتاری‌اند که تعامل را قابل پیش‌بینی می‌کنند.",
+          "قانون نوعی هنجار رسمی با نهادهای اجرا و ضمانت مشخص است.",
+          "هنجارهای غیررسمی ممکن است با تشویق، انتقاد یا طرد اجتماعی تقویت شوند.",
+          "زبان امکان انتقال دانش و معنا میان نسل‌ها را فراهم می‌کند.",
+          "واژه‌ها و ساختارهای زبانی می‌توانند بر توجه و دسته‌بندی تجربه اثر بگذارند.",
+          "نمادها معناهایی را منتقل می‌کنند که اعضای فرهنگ یاد می‌گیرند.",
+          "آیین‌ها و جشن‌ها حافظه و تعلق جمعی را تقویت می‌کنند.",
+          "هویت پاسخی ثابت و یک‌بعدی به پرسش «من کیستم؟» نیست.",
+          "هویت فردی از تجربه، انتخاب، رابطه و زمینه اجتماعی شکل می‌گیرد.",
+          "هویت جمعی می‌تواند بر زبان، مکان، تاریخ، علایق یا عضویت گروهی تکیه کند.",
+          "افراد ممکن است هم‌زمان به چند گروه و اجتماع تعلق داشته باشند.",
+          "هویت‌ها در طول زندگی و در شرایط تازه بازتعریف می‌شوند.",
+          "جامعه‌پذیری شیوه یادگیری ارزش‌ها و انتظارات فرهنگی را توضیح می‌دهد.",
+          "خانواده و همسالان از نخستین زمینه‌های جامعه‌پذیری‌اند.",
+          "مدرسه، رسانه، محیط کار و نهادهای عمومی نیز در شکل‌گیری هویت نقش دارند.",
+          "خرده‌فرهنگ گروهی است که برخی الگوهای مشترک متمایز درون جامعه گسترده‌تر دارد.",
+          "خرده‌فرهنگ لزوماً در تضاد با فرهنگ غالب نیست.",
+          "قوم‌مداری یعنی ارزیابی فرهنگ‌های دیگر فقط با معیارهای فرهنگ خود.",
+          "نسبی‌گرایی فرهنگی تلاش می‌کند رفتارها را در زمینه فرهنگی خودشان بفهمد.",
+          "فهم زمینه فرهنگی به معنی تأیید بی‌قیدوشرط هر عمل نیست.",
+          "کلیشه‌ها گروه‌های متنوع را به ویژگی‌های ساده و ثابت تقلیل می‌دهند.",
+          "تعمیم درباره یک گروه باید با شواهد و توجه به تفاوت‌های درونی سنجیده شود.",
+          "فرهنگ‌ها ثابت و بسته نیستند و از تماس و تغییر اثر می‌پذیرند.",
+          "مهاجرت، تجارت، رسانه و آموزش از مسیرهای تبادل فرهنگی‌اند.",
+          "جهانی‌شدن می‌تواند هم پیوندهای فرهنگی را گسترش دهد و هم تنش ایجاد کند.",
+          "تغییر فرهنگی گاهی تدریجی و گاهی سریع است.",
+          "قدرت و نابرابری بر اینکه کدام روایت فرهنگی غالب شود اثر می‌گذارند.",
+          "نمایش هویت در فضای دیجیتال می‌تواند با مخاطب و بستر تغییر کند.",
+          "حریم خصوصی و رضایت در انتشار محتوای فرهنگی و شخصی اهمیت دارند.",
+          "میراث فرهنگی می‌تواند مادی مانند بنا و نامادی مانند زبان و آیین باشد.",
+          "حفاظت فرهنگی باید به صدای جوامعی که میراث به آن‌ها تعلق دارد توجه کند.",
+          "شناخت تنوع فرهنگی به گفت‌وگو و همکاری کمک می‌کند.",
+          "تحلیل فرهنگ باید از تحقیر، کلیشه‌سازی و یکسان‌انگاری گروه‌ها پرهیز کند."
+        ],
+        "en": [
+          "Culture is a shared set of meanings, values, beliefs, norms, and ways of life.",
+          "Material culture includes objects and technologies that people produce and use.",
+          "Nonmaterial culture includes language, symbols, beliefs, values, and social rules.",
+          "A society is a group of people living through networks of relationships and institutions.",
+          "Culture and society depend on each other but are not identical concepts.",
+          "Values are standards that a group considers important or desirable.",
+          "Beliefs are ideas that individuals or groups regard as true.",
+          "Norms are behavioral expectations that make interaction more predictable.",
+          "Law is a formal type of norm with defined institutions and enforcement mechanisms.",
+          "Informal norms may be reinforced through approval, criticism, or social exclusion.",
+          "Language enables knowledge and meaning to pass between generations.",
+          "Words and linguistic structures can influence attention and the categorization of experience.",
+          "Symbols convey meanings that members of a culture learn.",
+          "Rituals and celebrations can strengthen shared memory and belonging.",
+          "Identity is not a fixed, one-dimensional answer to “Who am I?”",
+          "Individual identity develops through experience, choice, relationships, and social context.",
+          "Collective identity may draw on language, place, history, interests, or group membership.",
+          "People can belong to several communities and groups at the same time.",
+          "Identities can be redefined across life and in new circumstances.",
+          "Socialization explains how people learn cultural values and expectations.",
+          "Family and peers are among the earliest settings of socialization.",
+          "Schools, media, workplaces, and public institutions also shape identity.",
+          "A subculture is a group with some distinct shared patterns within a wider society.",
+          "A subculture is not necessarily in conflict with the broader culture.",
+          "Ethnocentrism means judging other cultures only by the standards of one's own.",
+          "Cultural relativism tries to understand practices within their cultural context.",
+          "Understanding cultural context does not require unconditional approval of every practice.",
+          "Stereotypes reduce diverse groups to simple and fixed characteristics.",
+          "Generalizations about a group should be checked against evidence and internal diversity.",
+          "Cultures are not closed or static; they are affected by contact and change.",
+          "Migration, trade, media, and education are pathways of cultural exchange.",
+          "Globalization can expand cultural connections and also create tensions.",
+          "Cultural change may be gradual or rapid.",
+          "Power and inequality influence which cultural narratives become dominant.",
+          "Digital self-presentation can change with audience and platform.",
+          "Privacy and consent matter when sharing personal or cultural content.",
+          "Cultural heritage can be material, such as buildings, or intangible, such as language and ritual.",
+          "Cultural preservation should listen to the communities to whom heritage belongs.",
+          "Understanding cultural diversity can support dialogue and cooperation.",
+          "Cultural analysis should avoid demeaning, stereotyping, or treating groups as uniform."
+        ]
+      },
+      "example": {
+        "fa": "در یک جشن محلی، لباس، موسیقی و خوراک جنبه‌های مادی فرهنگ‌اند؛ اما معناهایی که مردم به آن‌ها نسبت می‌دهند، خاطره جمعی و قواعد مشارکت، جنبه‌های غیرمادی فرهنگ را نشان می‌دهند.",
+        "en": "At a local festival, clothing, music, and food are material aspects of culture, while the meanings attached to them, collective memories, and participation rules reveal nonmaterial culture."
+      },
+      "learningObjectives": {
+        "fa": [
+          "فرهنگ مادی و غیرمادی را با مثال مقایسه کن.",
+          "میان ارزش، باور و هنجار تفاوت بگذار.",
+          "نقش جامعه‌پذیری را در شکل‌گیری هویت توضیح بده.",
+          "قوم‌مداری و نسبی‌گرایی فرهنگی را از هم جدا کن.",
+          "از کلیشه‌سازی در تحلیل فرهنگ پرهیز کن."
+        ],
+        "en": [
+          "Compare material and nonmaterial culture with examples.",
+          "Distinguish values, beliefs, and norms.",
+          "Explain socialization in identity formation.",
+          "Differentiate ethnocentrism from cultural relativism.",
+          "Avoid stereotyping in cultural analysis."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا هویت یک ویژگی ثابت و تک‌بعدی نیست؟",
+          "آیا فهم زمینه فرهنگی به معنی تأیید همه رفتارهاست؟",
+          "چگونه جهانی‌شدن بر فرهنگ اثر می‌گذارد؟",
+          "چرا باید به تفاوت‌های درونی هر گروه توجه کرد؟"
+        ],
+        "en": [
+          "Why is identity not a fixed, one-dimensional trait?",
+          "Does understanding cultural context mean approving every practice?",
+          "How does globalization affect culture?",
+          "Why should internal diversity within each group be considered?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی فرهنگ و هویت",
+          "en": "Concept Map: Culture and Identity"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی درباره فرهنگ و هویت و پیوند میان عناصر اصلی آن.",
+          "en": "A conceptual diagram of Culture and Identity and relationships among its major elements."
+        },
+        "caption": {
+          "fa": "این نمودار گزیده‌ای از رابطه‌های اصلی فرهنگ و هویت را خلاصه می‌کند؛ برای جزئیات به متن مقاله رجوع کن.",
+          "en": "This diagram summarizes selected relationships in Culture and Identity; consult the article for detail."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIiByb2xlPSJpbWciPjx0aXRsZT5DdWx0dXJlIGFuZCBJZGVudGl0eTwvdGl0bGU+PGRlc2M+U3R1ZHlNYXRlIEVuY3ljbG9wZWRpYSDigKIgQ3VsdHVyZSBhbmQgSWRlbnRpdHk8L2Rlc2M+PHJlY3Qgd2lkdGg9IjEwMDAiIGhlaWdodD0iMzkwIiByeD0iMjYiIGZpbGw9IiMwNzE0MjYiLz48dGV4dCB4PSI1MCIgeT0iNzIiIGZvbnQtc2l6ZT0iMzEiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5DdWx0dXJlIGFuZCBJZGVudGl0eTwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE3IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIEVuY3ljbG9wZWRpYSDigKIgQ3VsdHVyZSBhbmQgSWRlbnRpdHk8L3RleHQ+PHJlY3QgeD0iMjguMCIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTguMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI1OC4wIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjE8L3RleHQ+PHRleHQgeD0iMTM5LjIiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+VmFsdWVzPC90ZXh0PjxwYXRoIGQ9Ik0yNTIuNSAyMDkgSDI2NC41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjY4LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjI5OC41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjI5OC41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzc5LjgiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+U3ltYm9sczwvdGV4dD48cGF0aCBkPSJNNDkzLjAgMjA5IEg1MDUuMCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjUwOS4wIiB5PSIxNTAiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1MzkuMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI1MzkuMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4zPC90ZXh0Pjx0ZXh0IHg9IjYyMC4yIiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPklkZW50aXR5PC90ZXh0PjxwYXRoIGQ9Ik03MzMuNSAyMDkgSDc0NS41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzQ5LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9Ijc3OS41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9Ijc3OS41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjQ8L3RleHQ+PHRleHQgeD0iODYwLjgiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+RXhjaGFuZ2U8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjM0MCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSDigKIgQ29uY2VwdHVhbCBsZWFybmluZyBkaWFncmFtPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-sociology-3e"
+      ]
+    },
+    {
+      "id": "psychology-research-methods",
+      "title": {
+        "fa": "روش‌های پژوهش در روان‌شناسی",
+        "en": "Research Methods in Psychology"
+      },
+      "description": {
+        "fa": "روش‌های مشاهده، آزمایش، همبستگی و سنجش در روان‌شناسی و اصول اخلاقی پژوهش با انسان را معرفی می‌کند.",
+        "en": "Introduces observation, experiments, correlational designs, measurement, and ethical principles in psychological research with people."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "روان‌شناسی علمی رفتار و فرایندهای ذهنی را با روش‌های نظام‌مند مطالعه می‌کند.",
+          "پژوهش روان‌شناختی با پرسش مشخص و قابل بررسی آغاز می‌شود.",
+          "مرور پژوهش‌های پیشین به تعیین شکاف دانش و طراحی مطالعه کمک می‌کند.",
+          "فرضیه پیش‌بینی مشخصی است که می‌توان آن را با داده آزمود.",
+          "مفهوم نظری باید برای اندازه‌گیری به تعریف عملیاتی تبدیل شود.",
+          "تعریف عملیاتی مشخص می‌کند یک متغیر چگونه مشاهده یا سنجیده می‌شود.",
+          "مشاهده طبیعی رفتار را در محیط معمول ثبت می‌کند.",
+          "مشاهده طبیعی می‌تواند واقع‌گرایانه باشد، اما کنترل متغیرها در آن دشوار است.",
+          "مطالعه موردی یک فرد، گروه یا رویداد را با جزئیات بررسی می‌کند.",
+          "مطالعه موردی می‌تواند اطلاعات عمیق بدهد، اما تعمیم آن محدود است.",
+          "پیمایش از پرسش‌نامه یا مصاحبه برای گردآوری پاسخ‌ها استفاده می‌کند.",
+          "صورت‌بندی سؤال می‌تواند بر پاسخ و دقت داده اثر بگذارد.",
+          "نمونه‌گیری باید با جمعیتی که پژوهش درباره آن ادعا می‌کند ارتباط داشته باشد.",
+          "نمونه در دسترس ممکن است از نظر سن، تجربه یا شرایط اجتماعی سوگیری داشته باشد.",
+          "مطالعه همبستگی رابطه میان متغیرها را بررسی می‌کند.",
+          "همبستگی مثبت یعنی دو متغیر تمایل دارند در یک جهت تغییر کنند.",
+          "همبستگی منفی یعنی افزایش یک متغیر با کاهش دیگری همراه است.",
+          "همبستگی صفر یا ضعیف نبود هر نوع رابطه پیچیده را ثابت نمی‌کند.",
+          "پژوهش همبستگی به‌تنهایی علت و معلول را تعیین نمی‌کند.",
+          "در آزمایش، پژوهشگر متغیر مستقل را دست‌کاری و پیامد را اندازه‌گیری می‌کند.",
+          "گروه مقایسه می‌تواند کمک کند اثر مداخله از تغییرهای دیگر جدا شود.",
+          "گمارش تصادفی در شرایط مناسب تفاوت‌های اولیه گروه‌ها را کاهش می‌دهد.",
+          "کور‌سازی می‌تواند انتظار پژوهشگر یا شرکت‌کننده را کمتر بر نتیجه اثر دهد.",
+          "آزمایش کنترل‌شده همیشه برای هر پرسش انسانی یا اخلاقاً امکان‌پذیر نیست.",
+          "مطالعات طولی افراد یا گروه‌ها را در زمان دنبال می‌کنند.",
+          "مطالعات مقطعی در یک بازه زمانی مشخص داده گردآوری می‌کنند.",
+          "هر روش پرسش‌هایی را پاسخ می‌دهد و محدودیت‌هایی دارد.",
+          "پایایی به ثبات یا سازگاری اندازه‌گیری اشاره می‌کند.",
+          "روایی نشان می‌دهد ابزار تا چه حد سازه موردنظر را می‌سنجد.",
+          "اندازه‌گیری پایا لزوماً روایی بالا ندارد.",
+          "همبستگی در داده‌های بزرگ نیز ممکن است به دلیل متغیر مخدوش‌گر باشد.",
+          "تحلیل آماری باید همراه با اندازه اثر و عدم قطعیت تفسیر شود.",
+          "معناداری آماری به‌تنهایی اهمیت عملی یا نظری را نشان نمی‌دهد.",
+          "پیش‌ثبت طرح پژوهش می‌تواند از تغییر گزینشی فرضیه پس از مشاهده داده بکاهد.",
+          "تکرار پژوهش در نمونه و شرایط تازه به ارزیابی پایداری نتیجه کمک می‌کند.",
+          "رضایت آگاهانه باید هدف، روش و خطرهای قابل پیش‌بینی را توضیح دهد.",
+          "شرکت‌کنندگان باید در چارچوب اخلاقی بتوانند از مطالعه خارج شوند.",
+          "حریم خصوصی و محرمانگی داده‌های شرکت‌کنندگان باید محافظت شود.",
+          "پژوهش باید خطر را به حداقل برساند و از آسیب غیرضروری پرهیز کند.",
+          "نتایج پژوهش باید با محدودیت نمونه، روش و اندازه‌گیری گزارش شوند."
+        ],
+        "en": [
+          "Psychology scientifically studies behavior and mental processes through systematic methods.",
+          "Psychological research begins with a focused and testable question.",
+          "Reviewing previous studies helps identify knowledge gaps and guide study design.",
+          "A hypothesis is a specific prediction that can be tested with data.",
+          "A theoretical concept must be operationalized for measurement.",
+          "An operational definition specifies how a variable will be observed or measured.",
+          "Naturalistic observation records behavior in its usual setting.",
+          "It can be realistic, but controlling variables is difficult.",
+          "A case study examines one person, group, or event in depth.",
+          "It can provide rich information, but generalization is limited.",
+          "A survey uses questionnaires or interviews to collect responses.",
+          "Question wording can influence responses and data quality.",
+          "Sampling should relate to the population about which a study makes claims.",
+          "A convenience sample may be biased by age, experience, or social conditions.",
+          "Correlational research examines relationships between variables.",
+          "A positive correlation means two variables tend to change in the same direction.",
+          "A negative correlation means an increase in one accompanies a decrease in the other.",
+          "A zero or weak correlation does not prove that every complex relationship is absent.",
+          "Correlational research alone cannot establish cause and effect.",
+          "In an experiment, researchers manipulate an independent variable and measure an outcome.",
+          "A comparison group can help separate an intervention effect from other changes.",
+          "Random assignment can reduce initial differences between groups when appropriate.",
+          "Blinding can reduce the influence of researcher or participant expectations.",
+          "Controlled experiments are not feasible or ethical for every human question.",
+          "Longitudinal studies follow people or groups over time.",
+          "Cross-sectional studies collect data within a particular time window.",
+          "Each method answers some questions and has limitations.",
+          "Reliability concerns the consistency or stability of measurement.",
+          "Validity concerns whether a measure assesses the intended construct.",
+          "A reliable measure is not necessarily highly valid.",
+          "Even large datasets can show correlations caused by confounding variables.",
+          "Statistical analysis should be interpreted with effect sizes and uncertainty.",
+          "Statistical significance alone does not establish practical or theoretical importance.",
+          "Study preregistration can reduce selective changes to hypotheses after data are seen.",
+          "Replication in new samples and settings helps assess the robustness of a finding.",
+          "Informed consent should explain purpose, procedures, and foreseeable risks.",
+          "Participants should be able to withdraw within the ethical framework.",
+          "Participants' privacy and data confidentiality must be protected.",
+          "Research should minimize risk and avoid unnecessary harm.",
+          "Findings should report limitations in sampling, methods, and measurement."
+        ]
+      },
+      "example": {
+        "fa": "اگر پژوهشی نشان دهد دانش‌آموزانی که بیشتر مطالعه می‌کنند نمره بالاتری دارند، هنوز نمی‌توان گفت صرفاً مطالعه بیشتر علت نمره بالاتر است. دانش پیشین، کیفیت آموزش، خواب و متغیرهای دیگر نیز ممکن است نقش داشته باشند.",
+        "en": "If a study finds that students who study more receive higher scores, it does not yet prove that more study alone caused the higher scores. Prior knowledge, teaching quality, sleep, and other variables may also matter."
+      },
+      "learningObjectives": {
+        "fa": [
+          "میان مطالعه موردی، پیمایش، همبستگی و آزمایش تفاوت بگذار.",
+          "فرضیه و تعریف عملیاتی را توضیح بده.",
+          "پایایی و روایی اندازه‌گیری را مقایسه کن.",
+          "محدودیت استنباط علّی از همبستگی را شرح بده.",
+          "اصول رضایت آگاهانه و محرمانگی را بیان کن."
+        ],
+        "en": [
+          "Distinguish case studies, surveys, correlational studies, and experiments.",
+          "Explain hypotheses and operational definitions.",
+          "Compare reliability and validity of measurement.",
+          "Explain the limits of causal inference from correlation.",
+          "State principles of informed consent and confidentiality."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا همبستگی علت را ثابت نمی‌کند؟",
+          "نمونه در دسترس چه محدودیتی دارد؟",
+          "معناداری آماری با اهمیت عملی چه تفاوتی دارد؟",
+          "چرا رضایت آگاهانه در پژوهش انسانی ضروری است؟"
+        ],
+        "en": [
+          "Why does correlation not prove causation?",
+          "What limitation does a convenience sample have?",
+          "How does statistical significance differ from practical importance?",
+          "Why is informed consent essential in human research?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی روش‌های پژوهش در روان‌شناسی",
+          "en": "Concept Map: Research Methods in Psychology"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی درباره روش‌های پژوهش در روان‌شناسی و پیوند میان عناصر اصلی آن.",
+          "en": "A conceptual diagram of Research Methods in Psychology and relationships among its major elements."
+        },
+        "caption": {
+          "fa": "این نمودار گزیده‌ای از رابطه‌های اصلی روش‌های پژوهش در روان‌شناسی را خلاصه می‌کند؛ برای جزئیات به متن مقاله رجوع کن.",
+          "en": "This diagram summarizes selected relationships in Research Methods in Psychology; consult the article for detail."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIiByb2xlPSJpbWciPjx0aXRsZT5SZXNlYXJjaCBNZXRob2RzIGluIFBzeWNob2xvZ3k8L3RpdGxlPjxkZXNjPlN0dWR5TWF0ZSBFbmN5Y2xvcGVkaWEg4oCiIFJlc2VhcmNoIE1ldGhvZHMgaW4gUHN5Y2hvbG9neTwvZGVzYz48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzMSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPlJlc2VhcmNoIE1ldGhvZHMgaW4gUHN5Y2hvbG9neTwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE3IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIEVuY3ljbG9wZWRpYSDigKIgUmVzZWFyY2ggTWV0aG9kcyBpbiBQc3ljaG9sb2d5PC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjU4LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNTguMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjEzOS4yIiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlF1ZXN0aW9uPC90ZXh0PjxwYXRoIGQ9Ik0yNTIuNSAyMDkgSDI2NC41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjY4LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjI5OC41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjI5OC41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzc5LjgiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+TWVhc3VyZW1lbnQ8L3RleHQ+PHBhdGggZD0iTTQ5My4wIDIwOSBINTA1LjAgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI1MDkuMCIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTM5LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNTM5LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI2MjAuMiIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5EZXNpZ248L3RleHQ+PHBhdGggZD0iTTczMy41IDIwOSBINzQ1LjUgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI3NDkuNSIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNzc5LjUiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNzc5LjUiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI4NjAuOCIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5FdGhpY3M8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjM0MCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSDigKIgQ29uY2VwdHVhbCBsZWFybmluZyBkaWFncmFtPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-psychology-2e",
+        "openstax-sociology-3e"
+      ]
+    },
+    {
+      "id": "political-systems",
+      "title": {
+        "fa": "مقدمه‌ای بر نظام‌های سیاسی",
+        "en": "Introduction to Political Systems"
+      },
+      "description": {
+        "fa": "مفاهیم دولت، قانون اساسی، نهادهای حکومتی، توزیع قدرت و مشارکت سیاسی را به‌صورت تطبیقی معرفی می‌کند.",
+        "en": "Introduces the state, constitutions, governing institutions, distribution of power, and political participation through a comparative lens."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "نظام سیاسی مجموعه نهادها، قواعد و روابطی است که تصمیم‌های الزام‌آور جمعی را شکل می‌دهد.",
+          "دولت معمولاً به ساختاری پایدار با جمعیت، قلمرو، نهادهای عمومی و اقتدار سیاسی اشاره دارد.",
+          "حکومت گروهی از نهادها و مقام‌هاست که در یک زمان امور عمومی را اداره می‌کنند.",
+          "رژیم سیاسی قواعد و شیوه‌های اصلی دسترسی به قدرت و اعمال آن را توصیف می‌کند.",
+          "مفهوم حاکمیت به اقتدار نهایی در قلمرو سیاسی مربوط است.",
+          "قانون اساسی چارچوب بنیادی نهادها، اختیارات و حقوق را تعیین می‌کند.",
+          "قانون اساسی ممکن است در یک سند مکتوب یا مجموعه‌ای از قواعد و رویه‌ها شکل بگیرد.",
+          "تفکیک قوا اختیارات عمومی را میان شاخه‌های حکومتی تقسیم می‌کند.",
+          "قوه مقننه قانون‌گذاری و نظارت را بر عهده دارد.",
+          "قوه مجریه سیاست‌ها و قوانین را اجرا می‌کند.",
+          "قوه قضاییه اختلاف‌ها و مسائل حقوقی را بر اساس قواعد قانونی بررسی می‌کند.",
+          "استقلال قضایی برای داوری بی‌طرفانه اهمیت دارد.",
+          "نظام ریاستی و پارلمانی دو الگوی رایج سازمان‌دهی قوه مجریه‌اند.",
+          "در نظام ریاستی، رئیس‌جمهور معمولاً جدا از پارلمان انتخاب می‌شود و دوره مشخص دارد.",
+          "در نظام پارلمانی، دولت معمولاً از حمایت اکثریت یا ائتلاف پارلمان برخوردار است.",
+          "نظام نیمه‌ریاستی برخی ویژگی‌های هر دو الگو را ترکیب می‌کند.",
+          "در عمل، احزاب، عرف سیاسی و توازن قدرت بر کارکرد نهادها اثر می‌گذارند.",
+          "دولت واحد بخش عمده اقتدار قانون‌گذاری را در سطح ملی متمرکز می‌کند.",
+          "نظام فدرال اختیارات را میان سطح ملی و واحدهای منطقه‌ای تقسیم می‌کند.",
+          "فدرالیسم می‌تواند خودمختاری منطقه‌ای را با نهادهای مشترک ترکیب کند.",
+          "انتخابات یکی از روش‌های انتخاب نمایندگان یا مقام‌های عمومی است.",
+          "نظام انتخاباتی قواعد تبدیل رأی به کرسی را مشخص می‌کند.",
+          "نظام اکثریتی و تناسبی دو خانواده کلی از نظام‌های انتخاباتی‌اند.",
+          "هر نظام انتخاباتی مزایا و محدودیت‌هایی برای نمایندگی و تشکیل حکومت دارد.",
+          "احزاب سیاسی سازمان‌هایی‌اند که برنامه و نامزد برای رقابت بر سر قدرت ارائه می‌کنند.",
+          "نظام حزبی می‌تواند تک‌حزبی، دوحزبی یا چندحزبی باشد، اما طبقه‌بندی‌ها به زمینه بستگی دارند.",
+          "ائتلاف‌ها در نظام‌های چندحزبی می‌توانند برای تشکیل دولت لازم باشند.",
+          "جامعه مدنی شامل انجمن‌ها و گروه‌هایی است که مستقل از نهادهای اصلی حکومت فعالیت می‌کنند.",
+          "رسانه آزاد و دسترسی به اطلاعات برای آگاهی عمومی و نظارت اهمیت دارند.",
+          "مشارکت سیاسی فراتر از رأی‌دادن است و می‌تواند شامل گفت‌وگو و فعالیت مدنی باشد.",
+          "حاکمیت قانون به اعمال قواعد عمومی و محدودیت قدرت بر اساس قانون اشاره دارد.",
+          "حقوق بنیادین باید در قوانین و رویه‌های نهادی قابل حمایت باشند.",
+          "پاسخ‌گویی یعنی مقام‌ها باید درباره تصمیم‌ها توضیح دهند و در برابر تخلف مسئول باشند.",
+          "شفافیت دسترسی به اطلاعات تصمیم‌گیری و منابع عمومی را تقویت می‌کند.",
+          "نظام‌های سیاسی در عمل با شاخص‌های متعددی مانند رقابت، مشارکت و محدودیت قدرت سنجیده می‌شوند.",
+          "دموکراسی فقط برگزاری انتخابات نیست و به حقوق، رقابت و امکان پاسخ‌گویی نیز نیاز دارد.",
+          "اقتدارگرایی با محدودیت جدی رقابت سیاسی و تمرکز قدرت شناخته می‌شود.",
+          "طبقه‌بندی کشورها باید بر داده و معیار روشن تکیه کند و از برچسب‌زنی ساده پرهیز کند.",
+          "نهادهای سیاسی در بستر تاریخ، فرهنگ، اقتصاد و منازعات اجتماعی شکل می‌گیرند.",
+          "هیچ الگوی حکومتی بدون توجه به زمینه و عملکرد واقعی آن به‌درستی ارزیابی نمی‌شود.؛ مطالعه تطبیقی نظام‌ها برای فهم توزیع قدرت و کیفیت نهادها به کار می‌رود."
+        ],
+        "en": [
+          "A political system is a set of institutions, rules, and relationships that shape binding collective decisions.",
+          "The state generally refers to a durable structure with a population, territory, public institutions, and political authority.",
+          "Government refers to the institutions and officials administering public affairs at a given time.",
+          "A political regime describes core rules and practices for gaining and exercising power.",
+          "Sovereignty concerns ultimate authority within a political territory.",
+          "A constitution establishes a basic framework for institutions, powers, and rights.",
+          "A constitution may exist in one written document or in a collection of rules and practices.",
+          "Separation of powers distributes public authority among branches of government.",
+          "The legislature makes laws and conducts oversight.",
+          "The executive implements policies and laws.",
+          "The judiciary resolves legal disputes under established rules.",
+          "Judicial independence matters for impartial adjudication.",
+          "Presidential and parliamentary systems are common ways to organize the executive.",
+          "In a presidential system, the president is usually elected separately from the legislature and serves a defined term.",
+          "In a parliamentary system, the government usually depends on the support of a parliamentary majority or coalition.",
+          "A semi-presidential system combines some features of both arrangements.",
+          "In practice, parties, political conventions, and power balances affect institutional operation.",
+          "A unitary state concentrates most legislative authority at the national level.",
+          "A federal system divides powers between national and regional units.",
+          "Federalism can combine regional autonomy with shared institutions.",
+          "Elections are one method for selecting representatives or public officials.",
+          "An electoral system specifies how votes are translated into seats.",
+          "Majoritarian and proportional systems are two broad families of electoral rules.",
+          "Each electoral system has advantages and limitations for representation and government formation.",
+          "Political parties organize programs and candidates to compete for public power.",
+          "Party systems may be one-party, two-party, or multiparty, depending on context and classification.",
+          "Coalitions may be needed to form governments in multiparty systems.",
+          "Civil society includes associations and groups operating independently of core state institutions.",
+          "Free media and access to information matter for public awareness and oversight.",
+          "Political participation goes beyond voting and can include deliberation and civic activity.",
+          "The rule of law concerns the application of public rules and legal limits on power.",
+          "Fundamental rights need protection through law and institutional practice.",
+          "Accountability means officials must explain decisions and answer for misconduct.",
+          "Transparency improves access to information about decisions and public resources.",
+          "Political systems are assessed through multiple indicators such as competition, participation, and limits on power.",
+          "Democracy involves more than elections; it also requires rights, competition, and accountability.",
+          "Authoritarianism is associated with serious limits on political competition and concentrated power.",
+          "Country classifications should use clear criteria and avoid simplistic labeling.",
+          "Political institutions develop within historical, cultural, economic, and social contexts.",
+          "No model of government can be evaluated properly without considering context and actual performance.; Comparative analysis helps explain the distribution of power and the quality of institutions."
+        ]
+      },
+      "example": {
+        "fa": "برای مقایسه دو نظام سیاسی، فقط عنوان «ریاستی» یا «پارلمانی» کافی نیست. باید شیوه انتخاب دولت، رابطه آن با مجلس، استقلال دادگاه‌ها، ساختار احزاب، حقوق شهروندان و عملکرد واقعی نهادها را هم بررسی کرد.",
+        "en": "To compare two political systems, labels such as “presidential” or “parliamentary” are not enough. One should also examine how governments are selected, their relation to the legislature, judicial independence, party structures, citizens’ rights, and institutional practice."
+      },
+      "learningObjectives": {
+        "fa": [
+          "دولت، حکومت و رژیم سیاسی را از هم تمایز بده.",
+          "نقش سه قوه را توضیح بده.",
+          "نظام ریاستی و پارلمانی را مقایسه کن.",
+          "میان دولت واحد و فدرال تفاوت بگذار.",
+          "اهمیت حاکمیت قانون، پاسخ‌گویی و مشارکت را بیان کن."
+        ],
+        "en": [
+          "Distinguish the state, government, and political regime.",
+          "Explain the roles of the three branches.",
+          "Compare presidential and parliamentary systems.",
+          "Differentiate unitary and federal states.",
+          "Explain the importance of rule of law, accountability, and participation."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا انتخابات به‌تنهایی برای تعریف دموکراسی کافی نیست؟",
+          "چه عواملی بر عملکرد واقعی نظام ریاستی یا پارلمانی اثر می‌گذارند؟",
+          "فدرالیسم چگونه اختیارات را توزیع می‌کند؟",
+          "شفافیت و پاسخ‌گویی چه نسبتی با اعتماد عمومی دارند؟"
+        ],
+        "en": [
+          "Why are elections alone insufficient to define democracy?",
+          "What factors influence the actual operation of presidential or parliamentary systems?",
+          "How does federalism distribute authority?",
+          "How are transparency and accountability related to public trust?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی مقدمه‌ای بر نظام‌های سیاسی",
+          "en": "Concept Map: Introduction to Political Systems"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی درباره مقدمه‌ای بر نظام‌های سیاسی و پیوند میان عناصر اصلی آن.",
+          "en": "A conceptual diagram of Introduction to Political Systems and relationships among its major elements."
+        },
+        "caption": {
+          "fa": "این نمودار گزیده‌ای از رابطه‌های اصلی مقدمه‌ای بر نظام‌های سیاسی را خلاصه می‌کند؛ برای جزئیات به متن مقاله رجوع کن.",
+          "en": "This diagram summarizes selected relationships in Introduction to Political Systems; consult the article for detail."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIiByb2xlPSJpbWciPjx0aXRsZT5JbnRyb2R1Y3Rpb24gdG8gUG9saXRpY2FsIFN5c3RlbXM8L3RpdGxlPjxkZXNjPlN0dWR5TWF0ZSBFbmN5Y2xvcGVkaWEg4oCiIEludHJvZHVjdGlvbiB0byBQb2xpdGljYWwgU3lzdGVtczwvZGVzYz48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzMSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkludHJvZHVjdGlvbiB0byBQb2xpdGljYWwgU3lzdGVtczwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE3IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIEVuY3ljbG9wZWRpYSDigKIgSW50cm9kdWN0aW9uIHRvIFBvbGl0aWNhbCBTeXN0ZW1zPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjU4LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNTguMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjEzOS4yIiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlN0YXRlPC90ZXh0PjxwYXRoIGQ9Ik0yNTIuNSAyMDkgSDI2NC41IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjY4LjUiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjI5OC41IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjI5OC41IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzc5LjgiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+Q29uc3RpdHV0aW9uPC90ZXh0PjxwYXRoIGQ9Ik00OTMuMCAyMDkgSDUwNS4wIG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNTA5LjAiIHk9IjE1MCIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjUzOS4wIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjUzOS4wIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjM8L3RleHQ+PHRleHQgeD0iNjIwLjIiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+QnJhbmNoZXM8L3RleHQ+PHBhdGggZD0iTTczMy41IDIwOSBINzQ1LjUgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI3NDkuNSIgeT0iMTUwIiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNzc5LjUiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNzc5LjUiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI4NjAuOCIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5QYXJ0aWNpcGF0aW9uPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIzNDAiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5TdHVkeU1hdGUg4oCiIENvbmNlcHR1YWwgbGVhcm5pbmcgZGlhZ3JhbTwvdGV4dD48L3N2Zz4=",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "international-idea-constitution",
+        "international-idea-primers"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "apa-philosophy-guide",
+      "authors": "American Philosophical Association",
+      "year": 2024,
+      "title": "Philosophy: A Brief Guide for Undergraduates",
+      "type": "Disciplinary guide",
+      "publisher": "American Philosophical Association",
+      "url": "https://www.apaonline.org/general/custom.asp?page=undergraduates",
+      "supports": [
+        "what is philosophy",
+        "philosophical subfields",
+        "logic",
+        "ethics",
+        "epistemology",
+        "metaphysics"
+      ]
+    },
+    {
+      "id": "sep-classical-logic",
+      "authors": "Stanford Encyclopedia of Philosophy",
+      "year": 2026,
+      "title": "Classical Logic",
+      "type": "Scholarly encyclopedia entry",
+      "publisher": "Metaphysics Research Lab, Stanford University",
+      "url": "https://plato.stanford.edu/entries/logic-classical/",
+      "supports": [
+        "formal logic",
+        "validity",
+        "deduction",
+        "semantics",
+        "proof"
+      ]
+    },
+    {
+      "id": "sep-informal-logic",
+      "authors": "Stanford Encyclopedia of Philosophy",
+      "year": 2026,
+      "title": "Informal Logic",
+      "type": "Scholarly encyclopedia entry",
+      "publisher": "Metaphysics Research Lab, Stanford University",
+      "url": "https://plato.stanford.edu/entries/logic-informal/",
+      "supports": [
+        "informal logic",
+        "argument analysis",
+        "fallacies",
+        "evidence",
+        "real-life reasoning"
+      ]
+    },
+    {
+      "id": "sep-moral-theory",
+      "authors": "Stanford Encyclopedia of Philosophy",
+      "year": 2022,
+      "title": "Moral Theory",
+      "type": "Scholarly encyclopedia entry",
+      "publisher": "Metaphysics Research Lab, Stanford University",
+      "url": "https://plato.stanford.edu/entries/moral-theory/",
+      "supports": [
+        "normative ethics",
+        "consequentialism",
+        "deontology",
+        "virtue ethics"
+      ]
+    },
+    {
+      "id": "sep-critical-thinking",
+      "authors": "Stanford Encyclopedia of Philosophy",
+      "year": 2022,
+      "title": "Critical Thinking",
+      "type": "Scholarly encyclopedia entry",
+      "publisher": "Metaphysics Research Lab, Stanford University",
+      "url": "https://plato.stanford.edu/entries/critical-thinking/",
+      "supports": [
+        "critical thinking",
+        "reasoning dispositions",
+        "evidence evaluation",
+        "educational thinking"
+      ]
+    },
+    {
+      "id": "openstax-sociology-3e",
+      "authors": "Tanya Golash-Boza et al.",
+      "year": 2021,
+      "title": "Introduction to Sociology 3e",
+      "type": "Open textbook",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/details/books/introduction-sociology-3e",
+      "supports": [
+        "social institutions",
+        "society",
+        "culture",
+        "identity",
+        "socialization",
+        "research methods"
+      ]
+    },
+    {
+      "id": "openstax-psychology-2e",
+      "authors": "Rose M. Spielman, William J. Jenkins, and Marilyn D. Lovett",
+      "year": 2020,
+      "title": "Psychology 2e",
+      "type": "Open textbook",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/details/books/psychology-2e",
+      "supports": [
+        "psychology research methods",
+        "experiments",
+        "correlation",
+        "sampling",
+        "ethics"
+      ]
+    },
+    {
+      "id": "international-idea-constitution",
+      "authors": "International IDEA",
+      "year": 2011,
+      "title": "A Practical Guide to Constitution Building",
+      "type": "Constitution-building guide",
+      "publisher": "International Institute for Democracy and Electoral Assistance",
+      "url": "https://www.idea.int/sites/default/files/publications/chapters/practical-guide-to-constitution-building/a-practical-guide-to-constitution-building-chapter-4.pdf",
+      "supports": [
+        "political systems",
+        "executive design",
+        "parliamentary systems",
+        "presidential systems",
+        "separation of powers"
+      ]
+    },
+    {
+      "id": "international-idea-primers",
+      "authors": "International IDEA",
+      "year": 2024,
+      "title": "Constitution-Building Primers",
+      "type": "Public institutional resource",
+      "publisher": "International Institute for Democracy and Electoral Assistance",
+      "url": "https://constitutionnet.org/primers",
+      "supports": [
+        "constitutions",
+        "federalism",
+        "legislatures",
+        "government formation",
+        "political institutions"
+      ]
+    }
+  ],
+  "editorialNotes": {
+    "fa": [
+      "این فایل دسته نهم دانشنامه عمومی و مطابق شناسه رسمی humanities-philosophy و هشت شناسه موضوعی نقشه راه تدوین شده است.",
+      "هر مقاله دقیقاً ۴۰ واحد محتوایی فارسی و ۴۰ واحد انگلیسی دارد و محتوای دو زبان از نظر مفهومی هم‌ارز است.",
+      "مباحث فلسفی و اخلاقی به‌صورت معرفی دیدگاه‌ها و استدلال‌ها نوشته شده‌اند و یک موضع سیاسی یا اخلاقی خاص را تبلیغ نمی‌کنند.",
+      "مقاله روش‌های پژوهش روان‌شناسی بر روش‌شناسی آموزشی و اصول اخلاقی پژوهش با انسان تمرکز دارد و جایگزین آموزش تخصصی یا ارزیابی بالینی نیست.",
+      "نمودارهای SVG درون JSON جاسازی شده‌اند و فایل تصویری جداگانه لازم نیست."
+    ],
+    "en": [
+      "This is the ninth general encyclopedia category and follows the official humanities-philosophy identifier and eight roadmap topic IDs.",
+      "Each article contains exactly 40 Persian and 40 English content units with conceptual equivalence across languages.",
+      "Philosophical and ethical topics introduce viewpoints and arguments without promoting a particular political or moral position.",
+      "The psychology research methods article focuses on educational methodology and ethics in human research; it is not specialist training or clinical assessment.",
+      "SVG diagrams are embedded in the JSON, so no separate image files are required."
+    ]
+  }
+}
