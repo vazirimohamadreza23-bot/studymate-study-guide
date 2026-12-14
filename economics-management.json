@@ -1,0 +1,1375 @@
+{
+  "schemaVersion": "1.0.0",
+  "packId": "economics-management-v1",
+  "categoryId": "economics-management",
+  "category": {
+    "title": {
+      "fa": "اقتصاد و مدیریت",
+      "en": "Economics & Management"
+    },
+    "description": {
+      "fa": "مفاهیم پایه اقتصاد، بازارها، تورم، رشد، سواد مالی، مدل‌های کسب‌وکار و مدیریت پروژه برای فهم تصمیم‌گیری اقتصادی و سازمانی.",
+      "en": "Foundations of economics, markets, inflation, growth, financial literacy, business models, and project management for understanding economic and organizational decisions."
+    },
+    "icon": "📊"
+  },
+  "editorialStandard": {
+    "contentLanguages": [
+      "fa",
+      "en"
+    ],
+    "unitsPerArticlePerLanguage": 40,
+    "articlePurpose": {
+      "fa": "آشنایی میان‌رشته‌ای و ساختن بنیان مفهومی؛ نه جایگزین آموزش تخصصی یا مشاوره مالی.",
+      "en": "Interdisciplinary orientation and conceptual foundations; not a substitute for specialist instruction or financial advice."
+    },
+    "contentPrinciples": [
+      "evidence-informed",
+      "original-paraphrase",
+      "conceptual-accuracy",
+      "limitations-explicit",
+      "bilingual-equivalence"
+    ]
+  },
+  "articles": [
+    {
+      "id": "scarcity-opportunity-cost",
+      "title": {
+        "fa": "اقتصاد از مسئله‌ای آغاز می‌شود که منابع در مقایسه با خواسته‌ها محدودند. || کمیابی به معنای نبود مطلق یک کالا نیست؛ یعنی مقدار در دسترس برای همه کاربردهای مطلوب کافی نیست.\nزمان، درآمد، نیروی کار، زمین و مواد اولیه نمونه‌هایی از منابع محدود هستند. || حتی فردی با درآمد زیاد نیز با محدودیت زمان و توجه روبه‌رو است.\nخواسته‌های انسان می‌توانند گسترده باشند، اما منابع و فرصت‌های تولید محدودند. || همین فاصله میان خواسته‌ها و منابع، ضرورت انتخاب را ایجاد می‌کند.\nانتخاب اقتصادی یعنی گزینش یک گزینه از میان چند امکان رقیب. || تصمیم‌گیرنده باید پیامدهای گزینه انتخاب‌شده و گزینه‌های کنارگذاشته‌شده را بسنجد.\nهزینه فرصت ارزش بهترین گزینه‌ای است که با انتخاب فعلی از دست می‌رود. || هزینه فرصت لزوماً پولی نیست و می‌تواند زمان، تجربه یا منفعت ازدست‌رفته باشد.\nهزینه فرصت با مجموع همه گزینه‌های کنارگذاشته‌شده یکسان نیست. || در تعریف استاندارد، فقط ارزش بهترین گزینه جایگزین در نظر گرفته می‌شود.\nبرای سنجش هزینه فرصت باید گزینه‌های واقعاً در دسترس را مشخص کرد. || گزینه‌ای که امکان انتخاب آن وجود نداشته باشد، جایگزین معناداری برای تصمیم نیست.\nهزینه آشکار معمولاً پرداخت پولی مستقیم مانند اجاره یا دستمزد است. || هزینه ضمنی ارزش منابعی است که مالک در کسب‌وکار خود به کار می‌گیرد.\nسود حسابداری معمولاً درآمد منهای هزینه‌های آشکار است. || سود اقتصادی هزینه‌های آشکار و ضمنی را هر دو در محاسبه وارد می‌کند.\nاگر دانش‌آموز یک ساعت را به مطالعه اختصاص دهد، فرصت فعالیت دیگر را کنار می‌گذارد. || ارزش بهترین فعالیت کنارگذاشته‌شده بخشی از هزینه فرصت مطالعه است.\nهزینه فرصت در مقایسه طرح‌های عمومی نیز کاربرد دارد. || اختصاص بودجه به یک پروژه می‌تواند منابع قابل استفاده برای پروژه‌ای دیگر را کاهش دهد.\nمنحنی امکانات تولید، ترکیب‌های قابل دستیابی تولید را با منابع و فناوری معین نشان می‌دهد. || نقاط روی منحنی معمولاً نشان‌دهنده استفاده کارا از منابع در چارچوب فرض‌های مدل‌اند.\nنقطه داخل منحنی امکانات تولید می‌تواند بیانگر بیکاری یا استفاده ناکارا از منابع باشد. || نقطه بیرون منحنی با منابع و فناوری موجود در همان زمان دست‌یافتنی نیست.\nشیب منحنی امکانات تولید، هزینه فرصت تولید مقدار بیشتری از یک کالا را نمایش می‌دهد. || در بسیاری از مدل‌ها هزینه فرصت با انتقال منابع میان فعالیت‌ها افزایش می‌یابد.\nهزینه فرصت ثابت زمانی رخ می‌دهد که منابع جابه‌جاشده بهره‌وری نسبتاً مشابهی داشته باشند. || هزینه فرصت فزاینده زمانی محتمل است که منابع برای برخی کاربردها مناسب‌تر از کاربردهای دیگر باشند.\nتصمیم عقلایی معمولاً با مقایسه منفعت نهایی و هزینه نهایی انجام می‌شود. || تصمیم‌گیرنده تا جایی فعالیت را افزایش می‌دهد که منفعت اضافه با هزینه اضافه توجیه شود.\nهزینه‌های انجام‌شده و غیرقابل‌بازیابی را هزینه غرق‌شده می‌نامند. || هزینه غرق‌شده نباید به‌تنهایی تصمیم آینده را تعیین کند، زیرا دیگر قابل بازگشت نیست.\nزمان، توجه و ظرفیت ذهنی نیز می‌توانند هزینه فرصت ایجاد کنند. || انتخاب یک کار ممکن است فرصت استراحت، یادگیری یا ارتباط اجتماعی را کاهش دهد.\nقیمت بازار همیشه تمام هزینه‌های اجتماعی یک تصمیم را نشان نمی‌دهد. || پیامدهای بیرونی مانند آلودگی می‌توانند هزینه‌ای برای دیگران ایجاد کنند.\nمقایسه هزینه فرصت به فرض‌ها، اطلاعات و هدف تصمیم‌گیرنده وابسته است. || دو نفر با اولویت‌ها و محدودیت‌های متفاوت ممکن است برای یک گزینه هزینه فرصت متفاوتی برآورد کنند.\nشناخت کمیابی به معنای بدبینی نیست؛ ابزاری برای استفاده آگاهانه از منابع است. || هدف تحلیل اقتصادی، روشن‌کردن انتخاب‌ها و پیامدهای آن‌هاست، نه حذف کامل محدودیت‌ها.",
+        "en": "Economics begins with the fact that resources are limited relative to human wants. || Scarcity does not mean that a good is completely absent; available amounts are insufficient for every desired use.\nTime, income, labor, land, and raw materials are examples of scarce resources. || Even a wealthy person faces limits on time and attention.\nHuman wants can be extensive, while resources and productive opportunities remain limited. || This gap between wants and resources makes choice necessary.\nEconomic choice means selecting one option from competing possibilities. || A decision-maker must consider both the chosen option and the alternatives set aside.\nOpportunity cost is the value of the best alternative forgone when a choice is made. || It need not be monetary; it may involve time, experience, or another benefit.\nOpportunity cost is not the sum of every rejected alternative. || In the standard definition, it refers to the value of the single best alternative.\nEstimating opportunity cost requires identifying options that were genuinely available. || An impossible alternative is not a meaningful substitute for the decision.\nExplicit costs are usually direct monetary payments such as rent or wages. || Implicit costs represent the value of resources an owner uses in their own business.\nAccounting profit generally subtracts explicit costs from revenue. || Economic profit also accounts for implicit costs.\nWhen a student spends an hour studying, another possible activity is set aside. || The value of the best forgone activity is part of the opportunity cost of studying.\nOpportunity cost also applies to public projects and government budgets. || Funding one project can reduce resources available for another.\nA production possibilities frontier shows feasible combinations of output with given resources and technology. || Points on the frontier typically represent efficient use of resources under the model's assumptions.\nA point inside the frontier may indicate unemployment or inefficient resource use. || A point outside it is unattainable with current resources and technology.\nThe slope of the frontier represents the opportunity cost of producing more of one good. || In many models, opportunity cost rises as resources move between activities.\nConstant opportunity cost occurs when transferred resources have similar productivity. || Increasing opportunity cost can arise when resources differ in suitability for different uses.\nRational decisions often compare marginal benefit with marginal cost. || An activity is expanded while the additional benefit justifies the additional cost.\nSunk costs are past expenditures that cannot be recovered. || A sunk cost should not by itself determine a future decision because it cannot be reversed.\nTime, attention, and mental capacity can also have opportunity costs. || Choosing one task may reduce opportunities for rest, learning, or social interaction.\nMarket prices do not always capture every social cost of a decision. || External effects, such as pollution, can impose costs on other people.\nOpportunity-cost comparisons depend on assumptions, information, and decision goals. || People with different priorities and constraints may assign different values to the same alternative.\nUnderstanding scarcity is not pessimism; it is a tool for using resources thoughtfully. || Economic analysis clarifies choices and consequences rather than promising to eliminate every constraint."
+      },
+      "description": {
+        "fa": "کمیابی، انتخاب و هزینه فرصت را به‌عنوان مفاهیم پایه تصمیم‌گیری اقتصادی بررسی می‌کند و نشان می‌دهد چرا هر انتخاب با چشم‌پوشی از گزینه‌های دیگر همراه است.",
+        "en": "Explains scarcity, choice, and opportunity cost as foundations of economic decision-making, showing why choosing one option means forgoing alternatives."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "اقتصاد از مسئله‌ای آغاز می‌شود که منابع در مقایسه با خواسته‌ها محدودند.",
+          "کمیابی به معنای نبود مطلق یک کالا نیست؛ یعنی مقدار در دسترس برای همه کاربردهای مطلوب کافی نیست.",
+          "زمان، درآمد، نیروی کار، زمین و مواد اولیه نمونه‌هایی از منابع محدود هستند.",
+          "حتی فردی با درآمد زیاد نیز با محدودیت زمان و توجه روبه‌رو است.",
+          "خواسته‌های انسان می‌توانند گسترده باشند، اما منابع و فرصت‌های تولید محدودند.",
+          "همین فاصله میان خواسته‌ها و منابع، ضرورت انتخاب را ایجاد می‌کند.",
+          "انتخاب اقتصادی یعنی گزینش یک گزینه از میان چند امکان رقیب.",
+          "تصمیم‌گیرنده باید پیامدهای گزینه انتخاب‌شده و گزینه‌های کنارگذاشته‌شده را بسنجد.",
+          "هزینه فرصت ارزش بهترین گزینه‌ای است که با انتخاب فعلی از دست می‌رود.",
+          "هزینه فرصت لزوماً پولی نیست و می‌تواند زمان، تجربه یا منفعت ازدست‌رفته باشد.",
+          "هزینه فرصت با مجموع همه گزینه‌های کنارگذاشته‌شده یکسان نیست.",
+          "در تعریف استاندارد، فقط ارزش بهترین گزینه جایگزین در نظر گرفته می‌شود.",
+          "برای سنجش هزینه فرصت باید گزینه‌های واقعاً در دسترس را مشخص کرد.",
+          "گزینه‌ای که امکان انتخاب آن وجود نداشته باشد، جایگزین معناداری برای تصمیم نیست.",
+          "هزینه آشکار معمولاً پرداخت پولی مستقیم مانند اجاره یا دستمزد است.",
+          "هزینه ضمنی ارزش منابعی است که مالک در کسب‌وکار خود به کار می‌گیرد.",
+          "سود حسابداری معمولاً درآمد منهای هزینه‌های آشکار است.",
+          "سود اقتصادی هزینه‌های آشکار و ضمنی را هر دو در محاسبه وارد می‌کند.",
+          "اگر دانش‌آموز یک ساعت را به مطالعه اختصاص دهد، فرصت فعالیت دیگر را کنار می‌گذارد.",
+          "ارزش بهترین فعالیت کنارگذاشته‌شده بخشی از هزینه فرصت مطالعه است.",
+          "هزینه فرصت در مقایسه طرح‌های عمومی نیز کاربرد دارد.",
+          "اختصاص بودجه به یک پروژه می‌تواند منابع قابل استفاده برای پروژه‌ای دیگر را کاهش دهد.",
+          "منحنی امکانات تولید، ترکیب‌های قابل دستیابی تولید را با منابع و فناوری معین نشان می‌دهد.",
+          "نقاط روی منحنی معمولاً نشان‌دهنده استفاده کارا از منابع در چارچوب فرض‌های مدل‌اند.",
+          "نقطه داخل منحنی امکانات تولید می‌تواند بیانگر بیکاری یا استفاده ناکارا از منابع باشد.",
+          "نقطه بیرون منحنی با منابع و فناوری موجود در همان زمان دست‌یافتنی نیست.",
+          "شیب منحنی امکانات تولید، هزینه فرصت تولید مقدار بیشتری از یک کالا را نمایش می‌دهد.",
+          "در بسیاری از مدل‌ها هزینه فرصت با انتقال منابع میان فعالیت‌ها افزایش می‌یابد.",
+          "هزینه فرصت ثابت زمانی رخ می‌دهد که منابع جابه‌جاشده بهره‌وری نسبتاً مشابهی داشته باشند.",
+          "هزینه فرصت فزاینده زمانی محتمل است که منابع برای برخی کاربردها مناسب‌تر از کاربردهای دیگر باشند.",
+          "تصمیم عقلایی معمولاً با مقایسه منفعت نهایی و هزینه نهایی انجام می‌شود.",
+          "تصمیم‌گیرنده تا جایی فعالیت را افزایش می‌دهد که منفعت اضافه با هزینه اضافه توجیه شود.",
+          "هزینه‌های انجام‌شده و غیرقابل‌بازیابی را هزینه غرق‌شده می‌نامند.",
+          "هزینه غرق‌شده نباید به‌تنهایی تصمیم آینده را تعیین کند، زیرا دیگر قابل بازگشت نیست.",
+          "زمان، توجه و ظرفیت ذهنی نیز می‌توانند هزینه فرصت ایجاد کنند.",
+          "انتخاب یک کار ممکن است فرصت استراحت، یادگیری یا ارتباط اجتماعی را کاهش دهد.",
+          "قیمت بازار همیشه تمام هزینه‌های اجتماعی یک تصمیم را نشان نمی‌دهد.",
+          "پیامدهای بیرونی مانند آلودگی می‌توانند هزینه‌ای برای دیگران ایجاد کنند.",
+          "مقایسه هزینه فرصت به فرض‌ها، اطلاعات و هدف تصمیم‌گیرنده وابسته است.",
+          "دو نفر با اولویت‌ها و محدودیت‌های متفاوت ممکن است برای یک گزینه هزینه فرصت متفاوتی برآورد کنند. شناخت کمیابی به معنای بدبینی نیست؛ ابزاری برای استفاده آگاهانه از منابع است. هدف تحلیل اقتصادی، روشن‌کردن انتخاب‌ها و پیامدهای آن‌هاست، نه حذف کامل محدودیت‌ها."
+        ],
+        "en": [
+          "Economics begins with the fact that resources are limited relative to human wants.",
+          "Scarcity does not mean that a good is completely absent; available amounts are insufficient for every desired use.",
+          "Time, income, labor, land, and raw materials are examples of scarce resources.",
+          "Even a wealthy person faces limits on time and attention.",
+          "Human wants can be extensive, while resources and productive opportunities remain limited.",
+          "This gap between wants and resources makes choice necessary.",
+          "Economic choice means selecting one option from competing possibilities.",
+          "A decision-maker must consider both the chosen option and the alternatives set aside.",
+          "Opportunity cost is the value of the best alternative forgone when a choice is made.",
+          "It need not be monetary; it may involve time, experience, or another benefit.",
+          "Opportunity cost is not the sum of every rejected alternative.",
+          "In the standard definition, it refers to the value of the single best alternative.",
+          "Estimating opportunity cost requires identifying options that were genuinely available.",
+          "An impossible alternative is not a meaningful substitute for the decision.",
+          "Explicit costs are usually direct monetary payments such as rent or wages.",
+          "Implicit costs represent the value of resources an owner uses in their own business.",
+          "Accounting profit generally subtracts explicit costs from revenue.",
+          "Economic profit also accounts for implicit costs.",
+          "When a student spends an hour studying, another possible activity is set aside.",
+          "The value of the best forgone activity is part of the opportunity cost of studying.",
+          "Opportunity cost also applies to public projects and government budgets.",
+          "Funding one project can reduce resources available for another.",
+          "A production possibilities frontier shows feasible combinations of output with given resources and technology.",
+          "Points on the frontier typically represent efficient use of resources under the model's assumptions.",
+          "A point inside the frontier may indicate unemployment or inefficient resource use.",
+          "A point outside it is unattainable with current resources and technology.",
+          "The slope of the frontier represents the opportunity cost of producing more of one good.",
+          "In many models, opportunity cost rises as resources move between activities.",
+          "Constant opportunity cost occurs when transferred resources have similar productivity.",
+          "Increasing opportunity cost can arise when resources differ in suitability for different uses.",
+          "Rational decisions often compare marginal benefit with marginal cost.",
+          "An activity is expanded while the additional benefit justifies the additional cost.",
+          "Sunk costs are past expenditures that cannot be recovered.",
+          "A sunk cost should not by itself determine a future decision because it cannot be reversed.",
+          "Time, attention, and mental capacity can also have opportunity costs.",
+          "Choosing one task may reduce opportunities for rest, learning, or social interaction.",
+          "Market prices do not always capture every social cost of a decision.",
+          "External effects, such as pollution, can impose costs on other people.",
+          "Opportunity-cost comparisons depend on assumptions, information, and decision goals.",
+          "People with different priorities and constraints may assign different values to the same alternative. Understanding scarcity is not pessimism; it is a tool for using resources thoughtfully. Economic analysis clarifies choices and consequences rather than promising to eliminate every constraint."
+        ]
+      },
+      "example": {
+        "fa": "فرض کن فردی عصر جمعه دو ساعت آزاد دارد و می‌تواند میان تمرین ورزشی، مطالعه یا کار پاره‌وقت انتخاب کند. اگر بهترین گزینه کنارگذاشته‌شده برای او کار پاره‌وقت با درآمد مشخص باشد، ارزش همان درآمد و تجربه، هزینه فرصت انتخاب مطالعه است؛ نه مجموع ارزش هر دو گزینه دیگر.",
+        "en": "Suppose a person has two free hours on Friday evening and can choose exercise, study, or a part-time shift. If the best forgone option is the paid shift, its lost earnings and experience represent the opportunity cost of studying—not the combined value of every rejected option."
+      },
+      "learningObjectives": {
+        "fa": [
+          "کمیابی را از نبود مطلق یک کالا تفکیک کن.",
+          "هزینه فرصت را با توجه به بهترین گزینه جایگزین تعریف کن.",
+          "هزینه‌های آشکار، ضمنی و غرق‌شده را مقایسه کن.",
+          "منحنی امکانات تولید و مفهوم کارایی را تفسیر کن.",
+          "در یک تصمیم روزمره، هزینه فرصت را به‌صورت منطقی برآورد کن."
+        ],
+        "en": [
+          "Distinguish scarcity from the complete absence of a good.",
+          "Define opportunity cost using the best available alternative.",
+          "Compare explicit, implicit, and sunk costs.",
+          "Interpret a production possibilities frontier and efficiency.",
+          "Estimate opportunity cost in an everyday decision."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا حتی منابع فراوان نیز می‌توانند کمیاب باشند؟",
+          "چرا هزینه فرصت فقط بهترین گزینه کنارگذاشته‌شده است؟",
+          "تفاوت سود حسابداری و سود اقتصادی چیست؟",
+          "یک نمونه از هزینه فرصت غیرپولی بیان کن."
+        ],
+        "en": [
+          "Why can a resource be scarce even when it is abundant?",
+          "Why does opportunity cost focus on the best forgone alternative?",
+          "How do accounting profit and economic profit differ?",
+          "Give an example of a non-monetary opportunity cost."
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی کمیابی، انتخاب، گزینه جایگزین و هزینه فرصت.",
+          "en": "A concept map linking scarcity, choice, alternatives, and opportunity cost."
+        },
+        "alt": {
+          "fa": "نقشه مفهومی کمیابی، انتخاب، گزینه جایگزین و هزینه فرصت.",
+          "en": "A concept map linking scarcity, choice, alternatives, and opportunity cost."
+        },
+        "caption": {
+          "fa": "این تصویر یک نقشه مفهومی آموزشی است و جایگزین توضیح متن مقاله نیست.",
+          "en": "This is a conceptual learning diagram and does not replace the article text."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM1MCIgdmlld0JveD0iMCAwIDEwMDAgMzUwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzNTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkVjb25vbWljcyBiZWdpbnMgd2l0aCB0aGUgZmFjdCB0aGF0IHJlc291cmNlcyBhcmUgbGltaXRlZCByZWxhdGl2ZSB0byBodW1hbiB3YW50cy4gfHwgU2NhcmNpdHkgZG9lcyBub3QgbWVhbiB0aGF0IGEgZ29vZCBpcyBjb21wbGV0ZWx5IGFic2VudDsgYXZhaWxhYmxlIGFtb3VudHMgYXJlIGluc3VmZmljaWVudCBmb3IgZXZlcnkgZGVzaXJlZCB1c2UuClRpbWUsIGluY29tZSwgbGFib3IsIGxhbmQsIGFuZCByYXcgbWF0ZXJpYWxzIGFyZSBleGFtcGxlcyBvZiBzY2FyY2UgcmVzb3VyY2VzLiB8fCBFdmVuIGEgd2VhbHRoeSBwZXJzb24gZmFjZXMgbGltaXRzIG9uIHRpbWUgYW5kIGF0dGVudGlvbi4KSHVtYW4gd2FudHMgY2FuIGJlIGV4dGVuc2l2ZSwgd2hpbGUgcmVzb3VyY2VzIGFuZCBwcm9kdWN0aXZlIG9wcG9ydHVuaXRpZXMgcmVtYWluIGxpbWl0ZWQuIHx8IFRoaXMgZ2FwIGJldHdlZW4gd2FudHMgYW5kIHJlc291cmNlcyBtYWtlcyBjaG9pY2UgbmVjZXNzYXJ5LgpFY29ub21pYyBjaG9pY2UgbWVhbnMgc2VsZWN0aW5nIG9uZSBvcHRpb24gZnJvbSBjb21wZXRpbmcgcG9zc2liaWxpdGllcy4gfHwgQSBkZWNpc2lvbi1tYWtlciBtdXN0IGNvbnNpZGVyIGJvdGggdGhlIGNob3NlbiBvcHRpb24gYW5kIHRoZSBhbHRlcm5hdGl2ZXMgc2V0IGFzaWRlLgpPcHBvcnR1bml0eSBjb3N0IGlzIHRoZSB2YWx1ZSBvZiB0aGUgYmVzdCBhbHRlcm5hdGl2ZSBmb3Jnb25lIHdoZW4gYSBjaG9pY2UgaXMgbWFkZS4gfHwgSXQgbmVlZCBub3QgYmUgbW9uZXRhcnk7IGl0IG1heSBpbnZvbHZlIHRpbWUsIGV4cGVyaWVuY2UsIG9yIGFub3RoZXIgYmVuZWZpdC4KT3Bwb3J0dW5pdHkgY29zdCBpcyBub3QgdGhlIHN1bSBvZiBldmVyeSByZWplY3RlZCBhbHRlcm5hdGl2ZS4gfHwgSW4gdGhlIHN0YW5kYXJkIGRlZmluaXRpb24sIGl0IHJlZmVycyB0byB0aGUgdmFsdWUgb2YgdGhlIHNpbmdsZSBiZXN0IGFsdGVybmF0aXZlLgpFc3RpbWF0aW5nIG9wcG9ydHVuaXR5IGNvc3QgcmVxdWlyZXMgaWRlbnRpZnlpbmcgb3B0aW9ucyB0aGF0IHdlcmUgZ2VudWluZWx5IGF2YWlsYWJsZS4gfHwgQW4gaW1wb3NzaWJsZSBhbHRlcm5hdGl2ZSBpcyBub3QgYSBtZWFuaW5nZnVsIHN1YnN0aXR1dGUgZm9yIHRoZSBkZWNpc2lvbi4KRXhwbGljaXQgY29zdHMgYXJlIHVzdWFsbHkgZGlyZWN0IG1vbmV0YXJ5IHBheW1lbnRzIHN1Y2ggYXMgcmVudCBvciB3YWdlcy4gfHwgSW1wbGljaXQgY29zdHMgcmVwcmVzZW50IHRoZSB2YWx1ZSBvZiByZXNvdXJjZXMgYW4gb3duZXIgdXNlcyBpbiB0aGVpciBvd24gYnVzaW5lc3MuCkFjY291bnRpbmcgcHJvZml0IGdlbmVyYWxseSBzdWJ0cmFjdHMgZXhwbGljaXQgY29zdHMgZnJvbSByZXZlbnVlLiB8fCBFY29ub21pYyBwcm9maXQgYWxzbyBhY2NvdW50cyBmb3IgaW1wbGljaXQgY29zdHMuCldoZW4gYSBzdHVkZW50IHNwZW5kcyBhbiBob3VyIHN0dWR5aW5nLCBhbm90aGVyIHBvc3NpYmxlIGFjdGl2aXR5IGlzIHNldCBhc2lkZS4gfHwgVGhlIHZhbHVlIG9mIHRoZSBiZXN0IGZvcmdvbmUgYWN0aXZpdHkgaXMgcGFydCBvZiB0aGUgb3Bwb3J0dW5pdHkgY29zdCBvZiBzdHVkeWluZy4KT3Bwb3J0dW5pdHkgY29zdCBhbHNvIGFwcGxpZXMgdG8gcHVibGljIHByb2plY3RzIGFuZCBnb3Zlcm5tZW50IGJ1ZGdldHMuIHx8IEZ1bmRpbmcgb25lIHByb2plY3QgY2FuIHJlZHVjZSByZXNvdXJjZXMgYXZhaWxhYmxlIGZvciBhbm90aGVyLgpBIHByb2R1Y3Rpb24gcG9zc2liaWxpdGllcyBmcm9udGllciBzaG93cyBmZWFzaWJsZSBjb21iaW5hdGlvbnMgb2Ygb3V0cHV0IHdpdGggZ2l2ZW4gcmVzb3VyY2VzIGFuZCB0ZWNobm9sb2d5LiB8fCBQb2ludHMgb24gdGhlIGZyb250aWVyIHR5cGljYWxseSByZXByZXNlbnQgZWZmaWNpZW50IHVzZSBvZiByZXNvdXJjZXMgdW5kZXIgdGhlIG1vZGVsJiN4Mjc7cyBhc3N1bXB0aW9ucy4KQSBwb2ludCBpbnNpZGUgdGhlIGZyb250aWVyIG1heSBpbmRpY2F0ZSB1bmVtcGxveW1lbnQgb3IgaW5lZmZpY2llbnQgcmVzb3VyY2UgdXNlLiB8fCBBIHBvaW50IG91dHNpZGUgaXQgaXMgdW5hdHRhaW5hYmxlIHdpdGggY3VycmVudCByZXNvdXJjZXMgYW5kIHRlY2hub2xvZ3kuClRoZSBzbG9wZSBvZiB0aGUgZnJvbnRpZXIgcmVwcmVzZW50cyB0aGUgb3Bwb3J0dW5pdHkgY29zdCBvZiBwcm9kdWNpbmcgbW9yZSBvZiBvbmUgZ29vZC4gfHwgSW4gbWFueSBtb2RlbHMsIG9wcG9ydHVuaXR5IGNvc3QgcmlzZXMgYXMgcmVzb3VyY2VzIG1vdmUgYmV0d2VlbiBhY3Rpdml0aWVzLgpDb25zdGFudCBvcHBvcnR1bml0eSBjb3N0IG9jY3VycyB3aGVuIHRyYW5zZmVycmVkIHJlc291cmNlcyBoYXZlIHNpbWlsYXIgcHJvZHVjdGl2aXR5LiB8fCBJbmNyZWFzaW5nIG9wcG9ydHVuaXR5IGNvc3QgY2FuIGFyaXNlIHdoZW4gcmVzb3VyY2VzIGRpZmZlciBpbiBzdWl0YWJpbGl0eSBmb3IgZGlmZmVyZW50IHVzZXMuClJhdGlvbmFsIGRlY2lzaW9ucyBvZnRlbiBjb21wYXJlIG1hcmdpbmFsIGJlbmVmaXQgd2l0aCBtYXJnaW5hbCBjb3N0LiB8fCBBbiBhY3Rpdml0eSBpcyBleHBhbmRlZCB3aGlsZSB0aGUgYWRkaXRpb25hbCBiZW5lZml0IGp1c3RpZmllcyB0aGUgYWRkaXRpb25hbCBjb3N0LgpTdW5rIGNvc3RzIGFyZSBwYXN0IGV4cGVuZGl0dXJlcyB0aGF0IGNhbm5vdCBiZSByZWNvdmVyZWQuIHx8IEEgc3VuayBjb3N0IHNob3VsZCBub3QgYnkgaXRzZWxmIGRldGVybWluZSBhIGZ1dHVyZSBkZWNpc2lvbiBiZWNhdXNlIGl0IGNhbm5vdCBiZSByZXZlcnNlZC4KVGltZSwgYXR0ZW50aW9uLCBhbmQgbWVudGFsIGNhcGFjaXR5IGNhbiBhbHNvIGhhdmUgb3Bwb3J0dW5pdHkgY29zdHMuIHx8IENob29zaW5nIG9uZSB0YXNrIG1heSByZWR1Y2Ugb3Bwb3J0dW5pdGllcyBmb3IgcmVzdCwgbGVhcm5pbmcsIG9yIHNvY2lhbCBpbnRlcmFjdGlvbi4KTWFya2V0IHByaWNlcyBkbyBub3QgYWx3YXlzIGNhcHR1cmUgZXZlcnkgc29jaWFsIGNvc3Qgb2YgYSBkZWNpc2lvbi4gfHwgRXh0ZXJuYWwgZWZmZWN0cywgc3VjaCBhcyBwb2xsdXRpb24sIGNhbiBpbXBvc2UgY29zdHMgb24gb3RoZXIgcGVvcGxlLgpPcHBvcnR1bml0eS1jb3N0IGNvbXBhcmlzb25zIGRlcGVuZCBvbiBhc3N1bXB0aW9ucywgaW5mb3JtYXRpb24sIGFuZCBkZWNpc2lvbiBnb2Fscy4gfHwgUGVvcGxlIHdpdGggZGlmZmVyZW50IHByaW9yaXRpZXMgYW5kIGNvbnN0cmFpbnRzIG1heSBhc3NpZ24gZGlmZmVyZW50IHZhbHVlcyB0byB0aGUgc2FtZSBhbHRlcm5hdGl2ZS4KVW5kZXJzdGFuZGluZyBzY2FyY2l0eSBpcyBub3QgcGVzc2ltaXNtOyBpdCBpcyBhIHRvb2wgZm9yIHVzaW5nIHJlc291cmNlcyB0aG91Z2h0ZnVsbHkuIHx8IEVjb25vbWljIGFuYWx5c2lzIGNsYXJpZmllcyBjaG9pY2VzIGFuZCBjb25zZXF1ZW5jZXMgcmF0aGVyIHRoYW4gcHJvbWlzaW5nIHRvIGVsaW1pbmF0ZSBldmVyeSBjb25zdHJhaW50LjwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIHwgQ29uY2VwdHVhbCBsZWFybmluZyBtYXA8L3RleHQ+PHJlY3QgeD0iMjgiIHk9IjE1NiIgd2lkdGg9IjIxMCIgaGVpZ2h0PSIxMTIiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjNWVlNGU5IiBzdHJva2Utd2lkdGg9IjIuNSIvPjxjaXJjbGUgY3g9IjU2IiBjeT0iMTg0IiByPSIxNCIgZmlsbD0iIzZjOGNmZiIvPjx0ZXh0IHg9IjU2IiB5PSIxOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjE8L3RleHQ+PHRleHQgeD0iMTMzIiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmMmY1ZmYiPkxpbWl0ZWQgcmVzb3VyY2VzPC90ZXh0PjxwYXRoIGQ9Ik0yNDAgMjEyIEgyNjQgbS05IC04IGw5IDggLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYThjMmRjIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjI3MCIgeT0iMTU2IiB3aWR0aD0iMjEwIiBoZWlnaHQ9IjExMiIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiM1ZWU0ZTkiIHN0cm9rZS13aWR0aD0iMi41Ii8+PGNpcmNsZSBjeD0iMjk4IiBjeT0iMTg0IiByPSIxNCIgZmlsbD0iIzZjOGNmZiIvPjx0ZXh0IHg9IjI5OCIgeT0iMTkwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4yPC90ZXh0Pjx0ZXh0IHg9IjM3NSIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjJmNWZmIj5DaG9pY2U8L3RleHQ+PHBhdGggZD0iTTQ4MiAyMTIgSDUwNiBtLTkgLTggbDkgOCAtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiNhOGMyZGMiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNTEyIiB5PSIxNTYiIHdpZHRoPSIyMTAiIGhlaWdodD0iMTEyIiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzVlZTRlOSIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48Y2lyY2xlIGN4PSI1NDAiIGN5PSIxODQiIHI9IjE0IiBmaWxsPSIjNmM4Y2ZmIi8+PHRleHQgeD0iNTQwIiB5PSIxOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjM8L3RleHQ+PHRleHQgeD0iNjE3IiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmMmY1ZmYiPkJlc3QgYWx0ZXJuYXRpdmU8L3RleHQ+PHBhdGggZD0iTTcyNCAyMTIgSDc0OCBtLTkgLTggbDkgOCAtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiNhOGMyZGMiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzU0IiB5PSIxNTYiIHdpZHRoPSIyMTAiIGhlaWdodD0iMTEyIiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzVlZTRlOSIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48Y2lyY2xlIGN4PSI3ODIiIGN5PSIxODQiIHI9IjE0IiBmaWxsPSIjNmM4Y2ZmIi8+PHRleHQgeD0iNzgyIiB5PSIxOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjQ8L3RleHQ+PHRleHQgeD0iODU5IiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmMmY1ZmYiPk9wcG9ydHVuaXR5IGNvc3Q8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjMyMCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNhOGMyZGMiPkZvdXIgY29ubmVjdGVkIGlkZWFzIGZvciBzdHJ1Y3R1cmVkIHVuZGVyc3RhbmRpbmc8L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-economics-3e"
+      ]
+    },
+    {
+      "id": "supply-demand",
+      "title": {
+        "fa": "تقاضا رابطه میان قیمت یک کالا و مقدار آن است که خریداران در دوره‌ای معین مایل و قادر به خریدند. || تمایل بدون توان پرداخت به‌تنهایی تقاضای اقتصادی مؤثر ایجاد نمی‌کند.\nقانون تقاضا می‌گوید با ثابت‌بودن عوامل دیگر، افزایش قیمت معمولاً مقدار تقاضاشده را کاهش می‌دهد. || کاهش قیمت معمولاً مقدار تقاضاشده را افزایش می‌دهد.\nمنحنی تقاضا معمولاً شیبی نزولی دارد. || این رابطه به معنی ثابت‌ماندن همه شرایط غیرقیمتی است.\nتغییر قیمت خود کالا معمولاً حرکت روی منحنی تقاضا ایجاد می‌کند. || تغییر درآمد، سلیقه یا قیمت کالاهای مرتبط می‌تواند کل منحنی را جابه‌جا کند.\nبرای کالای عادی، افزایش درآمد معمولاً تقاضا را افزایش می‌دهد. || برای برخی کالاهای پست، افزایش درآمد ممکن است تقاضا را کاهش دهد.\nکالاهای جانشین می‌توانند به جای یکدیگر استفاده شوند. || افزایش قیمت یک جانشین معمولاً تقاضا برای کالای مورد بررسی را بالا می‌برد.\nکالاهای مکمل غالباً با هم مصرف می‌شوند. || افزایش قیمت یک مکمل ممکن است تقاضا برای کالای دیگر را کاهش دهد.\nانتظارات درباره قیمت یا درآمد آینده می‌تواند تصمیم خرید امروز را تغییر دهد. || تعداد خریداران نیز بر تقاضای کل بازار اثر می‌گذارد.\nعرضه رابطه میان قیمت و مقداری است که فروشندگان در دوره‌ای مشخص مایل و قادر به فروش‌اند. || ظرفیت تولید و هزینه نهاده‌ها در امکان عرضه نقش دارند.\nقانون عرضه می‌گوید با ثابت‌بودن عوامل دیگر، قیمت بالاتر معمولاً مقدار عرضه‌شده را افزایش می‌دهد. || قیمت بالاتر می‌تواند تولید را برای فروشندگان سودآورتر کند.\nمنحنی عرضه در مدل ساده معمولاً شیبی صعودی دارد. || فناوری و هزینه تولید از عوامل مهم غیرقیمتی عرضه هستند.\nتغییر قیمت خود کالا معمولاً حرکت روی منحنی عرضه ایجاد می‌کند. || تغییر قیمت نهاده‌ها، مالیات یا فناوری می‌تواند منحنی عرضه را جابه‌جا کند.\nبهبود فناوری می‌تواند هزینه تولید هر واحد را کاهش دهد. || کاهش هزینه‌ها در شرایط دیگر برابر می‌تواند عرضه را افزایش دهد.\nافزایش قیمت نهاده‌هایی مانند انرژی ممکن است عرضه را کاهش دهد. || مالیات بر تولید نیز می‌تواند هزینه فروشنده را بالا ببرد.\nتعادل بازار در نقطه‌ای رخ می‌دهد که مقدار عرضه‌شده با مقدار تقاضاشده برابر است. || قیمت متناظر با این نقطه، قیمت تعادلی نامیده می‌شود.\nقیمت بالاتر از تعادل می‌تواند مازاد عرضه ایجاد کند. || فشار رقابتی فروشندگان ممکن است قیمت را به سمت تعادل کاهش دهد.\nقیمت پایین‌تر از تعادل می‌تواند کمبود ایجاد کند. || خریداران برای مقدار محدود کالا با یکدیگر رقابت می‌کنند.\nتغییر هم‌زمان عرضه و تقاضا می‌تواند نتیجه‌ای پیچیده داشته باشد. || جهت قطعی تغییر مقدار و قیمت به بزرگی و جهت هر جابه‌جایی بستگی دارد.\nکشش قیمتی تقاضا حساسیت مقدار تقاضاشده به تغییر قیمت را می‌سنجد. || کشش معمولاً با درصد تغییر مقدار نسبت به درصد تغییر قیمت محاسبه می‌شود.\nتقاضای کشش‌پذیر نسبت به تغییر قیمت واکنش نسبتاً بزرگی نشان می‌دهد. || تقاضای کم‌کشش نسبت به تغییر قیمت واکنش نسبتاً کوچکی دارد.\nوجود جانشین‌های نزدیک، سهم هزینه در بودجه و زمان می‌توانند بر کشش اثر بگذارند. || کشش در طول زمان ممکن است تغییر کند، زیرا خریداران فرصت سازگاری پیدا می‌کنند.\nتحلیل عرضه و تقاضا مدل ساده‌ای برای فهم بازار است، نه توصیف کامل هر واقعیت. || قدرت بازار، اطلاعات ناقص و سیاست‌های عمومی می‌توانند نتیجه‌های واقعی را تغییر دهند.",
+        "en": "Demand describes the relationship between a good's price and the quantity buyers are willing and able to purchase during a period. || Wanting a product without the ability to pay does not alone create effective economic demand.\nThe law of demand states that, other things equal, a higher price usually lowers quantity demanded. || A lower price usually raises quantity demanded.\nA demand curve is typically downward sloping. || This relationship assumes that other relevant conditions remain unchanged.\nA change in the good's own price usually causes movement along the demand curve. || Changes in income, preferences, or related-goods prices can shift the entire curve.\nFor a normal good, higher income generally increases demand. || For some inferior goods, higher income may reduce demand.\nSubstitutes can be used in place of one another. || A higher price for a substitute generally increases demand for the good being studied.\nComplements are often consumed together. || A higher price for one complement may reduce demand for the other.\nExpectations about future prices or income can affect buying decisions today. || The number of buyers also influences total market demand.\nSupply describes the quantity sellers are willing and able to sell during a period. || Production capacity and input costs influence the ability to supply.\nThe law of supply states that, other things equal, a higher price usually raises quantity supplied. || Higher prices can make production more profitable for sellers.\nA simple supply curve is usually upward sloping. || Technology and production costs are important non-price influences on supply.\nA change in the good's own price usually causes movement along the supply curve. || Changes in input prices, taxes, or technology can shift the curve.\nImproved technology can lower the cost of producing each unit. || With other conditions equal, lower costs can increase supply.\nHigher prices for inputs such as energy may reduce supply. || A production tax can also raise the seller's cost.\nMarket equilibrium occurs where quantity supplied equals quantity demanded. || The corresponding price is called the equilibrium price.\nA price above equilibrium can create a surplus. || Competitive pressure among sellers may push the price downward toward equilibrium.\nA price below equilibrium can create a shortage. || Buyers compete for the limited quantity available.\nSimultaneous shifts in supply and demand can produce complex outcomes. || The definite direction of price and quantity changes depends on the size and direction of each shift.\nPrice elasticity of demand measures how responsive quantity demanded is to a price change. || It is commonly calculated as percentage change in quantity divided by percentage change in price.\nElastic demand shows a relatively large response to a price change. || Inelastic demand shows a relatively small response.\nClose substitutes, budget share, and time can affect elasticity. || Elasticity may change over time as buyers gain opportunities to adjust.\nSupply-and-demand analysis is a simplified model of markets, not a complete description of every real situation. || Market power, imperfect information, and public policy can change observed outcomes."
+      },
+      "description": {
+        "fa": "رفتار خریداران و فروشندگان، شکل‌گیری قیمت تعادلی، جابه‌جایی منحنی‌ها و نقش کشش را در تحلیل بازار توضیح می‌دهد.",
+        "en": "Explains buyer and seller behavior, equilibrium prices, shifts in market curves, and the role of elasticity in market analysis."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "تقاضا رابطه میان قیمت یک کالا و مقدار آن است که خریداران در دوره‌ای معین مایل و قادر به خریدند.",
+          "تمایل بدون توان پرداخت به‌تنهایی تقاضای اقتصادی مؤثر ایجاد نمی‌کند.",
+          "قانون تقاضا می‌گوید با ثابت‌بودن عوامل دیگر، افزایش قیمت معمولاً مقدار تقاضاشده را کاهش می‌دهد.",
+          "کاهش قیمت معمولاً مقدار تقاضاشده را افزایش می‌دهد.",
+          "منحنی تقاضا معمولاً شیبی نزولی دارد.",
+          "این رابطه به معنی ثابت‌ماندن همه شرایط غیرقیمتی است.",
+          "تغییر قیمت خود کالا معمولاً حرکت روی منحنی تقاضا ایجاد می‌کند.",
+          "تغییر درآمد، سلیقه یا قیمت کالاهای مرتبط می‌تواند کل منحنی را جابه‌جا کند.",
+          "برای کالای عادی، افزایش درآمد معمولاً تقاضا را افزایش می‌دهد.",
+          "برای برخی کالاهای پست، افزایش درآمد ممکن است تقاضا را کاهش دهد.",
+          "کالاهای جانشین می‌توانند به جای یکدیگر استفاده شوند.",
+          "افزایش قیمت یک جانشین معمولاً تقاضا برای کالای مورد بررسی را بالا می‌برد.",
+          "کالاهای مکمل غالباً با هم مصرف می‌شوند.",
+          "افزایش قیمت یک مکمل ممکن است تقاضا برای کالای دیگر را کاهش دهد.",
+          "انتظارات درباره قیمت یا درآمد آینده می‌تواند تصمیم خرید امروز را تغییر دهد.",
+          "تعداد خریداران نیز بر تقاضای کل بازار اثر می‌گذارد.",
+          "عرضه رابطه میان قیمت و مقداری است که فروشندگان در دوره‌ای مشخص مایل و قادر به فروش‌اند.",
+          "ظرفیت تولید و هزینه نهاده‌ها در امکان عرضه نقش دارند.",
+          "قانون عرضه می‌گوید با ثابت‌بودن عوامل دیگر، قیمت بالاتر معمولاً مقدار عرضه‌شده را افزایش می‌دهد.",
+          "قیمت بالاتر می‌تواند تولید را برای فروشندگان سودآورتر کند.",
+          "منحنی عرضه در مدل ساده معمولاً شیبی صعودی دارد.",
+          "فناوری و هزینه تولید از عوامل مهم غیرقیمتی عرضه هستند.",
+          "تغییر قیمت خود کالا معمولاً حرکت روی منحنی عرضه ایجاد می‌کند.",
+          "تغییر قیمت نهاده‌ها، مالیات یا فناوری می‌تواند منحنی عرضه را جابه‌جا کند.",
+          "بهبود فناوری می‌تواند هزینه تولید هر واحد را کاهش دهد.",
+          "کاهش هزینه‌ها در شرایط دیگر برابر می‌تواند عرضه را افزایش دهد.",
+          "افزایش قیمت نهاده‌هایی مانند انرژی ممکن است عرضه را کاهش دهد.",
+          "مالیات بر تولید نیز می‌تواند هزینه فروشنده را بالا ببرد.",
+          "تعادل بازار در نقطه‌ای رخ می‌دهد که مقدار عرضه‌شده با مقدار تقاضاشده برابر است.",
+          "قیمت متناظر با این نقطه، قیمت تعادلی نامیده می‌شود.",
+          "قیمت بالاتر از تعادل می‌تواند مازاد عرضه ایجاد کند.",
+          "فشار رقابتی فروشندگان ممکن است قیمت را به سمت تعادل کاهش دهد.",
+          "قیمت پایین‌تر از تعادل می‌تواند کمبود ایجاد کند.",
+          "خریداران برای مقدار محدود کالا با یکدیگر رقابت می‌کنند.",
+          "تغییر هم‌زمان عرضه و تقاضا می‌تواند نتیجه‌ای پیچیده داشته باشد.",
+          "جهت قطعی تغییر مقدار و قیمت به بزرگی و جهت هر جابه‌جایی بستگی دارد.",
+          "کشش قیمتی تقاضا حساسیت مقدار تقاضاشده به تغییر قیمت را می‌سنجد.",
+          "کشش معمولاً با درصد تغییر مقدار نسبت به درصد تغییر قیمت محاسبه می‌شود.",
+          "تقاضای کشش‌پذیر نسبت به تغییر قیمت واکنش نسبتاً بزرگی نشان می‌دهد.",
+          "تقاضای کم‌کشش نسبت به تغییر قیمت واکنش نسبتاً کوچکی دارد. وجود جانشین‌های نزدیک، سهم هزینه در بودجه و زمان می‌توانند بر کشش اثر بگذارند. کشش در طول زمان ممکن است تغییر کند، زیرا خریداران فرصت سازگاری پیدا می‌کنند. تحلیل عرضه و تقاضا مدل ساده‌ای برای فهم بازار است، نه توصیف کامل هر واقعیت. قدرت بازار، اطلاعات ناقص و سیاست‌های عمومی می‌توانند نتیجه‌های واقعی را تغییر دهند."
+        ],
+        "en": [
+          "Demand describes the relationship between a good's price and the quantity buyers are willing and able to purchase during a period.",
+          "Wanting a product without the ability to pay does not alone create effective economic demand.",
+          "The law of demand states that, other things equal, a higher price usually lowers quantity demanded.",
+          "A lower price usually raises quantity demanded.",
+          "A demand curve is typically downward sloping.",
+          "This relationship assumes that other relevant conditions remain unchanged.",
+          "A change in the good's own price usually causes movement along the demand curve.",
+          "Changes in income, preferences, or related-goods prices can shift the entire curve.",
+          "For a normal good, higher income generally increases demand.",
+          "For some inferior goods, higher income may reduce demand.",
+          "Substitutes can be used in place of one another.",
+          "A higher price for a substitute generally increases demand for the good being studied.",
+          "Complements are often consumed together.",
+          "A higher price for one complement may reduce demand for the other.",
+          "Expectations about future prices or income can affect buying decisions today.",
+          "The number of buyers also influences total market demand.",
+          "Supply describes the quantity sellers are willing and able to sell during a period.",
+          "Production capacity and input costs influence the ability to supply.",
+          "The law of supply states that, other things equal, a higher price usually raises quantity supplied.",
+          "Higher prices can make production more profitable for sellers.",
+          "A simple supply curve is usually upward sloping.",
+          "Technology and production costs are important non-price influences on supply.",
+          "A change in the good's own price usually causes movement along the supply curve.",
+          "Changes in input prices, taxes, or technology can shift the curve.",
+          "Improved technology can lower the cost of producing each unit.",
+          "With other conditions equal, lower costs can increase supply.",
+          "Higher prices for inputs such as energy may reduce supply.",
+          "A production tax can also raise the seller's cost.",
+          "Market equilibrium occurs where quantity supplied equals quantity demanded.",
+          "The corresponding price is called the equilibrium price.",
+          "A price above equilibrium can create a surplus.",
+          "Competitive pressure among sellers may push the price downward toward equilibrium.",
+          "A price below equilibrium can create a shortage.",
+          "Buyers compete for the limited quantity available.",
+          "Simultaneous shifts in supply and demand can produce complex outcomes.",
+          "The definite direction of price and quantity changes depends on the size and direction of each shift.",
+          "Price elasticity of demand measures how responsive quantity demanded is to a price change.",
+          "It is commonly calculated as percentage change in quantity divided by percentage change in price.",
+          "Elastic demand shows a relatively large response to a price change.",
+          "Inelastic demand shows a relatively small response. Close substitutes, budget share, and time can affect elasticity. Elasticity may change over time as buyers gain opportunities to adjust. Supply-and-demand analysis is a simplified model of markets, not a complete description of every real situation. Market power, imperfect information, and public policy can change observed outcomes."
+        ]
+      },
+      "example": {
+        "fa": "اگر قیمت یک نوشیدنی افزایش یابد و درآمد و سلیقه خریداران ثابت بماند، در مدل ساده مقدار تقاضاشده کاهش می‌یابد. اما اگر هم‌زمان موج گرما تقاضا را افزایش دهد، منحنی تقاضا به راست منتقل می‌شود و اثر نهایی بر مقدار و قیمت به اندازه دو تغییر وابسته خواهد بود.",
+        "en": "If a drink becomes more expensive while income and preferences remain constant, the model predicts a lower quantity demanded. If a heatwave simultaneously increases demand, the demand curve shifts right, and the final price and quantity depend on the relative size of both changes."
+      },
+      "learningObjectives": {
+        "fa": [
+          "تقاضا و عرضه را از مقدار تقاضاشده و عرضه‌شده متمایز کن.",
+          "حرکت روی منحنی را از جابه‌جایی منحنی تفکیک کن.",
+          "قیمت و مقدار تعادلی را از نمودار استخراج کن.",
+          "مازاد و کمبود را توضیح بده.",
+          "کشش قیمتی را به‌صورت مفهومی تفسیر کن."
+        ],
+        "en": [
+          "Distinguish demand and supply from quantity demanded and supplied.",
+          "Separate movements along curves from shifts of curves.",
+          "Identify equilibrium price and quantity from a graph.",
+          "Explain surpluses and shortages.",
+          "Interpret price elasticity conceptually."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "افزایش درآمد در مورد کالای عادی چه اثری بر منحنی تقاضا دارد؟",
+          "چرا تغییر قیمت خود کالا با تغییر سلیقه یکسان نیست؟",
+          "در قیمت بالاتر از تعادل چه وضعیتی ممکن است ایجاد شود؟",
+          "دو عامل مؤثر بر کشش تقاضا را نام ببر."
+        ],
+        "en": [
+          "How does higher income affect demand for a normal good?",
+          "Why is a change in the good’s own price different from a preference change?",
+          "What may occur when price is above equilibrium?",
+          "Name two factors that influence demand elasticity."
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نمایش مفهومی تقاضا، عرضه، تعادل و واکنش بازار.",
+          "en": "A conceptual sequence of demand, supply, equilibrium, and market response."
+        },
+        "alt": {
+          "fa": "نمایش مفهومی تقاضا، عرضه، تعادل و واکنش بازار.",
+          "en": "A conceptual sequence of demand, supply, equilibrium, and market response."
+        },
+        "caption": {
+          "fa": "این تصویر یک نقشه مفهومی آموزشی است و جایگزین توضیح متن مقاله نیست.",
+          "en": "This is a conceptual learning diagram and does not replace the article text."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM1MCIgdmlld0JveD0iMCAwIDEwMDAgMzUwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzNTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkRlbWFuZCBkZXNjcmliZXMgdGhlIHJlbGF0aW9uc2hpcCBiZXR3ZWVuIGEgZ29vZCYjeDI3O3MgcHJpY2UgYW5kIHRoZSBxdWFudGl0eSBidXllcnMgYXJlIHdpbGxpbmcgYW5kIGFibGUgdG8gcHVyY2hhc2UgZHVyaW5nIGEgcGVyaW9kLiB8fCBXYW50aW5nIGEgcHJvZHVjdCB3aXRob3V0IHRoZSBhYmlsaXR5IHRvIHBheSBkb2VzIG5vdCBhbG9uZSBjcmVhdGUgZWZmZWN0aXZlIGVjb25vbWljIGRlbWFuZC4KVGhlIGxhdyBvZiBkZW1hbmQgc3RhdGVzIHRoYXQsIG90aGVyIHRoaW5ncyBlcXVhbCwgYSBoaWdoZXIgcHJpY2UgdXN1YWxseSBsb3dlcnMgcXVhbnRpdHkgZGVtYW5kZWQuIHx8IEEgbG93ZXIgcHJpY2UgdXN1YWxseSByYWlzZXMgcXVhbnRpdHkgZGVtYW5kZWQuCkEgZGVtYW5kIGN1cnZlIGlzIHR5cGljYWxseSBkb3dud2FyZCBzbG9waW5nLiB8fCBUaGlzIHJlbGF0aW9uc2hpcCBhc3N1bWVzIHRoYXQgb3RoZXIgcmVsZXZhbnQgY29uZGl0aW9ucyByZW1haW4gdW5jaGFuZ2VkLgpBIGNoYW5nZSBpbiB0aGUgZ29vZCYjeDI3O3Mgb3duIHByaWNlIHVzdWFsbHkgY2F1c2VzIG1vdmVtZW50IGFsb25nIHRoZSBkZW1hbmQgY3VydmUuIHx8IENoYW5nZXMgaW4gaW5jb21lLCBwcmVmZXJlbmNlcywgb3IgcmVsYXRlZC1nb29kcyBwcmljZXMgY2FuIHNoaWZ0IHRoZSBlbnRpcmUgY3VydmUuCkZvciBhIG5vcm1hbCBnb29kLCBoaWdoZXIgaW5jb21lIGdlbmVyYWxseSBpbmNyZWFzZXMgZGVtYW5kLiB8fCBGb3Igc29tZSBpbmZlcmlvciBnb29kcywgaGlnaGVyIGluY29tZSBtYXkgcmVkdWNlIGRlbWFuZC4KU3Vic3RpdHV0ZXMgY2FuIGJlIHVzZWQgaW4gcGxhY2Ugb2Ygb25lIGFub3RoZXIuIHx8IEEgaGlnaGVyIHByaWNlIGZvciBhIHN1YnN0aXR1dGUgZ2VuZXJhbGx5IGluY3JlYXNlcyBkZW1hbmQgZm9yIHRoZSBnb29kIGJlaW5nIHN0dWRpZWQuCkNvbXBsZW1lbnRzIGFyZSBvZnRlbiBjb25zdW1lZCB0b2dldGhlci4gfHwgQSBoaWdoZXIgcHJpY2UgZm9yIG9uZSBjb21wbGVtZW50IG1heSByZWR1Y2UgZGVtYW5kIGZvciB0aGUgb3RoZXIuCkV4cGVjdGF0aW9ucyBhYm91dCBmdXR1cmUgcHJpY2VzIG9yIGluY29tZSBjYW4gYWZmZWN0IGJ1eWluZyBkZWNpc2lvbnMgdG9kYXkuIHx8IFRoZSBudW1iZXIgb2YgYnV5ZXJzIGFsc28gaW5mbHVlbmNlcyB0b3RhbCBtYXJrZXQgZGVtYW5kLgpTdXBwbHkgZGVzY3JpYmVzIHRoZSBxdWFudGl0eSBzZWxsZXJzIGFyZSB3aWxsaW5nIGFuZCBhYmxlIHRvIHNlbGwgZHVyaW5nIGEgcGVyaW9kLiB8fCBQcm9kdWN0aW9uIGNhcGFjaXR5IGFuZCBpbnB1dCBjb3N0cyBpbmZsdWVuY2UgdGhlIGFiaWxpdHkgdG8gc3VwcGx5LgpUaGUgbGF3IG9mIHN1cHBseSBzdGF0ZXMgdGhhdCwgb3RoZXIgdGhpbmdzIGVxdWFsLCBhIGhpZ2hlciBwcmljZSB1c3VhbGx5IHJhaXNlcyBxdWFudGl0eSBzdXBwbGllZC4gfHwgSGlnaGVyIHByaWNlcyBjYW4gbWFrZSBwcm9kdWN0aW9uIG1vcmUgcHJvZml0YWJsZSBmb3Igc2VsbGVycy4KQSBzaW1wbGUgc3VwcGx5IGN1cnZlIGlzIHVzdWFsbHkgdXB3YXJkIHNsb3BpbmcuIHx8IFRlY2hub2xvZ3kgYW5kIHByb2R1Y3Rpb24gY29zdHMgYXJlIGltcG9ydGFudCBub24tcHJpY2UgaW5mbHVlbmNlcyBvbiBzdXBwbHkuCkEgY2hhbmdlIGluIHRoZSBnb29kJiN4Mjc7cyBvd24gcHJpY2UgdXN1YWxseSBjYXVzZXMgbW92ZW1lbnQgYWxvbmcgdGhlIHN1cHBseSBjdXJ2ZS4gfHwgQ2hhbmdlcyBpbiBpbnB1dCBwcmljZXMsIHRheGVzLCBvciB0ZWNobm9sb2d5IGNhbiBzaGlmdCB0aGUgY3VydmUuCkltcHJvdmVkIHRlY2hub2xvZ3kgY2FuIGxvd2VyIHRoZSBjb3N0IG9mIHByb2R1Y2luZyBlYWNoIHVuaXQuIHx8IFdpdGggb3RoZXIgY29uZGl0aW9ucyBlcXVhbCwgbG93ZXIgY29zdHMgY2FuIGluY3JlYXNlIHN1cHBseS4KSGlnaGVyIHByaWNlcyBmb3IgaW5wdXRzIHN1Y2ggYXMgZW5lcmd5IG1heSByZWR1Y2Ugc3VwcGx5LiB8fCBBIHByb2R1Y3Rpb24gdGF4IGNhbiBhbHNvIHJhaXNlIHRoZSBzZWxsZXImI3gyNztzIGNvc3QuCk1hcmtldCBlcXVpbGlicml1bSBvY2N1cnMgd2hlcmUgcXVhbnRpdHkgc3VwcGxpZWQgZXF1YWxzIHF1YW50aXR5IGRlbWFuZGVkLiB8fCBUaGUgY29ycmVzcG9uZGluZyBwcmljZSBpcyBjYWxsZWQgdGhlIGVxdWlsaWJyaXVtIHByaWNlLgpBIHByaWNlIGFib3ZlIGVxdWlsaWJyaXVtIGNhbiBjcmVhdGUgYSBzdXJwbHVzLiB8fCBDb21wZXRpdGl2ZSBwcmVzc3VyZSBhbW9uZyBzZWxsZXJzIG1heSBwdXNoIHRoZSBwcmljZSBkb3dud2FyZCB0b3dhcmQgZXF1aWxpYnJpdW0uCkEgcHJpY2UgYmVsb3cgZXF1aWxpYnJpdW0gY2FuIGNyZWF0ZSBhIHNob3J0YWdlLiB8fCBCdXllcnMgY29tcGV0ZSBmb3IgdGhlIGxpbWl0ZWQgcXVhbnRpdHkgYXZhaWxhYmxlLgpTaW11bHRhbmVvdXMgc2hpZnRzIGluIHN1cHBseSBhbmQgZGVtYW5kIGNhbiBwcm9kdWNlIGNvbXBsZXggb3V0Y29tZXMuIHx8IFRoZSBkZWZpbml0ZSBkaXJlY3Rpb24gb2YgcHJpY2UgYW5kIHF1YW50aXR5IGNoYW5nZXMgZGVwZW5kcyBvbiB0aGUgc2l6ZSBhbmQgZGlyZWN0aW9uIG9mIGVhY2ggc2hpZnQuClByaWNlIGVsYXN0aWNpdHkgb2YgZGVtYW5kIG1lYXN1cmVzIGhvdyByZXNwb25zaXZlIHF1YW50aXR5IGRlbWFuZGVkIGlzIHRvIGEgcHJpY2UgY2hhbmdlLiB8fCBJdCBpcyBjb21tb25seSBjYWxjdWxhdGVkIGFzIHBlcmNlbnRhZ2UgY2hhbmdlIGluIHF1YW50aXR5IGRpdmlkZWQgYnkgcGVyY2VudGFnZSBjaGFuZ2UgaW4gcHJpY2UuCkVsYXN0aWMgZGVtYW5kIHNob3dzIGEgcmVsYXRpdmVseSBsYXJnZSByZXNwb25zZSB0byBhIHByaWNlIGNoYW5nZS4gfHwgSW5lbGFzdGljIGRlbWFuZCBzaG93cyBhIHJlbGF0aXZlbHkgc21hbGwgcmVzcG9uc2UuCkNsb3NlIHN1YnN0aXR1dGVzLCBidWRnZXQgc2hhcmUsIGFuZCB0aW1lIGNhbiBhZmZlY3QgZWxhc3RpY2l0eS4gfHwgRWxhc3RpY2l0eSBtYXkgY2hhbmdlIG92ZXIgdGltZSBhcyBidXllcnMgZ2FpbiBvcHBvcnR1bml0aWVzIHRvIGFkanVzdC4KU3VwcGx5LWFuZC1kZW1hbmQgYW5hbHlzaXMgaXMgYSBzaW1wbGlmaWVkIG1vZGVsIG9mIG1hcmtldHMsIG5vdCBhIGNvbXBsZXRlIGRlc2NyaXB0aW9uIG9mIGV2ZXJ5IHJlYWwgc2l0dWF0aW9uLiB8fCBNYXJrZXQgcG93ZXIsIGltcGVyZmVjdCBpbmZvcm1hdGlvbiwgYW5kIHB1YmxpYyBwb2xpY3kgY2FuIGNoYW5nZSBvYnNlcnZlZCBvdXRjb21lcy48L3RleHQ+PHRleHQgeD0iNTAiIHk9IjExMiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSB8IENvbmNlcHR1YWwgbGVhcm5pbmcgbWFwPC90ZXh0PjxyZWN0IHg9IjI4IiB5PSIxNTYiIHdpZHRoPSIyMTAiIGhlaWdodD0iMTEyIiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzVlZTRlOSIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48Y2lyY2xlIGN4PSI1NiIgY3k9IjE4NCIgcj0iMTQiIGZpbGw9IiM2YzhjZmYiLz48dGV4dCB4PSI1NiIgeT0iMTkwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjEzMyIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjJmNWZmIj5EZW1hbmQ8L3RleHQ+PHBhdGggZD0iTTI0MCAyMTIgSDI2NCBtLTkgLTggbDkgOCAtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiNhOGMyZGMiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjcwIiB5PSIxNTYiIHdpZHRoPSIyMTAiIGhlaWdodD0iMTEyIiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzVlZTRlOSIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48Y2lyY2xlIGN4PSIyOTgiIGN5PSIxODQiIHI9IjE0IiBmaWxsPSIjNmM4Y2ZmIi8+PHRleHQgeD0iMjk4IiB5PSIxOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzc1IiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmMmY1ZmYiPlN1cHBseTwvdGV4dD48cGF0aCBkPSJNNDgyIDIxMiBINTA2IG0tOSAtOCBsOSA4IC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2E4YzJkYyIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI1MTIiIHk9IjE1NiIgd2lkdGg9IjIxMCIgaGVpZ2h0PSIxMTIiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjNWVlNGU5IiBzdHJva2Utd2lkdGg9IjIuNSIvPjxjaXJjbGUgY3g9IjU0MCIgY3k9IjE4NCIgcj0iMTQiIGZpbGw9IiM2YzhjZmYiLz48dGV4dCB4PSI1NDAiIHk9IjE5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI2MTciIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2YyZjVmZiI+RXF1aWxpYnJpdW08L3RleHQ+PHBhdGggZD0iTTcyNCAyMTIgSDc0OCBtLTkgLTggbDkgOCAtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiNhOGMyZGMiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzU0IiB5PSIxNTYiIHdpZHRoPSIyMTAiIGhlaWdodD0iMTEyIiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzVlZTRlOSIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48Y2lyY2xlIGN4PSI3ODIiIGN5PSIxODQiIHI9IjE0IiBmaWxsPSIjNmM4Y2ZmIi8+PHRleHQgeD0iNzgyIiB5PSIxOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjQ8L3RleHQ+PHRleHQgeD0iODU5IiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmMmY1ZmYiPkFkanVzdG1lbnQ8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjMyMCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNhOGMyZGMiPkZvdXIgY29ubmVjdGVkIGlkZWFzIGZvciBzdHJ1Y3R1cmVkIHVuZGVyc3RhbmRpbmc8L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-economics-3e"
+      ]
+    },
+    {
+      "id": "markets-competition",
+      "title": {
+        "fa": "بازار شبکه‌ای از خریداران و فروشندگان است که امکان مبادله یک کالا یا خدمت را فراهم می‌کند. || بازار می‌تواند حضوری، آنلاین، محلی یا جهانی باشد.\nقیمت در بازار نقش پیام‌رسانی درباره کمیابی نسبی و تمایل به خرید و فروش را دارد. || قیمت‌ها می‌توانند انگیزه تولید، مصرف و تخصیص منابع را تغییر دهند.\nرقابت زمانی معنا دارد که چند فروشنده برای جذب مشتری و منابع با یکدیگر روبه‌رو باشند. || رقابت می‌تواند از مسیر قیمت، کیفیت، نوآوری و خدمات انجام شود.\nدر رقابت کامل، تعداد زیادی خریدار و فروشنده و کالای همگن فرض می‌شود. || این ساختار یک معیار نظری است و نمونه‌های واقعی کامل آن نادرند.\nدر رقابت کامل، ورود و خروج نسبتاً آزاد و اطلاعات گسترده فرض می‌شود. || بنگاه منفرد معمولاً توان تعیین مستقل قیمت بازار را ندارد.\nانحصار زمانی شکل می‌گیرد که یک فروشنده اصلی با جانشین‌های نزدیک اندک وجود داشته باشد. || موانع ورود می‌توانند از قدرت انحصاری محافظت کنند.\nموانع ورود ممکن است قانونی، فناورانه، مالی یا ناشی از کنترل منابع کمیاب باشند. || حق اختراع می‌تواند نوآوری را تشویق کند، اما هم‌زمان رقابت کوتاه‌مدت را محدود سازد.\nرقابت انحصاری شامل فروشندگان متعدد و محصولات متمایز است. || برند، طراحی، مکان و خدمات می‌توانند مبنای تمایز باشند.\nدر الیگوپولی تعداد بنگاه‌های بزرگ محدود است. || تصمیم هر بنگاه ممکن است واکنش رقیبان را برانگیزد.\nوابستگی متقابل در الیگوپولی باعث اهمیت راهبرد و پیش‌بینی واکنش رقبا می‌شود. || نظریه بازی‌ها برخی تعامل‌های راهبردی را مدل‌سازی می‌کند.\nقدرت بازار توان اثرگذاری یک فروشنده بر قیمت یا شرایط مبادله است. || قدرت بازار ممکن است از تمایز محصول، موانع ورود یا تمرکز بالا ناشی شود.\nتمرکز بازار سهم بزرگی را نشان می‌دهد که در اختیار تعداد محدودی بنگاه قرار دارد. || شاخص‌های تمرکز باید همراه با تعریف بازار و امکان ورود تفسیر شوند.\nادغام شرکت‌ها می‌تواند هزینه‌ها را کاهش دهد یا کیفیت و نوآوری را تقویت کند. || ادغام ممکن است رقابت را نیز تضعیف کند و نیازمند ارزیابی آثار بازار باشد.\nاطلاعات نامتقارن زمانی رخ می‌دهد که یک طرف معامله اطلاعات مهم بیشتری داشته باشد. || اطلاعات نابرابر می‌تواند کیفیت انتخاب و اعتماد به بازار را کاهش دهد.\nکژگزینی پیش از قرارداد و به دلیل تفاوت اطلاعات طرفین ممکن است رخ دهد. || مخاطره اخلاقی پس از قرارداد و در واکنش به تغییر انگیزه‌ها پدید می‌آید.\nکالای عمومی خالص از نظر نظری غیررقابتی و غیرقابل‌استثناست. || دفاع ملی و روشنایی عمومی مثال‌های رایج آموزشی‌اند، هرچند جزئیات نهادی متفاوت است.\nاثر خارجی زمانی رخ می‌دهد که فعالیتی بر شخص ثالث اثر بگذارد و این اثر در قیمت خصوصی کامل منعکس نشود. || آلودگی نمونه‌ای از اثر خارجی منفی است.\nاثر خارجی مثبت می‌تواند منفعتی برای دیگران ایجاد کند که تولیدکننده یا مصرف‌کننده آن کاملاً دریافت نمی‌کند. || آموزش و برخی فعالیت‌های پژوهشی می‌توانند آثار مثبت بیرونی داشته باشند.\nشکست بازار به وضعیتی گفته می‌شود که سازوکار بازار به‌تنهایی تخصیص کارا را تضمین نمی‌کند. || اطلاعات ناقص، آثار خارجی، قدرت بازار و کالاهای عمومی از علت‌های شناخته‌شده‌اند.\nسیاست رقابت می‌تواند با بررسی تبانی و برخی رفتارهای ضدرقابتی از فرایند رقابت محافظت کند. || قواعد باید هم‌زمان به نوآوری، کارایی و آثار بلندمدت توجه کنند.\nهیچ ساختار بازاری در همه صنایع بهترین نتیجه را تضمین نمی‌کند. || فناوری، مقررات، هزینه‌ها و ویژگی‌های کالا بر نتیجه رقابت اثر می‌گذارند.",
+        "en": "A market is a network of buyers and sellers that enables exchange of a good or service. || Markets may be physical, online, local, or global.\nPrices communicate information about relative scarcity and willingness to buy or sell. || Prices can change incentives for production, consumption, and resource allocation.\nCompetition exists when multiple sellers seek customers and resources. || Firms may compete through price, quality, innovation, and service.\nPerfect competition assumes many buyers and sellers and a homogeneous product. || It is a theoretical benchmark; fully matching real-world examples are rare.\nPerfect competition also assumes relatively free entry and exit and broad information. || An individual firm typically cannot independently set the market price.\nA monopoly exists when one main seller faces few close substitutes. || Barriers to entry can protect monopoly power.\nEntry barriers may be legal, technological, financial, or based on control of scarce resources. || Patents can encourage innovation while limiting short-run competition.\nMonopolistic competition involves many sellers offering differentiated products. || Brands, design, location, and service can create differentiation.\nAn oligopoly has a small number of large firms. || Each firm's decisions may trigger responses from competitors.\nInterdependence makes strategy and expectations important in oligopoly. || Game theory models some forms of strategic interaction.\nMarket power is the ability to influence price or terms of exchange. || It may arise from product differentiation, entry barriers, or high concentration.\nMarket concentration measures how much activity is controlled by a small number of firms. || Concentration measures must be interpreted with market definition and potential entry in mind.\nMergers may lower costs or support quality and innovation. || They may also weaken competition and require an assessment of market effects.\nAsymmetric information occurs when one party to a transaction knows more relevant information than another. || Unequal information can reduce the quality of choices and trust.\nAdverse selection may occur before a contract because parties have different information. || Moral hazard can arise after a contract when incentives change behavior.\nA pure public good is theoretically non-rival and non-excludable. || National defense and public lighting are common teaching examples, though institutional details vary.\nAn externality occurs when an activity affects a third party and the effect is not fully reflected in private prices. || Pollution is a common example of a negative externality.\nA positive externality creates benefits for others that the decision-maker may not fully receive. || Education and some research activities can generate positive spillovers.\nMarket failure describes a situation in which markets alone do not ensure an efficient allocation. || Incomplete information, externalities, market power, and public goods are recognized causes.\nCompetition policy can protect competitive processes by addressing collusion and certain anticompetitive conduct. || Rules should also consider innovation, efficiency, and long-term effects.\nNo market structure guarantees the best outcome in every industry. || Technology, regulation, costs, and product characteristics all influence competitive results."
+      },
+      "description": {
+        "fa": "ساختارهای بازار، رفتار بنگاه‌ها، رقابت، قدرت بازار و برخی شکست‌های بازار را برای فهم چگونگی سازمان‌دهی مبادله بررسی می‌کند.",
+        "en": "Introduces market structures, firm behavior, competition, market power, and selected market failures to explain how exchange is organized."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "بازار شبکه‌ای از خریداران و فروشندگان است که امکان مبادله یک کالا یا خدمت را فراهم می‌کند.",
+          "بازار می‌تواند حضوری، آنلاین، محلی یا جهانی باشد.",
+          "قیمت در بازار نقش پیام‌رسانی درباره کمیابی نسبی و تمایل به خرید و فروش را دارد.",
+          "قیمت‌ها می‌توانند انگیزه تولید، مصرف و تخصیص منابع را تغییر دهند.",
+          "رقابت زمانی معنا دارد که چند فروشنده برای جذب مشتری و منابع با یکدیگر روبه‌رو باشند.",
+          "رقابت می‌تواند از مسیر قیمت، کیفیت، نوآوری و خدمات انجام شود.",
+          "در رقابت کامل، تعداد زیادی خریدار و فروشنده و کالای همگن فرض می‌شود.",
+          "این ساختار یک معیار نظری است و نمونه‌های واقعی کامل آن نادرند.",
+          "در رقابت کامل، ورود و خروج نسبتاً آزاد و اطلاعات گسترده فرض می‌شود.",
+          "بنگاه منفرد معمولاً توان تعیین مستقل قیمت بازار را ندارد.",
+          "انحصار زمانی شکل می‌گیرد که یک فروشنده اصلی با جانشین‌های نزدیک اندک وجود داشته باشد.",
+          "موانع ورود می‌توانند از قدرت انحصاری محافظت کنند.",
+          "موانع ورود ممکن است قانونی، فناورانه، مالی یا ناشی از کنترل منابع کمیاب باشند.",
+          "حق اختراع می‌تواند نوآوری را تشویق کند، اما هم‌زمان رقابت کوتاه‌مدت را محدود سازد.",
+          "رقابت انحصاری شامل فروشندگان متعدد و محصولات متمایز است.",
+          "برند، طراحی، مکان و خدمات می‌توانند مبنای تمایز باشند.",
+          "در الیگوپولی تعداد بنگاه‌های بزرگ محدود است.",
+          "تصمیم هر بنگاه ممکن است واکنش رقیبان را برانگیزد.",
+          "وابستگی متقابل در الیگوپولی باعث اهمیت راهبرد و پیش‌بینی واکنش رقبا می‌شود.",
+          "نظریه بازی‌ها برخی تعامل‌های راهبردی را مدل‌سازی می‌کند.",
+          "قدرت بازار توان اثرگذاری یک فروشنده بر قیمت یا شرایط مبادله است.",
+          "قدرت بازار ممکن است از تمایز محصول، موانع ورود یا تمرکز بالا ناشی شود.",
+          "تمرکز بازار سهم بزرگی را نشان می‌دهد که در اختیار تعداد محدودی بنگاه قرار دارد.",
+          "شاخص‌های تمرکز باید همراه با تعریف بازار و امکان ورود تفسیر شوند.",
+          "ادغام شرکت‌ها می‌تواند هزینه‌ها را کاهش دهد یا کیفیت و نوآوری را تقویت کند.",
+          "ادغام ممکن است رقابت را نیز تضعیف کند و نیازمند ارزیابی آثار بازار باشد.",
+          "اطلاعات نامتقارن زمانی رخ می‌دهد که یک طرف معامله اطلاعات مهم بیشتری داشته باشد.",
+          "اطلاعات نابرابر می‌تواند کیفیت انتخاب و اعتماد به بازار را کاهش دهد.",
+          "کژگزینی پیش از قرارداد و به دلیل تفاوت اطلاعات طرفین ممکن است رخ دهد.",
+          "مخاطره اخلاقی پس از قرارداد و در واکنش به تغییر انگیزه‌ها پدید می‌آید.",
+          "کالای عمومی خالص از نظر نظری غیررقابتی و غیرقابل‌استثناست.",
+          "دفاع ملی و روشنایی عمومی مثال‌های رایج آموزشی‌اند، هرچند جزئیات نهادی متفاوت است.",
+          "اثر خارجی زمانی رخ می‌دهد که فعالیتی بر شخص ثالث اثر بگذارد و این اثر در قیمت خصوصی کامل منعکس نشود.",
+          "آلودگی نمونه‌ای از اثر خارجی منفی است.",
+          "اثر خارجی مثبت می‌تواند منفعتی برای دیگران ایجاد کند که تولیدکننده یا مصرف‌کننده آن کاملاً دریافت نمی‌کند.",
+          "آموزش و برخی فعالیت‌های پژوهشی می‌توانند آثار مثبت بیرونی داشته باشند.",
+          "شکست بازار به وضعیتی گفته می‌شود که سازوکار بازار به‌تنهایی تخصیص کارا را تضمین نمی‌کند.",
+          "اطلاعات ناقص، آثار خارجی، قدرت بازار و کالاهای عمومی از علت‌های شناخته‌شده‌اند.",
+          "سیاست رقابت می‌تواند با بررسی تبانی و برخی رفتارهای ضدرقابتی از فرایند رقابت محافظت کند.",
+          "قواعد باید هم‌زمان به نوآوری، کارایی و آثار بلندمدت توجه کنند. هیچ ساختار بازاری در همه صنایع بهترین نتیجه را تضمین نمی‌کند. فناوری، مقررات، هزینه‌ها و ویژگی‌های کالا بر نتیجه رقابت اثر می‌گذارند."
+        ],
+        "en": [
+          "A market is a network of buyers and sellers that enables exchange of a good or service.",
+          "Markets may be physical, online, local, or global.",
+          "Prices communicate information about relative scarcity and willingness to buy or sell.",
+          "Prices can change incentives for production, consumption, and resource allocation.",
+          "Competition exists when multiple sellers seek customers and resources.",
+          "Firms may compete through price, quality, innovation, and service.",
+          "Perfect competition assumes many buyers and sellers and a homogeneous product.",
+          "It is a theoretical benchmark; fully matching real-world examples are rare.",
+          "Perfect competition also assumes relatively free entry and exit and broad information.",
+          "An individual firm typically cannot independently set the market price.",
+          "A monopoly exists when one main seller faces few close substitutes.",
+          "Barriers to entry can protect monopoly power.",
+          "Entry barriers may be legal, technological, financial, or based on control of scarce resources.",
+          "Patents can encourage innovation while limiting short-run competition.",
+          "Monopolistic competition involves many sellers offering differentiated products.",
+          "Brands, design, location, and service can create differentiation.",
+          "An oligopoly has a small number of large firms.",
+          "Each firm's decisions may trigger responses from competitors.",
+          "Interdependence makes strategy and expectations important in oligopoly.",
+          "Game theory models some forms of strategic interaction.",
+          "Market power is the ability to influence price or terms of exchange.",
+          "It may arise from product differentiation, entry barriers, or high concentration.",
+          "Market concentration measures how much activity is controlled by a small number of firms.",
+          "Concentration measures must be interpreted with market definition and potential entry in mind.",
+          "Mergers may lower costs or support quality and innovation.",
+          "They may also weaken competition and require an assessment of market effects.",
+          "Asymmetric information occurs when one party to a transaction knows more relevant information than another.",
+          "Unequal information can reduce the quality of choices and trust.",
+          "Adverse selection may occur before a contract because parties have different information.",
+          "Moral hazard can arise after a contract when incentives change behavior.",
+          "A pure public good is theoretically non-rival and non-excludable.",
+          "National defense and public lighting are common teaching examples, though institutional details vary.",
+          "An externality occurs when an activity affects a third party and the effect is not fully reflected in private prices.",
+          "Pollution is a common example of a negative externality.",
+          "A positive externality creates benefits for others that the decision-maker may not fully receive.",
+          "Education and some research activities can generate positive spillovers.",
+          "Market failure describes a situation in which markets alone do not ensure an efficient allocation.",
+          "Incomplete information, externalities, market power, and public goods are recognized causes.",
+          "Competition policy can protect competitive processes by addressing collusion and certain anticompetitive conduct.",
+          "Rules should also consider innovation, efficiency, and long-term effects. No market structure guarantees the best outcome in every industry. Technology, regulation, costs, and product characteristics all influence competitive results."
+        ]
+      },
+      "example": {
+        "fa": "در یک شهر، چند نانوایی مستقل ممکن است برای جذب مشتری بر سر کیفیت، قیمت و محل فعالیت رقابت کنند. اگر یک شرکت تنها تأمین‌کننده یک خدمت ضروری باشد و ورود رقیب دشوار شود، قدرت بازار آن افزایش می‌یابد و بررسی موانع ورود اهمیت پیدا می‌کند.",
+        "en": "In a town, independent bakeries may compete through quality, price, and location. If one company becomes the only provider of an essential service and entry by rivals is difficult, its market power may rise and barriers to entry deserve scrutiny."
+      },
+      "learningObjectives": {
+        "fa": [
+          "بازار و نقش قیمت را توضیح بده.",
+          "چهار ساختار اصلی بازار را از هم تشخیص بده.",
+          "قدرت بازار و موانع ورود را تعریف کن.",
+          "نمونه‌هایی از اطلاعات نامتقارن و اثر خارجی ارائه بده.",
+          "منطق کلی شکست بازار و سیاست رقابت را توضیح بده."
+        ],
+        "en": [
+          "Explain markets and the signaling role of prices.",
+          "Distinguish four major market structures.",
+          "Define market power and barriers to entry.",
+          "Give examples of asymmetric information and externalities.",
+          "Explain the basic logic of market failure and competition policy."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا رقابت کامل بیشتر یک معیار نظری است؟",
+          "چه عاملی می‌تواند ورود به یک بازار را دشوار کند؟",
+          "کژگزینی و مخاطره اخلاقی چه تفاوتی دارند؟",
+          "چرا آلودگی می‌تواند نمونه شکست بازار باشد؟"
+        ],
+        "en": [
+          "Why is perfect competition mainly a theoretical benchmark?",
+          "What can make entry into a market difficult?",
+          "How do adverse selection and moral hazard differ?",
+          "Why can pollution be an example of market failure?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "مقایسه ساده ساختارهای بازار و نتیجه‌های احتمالی آن‌ها.",
+          "en": "A simplified comparison of market structures and possible outcomes."
+        },
+        "alt": {
+          "fa": "مقایسه ساده ساختارهای بازار و نتیجه‌های احتمالی آن‌ها.",
+          "en": "A simplified comparison of market structures and possible outcomes."
+        },
+        "caption": {
+          "fa": "این تصویر یک نقشه مفهومی آموزشی است و جایگزین توضیح متن مقاله نیست.",
+          "en": "This is a conceptual learning diagram and does not replace the article text."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM1MCIgdmlld0JveD0iMCAwIDEwMDAgMzUwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzNTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkEgbWFya2V0IGlzIGEgbmV0d29yayBvZiBidXllcnMgYW5kIHNlbGxlcnMgdGhhdCBlbmFibGVzIGV4Y2hhbmdlIG9mIGEgZ29vZCBvciBzZXJ2aWNlLiB8fCBNYXJrZXRzIG1heSBiZSBwaHlzaWNhbCwgb25saW5lLCBsb2NhbCwgb3IgZ2xvYmFsLgpQcmljZXMgY29tbXVuaWNhdGUgaW5mb3JtYXRpb24gYWJvdXQgcmVsYXRpdmUgc2NhcmNpdHkgYW5kIHdpbGxpbmduZXNzIHRvIGJ1eSBvciBzZWxsLiB8fCBQcmljZXMgY2FuIGNoYW5nZSBpbmNlbnRpdmVzIGZvciBwcm9kdWN0aW9uLCBjb25zdW1wdGlvbiwgYW5kIHJlc291cmNlIGFsbG9jYXRpb24uCkNvbXBldGl0aW9uIGV4aXN0cyB3aGVuIG11bHRpcGxlIHNlbGxlcnMgc2VlayBjdXN0b21lcnMgYW5kIHJlc291cmNlcy4gfHwgRmlybXMgbWF5IGNvbXBldGUgdGhyb3VnaCBwcmljZSwgcXVhbGl0eSwgaW5ub3ZhdGlvbiwgYW5kIHNlcnZpY2UuClBlcmZlY3QgY29tcGV0aXRpb24gYXNzdW1lcyBtYW55IGJ1eWVycyBhbmQgc2VsbGVycyBhbmQgYSBob21vZ2VuZW91cyBwcm9kdWN0LiB8fCBJdCBpcyBhIHRoZW9yZXRpY2FsIGJlbmNobWFyazsgZnVsbHkgbWF0Y2hpbmcgcmVhbC13b3JsZCBleGFtcGxlcyBhcmUgcmFyZS4KUGVyZmVjdCBjb21wZXRpdGlvbiBhbHNvIGFzc3VtZXMgcmVsYXRpdmVseSBmcmVlIGVudHJ5IGFuZCBleGl0IGFuZCBicm9hZCBpbmZvcm1hdGlvbi4gfHwgQW4gaW5kaXZpZHVhbCBmaXJtIHR5cGljYWxseSBjYW5ub3QgaW5kZXBlbmRlbnRseSBzZXQgdGhlIG1hcmtldCBwcmljZS4KQSBtb25vcG9seSBleGlzdHMgd2hlbiBvbmUgbWFpbiBzZWxsZXIgZmFjZXMgZmV3IGNsb3NlIHN1YnN0aXR1dGVzLiB8fCBCYXJyaWVycyB0byBlbnRyeSBjYW4gcHJvdGVjdCBtb25vcG9seSBwb3dlci4KRW50cnkgYmFycmllcnMgbWF5IGJlIGxlZ2FsLCB0ZWNobm9sb2dpY2FsLCBmaW5hbmNpYWwsIG9yIGJhc2VkIG9uIGNvbnRyb2wgb2Ygc2NhcmNlIHJlc291cmNlcy4gfHwgUGF0ZW50cyBjYW4gZW5jb3VyYWdlIGlubm92YXRpb24gd2hpbGUgbGltaXRpbmcgc2hvcnQtcnVuIGNvbXBldGl0aW9uLgpNb25vcG9saXN0aWMgY29tcGV0aXRpb24gaW52b2x2ZXMgbWFueSBzZWxsZXJzIG9mZmVyaW5nIGRpZmZlcmVudGlhdGVkIHByb2R1Y3RzLiB8fCBCcmFuZHMsIGRlc2lnbiwgbG9jYXRpb24sIGFuZCBzZXJ2aWNlIGNhbiBjcmVhdGUgZGlmZmVyZW50aWF0aW9uLgpBbiBvbGlnb3BvbHkgaGFzIGEgc21hbGwgbnVtYmVyIG9mIGxhcmdlIGZpcm1zLiB8fCBFYWNoIGZpcm0mI3gyNztzIGRlY2lzaW9ucyBtYXkgdHJpZ2dlciByZXNwb25zZXMgZnJvbSBjb21wZXRpdG9ycy4KSW50ZXJkZXBlbmRlbmNlIG1ha2VzIHN0cmF0ZWd5IGFuZCBleHBlY3RhdGlvbnMgaW1wb3J0YW50IGluIG9saWdvcG9seS4gfHwgR2FtZSB0aGVvcnkgbW9kZWxzIHNvbWUgZm9ybXMgb2Ygc3RyYXRlZ2ljIGludGVyYWN0aW9uLgpNYXJrZXQgcG93ZXIgaXMgdGhlIGFiaWxpdHkgdG8gaW5mbHVlbmNlIHByaWNlIG9yIHRlcm1zIG9mIGV4Y2hhbmdlLiB8fCBJdCBtYXkgYXJpc2UgZnJvbSBwcm9kdWN0IGRpZmZlcmVudGlhdGlvbiwgZW50cnkgYmFycmllcnMsIG9yIGhpZ2ggY29uY2VudHJhdGlvbi4KTWFya2V0IGNvbmNlbnRyYXRpb24gbWVhc3VyZXMgaG93IG11Y2ggYWN0aXZpdHkgaXMgY29udHJvbGxlZCBieSBhIHNtYWxsIG51bWJlciBvZiBmaXJtcy4gfHwgQ29uY2VudHJhdGlvbiBtZWFzdXJlcyBtdXN0IGJlIGludGVycHJldGVkIHdpdGggbWFya2V0IGRlZmluaXRpb24gYW5kIHBvdGVudGlhbCBlbnRyeSBpbiBtaW5kLgpNZXJnZXJzIG1heSBsb3dlciBjb3N0cyBvciBzdXBwb3J0IHF1YWxpdHkgYW5kIGlubm92YXRpb24uIHx8IFRoZXkgbWF5IGFsc28gd2Vha2VuIGNvbXBldGl0aW9uIGFuZCByZXF1aXJlIGFuIGFzc2Vzc21lbnQgb2YgbWFya2V0IGVmZmVjdHMuCkFzeW1tZXRyaWMgaW5mb3JtYXRpb24gb2NjdXJzIHdoZW4gb25lIHBhcnR5IHRvIGEgdHJhbnNhY3Rpb24ga25vd3MgbW9yZSByZWxldmFudCBpbmZvcm1hdGlvbiB0aGFuIGFub3RoZXIuIHx8IFVuZXF1YWwgaW5mb3JtYXRpb24gY2FuIHJlZHVjZSB0aGUgcXVhbGl0eSBvZiBjaG9pY2VzIGFuZCB0cnVzdC4KQWR2ZXJzZSBzZWxlY3Rpb24gbWF5IG9jY3VyIGJlZm9yZSBhIGNvbnRyYWN0IGJlY2F1c2UgcGFydGllcyBoYXZlIGRpZmZlcmVudCBpbmZvcm1hdGlvbi4gfHwgTW9yYWwgaGF6YXJkIGNhbiBhcmlzZSBhZnRlciBhIGNvbnRyYWN0IHdoZW4gaW5jZW50aXZlcyBjaGFuZ2UgYmVoYXZpb3IuCkEgcHVyZSBwdWJsaWMgZ29vZCBpcyB0aGVvcmV0aWNhbGx5IG5vbi1yaXZhbCBhbmQgbm9uLWV4Y2x1ZGFibGUuIHx8IE5hdGlvbmFsIGRlZmVuc2UgYW5kIHB1YmxpYyBsaWdodGluZyBhcmUgY29tbW9uIHRlYWNoaW5nIGV4YW1wbGVzLCB0aG91Z2ggaW5zdGl0dXRpb25hbCBkZXRhaWxzIHZhcnkuCkFuIGV4dGVybmFsaXR5IG9jY3VycyB3aGVuIGFuIGFjdGl2aXR5IGFmZmVjdHMgYSB0aGlyZCBwYXJ0eSBhbmQgdGhlIGVmZmVjdCBpcyBub3QgZnVsbHkgcmVmbGVjdGVkIGluIHByaXZhdGUgcHJpY2VzLiB8fCBQb2xsdXRpb24gaXMgYSBjb21tb24gZXhhbXBsZSBvZiBhIG5lZ2F0aXZlIGV4dGVybmFsaXR5LgpBIHBvc2l0aXZlIGV4dGVybmFsaXR5IGNyZWF0ZXMgYmVuZWZpdHMgZm9yIG90aGVycyB0aGF0IHRoZSBkZWNpc2lvbi1tYWtlciBtYXkgbm90IGZ1bGx5IHJlY2VpdmUuIHx8IEVkdWNhdGlvbiBhbmQgc29tZSByZXNlYXJjaCBhY3Rpdml0aWVzIGNhbiBnZW5lcmF0ZSBwb3NpdGl2ZSBzcGlsbG92ZXJzLgpNYXJrZXQgZmFpbHVyZSBkZXNjcmliZXMgYSBzaXR1YXRpb24gaW4gd2hpY2ggbWFya2V0cyBhbG9uZSBkbyBub3QgZW5zdXJlIGFuIGVmZmljaWVudCBhbGxvY2F0aW9uLiB8fCBJbmNvbXBsZXRlIGluZm9ybWF0aW9uLCBleHRlcm5hbGl0aWVzLCBtYXJrZXQgcG93ZXIsIGFuZCBwdWJsaWMgZ29vZHMgYXJlIHJlY29nbml6ZWQgY2F1c2VzLgpDb21wZXRpdGlvbiBwb2xpY3kgY2FuIHByb3RlY3QgY29tcGV0aXRpdmUgcHJvY2Vzc2VzIGJ5IGFkZHJlc3NpbmcgY29sbHVzaW9uIGFuZCBjZXJ0YWluIGFudGljb21wZXRpdGl2ZSBjb25kdWN0LiB8fCBSdWxlcyBzaG91bGQgYWxzbyBjb25zaWRlciBpbm5vdmF0aW9uLCBlZmZpY2llbmN5LCBhbmQgbG9uZy10ZXJtIGVmZmVjdHMuCk5vIG1hcmtldCBzdHJ1Y3R1cmUgZ3VhcmFudGVlcyB0aGUgYmVzdCBvdXRjb21lIGluIGV2ZXJ5IGluZHVzdHJ5LiB8fCBUZWNobm9sb2d5LCByZWd1bGF0aW9uLCBjb3N0cywgYW5kIHByb2R1Y3QgY2hhcmFjdGVyaXN0aWNzIGFsbCBpbmZsdWVuY2UgY29tcGV0aXRpdmUgcmVzdWx0cy48L3RleHQ+PHRleHQgeD0iNTAiIHk9IjExMiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSB8IENvbmNlcHR1YWwgbGVhcm5pbmcgbWFwPC90ZXh0PjxyZWN0IHg9IjI4IiB5PSIxNTYiIHdpZHRoPSIyMTAiIGhlaWdodD0iMTEyIiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzVlZTRlOSIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48Y2lyY2xlIGN4PSI1NiIgY3k9IjE4NCIgcj0iMTQiIGZpbGw9IiM2YzhjZmYiLz48dGV4dCB4PSI1NiIgeT0iMTkwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjEzMyIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjJmNWZmIj5NYW55IHNlbGxlcnM8L3RleHQ+PHBhdGggZD0iTTI0MCAyMTIgSDI2NCBtLTkgLTggbDkgOCAtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiNhOGMyZGMiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjcwIiB5PSIxNTYiIHdpZHRoPSIyMTAiIGhlaWdodD0iMTEyIiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzVlZTRlOSIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48Y2lyY2xlIGN4PSIyOTgiIGN5PSIxODQiIHI9IjE0IiBmaWxsPSIjNmM4Y2ZmIi8+PHRleHQgeD0iMjk4IiB5PSIxOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzc1IiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmMmY1ZmYiPkRpZmZlcmVudGlhdGlvbjwvdGV4dD48cGF0aCBkPSJNNDgyIDIxMiBINTA2IG0tOSAtOCBsOSA4IC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2E4YzJkYyIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI1MTIiIHk9IjE1NiIgd2lkdGg9IjIxMCIgaGVpZ2h0PSIxMTIiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjNWVlNGU5IiBzdHJva2Utd2lkdGg9IjIuNSIvPjxjaXJjbGUgY3g9IjU0MCIgY3k9IjE4NCIgcj0iMTQiIGZpbGw9IiM2YzhjZmYiLz48dGV4dCB4PSI1NDAiIHk9IjE5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI2MTciIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2YyZjVmZiI+RmV3IGxhcmdlIGZpcm1zPC90ZXh0PjxwYXRoIGQ9Ik03MjQgMjEyIEg3NDggbS05IC04IGw5IDggLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYThjMmRjIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc1NCIgeT0iMTU2IiB3aWR0aD0iMjEwIiBoZWlnaHQ9IjExMiIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiM1ZWU0ZTkiIHN0cm9rZS13aWR0aD0iMi41Ii8+PGNpcmNsZSBjeD0iNzgyIiBjeT0iMTg0IiByPSIxNCIgZmlsbD0iIzZjOGNmZiIvPjx0ZXh0IHg9Ijc4MiIgeT0iMTkwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij40PC90ZXh0Pjx0ZXh0IHg9Ijg1OSIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjJmNWZmIj5TaW5nbGUgbWFpbiBzZWxsZXI8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjMyMCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNhOGMyZGMiPkZvdXIgY29ubmVjdGVkIGlkZWFzIGZvciBzdHJ1Y3R1cmVkIHVuZGVyc3RhbmRpbmc8L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-economics-3e",
+        "sba-market-research"
+      ]
+    },
+    {
+      "id": "inflation",
+      "title": {
+        "fa": "تورم به افزایش پایدار سطح عمومی قیمت کالاها و خدمات در یک اقتصاد گفته می‌شود. || افزایش قیمت یک کالای منفرد به‌تنهایی به معنای تورم عمومی نیست.\nسطح قیمت، میانگینی از قیمت مجموعه‌ای از کالاها و خدمات است. || شاخص قیمت تغییر این سطح را در طول زمان دنبال می‌کند.\nشاخص قیمت مصرف‌کننده معمولاً هزینه سبدی از کالاها و خدمات مصرفی خانوار را می‌سنجد. || ترکیب و وزن اقلام سبد بر نتیجه شاخص اثر می‌گذارد.\nنرخ تورم درصد تغییر شاخص قیمت در یک بازه زمانی است. || نرخ سالانه و ماهانه به دوره‌های مقایسه متفاوتی اشاره می‌کنند.\nتورم نقطه‌به‌نقطه قیمت‌های یک دوره را با دوره مشابه سال قبل مقایسه می‌کند. || تورم ماهانه تغییر شاخص نسبت به دوره بلافاصله قبل را می‌سنجد.\nوزن کالاها در شاخص معمولاً با الگوی مصرف خانوارها ارتباط دارد. || تغییر الگوی مصرف می‌تواند ضرورت به‌روزرسانی سبد را ایجاد کند.\nتورم تقاضاکش زمانی محتمل است که تقاضای کل نسبت به ظرفیت تولید فشار بیشتری وارد کند. || افزایش تقاضا ممکن است در شرایط محدودیت عرضه به رشد قیمت‌ها کمک کند.\nتورم فشار هزینه می‌تواند از افزایش هزینه نهاده‌ها یا تولید ناشی شود. || شوک انرژی، مواد اولیه یا حمل‌ونقل ممکن است هزینه بنگاه‌ها را افزایش دهد.\nانتظارات تورمی بر قراردادها، دستمزدها و تصمیم‌های قیمت‌گذاری اثر می‌گذارند. || انتظار افزایش قیمت‌ها می‌تواند رفتار امروز را تغییر دهد.\nرشد سریع پول یا اعتبار در برخی شرایط می‌تواند با فشار تورمی همراه شود. || رابطه میان پول و قیمت‌ها به تولید، تقاضای پول و شرایط اقتصاد وابسته است.\nشوک عرضه ممکن است تولید را کاهش و هزینه‌ها را افزایش دهد. || رخدادهای طبیعی یا اختلال زنجیره تأمین می‌توانند چنین شوکی ایجاد کنند.\nتورم خفیف، متوسط و شدید را می‌توان با شدت و پایداری افزایش قیمت‌ها توصیف کرد. || ابرتورم وضعیتی بسیار شدید و شتابان است که معمولاً با بی‌ثباتی گسترده همراه می‌شود.\nکاهش نرخ تورم به معنای کاهش سرعت رشد قیمت‌هاست، نه لزوماً ارزان‌شدن کالاها. || کاهش عمومی سطح قیمت‌ها را تورم منفی یا کاهش سطح قیمت می‌نامند.\nقدرت خرید نشان می‌دهد یک مقدار پول چه مقدار کالا و خدمت می‌تواند بخرد. || با افزایش سطح قیمت، قدرت خرید هر واحد پول کاهش می‌یابد، اگر درآمد اسمی ثابت بماند.\nتورم می‌تواند میان گروه‌ها اثر متفاوت داشته باشد. || خانوارها با الگوی مصرف و درآمد متفاوت، تورم شخصی متفاوتی تجربه می‌کنند.\nافراد دارای درآمد ثابت ممکن است در صورت تعدیل‌نشدن درآمد، فشار بیشتری احساس کنند. || بدهکاران و طلبکاران نیز بسته به نرخ بهره و پیش‌بینی تورم می‌توانند آثار متفاوتی تجربه کنند.\nتورم قابل پیش‌بینی و غیرقابل‌پیش‌بینی پیامدهای یکسانی ندارند. || نااطمینانی درباره قیمت‌های آینده می‌تواند برنامه‌ریزی و سرمایه‌گذاری را دشوار کند.\nبانک مرکزی ممکن است از نرخ بهره و ابزارهای پولی برای مدیریت تورم استفاده کند. || اثر سیاست پولی معمولاً با وقفه و از مسیرهای مختلف به اقتصاد منتقل می‌شود.\nسیاست مالی، عرضه و انتظارات نیز می‌توانند در پویایی تورم نقش داشته باشند. || کاهش تورم ممکن است میان کنترل فشار قیمت و حفظ فعالیت اقتصادی موازنه ایجاد کند.\nشاخص قیمت مصرف‌کننده همه تجربه‌های فردی را دقیقاً بازتاب نمی‌دهد. || کیفیت کالا، جایگزینی مصرف‌کنندگان و تفاوت منطقه‌ای از محدودیت‌های اندازه‌گیری‌اند.\nبرای تحلیل تورم باید دوره زمانی، شاخص مورد استفاده و علت‌های زمینه‌ای را مشخص کرد. || یک عدد منفرد به‌تنهایی تمام وضعیت معیشت یا اقتصاد را توضیح نمی‌دهد.",
+        "en": "Inflation is a sustained increase in the general price level of goods and services in an economy. || A price increase for one individual product alone does not establish general inflation.\nThe price level is an average of prices across a collection of goods and services. || A price index tracks changes in this level over time.\nThe Consumer Price Index commonly measures the cost of a basket of household consumer goods and services. || The basket's composition and weights affect the index.\nThe inflation rate is the percentage change in a price index over a period. || Monthly and annual rates refer to different comparison periods.\nYear-over-year inflation compares a period with the same period one year earlier. || Month-over-month inflation measures change from the immediately preceding period.\nItem weights in an index are generally related to household spending patterns. || Changing consumption patterns may require the basket to be updated.\nDemand-pull inflation may occur when aggregate demand places pressure on productive capacity. || Rising demand can contribute to higher prices when supply is constrained.\nCost-push inflation can arise from higher input or production costs. || Energy, raw-material, or transportation shocks may raise firms' costs.\nInflation expectations influence contracts, wages, and pricing decisions. || Expected price increases can change behavior today.\nRapid growth in money or credit can be associated with inflationary pressure under some conditions. || The relationship depends on output, money demand, and the broader economic environment.\nA supply shock may reduce production while raising costs. || Natural events or supply-chain disruptions can create such shocks.\nLow, moderate, and high inflation describe different magnitudes and persistence of price increases. || Hyperinflation is an extremely severe and accelerating condition often accompanied by broad instability.\nDisinflation means that prices are rising more slowly, not necessarily that goods are becoming cheaper. || A general decline in the price level is called deflation.\nPurchasing power describes how much goods and services a unit of money can buy. || When the price level rises, each unit of money buys less if nominal income stays unchanged.\nInflation can affect groups differently. || Households with different incomes and spending patterns may experience different personal inflation rates.\nPeople with fixed incomes may feel greater pressure when income is not adjusted. || Debtors and creditors may also be affected differently depending on interest rates and expected inflation.\nPredictable and unexpected inflation do not have identical consequences. || Uncertainty about future prices can make planning and investment more difficult.\nA central bank may use interest rates and monetary tools to manage inflation. || Monetary policy usually affects the economy with delays and through several channels.\nFiscal policy, supply conditions, and expectations can also influence inflation dynamics. || Reducing inflation may involve trade-offs between price stability and economic activity.\nThe Consumer Price Index does not exactly represent every individual's experience. || Quality changes, substitution, and regional differences are measurement limitations.\nInflation analysis should identify the time period, index, and underlying conditions. || A single number cannot explain every aspect of living standards or the economy."
+      },
+      "description": {
+        "fa": "مفهوم افزایش پایدار سطح عمومی قیمت‌ها، شیوه‌های اندازه‌گیری تورم، علت‌های احتمالی و پیامدهای آن برای قدرت خرید و اقتصاد را توضیح می‌دهد.",
+        "en": "Explains a sustained rise in the general price level, common inflation measures, potential causes, and implications for purchasing power and the economy."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "تورم به افزایش پایدار سطح عمومی قیمت کالاها و خدمات در یک اقتصاد گفته می‌شود.",
+          "افزایش قیمت یک کالای منفرد به‌تنهایی به معنای تورم عمومی نیست.",
+          "سطح قیمت، میانگینی از قیمت مجموعه‌ای از کالاها و خدمات است.",
+          "شاخص قیمت تغییر این سطح را در طول زمان دنبال می‌کند.",
+          "شاخص قیمت مصرف‌کننده معمولاً هزینه سبدی از کالاها و خدمات مصرفی خانوار را می‌سنجد.",
+          "ترکیب و وزن اقلام سبد بر نتیجه شاخص اثر می‌گذارد.",
+          "نرخ تورم درصد تغییر شاخص قیمت در یک بازه زمانی است.",
+          "نرخ سالانه و ماهانه به دوره‌های مقایسه متفاوتی اشاره می‌کنند.",
+          "تورم نقطه‌به‌نقطه قیمت‌های یک دوره را با دوره مشابه سال قبل مقایسه می‌کند.",
+          "تورم ماهانه تغییر شاخص نسبت به دوره بلافاصله قبل را می‌سنجد.",
+          "وزن کالاها در شاخص معمولاً با الگوی مصرف خانوارها ارتباط دارد.",
+          "تغییر الگوی مصرف می‌تواند ضرورت به‌روزرسانی سبد را ایجاد کند.",
+          "تورم تقاضاکش زمانی محتمل است که تقاضای کل نسبت به ظرفیت تولید فشار بیشتری وارد کند.",
+          "افزایش تقاضا ممکن است در شرایط محدودیت عرضه به رشد قیمت‌ها کمک کند.",
+          "تورم فشار هزینه می‌تواند از افزایش هزینه نهاده‌ها یا تولید ناشی شود.",
+          "شوک انرژی، مواد اولیه یا حمل‌ونقل ممکن است هزینه بنگاه‌ها را افزایش دهد.",
+          "انتظارات تورمی بر قراردادها، دستمزدها و تصمیم‌های قیمت‌گذاری اثر می‌گذارند.",
+          "انتظار افزایش قیمت‌ها می‌تواند رفتار امروز را تغییر دهد.",
+          "رشد سریع پول یا اعتبار در برخی شرایط می‌تواند با فشار تورمی همراه شود.",
+          "رابطه میان پول و قیمت‌ها به تولید، تقاضای پول و شرایط اقتصاد وابسته است.",
+          "شوک عرضه ممکن است تولید را کاهش و هزینه‌ها را افزایش دهد.",
+          "رخدادهای طبیعی یا اختلال زنجیره تأمین می‌توانند چنین شوکی ایجاد کنند.",
+          "تورم خفیف، متوسط و شدید را می‌توان با شدت و پایداری افزایش قیمت‌ها توصیف کرد.",
+          "ابرتورم وضعیتی بسیار شدید و شتابان است که معمولاً با بی‌ثباتی گسترده همراه می‌شود.",
+          "کاهش نرخ تورم به معنای کاهش سرعت رشد قیمت‌هاست، نه لزوماً ارزان‌شدن کالاها.",
+          "کاهش عمومی سطح قیمت‌ها را تورم منفی یا کاهش سطح قیمت می‌نامند.",
+          "قدرت خرید نشان می‌دهد یک مقدار پول چه مقدار کالا و خدمت می‌تواند بخرد.",
+          "با افزایش سطح قیمت، قدرت خرید هر واحد پول کاهش می‌یابد، اگر درآمد اسمی ثابت بماند.",
+          "تورم می‌تواند میان گروه‌ها اثر متفاوت داشته باشد.",
+          "خانوارها با الگوی مصرف و درآمد متفاوت، تورم شخصی متفاوتی تجربه می‌کنند.",
+          "افراد دارای درآمد ثابت ممکن است در صورت تعدیل‌نشدن درآمد، فشار بیشتری احساس کنند.",
+          "بدهکاران و طلبکاران نیز بسته به نرخ بهره و پیش‌بینی تورم می‌توانند آثار متفاوتی تجربه کنند.",
+          "تورم قابل پیش‌بینی و غیرقابل‌پیش‌بینی پیامدهای یکسانی ندارند.",
+          "نااطمینانی درباره قیمت‌های آینده می‌تواند برنامه‌ریزی و سرمایه‌گذاری را دشوار کند.",
+          "بانک مرکزی ممکن است از نرخ بهره و ابزارهای پولی برای مدیریت تورم استفاده کند.",
+          "اثر سیاست پولی معمولاً با وقفه و از مسیرهای مختلف به اقتصاد منتقل می‌شود.",
+          "سیاست مالی، عرضه و انتظارات نیز می‌توانند در پویایی تورم نقش داشته باشند.",
+          "کاهش تورم ممکن است میان کنترل فشار قیمت و حفظ فعالیت اقتصادی موازنه ایجاد کند.",
+          "شاخص قیمت مصرف‌کننده همه تجربه‌های فردی را دقیقاً بازتاب نمی‌دهد.",
+          "کیفیت کالا، جایگزینی مصرف‌کنندگان و تفاوت منطقه‌ای از محدودیت‌های اندازه‌گیری‌اند. برای تحلیل تورم باید دوره زمانی، شاخص مورد استفاده و علت‌های زمینه‌ای را مشخص کرد. یک عدد منفرد به‌تنهایی تمام وضعیت معیشت یا اقتصاد را توضیح نمی‌دهد."
+        ],
+        "en": [
+          "Inflation is a sustained increase in the general price level of goods and services in an economy.",
+          "A price increase for one individual product alone does not establish general inflation.",
+          "The price level is an average of prices across a collection of goods and services.",
+          "A price index tracks changes in this level over time.",
+          "The Consumer Price Index commonly measures the cost of a basket of household consumer goods and services.",
+          "The basket's composition and weights affect the index.",
+          "The inflation rate is the percentage change in a price index over a period.",
+          "Monthly and annual rates refer to different comparison periods.",
+          "Year-over-year inflation compares a period with the same period one year earlier.",
+          "Month-over-month inflation measures change from the immediately preceding period.",
+          "Item weights in an index are generally related to household spending patterns.",
+          "Changing consumption patterns may require the basket to be updated.",
+          "Demand-pull inflation may occur when aggregate demand places pressure on productive capacity.",
+          "Rising demand can contribute to higher prices when supply is constrained.",
+          "Cost-push inflation can arise from higher input or production costs.",
+          "Energy, raw-material, or transportation shocks may raise firms' costs.",
+          "Inflation expectations influence contracts, wages, and pricing decisions.",
+          "Expected price increases can change behavior today.",
+          "Rapid growth in money or credit can be associated with inflationary pressure under some conditions.",
+          "The relationship depends on output, money demand, and the broader economic environment.",
+          "A supply shock may reduce production while raising costs.",
+          "Natural events or supply-chain disruptions can create such shocks.",
+          "Low, moderate, and high inflation describe different magnitudes and persistence of price increases.",
+          "Hyperinflation is an extremely severe and accelerating condition often accompanied by broad instability.",
+          "Disinflation means that prices are rising more slowly, not necessarily that goods are becoming cheaper.",
+          "A general decline in the price level is called deflation.",
+          "Purchasing power describes how much goods and services a unit of money can buy.",
+          "When the price level rises, each unit of money buys less if nominal income stays unchanged.",
+          "Inflation can affect groups differently.",
+          "Households with different incomes and spending patterns may experience different personal inflation rates.",
+          "People with fixed incomes may feel greater pressure when income is not adjusted.",
+          "Debtors and creditors may also be affected differently depending on interest rates and expected inflation.",
+          "Predictable and unexpected inflation do not have identical consequences.",
+          "Uncertainty about future prices can make planning and investment more difficult.",
+          "A central bank may use interest rates and monetary tools to manage inflation.",
+          "Monetary policy usually affects the economy with delays and through several channels.",
+          "Fiscal policy, supply conditions, and expectations can also influence inflation dynamics.",
+          "Reducing inflation may involve trade-offs between price stability and economic activity.",
+          "The Consumer Price Index does not exactly represent every individual's experience.",
+          "Quality changes, substitution, and regional differences are measurement limitations. Inflation analysis should identify the time period, index, and underlying conditions. A single number cannot explain every aspect of living standards or the economy."
+        ]
+      },
+      "example": {
+        "fa": "اگر شاخص قیمت مصرف‌کننده از ۲۰۰ به ۲۱۰ برسد، نرخ تورم در آن بازه برابر ۵ درصد است؛ زیرا تغییر شاخص ۱۰ واحد و نسبت آن به مقدار اولیه ۰٫۰۵ است. این محاسبه به معنای افزایش ۵ درصدی قیمت تک‌تک کالاها نیست.",
+        "en": "If a consumer price index rises from 200 to 210, the inflation rate for that period is 5 percent: the 10-point increase divided by the initial index of 200. This does not mean that every individual price rose by 5 percent."
+      },
+      "learningObjectives": {
+        "fa": [
+          "تورم را از افزایش قیمت یک کالای منفرد تفکیک کن.",
+          "نرخ تورم را از روی شاخص قیمت محاسبه کن.",
+          "تورم تقاضاکش و فشار هزینه را مقایسه کن.",
+          "تفاوت تورم، کاهش تورم و تورم منفی را توضیح بده.",
+          "چند محدودیت شاخص قیمت مصرف‌کننده را شناسایی کن."
+        ],
+        "en": [
+          "Distinguish inflation from a price rise in one product.",
+          "Calculate an inflation rate from a price index.",
+          "Compare demand-pull and cost-push inflation.",
+          "Explain the difference between inflation, disinflation, and deflation.",
+          "Identify limitations of the Consumer Price Index."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا افزایش قیمت یک کالا لزوماً تورم نیست؟",
+          "اگر شاخص از ۱۲۰ به ۱۲۶ برسد، نرخ تورم چقدر است؟",
+          "تفاوت تورم و کاهش تورم چیست؟",
+          "چرا تجربه تورم خانوارها ممکن است متفاوت باشد؟"
+        ],
+        "en": [
+          "Why is a price increase in one good not necessarily inflation?",
+          "What is the inflation rate if an index rises from 120 to 126?",
+          "How do inflation and disinflation differ?",
+          "Why may households experience different inflation rates?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "مسیر مفهومی از سبد مصرفی تا شاخص قیمت، نرخ تورم و قدرت خرید.",
+          "en": "A conceptual path from a consumer basket to a price index, inflation rate, and purchasing power."
+        },
+        "alt": {
+          "fa": "مسیر مفهومی از سبد مصرفی تا شاخص قیمت، نرخ تورم و قدرت خرید.",
+          "en": "A conceptual path from a consumer basket to a price index, inflation rate, and purchasing power."
+        },
+        "caption": {
+          "fa": "این تصویر یک نقشه مفهومی آموزشی است و جایگزین توضیح متن مقاله نیست.",
+          "en": "This is a conceptual learning diagram and does not replace the article text."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM1MCIgdmlld0JveD0iMCAwIDEwMDAgMzUwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzNTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkluZmxhdGlvbiBpcyBhIHN1c3RhaW5lZCBpbmNyZWFzZSBpbiB0aGUgZ2VuZXJhbCBwcmljZSBsZXZlbCBvZiBnb29kcyBhbmQgc2VydmljZXMgaW4gYW4gZWNvbm9teS4gfHwgQSBwcmljZSBpbmNyZWFzZSBmb3Igb25lIGluZGl2aWR1YWwgcHJvZHVjdCBhbG9uZSBkb2VzIG5vdCBlc3RhYmxpc2ggZ2VuZXJhbCBpbmZsYXRpb24uClRoZSBwcmljZSBsZXZlbCBpcyBhbiBhdmVyYWdlIG9mIHByaWNlcyBhY3Jvc3MgYSBjb2xsZWN0aW9uIG9mIGdvb2RzIGFuZCBzZXJ2aWNlcy4gfHwgQSBwcmljZSBpbmRleCB0cmFja3MgY2hhbmdlcyBpbiB0aGlzIGxldmVsIG92ZXIgdGltZS4KVGhlIENvbnN1bWVyIFByaWNlIEluZGV4IGNvbW1vbmx5IG1lYXN1cmVzIHRoZSBjb3N0IG9mIGEgYmFza2V0IG9mIGhvdXNlaG9sZCBjb25zdW1lciBnb29kcyBhbmQgc2VydmljZXMuIHx8IFRoZSBiYXNrZXQmI3gyNztzIGNvbXBvc2l0aW9uIGFuZCB3ZWlnaHRzIGFmZmVjdCB0aGUgaW5kZXguClRoZSBpbmZsYXRpb24gcmF0ZSBpcyB0aGUgcGVyY2VudGFnZSBjaGFuZ2UgaW4gYSBwcmljZSBpbmRleCBvdmVyIGEgcGVyaW9kLiB8fCBNb250aGx5IGFuZCBhbm51YWwgcmF0ZXMgcmVmZXIgdG8gZGlmZmVyZW50IGNvbXBhcmlzb24gcGVyaW9kcy4KWWVhci1vdmVyLXllYXIgaW5mbGF0aW9uIGNvbXBhcmVzIGEgcGVyaW9kIHdpdGggdGhlIHNhbWUgcGVyaW9kIG9uZSB5ZWFyIGVhcmxpZXIuIHx8IE1vbnRoLW92ZXItbW9udGggaW5mbGF0aW9uIG1lYXN1cmVzIGNoYW5nZSBmcm9tIHRoZSBpbW1lZGlhdGVseSBwcmVjZWRpbmcgcGVyaW9kLgpJdGVtIHdlaWdodHMgaW4gYW4gaW5kZXggYXJlIGdlbmVyYWxseSByZWxhdGVkIHRvIGhvdXNlaG9sZCBzcGVuZGluZyBwYXR0ZXJucy4gfHwgQ2hhbmdpbmcgY29uc3VtcHRpb24gcGF0dGVybnMgbWF5IHJlcXVpcmUgdGhlIGJhc2tldCB0byBiZSB1cGRhdGVkLgpEZW1hbmQtcHVsbCBpbmZsYXRpb24gbWF5IG9jY3VyIHdoZW4gYWdncmVnYXRlIGRlbWFuZCBwbGFjZXMgcHJlc3N1cmUgb24gcHJvZHVjdGl2ZSBjYXBhY2l0eS4gfHwgUmlzaW5nIGRlbWFuZCBjYW4gY29udHJpYnV0ZSB0byBoaWdoZXIgcHJpY2VzIHdoZW4gc3VwcGx5IGlzIGNvbnN0cmFpbmVkLgpDb3N0LXB1c2ggaW5mbGF0aW9uIGNhbiBhcmlzZSBmcm9tIGhpZ2hlciBpbnB1dCBvciBwcm9kdWN0aW9uIGNvc3RzLiB8fCBFbmVyZ3ksIHJhdy1tYXRlcmlhbCwgb3IgdHJhbnNwb3J0YXRpb24gc2hvY2tzIG1heSByYWlzZSBmaXJtcyYjeDI3OyBjb3N0cy4KSW5mbGF0aW9uIGV4cGVjdGF0aW9ucyBpbmZsdWVuY2UgY29udHJhY3RzLCB3YWdlcywgYW5kIHByaWNpbmcgZGVjaXNpb25zLiB8fCBFeHBlY3RlZCBwcmljZSBpbmNyZWFzZXMgY2FuIGNoYW5nZSBiZWhhdmlvciB0b2RheS4KUmFwaWQgZ3Jvd3RoIGluIG1vbmV5IG9yIGNyZWRpdCBjYW4gYmUgYXNzb2NpYXRlZCB3aXRoIGluZmxhdGlvbmFyeSBwcmVzc3VyZSB1bmRlciBzb21lIGNvbmRpdGlvbnMuIHx8IFRoZSByZWxhdGlvbnNoaXAgZGVwZW5kcyBvbiBvdXRwdXQsIG1vbmV5IGRlbWFuZCwgYW5kIHRoZSBicm9hZGVyIGVjb25vbWljIGVudmlyb25tZW50LgpBIHN1cHBseSBzaG9jayBtYXkgcmVkdWNlIHByb2R1Y3Rpb24gd2hpbGUgcmFpc2luZyBjb3N0cy4gfHwgTmF0dXJhbCBldmVudHMgb3Igc3VwcGx5LWNoYWluIGRpc3J1cHRpb25zIGNhbiBjcmVhdGUgc3VjaCBzaG9ja3MuCkxvdywgbW9kZXJhdGUsIGFuZCBoaWdoIGluZmxhdGlvbiBkZXNjcmliZSBkaWZmZXJlbnQgbWFnbml0dWRlcyBhbmQgcGVyc2lzdGVuY2Ugb2YgcHJpY2UgaW5jcmVhc2VzLiB8fCBIeXBlcmluZmxhdGlvbiBpcyBhbiBleHRyZW1lbHkgc2V2ZXJlIGFuZCBhY2NlbGVyYXRpbmcgY29uZGl0aW9uIG9mdGVuIGFjY29tcGFuaWVkIGJ5IGJyb2FkIGluc3RhYmlsaXR5LgpEaXNpbmZsYXRpb24gbWVhbnMgdGhhdCBwcmljZXMgYXJlIHJpc2luZyBtb3JlIHNsb3dseSwgbm90IG5lY2Vzc2FyaWx5IHRoYXQgZ29vZHMgYXJlIGJlY29taW5nIGNoZWFwZXIuIHx8IEEgZ2VuZXJhbCBkZWNsaW5lIGluIHRoZSBwcmljZSBsZXZlbCBpcyBjYWxsZWQgZGVmbGF0aW9uLgpQdXJjaGFzaW5nIHBvd2VyIGRlc2NyaWJlcyBob3cgbXVjaCBnb29kcyBhbmQgc2VydmljZXMgYSB1bml0IG9mIG1vbmV5IGNhbiBidXkuIHx8IFdoZW4gdGhlIHByaWNlIGxldmVsIHJpc2VzLCBlYWNoIHVuaXQgb2YgbW9uZXkgYnV5cyBsZXNzIGlmIG5vbWluYWwgaW5jb21lIHN0YXlzIHVuY2hhbmdlZC4KSW5mbGF0aW9uIGNhbiBhZmZlY3QgZ3JvdXBzIGRpZmZlcmVudGx5LiB8fCBIb3VzZWhvbGRzIHdpdGggZGlmZmVyZW50IGluY29tZXMgYW5kIHNwZW5kaW5nIHBhdHRlcm5zIG1heSBleHBlcmllbmNlIGRpZmZlcmVudCBwZXJzb25hbCBpbmZsYXRpb24gcmF0ZXMuClBlb3BsZSB3aXRoIGZpeGVkIGluY29tZXMgbWF5IGZlZWwgZ3JlYXRlciBwcmVzc3VyZSB3aGVuIGluY29tZSBpcyBub3QgYWRqdXN0ZWQuIHx8IERlYnRvcnMgYW5kIGNyZWRpdG9ycyBtYXkgYWxzbyBiZSBhZmZlY3RlZCBkaWZmZXJlbnRseSBkZXBlbmRpbmcgb24gaW50ZXJlc3QgcmF0ZXMgYW5kIGV4cGVjdGVkIGluZmxhdGlvbi4KUHJlZGljdGFibGUgYW5kIHVuZXhwZWN0ZWQgaW5mbGF0aW9uIGRvIG5vdCBoYXZlIGlkZW50aWNhbCBjb25zZXF1ZW5jZXMuIHx8IFVuY2VydGFpbnR5IGFib3V0IGZ1dHVyZSBwcmljZXMgY2FuIG1ha2UgcGxhbm5pbmcgYW5kIGludmVzdG1lbnQgbW9yZSBkaWZmaWN1bHQuCkEgY2VudHJhbCBiYW5rIG1heSB1c2UgaW50ZXJlc3QgcmF0ZXMgYW5kIG1vbmV0YXJ5IHRvb2xzIHRvIG1hbmFnZSBpbmZsYXRpb24uIHx8IE1vbmV0YXJ5IHBvbGljeSB1c3VhbGx5IGFmZmVjdHMgdGhlIGVjb25vbXkgd2l0aCBkZWxheXMgYW5kIHRocm91Z2ggc2V2ZXJhbCBjaGFubmVscy4KRmlzY2FsIHBvbGljeSwgc3VwcGx5IGNvbmRpdGlvbnMsIGFuZCBleHBlY3RhdGlvbnMgY2FuIGFsc28gaW5mbHVlbmNlIGluZmxhdGlvbiBkeW5hbWljcy4gfHwgUmVkdWNpbmcgaW5mbGF0aW9uIG1heSBpbnZvbHZlIHRyYWRlLW9mZnMgYmV0d2VlbiBwcmljZSBzdGFiaWxpdHkgYW5kIGVjb25vbWljIGFjdGl2aXR5LgpUaGUgQ29uc3VtZXIgUHJpY2UgSW5kZXggZG9lcyBub3QgZXhhY3RseSByZXByZXNlbnQgZXZlcnkgaW5kaXZpZHVhbCYjeDI3O3MgZXhwZXJpZW5jZS4gfHwgUXVhbGl0eSBjaGFuZ2VzLCBzdWJzdGl0dXRpb24sIGFuZCByZWdpb25hbCBkaWZmZXJlbmNlcyBhcmUgbWVhc3VyZW1lbnQgbGltaXRhdGlvbnMuCkluZmxhdGlvbiBhbmFseXNpcyBzaG91bGQgaWRlbnRpZnkgdGhlIHRpbWUgcGVyaW9kLCBpbmRleCwgYW5kIHVuZGVybHlpbmcgY29uZGl0aW9ucy4gfHwgQSBzaW5nbGUgbnVtYmVyIGNhbm5vdCBleHBsYWluIGV2ZXJ5IGFzcGVjdCBvZiBsaXZpbmcgc3RhbmRhcmRzIG9yIHRoZSBlY29ub215LjwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIHwgQ29uY2VwdHVhbCBsZWFybmluZyBtYXA8L3RleHQ+PHJlY3QgeD0iMjgiIHk9IjE1NiIgd2lkdGg9IjIxMCIgaGVpZ2h0PSIxMTIiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjNWVlNGU5IiBzdHJva2Utd2lkdGg9IjIuNSIvPjxjaXJjbGUgY3g9IjU2IiBjeT0iMTg0IiByPSIxNCIgZmlsbD0iIzZjOGNmZiIvPjx0ZXh0IHg9IjU2IiB5PSIxOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjE8L3RleHQ+PHRleHQgeD0iMTMzIiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmMmY1ZmYiPlByaWNlIGJhc2tldDwvdGV4dD48cGF0aCBkPSJNMjQwIDIxMiBIMjY0IG0tOSAtOCBsOSA4IC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2E4YzJkYyIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSIyNzAiIHk9IjE1NiIgd2lkdGg9IjIxMCIgaGVpZ2h0PSIxMTIiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjNWVlNGU5IiBzdHJva2Utd2lkdGg9IjIuNSIvPjxjaXJjbGUgY3g9IjI5OCIgY3k9IjE4NCIgcj0iMTQiIGZpbGw9IiM2YzhjZmYiLz48dGV4dCB4PSIyOTgiIHk9IjE5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MjwvdGV4dD48dGV4dCB4PSIzNzUiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2YyZjVmZiI+UHJpY2UgaW5kZXg8L3RleHQ+PHBhdGggZD0iTTQ4MiAyMTIgSDUwNiBtLTkgLTggbDkgOCAtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiNhOGMyZGMiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNTEyIiB5PSIxNTYiIHdpZHRoPSIyMTAiIGhlaWdodD0iMTEyIiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzVlZTRlOSIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48Y2lyY2xlIGN4PSI1NDAiIGN5PSIxODQiIHI9IjE0IiBmaWxsPSIjNmM4Y2ZmIi8+PHRleHQgeD0iNTQwIiB5PSIxOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjM8L3RleHQ+PHRleHQgeD0iNjE3IiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmMmY1ZmYiPkluZmxhdGlvbiByYXRlPC90ZXh0PjxwYXRoIGQ9Ik03MjQgMjEyIEg3NDggbS05IC04IGw5IDggLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYThjMmRjIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc1NCIgeT0iMTU2IiB3aWR0aD0iMjEwIiBoZWlnaHQ9IjExMiIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiM1ZWU0ZTkiIHN0cm9rZS13aWR0aD0iMi41Ii8+PGNpcmNsZSBjeD0iNzgyIiBjeT0iMTg0IiByPSIxNCIgZmlsbD0iIzZjOGNmZiIvPjx0ZXh0IHg9Ijc4MiIgeT0iMTkwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij40PC90ZXh0Pjx0ZXh0IHg9Ijg1OSIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjJmNWZmIj5QdXJjaGFzaW5nIHBvd2VyPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIzMjAiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjYThjMmRjIj5Gb3VyIGNvbm5lY3RlZCBpZGVhcyBmb3Igc3RydWN0dXJlZCB1bmRlcnN0YW5kaW5nPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-economics-3e",
+        "imf-inflation"
+      ]
+    },
+    {
+      "id": "gdp-growth",
+      "title": {
+        "fa": "تولید ناخالص داخلی ارزش پولی کالاها و خدمات نهایی تولیدشده در مرزهای یک کشور طی دوره‌ای مشخص است. || GDP جریان تولید در یک دوره را می‌سنجد، نه کل ثروت انباشته کشور را.\nکالای نهایی برای مصرف نهایی یا سرمایه‌گذاری تولید می‌شود. || ارزش کالاهای واسطه‌ای جداگانه شمرده نمی‌شود تا از دوباره‌شماری جلوگیری شود.\nروش مخارج GDP از جمع مصرف، سرمایه‌گذاری، مخارج دولت و خالص صادرات به دست می‌آید. || خالص صادرات برابر صادرات منهای واردات است.\nمصرف خانوار شامل مخارج کالاها و خدمات مصرفی است. || سرمایه‌گذاری در حساب‌های ملی بیشتر به تشکیل سرمایه و موجودی انبار اشاره دارد، نه خرید دارایی مالی.\nمخارج دولت شامل خرید کالاها و خدمات دولتی است. || پرداخت‌های انتقالی مانند برخی کمک‌ها مستقیماً خرید تولید جاری محسوب نمی‌شوند.\nصادرات به تولید داخلی فروخته‌شده به خارج اشاره دارد. || واردات برای جداکردن تولید خارجی از تولید داخل از مجموع مخارج کسر می‌شود.\nGDP اسمی با قیمت‌های جاری همان دوره محاسبه می‌شود. || تغییر آن ممکن است هم از تغییر مقدار تولید و هم از تغییر قیمت‌ها ناشی شود.\nGDP واقعی اثر تغییر سطح قیمت‌ها را تا حدی حذف می‌کند. || این شاخص برای مقایسه حجم تولید در طول زمان مناسب‌تر است.\nسال پایه در محاسبه برخی شاخص‌های واقعی اهمیت دارد. || روش‌های زنجیره‌ای نیز برای به‌روزرسانی وزن‌ها و مقایسه دوره‌ها استفاده می‌شوند.\nرشد اقتصادی معمولاً با درصد تغییر GDP واقعی سنجیده می‌شود. || رشد مثبت نشان می‌دهد تولید واقعی نسبت به دوره مرجع افزایش یافته است.\nGDP سرانه از تقسیم GDP بر جمعیت به دست می‌آید. || این میانگین، توزیع درآمد یا تفاوت شرایط خانوارها را نشان نمی‌دهد.\nبهره‌وری به نسبت ستانده تولید به نهاده‌های استفاده‌شده اشاره دارد. || رشد بهره‌وری می‌تواند امکان افزایش تولید بدون افزایش متناسب نهاده‌ها را فراهم کند.\nسرمایه فیزیکی شامل ماشین‌آلات، ساختمان‌ها و زیرساخت‌های تولیدی است. || سرمایه‌گذاری در نگهداری و بهبود آن می‌تواند ظرفیت تولید را تقویت کند.\nسرمایه انسانی به دانش، مهارت، تجربه و توانایی‌های افراد مربوط است. || آموزش و سلامت می‌توانند بر بهره‌وری نیروی کار اثر بگذارند.\nفناوری روش تبدیل نهاده‌ها به ستانده را بهبود می‌دهد. || نوآوری ممکن است محصولات تازه و فرایندهای کاراتر ایجاد کند.\nنهادها و قواعد قابل پیش‌بینی می‌توانند انگیزه سرمایه‌گذاری و مبادله را تقویت کنند. || کیفیت حکمرانی، حقوق مالکیت و ثبات قراردادها از عوامل نهادی مورد بررسی‌اند.\nمنابع طبیعی و انرژی در برخی اقتصادها نقش مهمی در تولید دارند. || اتکای زیاد به منبعی محدود می‌تواند آسیب‌پذیری در برابر شوک‌ها ایجاد کند.\nGDP فعالیت‌های غیررسمی یا خانگی را ممکن است به‌طور کامل ثبت نکند. || کیفیت داده و روش‌های برآورد بر دقت مقایسه‌ها اثر می‌گذارند.\nرشد GDP به‌تنهایی کیفیت زندگی، توزیع درآمد یا سلامت محیط زیست را نشان نمی‌دهد. || برای ارزیابی رفاه باید شاخص‌های اجتماعی و زیست‌محیطی مکمل نیز بررسی شوند.\nرشد کوتاه‌مدت می‌تواند با چرخه‌های اقتصادی و شوک‌ها نوسان کند. || رشد بلندمدت بیشتر به بهره‌وری، سرمایه، نیروی کار، فناوری و نهادها وابسته است.",
+        "en": "Gross domestic product is the monetary value of final goods and services produced within a country's borders during a specified period. || GDP measures production over a period, not the country's total accumulated wealth.\nA final good is produced for end use or investment. || Intermediate goods are not counted separately to avoid double counting.\nThe expenditure approach adds consumption, investment, government purchases, and net exports. || Net exports equal exports minus imports.\nHousehold consumption includes spending on consumer goods and services. || In national accounts, investment mainly refers to capital formation and inventories, not purchases of financial assets.\nGovernment purchases include goods and services bought by government. || Transfer payments such as some benefits are not direct purchases of current production.\nExports are domestically produced goods and services sold abroad. || Imports are subtracted to separate foreign production from domestic output.\nNominal GDP is measured using prices prevailing in the same period. || Its change may reflect both output quantities and price changes.\nReal GDP adjusts for changes in the price level to a degree. || It is more suitable for comparing output volume over time.\nA base year matters in some real-GDP calculations. || Chain-weighted methods are also used to update weights across periods.\nEconomic growth is commonly measured as the percentage change in real GDP. || Positive growth indicates that real output increased relative to the reference period.\nGDP per capita is calculated by dividing GDP by population. || This average does not reveal income distribution or differences among households.\nProductivity relates output to the inputs used to produce it. || Productivity growth can allow output to rise without a proportional increase in inputs.\nPhysical capital includes machinery, buildings, and productive infrastructure. || Investment in maintenance and improvement can strengthen productive capacity.\nHuman capital refers to people's knowledge, skills, experience, and abilities. || Education and health can influence worker productivity.\nTechnology improves how inputs are transformed into outputs. || Innovation may create new products and more efficient processes.\nPredictable institutions and rules can support investment and exchange. || Governance quality, property rights, and contract stability are commonly studied institutional factors.\nNatural resources and energy are important inputs in some economies. || Heavy dependence on a limited resource can create vulnerability to shocks.\nGDP may not fully capture informal or household production. || Data quality and estimation methods affect the accuracy of comparisons.\nGDP growth alone does not measure quality of life, income distribution, or environmental health. || Welfare assessments need complementary social and environmental indicators.\nShort-term growth can fluctuate with business cycles and shocks. || Long-term growth is more closely related to productivity, capital, labor, technology, and institutions."
+      },
+      "description": {
+        "fa": "تولید ناخالص داخلی، روش مخارج، تفاوت GDP اسمی و واقعی، رشد اقتصادی، بهره‌وری و محدودیت‌های GDP به‌عنوان شاخص رفاه را معرفی می‌کند.",
+        "en": "Introduces gross domestic product, the expenditure approach, nominal and real GDP, economic growth, productivity, and the limits of GDP as a measure of welfare."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "تولید ناخالص داخلی ارزش پولی کالاها و خدمات نهایی تولیدشده در مرزهای یک کشور طی دوره‌ای مشخص است.",
+          "GDP جریان تولید در یک دوره را می‌سنجد، نه کل ثروت انباشته کشور را.",
+          "کالای نهایی برای مصرف نهایی یا سرمایه‌گذاری تولید می‌شود.",
+          "ارزش کالاهای واسطه‌ای جداگانه شمرده نمی‌شود تا از دوباره‌شماری جلوگیری شود.",
+          "روش مخارج GDP از جمع مصرف، سرمایه‌گذاری، مخارج دولت و خالص صادرات به دست می‌آید.",
+          "خالص صادرات برابر صادرات منهای واردات است.",
+          "مصرف خانوار شامل مخارج کالاها و خدمات مصرفی است.",
+          "سرمایه‌گذاری در حساب‌های ملی بیشتر به تشکیل سرمایه و موجودی انبار اشاره دارد، نه خرید دارایی مالی.",
+          "مخارج دولت شامل خرید کالاها و خدمات دولتی است.",
+          "پرداخت‌های انتقالی مانند برخی کمک‌ها مستقیماً خرید تولید جاری محسوب نمی‌شوند.",
+          "صادرات به تولید داخلی فروخته‌شده به خارج اشاره دارد.",
+          "واردات برای جداکردن تولید خارجی از تولید داخل از مجموع مخارج کسر می‌شود.",
+          "GDP اسمی با قیمت‌های جاری همان دوره محاسبه می‌شود.",
+          "تغییر آن ممکن است هم از تغییر مقدار تولید و هم از تغییر قیمت‌ها ناشی شود.",
+          "GDP واقعی اثر تغییر سطح قیمت‌ها را تا حدی حذف می‌کند.",
+          "این شاخص برای مقایسه حجم تولید در طول زمان مناسب‌تر است.",
+          "سال پایه در محاسبه برخی شاخص‌های واقعی اهمیت دارد.",
+          "روش‌های زنجیره‌ای نیز برای به‌روزرسانی وزن‌ها و مقایسه دوره‌ها استفاده می‌شوند.",
+          "رشد اقتصادی معمولاً با درصد تغییر GDP واقعی سنجیده می‌شود.",
+          "رشد مثبت نشان می‌دهد تولید واقعی نسبت به دوره مرجع افزایش یافته است.",
+          "GDP سرانه از تقسیم GDP بر جمعیت به دست می‌آید.",
+          "این میانگین، توزیع درآمد یا تفاوت شرایط خانوارها را نشان نمی‌دهد.",
+          "بهره‌وری به نسبت ستانده تولید به نهاده‌های استفاده‌شده اشاره دارد.",
+          "رشد بهره‌وری می‌تواند امکان افزایش تولید بدون افزایش متناسب نهاده‌ها را فراهم کند.",
+          "سرمایه فیزیکی شامل ماشین‌آلات، ساختمان‌ها و زیرساخت‌های تولیدی است.",
+          "سرمایه‌گذاری در نگهداری و بهبود آن می‌تواند ظرفیت تولید را تقویت کند.",
+          "سرمایه انسانی به دانش، مهارت، تجربه و توانایی‌های افراد مربوط است.",
+          "آموزش و سلامت می‌توانند بر بهره‌وری نیروی کار اثر بگذارند.",
+          "فناوری روش تبدیل نهاده‌ها به ستانده را بهبود می‌دهد.",
+          "نوآوری ممکن است محصولات تازه و فرایندهای کاراتر ایجاد کند.",
+          "نهادها و قواعد قابل پیش‌بینی می‌توانند انگیزه سرمایه‌گذاری و مبادله را تقویت کنند.",
+          "کیفیت حکمرانی، حقوق مالکیت و ثبات قراردادها از عوامل نهادی مورد بررسی‌اند.",
+          "منابع طبیعی و انرژی در برخی اقتصادها نقش مهمی در تولید دارند.",
+          "اتکای زیاد به منبعی محدود می‌تواند آسیب‌پذیری در برابر شوک‌ها ایجاد کند.",
+          "GDP فعالیت‌های غیررسمی یا خانگی را ممکن است به‌طور کامل ثبت نکند.",
+          "کیفیت داده و روش‌های برآورد بر دقت مقایسه‌ها اثر می‌گذارند.",
+          "رشد GDP به‌تنهایی کیفیت زندگی، توزیع درآمد یا سلامت محیط زیست را نشان نمی‌دهد.",
+          "برای ارزیابی رفاه باید شاخص‌های اجتماعی و زیست‌محیطی مکمل نیز بررسی شوند.",
+          "رشد کوتاه‌مدت می‌تواند با چرخه‌های اقتصادی و شوک‌ها نوسان کند.",
+          "رشد بلندمدت بیشتر به بهره‌وری، سرمایه، نیروی کار، فناوری و نهادها وابسته است."
+        ],
+        "en": [
+          "Gross domestic product is the monetary value of final goods and services produced within a country's borders during a specified period.",
+          "GDP measures production over a period, not the country's total accumulated wealth.",
+          "A final good is produced for end use or investment.",
+          "Intermediate goods are not counted separately to avoid double counting.",
+          "The expenditure approach adds consumption, investment, government purchases, and net exports.",
+          "Net exports equal exports minus imports.",
+          "Household consumption includes spending on consumer goods and services.",
+          "In national accounts, investment mainly refers to capital formation and inventories, not purchases of financial assets.",
+          "Government purchases include goods and services bought by government.",
+          "Transfer payments such as some benefits are not direct purchases of current production.",
+          "Exports are domestically produced goods and services sold abroad.",
+          "Imports are subtracted to separate foreign production from domestic output.",
+          "Nominal GDP is measured using prices prevailing in the same period.",
+          "Its change may reflect both output quantities and price changes.",
+          "Real GDP adjusts for changes in the price level to a degree.",
+          "It is more suitable for comparing output volume over time.",
+          "A base year matters in some real-GDP calculations.",
+          "Chain-weighted methods are also used to update weights across periods.",
+          "Economic growth is commonly measured as the percentage change in real GDP.",
+          "Positive growth indicates that real output increased relative to the reference period.",
+          "GDP per capita is calculated by dividing GDP by population.",
+          "This average does not reveal income distribution or differences among households.",
+          "Productivity relates output to the inputs used to produce it.",
+          "Productivity growth can allow output to rise without a proportional increase in inputs.",
+          "Physical capital includes machinery, buildings, and productive infrastructure.",
+          "Investment in maintenance and improvement can strengthen productive capacity.",
+          "Human capital refers to people's knowledge, skills, experience, and abilities.",
+          "Education and health can influence worker productivity.",
+          "Technology improves how inputs are transformed into outputs.",
+          "Innovation may create new products and more efficient processes.",
+          "Predictable institutions and rules can support investment and exchange.",
+          "Governance quality, property rights, and contract stability are commonly studied institutional factors.",
+          "Natural resources and energy are important inputs in some economies.",
+          "Heavy dependence on a limited resource can create vulnerability to shocks.",
+          "GDP may not fully capture informal or household production.",
+          "Data quality and estimation methods affect the accuracy of comparisons.",
+          "GDP growth alone does not measure quality of life, income distribution, or environmental health.",
+          "Welfare assessments need complementary social and environmental indicators.",
+          "Short-term growth can fluctuate with business cycles and shocks.",
+          "Long-term growth is more closely related to productivity, capital, labor, technology, and institutions."
+        ]
+      },
+      "example": {
+        "fa": "اگر GDP اسمی کشوری در یک سال ۸ درصد افزایش یابد، اما قیمت‌ها به‌طور متوسط ۵ درصد بالا رفته باشند، رشد واقعی را نمی‌توان دقیقاً با تفریق ساده در همه روش‌ها به دست آورد؛ بااین‌حال این مثال نشان می‌دهد رشد اسمی الزاماً به معنای افزایش ۸ درصدی حجم تولید نیست.",
+        "en": "If a country's nominal GDP rises by 8 percent while prices rise by an average of 5 percent, exact real growth cannot always be obtained by simple subtraction under every method. The example shows that an 8 percent nominal increase does not necessarily mean output volume grew by 8 percent."
+      },
+      "learningObjectives": {
+        "fa": [
+          "GDP را به‌عنوان شاخص جریان تولید تعریف کن.",
+          "اجزای روش مخارج را نام ببر.",
+          "تفاوت GDP اسمی و واقعی را توضیح بده.",
+          "رشد واقعی و GDP سرانه را تفسیر کن.",
+          "محدودیت‌های GDP در سنجش رفاه را بیان کن."
+        ],
+        "en": [
+          "Define GDP as a measure of production flow.",
+          "Identify the components of the expenditure approach.",
+          "Explain the difference between nominal and real GDP.",
+          "Interpret real growth and GDP per capita.",
+          "Describe the limitations of GDP as a welfare measure."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا کالای واسطه‌ای جداگانه در GDP شمرده نمی‌شود؟",
+          "چهار جزء روش مخارج GDP کدام‌اند؟",
+          "چرا GDP واقعی برای مقایسه زمانی مناسب‌تر است؟",
+          "دو موضوعی را نام ببر که GDP به‌تنهایی نشان نمی‌دهد."
+        ],
+        "en": [
+          "Why are intermediate goods not counted separately in GDP?",
+          "What are the four components of the expenditure approach?",
+          "Why is real GDP more useful for comparisons over time?",
+          "Name two things GDP alone does not reveal."
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "مسیر محاسبه GDP و پیوند آن با رشد واقعی و بهره‌وری.",
+          "en": "A pathway through GDP measurement, real growth, and productivity."
+        },
+        "alt": {
+          "fa": "مسیر محاسبه GDP و پیوند آن با رشد واقعی و بهره‌وری.",
+          "en": "A pathway through GDP measurement, real growth, and productivity."
+        },
+        "caption": {
+          "fa": "این تصویر یک نقشه مفهومی آموزشی است و جایگزین توضیح متن مقاله نیست.",
+          "en": "This is a conceptual learning diagram and does not replace the article text."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM1MCIgdmlld0JveD0iMCAwIDEwMDAgMzUwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzNTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkdyb3NzIGRvbWVzdGljIHByb2R1Y3QgaXMgdGhlIG1vbmV0YXJ5IHZhbHVlIG9mIGZpbmFsIGdvb2RzIGFuZCBzZXJ2aWNlcyBwcm9kdWNlZCB3aXRoaW4gYSBjb3VudHJ5JiN4Mjc7cyBib3JkZXJzIGR1cmluZyBhIHNwZWNpZmllZCBwZXJpb2QuIHx8IEdEUCBtZWFzdXJlcyBwcm9kdWN0aW9uIG92ZXIgYSBwZXJpb2QsIG5vdCB0aGUgY291bnRyeSYjeDI3O3MgdG90YWwgYWNjdW11bGF0ZWQgd2VhbHRoLgpBIGZpbmFsIGdvb2QgaXMgcHJvZHVjZWQgZm9yIGVuZCB1c2Ugb3IgaW52ZXN0bWVudC4gfHwgSW50ZXJtZWRpYXRlIGdvb2RzIGFyZSBub3QgY291bnRlZCBzZXBhcmF0ZWx5IHRvIGF2b2lkIGRvdWJsZSBjb3VudGluZy4KVGhlIGV4cGVuZGl0dXJlIGFwcHJvYWNoIGFkZHMgY29uc3VtcHRpb24sIGludmVzdG1lbnQsIGdvdmVybm1lbnQgcHVyY2hhc2VzLCBhbmQgbmV0IGV4cG9ydHMuIHx8IE5ldCBleHBvcnRzIGVxdWFsIGV4cG9ydHMgbWludXMgaW1wb3J0cy4KSG91c2Vob2xkIGNvbnN1bXB0aW9uIGluY2x1ZGVzIHNwZW5kaW5nIG9uIGNvbnN1bWVyIGdvb2RzIGFuZCBzZXJ2aWNlcy4gfHwgSW4gbmF0aW9uYWwgYWNjb3VudHMsIGludmVzdG1lbnQgbWFpbmx5IHJlZmVycyB0byBjYXBpdGFsIGZvcm1hdGlvbiBhbmQgaW52ZW50b3JpZXMsIG5vdCBwdXJjaGFzZXMgb2YgZmluYW5jaWFsIGFzc2V0cy4KR292ZXJubWVudCBwdXJjaGFzZXMgaW5jbHVkZSBnb29kcyBhbmQgc2VydmljZXMgYm91Z2h0IGJ5IGdvdmVybm1lbnQuIHx8IFRyYW5zZmVyIHBheW1lbnRzIHN1Y2ggYXMgc29tZSBiZW5lZml0cyBhcmUgbm90IGRpcmVjdCBwdXJjaGFzZXMgb2YgY3VycmVudCBwcm9kdWN0aW9uLgpFeHBvcnRzIGFyZSBkb21lc3RpY2FsbHkgcHJvZHVjZWQgZ29vZHMgYW5kIHNlcnZpY2VzIHNvbGQgYWJyb2FkLiB8fCBJbXBvcnRzIGFyZSBzdWJ0cmFjdGVkIHRvIHNlcGFyYXRlIGZvcmVpZ24gcHJvZHVjdGlvbiBmcm9tIGRvbWVzdGljIG91dHB1dC4KTm9taW5hbCBHRFAgaXMgbWVhc3VyZWQgdXNpbmcgcHJpY2VzIHByZXZhaWxpbmcgaW4gdGhlIHNhbWUgcGVyaW9kLiB8fCBJdHMgY2hhbmdlIG1heSByZWZsZWN0IGJvdGggb3V0cHV0IHF1YW50aXRpZXMgYW5kIHByaWNlIGNoYW5nZXMuClJlYWwgR0RQIGFkanVzdHMgZm9yIGNoYW5nZXMgaW4gdGhlIHByaWNlIGxldmVsIHRvIGEgZGVncmVlLiB8fCBJdCBpcyBtb3JlIHN1aXRhYmxlIGZvciBjb21wYXJpbmcgb3V0cHV0IHZvbHVtZSBvdmVyIHRpbWUuCkEgYmFzZSB5ZWFyIG1hdHRlcnMgaW4gc29tZSByZWFsLUdEUCBjYWxjdWxhdGlvbnMuIHx8IENoYWluLXdlaWdodGVkIG1ldGhvZHMgYXJlIGFsc28gdXNlZCB0byB1cGRhdGUgd2VpZ2h0cyBhY3Jvc3MgcGVyaW9kcy4KRWNvbm9taWMgZ3Jvd3RoIGlzIGNvbW1vbmx5IG1lYXN1cmVkIGFzIHRoZSBwZXJjZW50YWdlIGNoYW5nZSBpbiByZWFsIEdEUC4gfHwgUG9zaXRpdmUgZ3Jvd3RoIGluZGljYXRlcyB0aGF0IHJlYWwgb3V0cHV0IGluY3JlYXNlZCByZWxhdGl2ZSB0byB0aGUgcmVmZXJlbmNlIHBlcmlvZC4KR0RQIHBlciBjYXBpdGEgaXMgY2FsY3VsYXRlZCBieSBkaXZpZGluZyBHRFAgYnkgcG9wdWxhdGlvbi4gfHwgVGhpcyBhdmVyYWdlIGRvZXMgbm90IHJldmVhbCBpbmNvbWUgZGlzdHJpYnV0aW9uIG9yIGRpZmZlcmVuY2VzIGFtb25nIGhvdXNlaG9sZHMuClByb2R1Y3Rpdml0eSByZWxhdGVzIG91dHB1dCB0byB0aGUgaW5wdXRzIHVzZWQgdG8gcHJvZHVjZSBpdC4gfHwgUHJvZHVjdGl2aXR5IGdyb3d0aCBjYW4gYWxsb3cgb3V0cHV0IHRvIHJpc2Ugd2l0aG91dCBhIHByb3BvcnRpb25hbCBpbmNyZWFzZSBpbiBpbnB1dHMuClBoeXNpY2FsIGNhcGl0YWwgaW5jbHVkZXMgbWFjaGluZXJ5LCBidWlsZGluZ3MsIGFuZCBwcm9kdWN0aXZlIGluZnJhc3RydWN0dXJlLiB8fCBJbnZlc3RtZW50IGluIG1haW50ZW5hbmNlIGFuZCBpbXByb3ZlbWVudCBjYW4gc3RyZW5ndGhlbiBwcm9kdWN0aXZlIGNhcGFjaXR5LgpIdW1hbiBjYXBpdGFsIHJlZmVycyB0byBwZW9wbGUmI3gyNztzIGtub3dsZWRnZSwgc2tpbGxzLCBleHBlcmllbmNlLCBhbmQgYWJpbGl0aWVzLiB8fCBFZHVjYXRpb24gYW5kIGhlYWx0aCBjYW4gaW5mbHVlbmNlIHdvcmtlciBwcm9kdWN0aXZpdHkuClRlY2hub2xvZ3kgaW1wcm92ZXMgaG93IGlucHV0cyBhcmUgdHJhbnNmb3JtZWQgaW50byBvdXRwdXRzLiB8fCBJbm5vdmF0aW9uIG1heSBjcmVhdGUgbmV3IHByb2R1Y3RzIGFuZCBtb3JlIGVmZmljaWVudCBwcm9jZXNzZXMuClByZWRpY3RhYmxlIGluc3RpdHV0aW9ucyBhbmQgcnVsZXMgY2FuIHN1cHBvcnQgaW52ZXN0bWVudCBhbmQgZXhjaGFuZ2UuIHx8IEdvdmVybmFuY2UgcXVhbGl0eSwgcHJvcGVydHkgcmlnaHRzLCBhbmQgY29udHJhY3Qgc3RhYmlsaXR5IGFyZSBjb21tb25seSBzdHVkaWVkIGluc3RpdHV0aW9uYWwgZmFjdG9ycy4KTmF0dXJhbCByZXNvdXJjZXMgYW5kIGVuZXJneSBhcmUgaW1wb3J0YW50IGlucHV0cyBpbiBzb21lIGVjb25vbWllcy4gfHwgSGVhdnkgZGVwZW5kZW5jZSBvbiBhIGxpbWl0ZWQgcmVzb3VyY2UgY2FuIGNyZWF0ZSB2dWxuZXJhYmlsaXR5IHRvIHNob2Nrcy4KR0RQIG1heSBub3QgZnVsbHkgY2FwdHVyZSBpbmZvcm1hbCBvciBob3VzZWhvbGQgcHJvZHVjdGlvbi4gfHwgRGF0YSBxdWFsaXR5IGFuZCBlc3RpbWF0aW9uIG1ldGhvZHMgYWZmZWN0IHRoZSBhY2N1cmFjeSBvZiBjb21wYXJpc29ucy4KR0RQIGdyb3d0aCBhbG9uZSBkb2VzIG5vdCBtZWFzdXJlIHF1YWxpdHkgb2YgbGlmZSwgaW5jb21lIGRpc3RyaWJ1dGlvbiwgb3IgZW52aXJvbm1lbnRhbCBoZWFsdGguIHx8IFdlbGZhcmUgYXNzZXNzbWVudHMgbmVlZCBjb21wbGVtZW50YXJ5IHNvY2lhbCBhbmQgZW52aXJvbm1lbnRhbCBpbmRpY2F0b3JzLgpTaG9ydC10ZXJtIGdyb3d0aCBjYW4gZmx1Y3R1YXRlIHdpdGggYnVzaW5lc3MgY3ljbGVzIGFuZCBzaG9ja3MuIHx8IExvbmctdGVybSBncm93dGggaXMgbW9yZSBjbG9zZWx5IHJlbGF0ZWQgdG8gcHJvZHVjdGl2aXR5LCBjYXBpdGFsLCBsYWJvciwgdGVjaG5vbG9neSwgYW5kIGluc3RpdHV0aW9ucy48L3RleHQ+PHRleHQgeD0iNTAiIHk9IjExMiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSB8IENvbmNlcHR1YWwgbGVhcm5pbmcgbWFwPC90ZXh0PjxyZWN0IHg9IjI4IiB5PSIxNTYiIHdpZHRoPSIyMTAiIGhlaWdodD0iMTEyIiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzVlZTRlOSIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48Y2lyY2xlIGN4PSI1NiIgY3k9IjE4NCIgcj0iMTQiIGZpbGw9IiM2YzhjZmYiLz48dGV4dCB4PSI1NiIgeT0iMTkwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjEzMyIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjJmNWZmIj5GaW5hbCBvdXRwdXQ8L3RleHQ+PHBhdGggZD0iTTI0MCAyMTIgSDI2NCBtLTkgLTggbDkgOCAtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiNhOGMyZGMiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjcwIiB5PSIxNTYiIHdpZHRoPSIyMTAiIGhlaWdodD0iMTEyIiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzVlZTRlOSIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48Y2lyY2xlIGN4PSIyOTgiIGN5PSIxODQiIHI9IjE0IiBmaWxsPSIjNmM4Y2ZmIi8+PHRleHQgeD0iMjk4IiB5PSIxOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzc1IiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmMmY1ZmYiPkV4cGVuZGl0dXJlPC90ZXh0PjxwYXRoIGQ9Ik00ODIgMjEyIEg1MDYgbS05IC04IGw5IDggLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYThjMmRjIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjUxMiIgeT0iMTU2IiB3aWR0aD0iMjEwIiBoZWlnaHQ9IjExMiIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiM1ZWU0ZTkiIHN0cm9rZS13aWR0aD0iMi41Ii8+PGNpcmNsZSBjeD0iNTQwIiBjeT0iMTg0IiByPSIxNCIgZmlsbD0iIzZjOGNmZiIvPjx0ZXh0IHg9IjU0MCIgeT0iMTkwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4zPC90ZXh0Pjx0ZXh0IHg9IjYxNyIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjJmNWZmIj5SZWFsIEdEUDwvdGV4dD48cGF0aCBkPSJNNzI0IDIxMiBINzQ4IG0tOSAtOCBsOSA4IC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2E4YzJkYyIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI3NTQiIHk9IjE1NiIgd2lkdGg9IjIxMCIgaGVpZ2h0PSIxMTIiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjNWVlNGU5IiBzdHJva2Utd2lkdGg9IjIuNSIvPjxjaXJjbGUgY3g9Ijc4MiIgY3k9IjE4NCIgcj0iMTQiIGZpbGw9IiM2YzhjZmYiLz48dGV4dCB4PSI3ODIiIHk9IjE5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI4NTkiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2YyZjVmZiI+R3Jvd3RoPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIzMjAiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjYThjMmRjIj5Gb3VyIGNvbm5lY3RlZCBpZGVhcyBmb3Igc3RydWN0dXJlZCB1bmRlcnN0YW5kaW5nPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-economics-3e",
+        "worldbank-gdp",
+        "stlouis-growth"
+      ]
+    },
+    {
+      "id": "personal-budgeting",
+      "title": {
+        "fa": "بودجه برنامه‌ای برای هماهنگ‌کردن درآمد، هزینه و هدف‌های مالی در یک بازه زمانی است. || بودجه ابزار تصمیم‌گیری است، نه پیش‌بینی قطعی همه اتفاق‌ها.\nدرآمد پول یا منابعی است که در یک دوره دریافت می‌شود. || درآمد می‌تواند منظم، نامنظم، ثابت یا متغیر باشد.\nهزینه مبلغی است که برای کالاها، خدمات یا تعهدات پرداخت می‌شود. || شناسایی دقیق هزینه‌ها نخستین گام برنامه‌ریزی واقع‌بینانه است.\nهزینه ثابت در کوتاه‌مدت معمولاً تغییر کمی دارد. || هزینه متغیر با میزان مصرف یا شرایط زندگی تغییر می‌کند.\nنیازها و خواسته‌ها در برنامه‌ریزی بودجه باید از هم تفکیک شوند. || این تفکیک به اولویت‌بندی کمک می‌کند و برای همه افراد یکسان نیست.\nثبت هزینه‌ها با رسید، دفتر، صفحه‌گسترده یا ابزار دیجیتال امکان‌پذیر است. || روش ثبت باید ساده، امن و متناسب با عادت فرد باشد.\nبودجه ماهانه باید زمان دریافت درآمد و سررسید پرداخت‌ها را در نظر بگیرد. || زمان‌بندی نادرست می‌تواند حتی با درآمد کافی مشکل جریان نقدی ایجاد کند.\nجریان نقدی تفاوت زمان‌مند میان دریافت‌ها و پرداخت‌ها را نشان می‌دهد. || مثبت‌بودن جمع سالانه لزوماً به معنای کافی‌بودن پول در هر روز نیست.\nهدف مالی کوتاه‌مدت باید روشن و قابل پیگیری باشد. || هدف بلندمدت معمولاً به زمان، استمرار و بازبینی نیاز دارد.\nپس‌انداز یعنی کنارگذاشتن بخشی از منابع برای مصرف یا هدف آینده. || پس‌انداز می‌تواند برای آموزش، پروژه، خرید برنامه‌ریزی‌شده یا شرایط پیش‌بینی‌نشده باشد.\nصندوق اضطراری برای کمک به مدیریت هزینه‌های ناگهانی طراحی می‌شود. || اندازه مناسب آن به ثبات درآمد، مسئولیت‌ها و شرایط خانوار وابسته است.\nبودجه صفرمحور به معنای تخصیص برنامه‌ریزی‌شده همه درآمد به دسته‌های مختلف است. || این روش به معنی خرج‌کردن اجباری تمام پول نیست؛ پس‌انداز نیز می‌تواند یک دسته بودجه باشد.\nقاعده‌های درصدی مانند تقسیم درآمد به چند سهم، فقط نقطه شروع‌اند. || نسبت‌های مناسب باید با هزینه‌های ضروری و شرایط واقعی سازگار شوند.\nبدهی تعهد بازپرداخت منابع دریافت‌شده در آینده است. || پیش از پذیرش بدهی باید هزینه کل، زمان پرداخت و پیامد تأخیر فهمیده شود.\nبهره هزینه استفاده از پول در طول زمان است. || نرخ، دوره محاسبه و شیوه ترکیب بهره می‌توانند مبلغ نهایی را تغییر دهند.\nپرداخت حداقل بدهی ممکن است زمان بازپرداخت و هزینه کل را افزایش دهد. || برنامه بازپرداخت باید با تعهدات ضروری و توان واقعی پرداخت هماهنگ باشد.\nمقایسه قیمت تنها با برچسب اولیه کامل نمی‌شود. || هزینه نگهداری، حمل‌ونقل، تعمیر و زمان نیز می‌تواند مهم باشد.\nبودجه باید با واقعیت زندگی بازبینی و به‌روز شود. || تغییر درآمد، نیازها، قیمت‌ها یا هدف‌ها ممکن است به اصلاح برنامه نیاز داشته باشد.\nحریم خصوصی مالی و امنیت اطلاعات اهمیت دارد. || اطلاعات حساب، رمز و جزئیات هویتی نباید در ابزارهای نامطمئن وارد شوند.\nگفت‌وگوی خانوادگی درباره هدف‌ها و محدودیت‌ها می‌تواند هماهنگی ایجاد کند. || تصمیم‌های مالی مهم باید متناسب با سن، مسئولیت و راهنمایی بزرگسال مورد اعتماد باشند.\nبودجه‌بندی موفق به انعطاف و استمرار نیاز دارد. || خطا در یک دوره فرصتی برای یادگیری و اصلاح دوره بعد است، نه دلیل کنارگذاشتن برنامه.",
+        "en": "A budget is a plan for coordinating income, expenses, and financial goals over a period. || It is a decision tool, not a guarantee about every future event.\nIncome is money or resources received during a period. || Income may be regular, irregular, fixed, or variable.\nAn expense is an amount paid for goods, services, or obligations. || Identifying expenses accurately is the first step toward realistic planning.\nA fixed expense changes little in the short run. || A variable expense changes with consumption or living conditions.\nNeeds and wants should be distinguished when planning a budget. || This distinction supports prioritization, although individual circumstances differ.\nExpenses can be tracked with receipts, a notebook, a spreadsheet, or a digital tool. || The method should be simple, secure, and suitable for the person's habits.\nA monthly budget should account for income dates and payment due dates. || Poor timing can create cash-flow problems even when total income is sufficient.\nCash flow describes the timing difference between money received and money paid. || A positive annual balance does not guarantee enough cash on every day.\nA short-term financial goal should be clear and trackable. || A long-term goal usually requires time, consistency, and review.\nSaving means setting aside resources for future use or goals. || Savings may support education, a planned project, a purchase, or unexpected needs.\nAn emergency fund is intended to help manage unexpected costs. || Its suitable size depends on income stability, responsibilities, and household circumstances.\nA zero-based budget assigns planned roles to all income. || It does not require spending every dollar; saving can be a budget category.\nPercentage-based rules can provide a starting framework. || Appropriate ratios must fit essential costs and actual circumstances.\nDebt is an obligation to repay resources received earlier. || Before accepting debt, a person should understand total cost, timing, and consequences of late payment.\nInterest is the cost of using money over time. || The rate, compounding period, and calculation method can change the final amount.\nPaying only the minimum may extend repayment time and raise total cost. || A repayment plan should fit essential obligations and realistic ability to pay.\nA price tag alone does not capture the full cost of a purchase. || Maintenance, transport, repair, and time can also matter.\nA budget should be reviewed and updated as life changes. || Changes in income, needs, prices, or goals may require revision.\nFinancial privacy and information security matter. || Account details, passwords, and identity information should not be entered into untrusted tools.\nFamily conversations about goals and limits can improve coordination. || Important financial decisions should match age, responsibility, and guidance from a trusted adult.\nSuccessful budgeting requires flexibility and consistency. || A mistake in one period is an opportunity to learn and adjust the next plan, not a reason to abandon it."
+      },
+      "description": {
+        "fa": "اصول ثبت درآمد و هزینه، برنامه‌ریزی جریان نقدی، پس‌انداز، هدف‌گذاری و بازبینی بودجه را به‌عنوان مهارت‌های پایه سواد مالی توضیح می‌دهد.",
+        "en": "Explains income and expense tracking, cash-flow planning, saving, goal setting, and budget review as foundational financial-literacy skills."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "بودجه برنامه‌ای برای هماهنگ‌کردن درآمد، هزینه و هدف‌های مالی در یک بازه زمانی است.",
+          "بودجه ابزار تصمیم‌گیری است، نه پیش‌بینی قطعی همه اتفاق‌ها.",
+          "درآمد پول یا منابعی است که در یک دوره دریافت می‌شود.",
+          "درآمد می‌تواند منظم، نامنظم، ثابت یا متغیر باشد.",
+          "هزینه مبلغی است که برای کالاها، خدمات یا تعهدات پرداخت می‌شود.",
+          "شناسایی دقیق هزینه‌ها نخستین گام برنامه‌ریزی واقع‌بینانه است.",
+          "هزینه ثابت در کوتاه‌مدت معمولاً تغییر کمی دارد.",
+          "هزینه متغیر با میزان مصرف یا شرایط زندگی تغییر می‌کند.",
+          "نیازها و خواسته‌ها در برنامه‌ریزی بودجه باید از هم تفکیک شوند.",
+          "این تفکیک به اولویت‌بندی کمک می‌کند و برای همه افراد یکسان نیست.",
+          "ثبت هزینه‌ها با رسید، دفتر، صفحه‌گسترده یا ابزار دیجیتال امکان‌پذیر است.",
+          "روش ثبت باید ساده، امن و متناسب با عادت فرد باشد.",
+          "بودجه ماهانه باید زمان دریافت درآمد و سررسید پرداخت‌ها را در نظر بگیرد.",
+          "زمان‌بندی نادرست می‌تواند حتی با درآمد کافی مشکل جریان نقدی ایجاد کند.",
+          "جریان نقدی تفاوت زمان‌مند میان دریافت‌ها و پرداخت‌ها را نشان می‌دهد.",
+          "مثبت‌بودن جمع سالانه لزوماً به معنای کافی‌بودن پول در هر روز نیست.",
+          "هدف مالی کوتاه‌مدت باید روشن و قابل پیگیری باشد.",
+          "هدف بلندمدت معمولاً به زمان، استمرار و بازبینی نیاز دارد.",
+          "پس‌انداز یعنی کنارگذاشتن بخشی از منابع برای مصرف یا هدف آینده.",
+          "پس‌انداز می‌تواند برای آموزش، پروژه، خرید برنامه‌ریزی‌شده یا شرایط پیش‌بینی‌نشده باشد.",
+          "صندوق اضطراری برای کمک به مدیریت هزینه‌های ناگهانی طراحی می‌شود.",
+          "اندازه مناسب آن به ثبات درآمد، مسئولیت‌ها و شرایط خانوار وابسته است.",
+          "بودجه صفرمحور به معنای تخصیص برنامه‌ریزی‌شده همه درآمد به دسته‌های مختلف است.",
+          "این روش به معنی خرج‌کردن اجباری تمام پول نیست؛ پس‌انداز نیز می‌تواند یک دسته بودجه باشد.",
+          "قاعده‌های درصدی مانند تقسیم درآمد به چند سهم، فقط نقطه شروع‌اند.",
+          "نسبت‌های مناسب باید با هزینه‌های ضروری و شرایط واقعی سازگار شوند.",
+          "بدهی تعهد بازپرداخت منابع دریافت‌شده در آینده است.",
+          "پیش از پذیرش بدهی باید هزینه کل، زمان پرداخت و پیامد تأخیر فهمیده شود.",
+          "بهره هزینه استفاده از پول در طول زمان است.",
+          "نرخ، دوره محاسبه و شیوه ترکیب بهره می‌توانند مبلغ نهایی را تغییر دهند.",
+          "پرداخت حداقل بدهی ممکن است زمان بازپرداخت و هزینه کل را افزایش دهد.",
+          "برنامه بازپرداخت باید با تعهدات ضروری و توان واقعی پرداخت هماهنگ باشد.",
+          "مقایسه قیمت تنها با برچسب اولیه کامل نمی‌شود.",
+          "هزینه نگهداری، حمل‌ونقل، تعمیر و زمان نیز می‌تواند مهم باشد.",
+          "بودجه باید با واقعیت زندگی بازبینی و به‌روز شود.",
+          "تغییر درآمد، نیازها، قیمت‌ها یا هدف‌ها ممکن است به اصلاح برنامه نیاز داشته باشد.",
+          "حریم خصوصی مالی و امنیت اطلاعات اهمیت دارد.",
+          "اطلاعات حساب، رمز و جزئیات هویتی نباید در ابزارهای نامطمئن وارد شوند.",
+          "گفت‌وگوی خانوادگی درباره هدف‌ها و محدودیت‌ها می‌تواند هماهنگی ایجاد کند.",
+          "تصمیم‌های مالی مهم باید متناسب با سن، مسئولیت و راهنمایی بزرگسال مورد اعتماد باشند. بودجه‌بندی موفق به انعطاف و استمرار نیاز دارد. خطا در یک دوره فرصتی برای یادگیری و اصلاح دوره بعد است، نه دلیل کنارگذاشتن برنامه."
+        ],
+        "en": [
+          "A budget is a plan for coordinating income, expenses, and financial goals over a period.",
+          "It is a decision tool, not a guarantee about every future event.",
+          "Income is money or resources received during a period.",
+          "Income may be regular, irregular, fixed, or variable.",
+          "An expense is an amount paid for goods, services, or obligations.",
+          "Identifying expenses accurately is the first step toward realistic planning.",
+          "A fixed expense changes little in the short run.",
+          "A variable expense changes with consumption or living conditions.",
+          "Needs and wants should be distinguished when planning a budget.",
+          "This distinction supports prioritization, although individual circumstances differ.",
+          "Expenses can be tracked with receipts, a notebook, a spreadsheet, or a digital tool.",
+          "The method should be simple, secure, and suitable for the person's habits.",
+          "A monthly budget should account for income dates and payment due dates.",
+          "Poor timing can create cash-flow problems even when total income is sufficient.",
+          "Cash flow describes the timing difference between money received and money paid.",
+          "A positive annual balance does not guarantee enough cash on every day.",
+          "A short-term financial goal should be clear and trackable.",
+          "A long-term goal usually requires time, consistency, and review.",
+          "Saving means setting aside resources for future use or goals.",
+          "Savings may support education, a planned project, a purchase, or unexpected needs.",
+          "An emergency fund is intended to help manage unexpected costs.",
+          "Its suitable size depends on income stability, responsibilities, and household circumstances.",
+          "A zero-based budget assigns planned roles to all income.",
+          "It does not require spending every dollar; saving can be a budget category.",
+          "Percentage-based rules can provide a starting framework.",
+          "Appropriate ratios must fit essential costs and actual circumstances.",
+          "Debt is an obligation to repay resources received earlier.",
+          "Before accepting debt, a person should understand total cost, timing, and consequences of late payment.",
+          "Interest is the cost of using money over time.",
+          "The rate, compounding period, and calculation method can change the final amount.",
+          "Paying only the minimum may extend repayment time and raise total cost.",
+          "A repayment plan should fit essential obligations and realistic ability to pay.",
+          "A price tag alone does not capture the full cost of a purchase.",
+          "Maintenance, transport, repair, and time can also matter.",
+          "A budget should be reviewed and updated as life changes.",
+          "Changes in income, needs, prices, or goals may require revision.",
+          "Financial privacy and information security matter.",
+          "Account details, passwords, and identity information should not be entered into untrusted tools.",
+          "Family conversations about goals and limits can improve coordination.",
+          "Important financial decisions should match age, responsibility, and guidance from a trusted adult. Successful budgeting requires flexibility and consistency. A mistake in one period is an opportunity to learn and adjust the next plan, not a reason to abandon it."
+        ]
+      },
+      "example": {
+        "fa": "فرض کن درآمد ماهانه یک خانوار نامنظم است و قبض‌ها در تاریخ‌های متفاوت سررسید می‌شوند. تهیه تقویم دریافت و پرداخت، ثبت هزینه‌های ضروری و تعیین مبلغی برای پس‌انداز می‌تواند احتمال کمبود نقدینگی در میانه ماه را کاهش دهد؛ حتی اگر مجموع درآمد ماهانه از مجموع هزینه‌ها بیشتر باشد.",
+        "en": "Suppose a household has irregular monthly income and bills due on different dates. A calendar of receipts and payments, tracking essential expenses, and assigning an amount to savings can reduce the risk of running short mid-month—even when total monthly income exceeds total expenses."
+      },
+      "learningObjectives": {
+        "fa": [
+          "درآمد، هزینه و جریان نقدی را تعریف کن.",
+          "هزینه ثابت و متغیر را از هم تشخیص بده.",
+          "برای یک دوره ساده بودجه تنظیم کن.",
+          "هدف پس‌انداز و صندوق اضطراری را توضیح بده.",
+          "اهمیت حریم خصوصی و امنیت مالی را بیان کن."
+        ],
+        "en": [
+          "Define income, expenses, and cash flow.",
+          "Distinguish fixed and variable expenses.",
+          "Prepare a simple budget for a chosen period.",
+          "Explain saving goals and emergency funds.",
+          "Describe the importance of financial privacy and security."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا زمان دریافت درآمد در بودجه اهمیت دارد؟",
+          "تفاوت هزینه ثابت و متغیر چیست؟",
+          "صندوق اضطراری چه کاربردی دارد؟",
+          "چرا پرداخت حداقل بدهی ممکن است هزینه کل را افزایش دهد؟"
+        ],
+        "en": [
+          "Why does the timing of income matter in budgeting?",
+          "What is the difference between fixed and variable expenses?",
+          "What is an emergency fund designed to do?",
+          "Why can minimum debt payments increase total cost?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "چرخه بودجه‌بندی: ثبت درآمد، اولویت‌بندی هزینه، پس‌انداز و بازبینی.",
+          "en": "The budgeting cycle: track income, prioritize expenses, save, and review."
+        },
+        "alt": {
+          "fa": "چرخه بودجه‌بندی: ثبت درآمد، اولویت‌بندی هزینه، پس‌انداز و بازبینی.",
+          "en": "The budgeting cycle: track income, prioritize expenses, save, and review."
+        },
+        "caption": {
+          "fa": "این تصویر یک نقشه مفهومی آموزشی است و جایگزین توضیح متن مقاله نیست.",
+          "en": "This is a conceptual learning diagram and does not replace the article text."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM1MCIgdmlld0JveD0iMCAwIDEwMDAgMzUwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzNTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkEgYnVkZ2V0IGlzIGEgcGxhbiBmb3IgY29vcmRpbmF0aW5nIGluY29tZSwgZXhwZW5zZXMsIGFuZCBmaW5hbmNpYWwgZ29hbHMgb3ZlciBhIHBlcmlvZC4gfHwgSXQgaXMgYSBkZWNpc2lvbiB0b29sLCBub3QgYSBndWFyYW50ZWUgYWJvdXQgZXZlcnkgZnV0dXJlIGV2ZW50LgpJbmNvbWUgaXMgbW9uZXkgb3IgcmVzb3VyY2VzIHJlY2VpdmVkIGR1cmluZyBhIHBlcmlvZC4gfHwgSW5jb21lIG1heSBiZSByZWd1bGFyLCBpcnJlZ3VsYXIsIGZpeGVkLCBvciB2YXJpYWJsZS4KQW4gZXhwZW5zZSBpcyBhbiBhbW91bnQgcGFpZCBmb3IgZ29vZHMsIHNlcnZpY2VzLCBvciBvYmxpZ2F0aW9ucy4gfHwgSWRlbnRpZnlpbmcgZXhwZW5zZXMgYWNjdXJhdGVseSBpcyB0aGUgZmlyc3Qgc3RlcCB0b3dhcmQgcmVhbGlzdGljIHBsYW5uaW5nLgpBIGZpeGVkIGV4cGVuc2UgY2hhbmdlcyBsaXR0bGUgaW4gdGhlIHNob3J0IHJ1bi4gfHwgQSB2YXJpYWJsZSBleHBlbnNlIGNoYW5nZXMgd2l0aCBjb25zdW1wdGlvbiBvciBsaXZpbmcgY29uZGl0aW9ucy4KTmVlZHMgYW5kIHdhbnRzIHNob3VsZCBiZSBkaXN0aW5ndWlzaGVkIHdoZW4gcGxhbm5pbmcgYSBidWRnZXQuIHx8IFRoaXMgZGlzdGluY3Rpb24gc3VwcG9ydHMgcHJpb3JpdGl6YXRpb24sIGFsdGhvdWdoIGluZGl2aWR1YWwgY2lyY3Vtc3RhbmNlcyBkaWZmZXIuCkV4cGVuc2VzIGNhbiBiZSB0cmFja2VkIHdpdGggcmVjZWlwdHMsIGEgbm90ZWJvb2ssIGEgc3ByZWFkc2hlZXQsIG9yIGEgZGlnaXRhbCB0b29sLiB8fCBUaGUgbWV0aG9kIHNob3VsZCBiZSBzaW1wbGUsIHNlY3VyZSwgYW5kIHN1aXRhYmxlIGZvciB0aGUgcGVyc29uJiN4Mjc7cyBoYWJpdHMuCkEgbW9udGhseSBidWRnZXQgc2hvdWxkIGFjY291bnQgZm9yIGluY29tZSBkYXRlcyBhbmQgcGF5bWVudCBkdWUgZGF0ZXMuIHx8IFBvb3IgdGltaW5nIGNhbiBjcmVhdGUgY2FzaC1mbG93IHByb2JsZW1zIGV2ZW4gd2hlbiB0b3RhbCBpbmNvbWUgaXMgc3VmZmljaWVudC4KQ2FzaCBmbG93IGRlc2NyaWJlcyB0aGUgdGltaW5nIGRpZmZlcmVuY2UgYmV0d2VlbiBtb25leSByZWNlaXZlZCBhbmQgbW9uZXkgcGFpZC4gfHwgQSBwb3NpdGl2ZSBhbm51YWwgYmFsYW5jZSBkb2VzIG5vdCBndWFyYW50ZWUgZW5vdWdoIGNhc2ggb24gZXZlcnkgZGF5LgpBIHNob3J0LXRlcm0gZmluYW5jaWFsIGdvYWwgc2hvdWxkIGJlIGNsZWFyIGFuZCB0cmFja2FibGUuIHx8IEEgbG9uZy10ZXJtIGdvYWwgdXN1YWxseSByZXF1aXJlcyB0aW1lLCBjb25zaXN0ZW5jeSwgYW5kIHJldmlldy4KU2F2aW5nIG1lYW5zIHNldHRpbmcgYXNpZGUgcmVzb3VyY2VzIGZvciBmdXR1cmUgdXNlIG9yIGdvYWxzLiB8fCBTYXZpbmdzIG1heSBzdXBwb3J0IGVkdWNhdGlvbiwgYSBwbGFubmVkIHByb2plY3QsIGEgcHVyY2hhc2UsIG9yIHVuZXhwZWN0ZWQgbmVlZHMuCkFuIGVtZXJnZW5jeSBmdW5kIGlzIGludGVuZGVkIHRvIGhlbHAgbWFuYWdlIHVuZXhwZWN0ZWQgY29zdHMuIHx8IEl0cyBzdWl0YWJsZSBzaXplIGRlcGVuZHMgb24gaW5jb21lIHN0YWJpbGl0eSwgcmVzcG9uc2liaWxpdGllcywgYW5kIGhvdXNlaG9sZCBjaXJjdW1zdGFuY2VzLgpBIHplcm8tYmFzZWQgYnVkZ2V0IGFzc2lnbnMgcGxhbm5lZCByb2xlcyB0byBhbGwgaW5jb21lLiB8fCBJdCBkb2VzIG5vdCByZXF1aXJlIHNwZW5kaW5nIGV2ZXJ5IGRvbGxhcjsgc2F2aW5nIGNhbiBiZSBhIGJ1ZGdldCBjYXRlZ29yeS4KUGVyY2VudGFnZS1iYXNlZCBydWxlcyBjYW4gcHJvdmlkZSBhIHN0YXJ0aW5nIGZyYW1ld29yay4gfHwgQXBwcm9wcmlhdGUgcmF0aW9zIG11c3QgZml0IGVzc2VudGlhbCBjb3N0cyBhbmQgYWN0dWFsIGNpcmN1bXN0YW5jZXMuCkRlYnQgaXMgYW4gb2JsaWdhdGlvbiB0byByZXBheSByZXNvdXJjZXMgcmVjZWl2ZWQgZWFybGllci4gfHwgQmVmb3JlIGFjY2VwdGluZyBkZWJ0LCBhIHBlcnNvbiBzaG91bGQgdW5kZXJzdGFuZCB0b3RhbCBjb3N0LCB0aW1pbmcsIGFuZCBjb25zZXF1ZW5jZXMgb2YgbGF0ZSBwYXltZW50LgpJbnRlcmVzdCBpcyB0aGUgY29zdCBvZiB1c2luZyBtb25leSBvdmVyIHRpbWUuIHx8IFRoZSByYXRlLCBjb21wb3VuZGluZyBwZXJpb2QsIGFuZCBjYWxjdWxhdGlvbiBtZXRob2QgY2FuIGNoYW5nZSB0aGUgZmluYWwgYW1vdW50LgpQYXlpbmcgb25seSB0aGUgbWluaW11bSBtYXkgZXh0ZW5kIHJlcGF5bWVudCB0aW1lIGFuZCByYWlzZSB0b3RhbCBjb3N0LiB8fCBBIHJlcGF5bWVudCBwbGFuIHNob3VsZCBmaXQgZXNzZW50aWFsIG9ibGlnYXRpb25zIGFuZCByZWFsaXN0aWMgYWJpbGl0eSB0byBwYXkuCkEgcHJpY2UgdGFnIGFsb25lIGRvZXMgbm90IGNhcHR1cmUgdGhlIGZ1bGwgY29zdCBvZiBhIHB1cmNoYXNlLiB8fCBNYWludGVuYW5jZSwgdHJhbnNwb3J0LCByZXBhaXIsIGFuZCB0aW1lIGNhbiBhbHNvIG1hdHRlci4KQSBidWRnZXQgc2hvdWxkIGJlIHJldmlld2VkIGFuZCB1cGRhdGVkIGFzIGxpZmUgY2hhbmdlcy4gfHwgQ2hhbmdlcyBpbiBpbmNvbWUsIG5lZWRzLCBwcmljZXMsIG9yIGdvYWxzIG1heSByZXF1aXJlIHJldmlzaW9uLgpGaW5hbmNpYWwgcHJpdmFjeSBhbmQgaW5mb3JtYXRpb24gc2VjdXJpdHkgbWF0dGVyLiB8fCBBY2NvdW50IGRldGFpbHMsIHBhc3N3b3JkcywgYW5kIGlkZW50aXR5IGluZm9ybWF0aW9uIHNob3VsZCBub3QgYmUgZW50ZXJlZCBpbnRvIHVudHJ1c3RlZCB0b29scy4KRmFtaWx5IGNvbnZlcnNhdGlvbnMgYWJvdXQgZ29hbHMgYW5kIGxpbWl0cyBjYW4gaW1wcm92ZSBjb29yZGluYXRpb24uIHx8IEltcG9ydGFudCBmaW5hbmNpYWwgZGVjaXNpb25zIHNob3VsZCBtYXRjaCBhZ2UsIHJlc3BvbnNpYmlsaXR5LCBhbmQgZ3VpZGFuY2UgZnJvbSBhIHRydXN0ZWQgYWR1bHQuClN1Y2Nlc3NmdWwgYnVkZ2V0aW5nIHJlcXVpcmVzIGZsZXhpYmlsaXR5IGFuZCBjb25zaXN0ZW5jeS4gfHwgQSBtaXN0YWtlIGluIG9uZSBwZXJpb2QgaXMgYW4gb3Bwb3J0dW5pdHkgdG8gbGVhcm4gYW5kIGFkanVzdCB0aGUgbmV4dCBwbGFuLCBub3QgYSByZWFzb24gdG8gYWJhbmRvbiBpdC48L3RleHQ+PHRleHQgeD0iNTAiIHk9IjExMiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSB8IENvbmNlcHR1YWwgbGVhcm5pbmcgbWFwPC90ZXh0PjxyZWN0IHg9IjI4IiB5PSIxNTYiIHdpZHRoPSIyMTAiIGhlaWdodD0iMTEyIiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzVlZTRlOSIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48Y2lyY2xlIGN4PSI1NiIgY3k9IjE4NCIgcj0iMTQiIGZpbGw9IiM2YzhjZmYiLz48dGV4dCB4PSI1NiIgeT0iMTkwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjEzMyIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjJmNWZmIj5UcmFjayBpbmNvbWU8L3RleHQ+PHBhdGggZD0iTTI0MCAyMTIgSDI2NCBtLTkgLTggbDkgOCAtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiNhOGMyZGMiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjcwIiB5PSIxNTYiIHdpZHRoPSIyMTAiIGhlaWdodD0iMTEyIiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzVlZTRlOSIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48Y2lyY2xlIGN4PSIyOTgiIGN5PSIxODQiIHI9IjE0IiBmaWxsPSIjNmM4Y2ZmIi8+PHRleHQgeD0iMjk4IiB5PSIxOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzc1IiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmMmY1ZmYiPlBsYW4gZXhwZW5zZXM8L3RleHQ+PHBhdGggZD0iTTQ4MiAyMTIgSDUwNiBtLTkgLTggbDkgOCAtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiNhOGMyZGMiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNTEyIiB5PSIxNTYiIHdpZHRoPSIyMTAiIGhlaWdodD0iMTEyIiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzVlZTRlOSIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48Y2lyY2xlIGN4PSI1NDAiIGN5PSIxODQiIHI9IjE0IiBmaWxsPSIjNmM4Y2ZmIi8+PHRleHQgeD0iNTQwIiB5PSIxOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjM8L3RleHQ+PHRleHQgeD0iNjE3IiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmMmY1ZmYiPlNhdmUgZ29hbHM8L3RleHQ+PHBhdGggZD0iTTcyNCAyMTIgSDc0OCBtLTkgLTggbDkgOCAtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiNhOGMyZGMiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzU0IiB5PSIxNTYiIHdpZHRoPSIyMTAiIGhlaWdodD0iMTEyIiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzVlZTRlOSIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48Y2lyY2xlIGN4PSI3ODIiIGN5PSIxODQiIHI9IjE0IiBmaWxsPSIjNmM4Y2ZmIi8+PHRleHQgeD0iNzgyIiB5PSIxOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjQ8L3RleHQ+PHRleHQgeD0iODU5IiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmMmY1ZmYiPlJldmlldzwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMzIwIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2E4YzJkYyI+Rm91ciBjb25uZWN0ZWQgaWRlYXMgZm9yIHN0cnVjdHVyZWQgdW5kZXJzdGFuZGluZzwvdGV4dD48L3N2Zz4=",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "cfpb-budget"
+      ]
+    },
+    {
+      "id": "business-models",
+      "title": {
+        "fa": "مدل کسب‌وکار توضیح می‌دهد یک سازمان چگونه ارزش ایجاد، ارائه و دریافت می‌کند. || مدل کسب‌وکار با برنامه مالی یا تبلیغاتی یکسان نیست، هرچند با آن‌ها ارتباط دارد.\nارزش پیشنهادی بیان می‌کند محصول یا خدمت چه مسئله‌ای را برای مشتری حل می‌کند. || ارزش می‌تواند در صرفه‌جویی زمان، کاهش هزینه، کیفیت یا تجربه بهتر باشد.\nبخش مشتریان گروه‌هایی را مشخص می‌کند که نیازها یا رفتارهای مشابه دارند. || تعریف بیش از حد کلی مشتری، طراحی راه‌حل مناسب را دشوار می‌کند.\nمسئله مشتری باید با مشاهده و گفت‌وگو بررسی شود. || فرض‌های تیم درباره مشتری نباید بدون شواهد قطعی تلقی شوند.\nکانال‌ها راه‌های آگاهی، خرید، تحویل و پشتیبانی محصول را شامل می‌شوند. || کانال مناسب به عادت مشتری و ویژگی محصول وابسته است.\nرابطه با مشتری مشخص می‌کند سازمان چگونه مشتری را جذب و حفظ می‌کند. || پشتیبانی، آموزش، خودخدمتی و ارتباط شخصی گزینه‌های متفاوتی هستند.\nجریان درآمد نشان می‌دهد سازمان از چه راهی درآمد دریافت می‌کند. || فروش مستقیم، اشتراک، کارمزد و مجوزدهی نمونه‌های رایج‌اند.\nقیمت‌گذاری باید ارزش ادراک‌شده، هزینه‌ها، رقبا و توان پرداخت مشتری را در نظر بگیرد. || قیمت بسیار پایین یا بالا می‌تواند پیامدهای متفاوتی برای تقاضا و پایداری داشته باشد.\nمنابع کلیدی دارایی‌ها و توانایی‌های لازم برای اجرای مدل هستند. || منابع می‌توانند انسانی، مالی، فیزیکی، دانشی یا فناورانه باشند.\nفعالیت‌های کلیدی کارهایی هستند که برای خلق و ارائه ارزش باید انجام شوند. || تولید، توسعه نرم‌افزار، بازاریابی و پشتیبانی نمونه‌هایی از فعالیت‌اند.\nشرکای کلیدی سازمان‌ها یا افرادی هستند که منابع یا فعالیت مکمل فراهم می‌کنند. || همکاری می‌تواند هزینه، ریسک یا زمان ورود به بازار را کاهش دهد.\nساختار هزینه نشان می‌دهد اجرای مدل چه هزینه‌هایی ایجاد می‌کند. || هزینه ثابت و متغیر به فهم نقطه سربه‌سر کمک می‌کنند.\nحاشیه مشارکت تفاوت درآمد هر واحد و هزینه متغیر مربوط به آن است. || این مفهوم در تحلیل پوشش هزینه‌های ثابت کاربرد دارد.\nنقطه سربه‌سر زمانی است که درآمد کل با هزینه کل برابر می‌شود. || فروش بیشتر از نقطه سربه‌سر می‌تواند سود ایجاد کند، اما به عوامل دیگر نیز وابسته است.\nمدل درآمد تکرارشونده ممکن است جریان درآمد قابل پیش‌بینی‌تری ایجاد کند. || حفظ مشتری و ارائه مستمر ارزش در مدل اشتراکی اهمیت زیادی دارد.\nمدل بازارگاه میان گروه‌های مختلف کاربر ارتباط برقرار می‌کند. || ایجاد تعادل میان عرضه‌کنندگان و تقاضاکنندگان می‌تواند چالش‌برانگیز باشد.\nاثر شبکه‌ای زمانی رخ می‌دهد که ارزش خدمت با افزایش کاربران تغییر کند. || اثر شبکه‌ای می‌تواند رشد را تقویت کند، اما تضمین‌کننده کیفیت یا موفقیت نیست.\nنمونه اولیه یا محصول حداقلی برای آزمودن فرضیه‌های مهم ساخته می‌شود. || هدف آن یادگیری با منابع محدود است، نه ارائه محصول نهایی و بی‌نقص.\nشاخص‌ها باید با هدف مدل و رفتار واقعی مشتری پیوند داشته باشند. || تعداد ثبت‌نام به‌تنهایی ممکن است ارزش، رضایت یا درآمد پایدار را نشان ندهد.\nمدل کسب‌وکار باید در برابر تغییرات فناوری، رقابت و مقررات بازبینی شود. || بازخورد معتبر می‌تواند به اصلاح بخش مشتری، ارزش پیشنهادی یا روش درآمد منجر شود.\nپایداری یک کسب‌وکار فقط به فروش کوتاه‌مدت وابسته نیست. || اعتماد، اخلاق حرفه‌ای، امنیت داده و آثار اجتماعی نیز در ارزش بلندمدت نقش دارند.",
+        "en": "A business model explains how an organization creates, delivers, and captures value. || It is not identical to a financial or marketing plan, although it connects to both.\nA value proposition states what problem a product or service solves for customers. || Value may involve saving time, lowering cost, improving quality, or creating a better experience.\nCustomer segments identify groups with similar needs or behaviors. || Defining customers too broadly makes it harder to design a suitable solution.\nCustomer problems should be explored through observation and conversation. || A team's assumptions about customers should not be treated as proven facts without evidence.\nChannels include ways customers discover, buy, receive, and get support for a product. || Suitable channels depend on customer habits and product characteristics.\nCustomer relationships describe how an organization attracts and retains customers. || Support, onboarding, self-service, and personal assistance are different options.\nRevenue streams show how the organization receives income. || Direct sales, subscriptions, fees, and licensing are common examples.\nPricing should consider perceived value, costs, competitors, and customers' ability to pay. || A price that is too low or too high can affect demand and sustainability in different ways.\nKey resources are assets and capabilities required to operate the model. || They may be human, financial, physical, intellectual, or technological.\nKey activities are tasks that must be performed to create and deliver value. || Production, software development, marketing, and support are examples.\nKey partners are organizations or people that provide complementary resources or activities. || Partnerships may reduce cost, risk, or time to market.\nThe cost structure describes the costs created by operating the model. || Fixed and variable costs help explain break-even analysis.\nContribution margin is revenue per unit minus the related variable cost. || It helps analyze how sales contribute toward fixed costs.\nBreak-even occurs when total revenue equals total cost. || Sales above break-even may generate profit, depending on other conditions.\nA recurring-revenue model may create more predictable income. || Customer retention and ongoing value are important in subscription models.\nA marketplace connects different groups of users. || Balancing supply-side and demand-side participation can be challenging.\nA network effect occurs when a service's value changes as the number of users changes. || Network effects may support growth but do not guarantee quality or success.\nA prototype or minimum viable product tests important assumptions. || Its purpose is learning with limited resources, not delivering a flawless final product.\nMetrics should be linked to the model's goals and actual customer behavior. || Sign-up counts alone may not reveal value, satisfaction, or sustainable revenue.\nA business model should be reviewed as technology, competition, and regulation change. || Useful feedback may lead to changes in customer segments, value propositions, or revenue methods.\nBusiness sustainability depends on more than short-term sales. || Trust, professional ethics, data security, and social effects also contribute to long-term value."
+      },
+      "description": {
+        "fa": "اجزای اصلی یک مدل کسب‌وکار، ارزش پیشنهادی، مشتریان، کانال‌ها، جریان درآمد، ساختار هزینه و شیوه آزمودن فرضیه‌های تجاری را معرفی می‌کند.",
+        "en": "Introduces the core components of a business model: value proposition, customers, channels, revenue streams, cost structure, and testing business assumptions."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "مدل کسب‌وکار توضیح می‌دهد یک سازمان چگونه ارزش ایجاد، ارائه و دریافت می‌کند.",
+          "مدل کسب‌وکار با برنامه مالی یا تبلیغاتی یکسان نیست، هرچند با آن‌ها ارتباط دارد.",
+          "ارزش پیشنهادی بیان می‌کند محصول یا خدمت چه مسئله‌ای را برای مشتری حل می‌کند.",
+          "ارزش می‌تواند در صرفه‌جویی زمان، کاهش هزینه، کیفیت یا تجربه بهتر باشد.",
+          "بخش مشتریان گروه‌هایی را مشخص می‌کند که نیازها یا رفتارهای مشابه دارند.",
+          "تعریف بیش از حد کلی مشتری، طراحی راه‌حل مناسب را دشوار می‌کند.",
+          "مسئله مشتری باید با مشاهده و گفت‌وگو بررسی شود.",
+          "فرض‌های تیم درباره مشتری نباید بدون شواهد قطعی تلقی شوند.",
+          "کانال‌ها راه‌های آگاهی، خرید، تحویل و پشتیبانی محصول را شامل می‌شوند.",
+          "کانال مناسب به عادت مشتری و ویژگی محصول وابسته است.",
+          "رابطه با مشتری مشخص می‌کند سازمان چگونه مشتری را جذب و حفظ می‌کند.",
+          "پشتیبانی، آموزش، خودخدمتی و ارتباط شخصی گزینه‌های متفاوتی هستند.",
+          "جریان درآمد نشان می‌دهد سازمان از چه راهی درآمد دریافت می‌کند.",
+          "فروش مستقیم، اشتراک، کارمزد و مجوزدهی نمونه‌های رایج‌اند.",
+          "قیمت‌گذاری باید ارزش ادراک‌شده، هزینه‌ها، رقبا و توان پرداخت مشتری را در نظر بگیرد.",
+          "قیمت بسیار پایین یا بالا می‌تواند پیامدهای متفاوتی برای تقاضا و پایداری داشته باشد.",
+          "منابع کلیدی دارایی‌ها و توانایی‌های لازم برای اجرای مدل هستند.",
+          "منابع می‌توانند انسانی، مالی، فیزیکی، دانشی یا فناورانه باشند.",
+          "فعالیت‌های کلیدی کارهایی هستند که برای خلق و ارائه ارزش باید انجام شوند.",
+          "تولید، توسعه نرم‌افزار، بازاریابی و پشتیبانی نمونه‌هایی از فعالیت‌اند.",
+          "شرکای کلیدی سازمان‌ها یا افرادی هستند که منابع یا فعالیت مکمل فراهم می‌کنند.",
+          "همکاری می‌تواند هزینه، ریسک یا زمان ورود به بازار را کاهش دهد.",
+          "ساختار هزینه نشان می‌دهد اجرای مدل چه هزینه‌هایی ایجاد می‌کند.",
+          "هزینه ثابت و متغیر به فهم نقطه سربه‌سر کمک می‌کنند.",
+          "حاشیه مشارکت تفاوت درآمد هر واحد و هزینه متغیر مربوط به آن است.",
+          "این مفهوم در تحلیل پوشش هزینه‌های ثابت کاربرد دارد.",
+          "نقطه سربه‌سر زمانی است که درآمد کل با هزینه کل برابر می‌شود.",
+          "فروش بیشتر از نقطه سربه‌سر می‌تواند سود ایجاد کند، اما به عوامل دیگر نیز وابسته است.",
+          "مدل درآمد تکرارشونده ممکن است جریان درآمد قابل پیش‌بینی‌تری ایجاد کند.",
+          "حفظ مشتری و ارائه مستمر ارزش در مدل اشتراکی اهمیت زیادی دارد.",
+          "مدل بازارگاه میان گروه‌های مختلف کاربر ارتباط برقرار می‌کند.",
+          "ایجاد تعادل میان عرضه‌کنندگان و تقاضاکنندگان می‌تواند چالش‌برانگیز باشد.",
+          "اثر شبکه‌ای زمانی رخ می‌دهد که ارزش خدمت با افزایش کاربران تغییر کند.",
+          "اثر شبکه‌ای می‌تواند رشد را تقویت کند، اما تضمین‌کننده کیفیت یا موفقیت نیست.",
+          "نمونه اولیه یا محصول حداقلی برای آزمودن فرضیه‌های مهم ساخته می‌شود.",
+          "هدف آن یادگیری با منابع محدود است، نه ارائه محصول نهایی و بی‌نقص.",
+          "شاخص‌ها باید با هدف مدل و رفتار واقعی مشتری پیوند داشته باشند.",
+          "تعداد ثبت‌نام به‌تنهایی ممکن است ارزش، رضایت یا درآمد پایدار را نشان ندهد.",
+          "مدل کسب‌وکار باید در برابر تغییرات فناوری، رقابت و مقررات بازبینی شود.",
+          "بازخورد معتبر می‌تواند به اصلاح بخش مشتری، ارزش پیشنهادی یا روش درآمد منجر شود. پایداری یک کسب‌وکار فقط به فروش کوتاه‌مدت وابسته نیست. اعتماد، اخلاق حرفه‌ای، امنیت داده و آثار اجتماعی نیز در ارزش بلندمدت نقش دارند."
+        ],
+        "en": [
+          "A business model explains how an organization creates, delivers, and captures value.",
+          "It is not identical to a financial or marketing plan, although it connects to both.",
+          "A value proposition states what problem a product or service solves for customers.",
+          "Value may involve saving time, lowering cost, improving quality, or creating a better experience.",
+          "Customer segments identify groups with similar needs or behaviors.",
+          "Defining customers too broadly makes it harder to design a suitable solution.",
+          "Customer problems should be explored through observation and conversation.",
+          "A team's assumptions about customers should not be treated as proven facts without evidence.",
+          "Channels include ways customers discover, buy, receive, and get support for a product.",
+          "Suitable channels depend on customer habits and product characteristics.",
+          "Customer relationships describe how an organization attracts and retains customers.",
+          "Support, onboarding, self-service, and personal assistance are different options.",
+          "Revenue streams show how the organization receives income.",
+          "Direct sales, subscriptions, fees, and licensing are common examples.",
+          "Pricing should consider perceived value, costs, competitors, and customers' ability to pay.",
+          "A price that is too low or too high can affect demand and sustainability in different ways.",
+          "Key resources are assets and capabilities required to operate the model.",
+          "They may be human, financial, physical, intellectual, or technological.",
+          "Key activities are tasks that must be performed to create and deliver value.",
+          "Production, software development, marketing, and support are examples.",
+          "Key partners are organizations or people that provide complementary resources or activities.",
+          "Partnerships may reduce cost, risk, or time to market.",
+          "The cost structure describes the costs created by operating the model.",
+          "Fixed and variable costs help explain break-even analysis.",
+          "Contribution margin is revenue per unit minus the related variable cost.",
+          "It helps analyze how sales contribute toward fixed costs.",
+          "Break-even occurs when total revenue equals total cost.",
+          "Sales above break-even may generate profit, depending on other conditions.",
+          "A recurring-revenue model may create more predictable income.",
+          "Customer retention and ongoing value are important in subscription models.",
+          "A marketplace connects different groups of users.",
+          "Balancing supply-side and demand-side participation can be challenging.",
+          "A network effect occurs when a service's value changes as the number of users changes.",
+          "Network effects may support growth but do not guarantee quality or success.",
+          "A prototype or minimum viable product tests important assumptions.",
+          "Its purpose is learning with limited resources, not delivering a flawless final product.",
+          "Metrics should be linked to the model's goals and actual customer behavior.",
+          "Sign-up counts alone may not reveal value, satisfaction, or sustainable revenue.",
+          "A business model should be reviewed as technology, competition, and regulation change.",
+          "Useful feedback may lead to changes in customer segments, value propositions, or revenue methods. Business sustainability depends on more than short-term sales. Trust, professional ethics, data security, and social effects also contribute to long-term value."
+        ]
+      },
+      "example": {
+        "fa": "یک فروشگاه اینترنتی کتاب ممکن است ارزش پیشنهادی خود را انتخاب آسان و تحویل قابل اعتماد تعریف کند. مشتریان آن گروه‌های مشخصی از خوانندگان‌اند؛ کانال اصلی وب‌سایت است؛ درآمد از فروش کتاب به دست می‌آید و هزینه‌ها شامل خرید موجودی، ارسال، پشتیبانی و نگهداری سامانه است.",
+        "en": "An online bookstore may offer easy discovery and reliable delivery as its value proposition. Its customers are defined groups of readers, its main channel is a website, revenue comes from book sales, and costs include inventory, shipping, support, and platform maintenance."
+      },
+      "learningObjectives": {
+        "fa": [
+          "مدل کسب‌وکار را از برنامه بازاریابی متمایز کن.",
+          "ارزش پیشنهادی و بخش مشتریان را توضیح بده.",
+          "کانال‌ها، جریان درآمد و ساختار هزینه را شناسایی کن.",
+          "نقطه سربه‌سر و حاشیه مشارکت را تعریف کن.",
+          "نقش نمونه اولیه و بازخورد مشتری را بیان کن."
+        ],
+        "en": [
+          "Distinguish a business model from a marketing plan.",
+          "Explain value propositions and customer segments.",
+          "Identify channels, revenue streams, and cost structures.",
+          "Define break-even and contribution margin.",
+          "Explain the role of prototypes and customer feedback."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "ارزش پیشنهادی چه پرسشی را پاسخ می‌دهد؟",
+          "چهار نمونه از جریان‌های درآمد را نام ببر.",
+          "نقطه سربه‌سر چه زمانی رخ می‌دهد؟",
+          "چرا نمونه اولیه باید یک فرضیه مشخص را بیازماید؟"
+        ],
+        "en": [
+          "What question does a value proposition answer?",
+          "Name four examples of revenue streams.",
+          "When does a business reach break-even?",
+          "Why should a prototype test a specific assumption?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نمای کلی اجزای مدل کسب‌وکار از مشتری تا درآمد و هزینه.",
+          "en": "An overview of business-model components from customers to revenue and costs."
+        },
+        "alt": {
+          "fa": "نمای کلی اجزای مدل کسب‌وکار از مشتری تا درآمد و هزینه.",
+          "en": "An overview of business-model components from customers to revenue and costs."
+        },
+        "caption": {
+          "fa": "این تصویر یک نقشه مفهومی آموزشی است و جایگزین توضیح متن مقاله نیست.",
+          "en": "This is a conceptual learning diagram and does not replace the article text."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM1MCIgdmlld0JveD0iMCAwIDEwMDAgMzUwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzNTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkEgYnVzaW5lc3MgbW9kZWwgZXhwbGFpbnMgaG93IGFuIG9yZ2FuaXphdGlvbiBjcmVhdGVzLCBkZWxpdmVycywgYW5kIGNhcHR1cmVzIHZhbHVlLiB8fCBJdCBpcyBub3QgaWRlbnRpY2FsIHRvIGEgZmluYW5jaWFsIG9yIG1hcmtldGluZyBwbGFuLCBhbHRob3VnaCBpdCBjb25uZWN0cyB0byBib3RoLgpBIHZhbHVlIHByb3Bvc2l0aW9uIHN0YXRlcyB3aGF0IHByb2JsZW0gYSBwcm9kdWN0IG9yIHNlcnZpY2Ugc29sdmVzIGZvciBjdXN0b21lcnMuIHx8IFZhbHVlIG1heSBpbnZvbHZlIHNhdmluZyB0aW1lLCBsb3dlcmluZyBjb3N0LCBpbXByb3ZpbmcgcXVhbGl0eSwgb3IgY3JlYXRpbmcgYSBiZXR0ZXIgZXhwZXJpZW5jZS4KQ3VzdG9tZXIgc2VnbWVudHMgaWRlbnRpZnkgZ3JvdXBzIHdpdGggc2ltaWxhciBuZWVkcyBvciBiZWhhdmlvcnMuIHx8IERlZmluaW5nIGN1c3RvbWVycyB0b28gYnJvYWRseSBtYWtlcyBpdCBoYXJkZXIgdG8gZGVzaWduIGEgc3VpdGFibGUgc29sdXRpb24uCkN1c3RvbWVyIHByb2JsZW1zIHNob3VsZCBiZSBleHBsb3JlZCB0aHJvdWdoIG9ic2VydmF0aW9uIGFuZCBjb252ZXJzYXRpb24uIHx8IEEgdGVhbSYjeDI3O3MgYXNzdW1wdGlvbnMgYWJvdXQgY3VzdG9tZXJzIHNob3VsZCBub3QgYmUgdHJlYXRlZCBhcyBwcm92ZW4gZmFjdHMgd2l0aG91dCBldmlkZW5jZS4KQ2hhbm5lbHMgaW5jbHVkZSB3YXlzIGN1c3RvbWVycyBkaXNjb3ZlciwgYnV5LCByZWNlaXZlLCBhbmQgZ2V0IHN1cHBvcnQgZm9yIGEgcHJvZHVjdC4gfHwgU3VpdGFibGUgY2hhbm5lbHMgZGVwZW5kIG9uIGN1c3RvbWVyIGhhYml0cyBhbmQgcHJvZHVjdCBjaGFyYWN0ZXJpc3RpY3MuCkN1c3RvbWVyIHJlbGF0aW9uc2hpcHMgZGVzY3JpYmUgaG93IGFuIG9yZ2FuaXphdGlvbiBhdHRyYWN0cyBhbmQgcmV0YWlucyBjdXN0b21lcnMuIHx8IFN1cHBvcnQsIG9uYm9hcmRpbmcsIHNlbGYtc2VydmljZSwgYW5kIHBlcnNvbmFsIGFzc2lzdGFuY2UgYXJlIGRpZmZlcmVudCBvcHRpb25zLgpSZXZlbnVlIHN0cmVhbXMgc2hvdyBob3cgdGhlIG9yZ2FuaXphdGlvbiByZWNlaXZlcyBpbmNvbWUuIHx8IERpcmVjdCBzYWxlcywgc3Vic2NyaXB0aW9ucywgZmVlcywgYW5kIGxpY2Vuc2luZyBhcmUgY29tbW9uIGV4YW1wbGVzLgpQcmljaW5nIHNob3VsZCBjb25zaWRlciBwZXJjZWl2ZWQgdmFsdWUsIGNvc3RzLCBjb21wZXRpdG9ycywgYW5kIGN1c3RvbWVycyYjeDI3OyBhYmlsaXR5IHRvIHBheS4gfHwgQSBwcmljZSB0aGF0IGlzIHRvbyBsb3cgb3IgdG9vIGhpZ2ggY2FuIGFmZmVjdCBkZW1hbmQgYW5kIHN1c3RhaW5hYmlsaXR5IGluIGRpZmZlcmVudCB3YXlzLgpLZXkgcmVzb3VyY2VzIGFyZSBhc3NldHMgYW5kIGNhcGFiaWxpdGllcyByZXF1aXJlZCB0byBvcGVyYXRlIHRoZSBtb2RlbC4gfHwgVGhleSBtYXkgYmUgaHVtYW4sIGZpbmFuY2lhbCwgcGh5c2ljYWwsIGludGVsbGVjdHVhbCwgb3IgdGVjaG5vbG9naWNhbC4KS2V5IGFjdGl2aXRpZXMgYXJlIHRhc2tzIHRoYXQgbXVzdCBiZSBwZXJmb3JtZWQgdG8gY3JlYXRlIGFuZCBkZWxpdmVyIHZhbHVlLiB8fCBQcm9kdWN0aW9uLCBzb2Z0d2FyZSBkZXZlbG9wbWVudCwgbWFya2V0aW5nLCBhbmQgc3VwcG9ydCBhcmUgZXhhbXBsZXMuCktleSBwYXJ0bmVycyBhcmUgb3JnYW5pemF0aW9ucyBvciBwZW9wbGUgdGhhdCBwcm92aWRlIGNvbXBsZW1lbnRhcnkgcmVzb3VyY2VzIG9yIGFjdGl2aXRpZXMuIHx8IFBhcnRuZXJzaGlwcyBtYXkgcmVkdWNlIGNvc3QsIHJpc2ssIG9yIHRpbWUgdG8gbWFya2V0LgpUaGUgY29zdCBzdHJ1Y3R1cmUgZGVzY3JpYmVzIHRoZSBjb3N0cyBjcmVhdGVkIGJ5IG9wZXJhdGluZyB0aGUgbW9kZWwuIHx8IEZpeGVkIGFuZCB2YXJpYWJsZSBjb3N0cyBoZWxwIGV4cGxhaW4gYnJlYWstZXZlbiBhbmFseXNpcy4KQ29udHJpYnV0aW9uIG1hcmdpbiBpcyByZXZlbnVlIHBlciB1bml0IG1pbnVzIHRoZSByZWxhdGVkIHZhcmlhYmxlIGNvc3QuIHx8IEl0IGhlbHBzIGFuYWx5emUgaG93IHNhbGVzIGNvbnRyaWJ1dGUgdG93YXJkIGZpeGVkIGNvc3RzLgpCcmVhay1ldmVuIG9jY3VycyB3aGVuIHRvdGFsIHJldmVudWUgZXF1YWxzIHRvdGFsIGNvc3QuIHx8IFNhbGVzIGFib3ZlIGJyZWFrLWV2ZW4gbWF5IGdlbmVyYXRlIHByb2ZpdCwgZGVwZW5kaW5nIG9uIG90aGVyIGNvbmRpdGlvbnMuCkEgcmVjdXJyaW5nLXJldmVudWUgbW9kZWwgbWF5IGNyZWF0ZSBtb3JlIHByZWRpY3RhYmxlIGluY29tZS4gfHwgQ3VzdG9tZXIgcmV0ZW50aW9uIGFuZCBvbmdvaW5nIHZhbHVlIGFyZSBpbXBvcnRhbnQgaW4gc3Vic2NyaXB0aW9uIG1vZGVscy4KQSBtYXJrZXRwbGFjZSBjb25uZWN0cyBkaWZmZXJlbnQgZ3JvdXBzIG9mIHVzZXJzLiB8fCBCYWxhbmNpbmcgc3VwcGx5LXNpZGUgYW5kIGRlbWFuZC1zaWRlIHBhcnRpY2lwYXRpb24gY2FuIGJlIGNoYWxsZW5naW5nLgpBIG5ldHdvcmsgZWZmZWN0IG9jY3VycyB3aGVuIGEgc2VydmljZSYjeDI3O3MgdmFsdWUgY2hhbmdlcyBhcyB0aGUgbnVtYmVyIG9mIHVzZXJzIGNoYW5nZXMuIHx8IE5ldHdvcmsgZWZmZWN0cyBtYXkgc3VwcG9ydCBncm93dGggYnV0IGRvIG5vdCBndWFyYW50ZWUgcXVhbGl0eSBvciBzdWNjZXNzLgpBIHByb3RvdHlwZSBvciBtaW5pbXVtIHZpYWJsZSBwcm9kdWN0IHRlc3RzIGltcG9ydGFudCBhc3N1bXB0aW9ucy4gfHwgSXRzIHB1cnBvc2UgaXMgbGVhcm5pbmcgd2l0aCBsaW1pdGVkIHJlc291cmNlcywgbm90IGRlbGl2ZXJpbmcgYSBmbGF3bGVzcyBmaW5hbCBwcm9kdWN0LgpNZXRyaWNzIHNob3VsZCBiZSBsaW5rZWQgdG8gdGhlIG1vZGVsJiN4Mjc7cyBnb2FscyBhbmQgYWN0dWFsIGN1c3RvbWVyIGJlaGF2aW9yLiB8fCBTaWduLXVwIGNvdW50cyBhbG9uZSBtYXkgbm90IHJldmVhbCB2YWx1ZSwgc2F0aXNmYWN0aW9uLCBvciBzdXN0YWluYWJsZSByZXZlbnVlLgpBIGJ1c2luZXNzIG1vZGVsIHNob3VsZCBiZSByZXZpZXdlZCBhcyB0ZWNobm9sb2d5LCBjb21wZXRpdGlvbiwgYW5kIHJlZ3VsYXRpb24gY2hhbmdlLiB8fCBVc2VmdWwgZmVlZGJhY2sgbWF5IGxlYWQgdG8gY2hhbmdlcyBpbiBjdXN0b21lciBzZWdtZW50cywgdmFsdWUgcHJvcG9zaXRpb25zLCBvciByZXZlbnVlIG1ldGhvZHMuCkJ1c2luZXNzIHN1c3RhaW5hYmlsaXR5IGRlcGVuZHMgb24gbW9yZSB0aGFuIHNob3J0LXRlcm0gc2FsZXMuIHx8IFRydXN0LCBwcm9mZXNzaW9uYWwgZXRoaWNzLCBkYXRhIHNlY3VyaXR5LCBhbmQgc29jaWFsIGVmZmVjdHMgYWxzbyBjb250cmlidXRlIHRvIGxvbmctdGVybSB2YWx1ZS48L3RleHQ+PHRleHQgeD0iNTAiIHk9IjExMiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSB8IENvbmNlcHR1YWwgbGVhcm5pbmcgbWFwPC90ZXh0PjxyZWN0IHg9IjI4IiB5PSIxNTYiIHdpZHRoPSIyMTAiIGhlaWdodD0iMTEyIiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzVlZTRlOSIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48Y2lyY2xlIGN4PSI1NiIgY3k9IjE4NCIgcj0iMTQiIGZpbGw9IiM2YzhjZmYiLz48dGV4dCB4PSI1NiIgeT0iMTkwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjEzMyIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjJmNWZmIj5DdXN0b21lciBuZWVkPC90ZXh0PjxwYXRoIGQ9Ik0yNDAgMjEyIEgyNjQgbS05IC04IGw5IDggLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYThjMmRjIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjI3MCIgeT0iMTU2IiB3aWR0aD0iMjEwIiBoZWlnaHQ9IjExMiIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiM1ZWU0ZTkiIHN0cm9rZS13aWR0aD0iMi41Ii8+PGNpcmNsZSBjeD0iMjk4IiBjeT0iMTg0IiByPSIxNCIgZmlsbD0iIzZjOGNmZiIvPjx0ZXh0IHg9IjI5OCIgeT0iMTkwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4yPC90ZXh0Pjx0ZXh0IHg9IjM3NSIgeT0iMjI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjJmNWZmIj5WYWx1ZSBvZmZlcjwvdGV4dD48cGF0aCBkPSJNNDgyIDIxMiBINTA2IG0tOSAtOCBsOSA4IC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2E4YzJkYyIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI1MTIiIHk9IjE1NiIgd2lkdGg9IjIxMCIgaGVpZ2h0PSIxMTIiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjNWVlNGU5IiBzdHJva2Utd2lkdGg9IjIuNSIvPjxjaXJjbGUgY3g9IjU0MCIgY3k9IjE4NCIgcj0iMTQiIGZpbGw9IiM2YzhjZmYiLz48dGV4dCB4PSI1NDAiIHk9IjE5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI2MTciIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2YyZjVmZiI+RGVsaXZlcnk8L3RleHQ+PHBhdGggZD0iTTcyNCAyMTIgSDc0OCBtLTkgLTggbDkgOCAtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiNhOGMyZGMiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzU0IiB5PSIxNTYiIHdpZHRoPSIyMTAiIGhlaWdodD0iMTEyIiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzVlZTRlOSIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48Y2lyY2xlIGN4PSI3ODIiIGN5PSIxODQiIHI9IjE0IiBmaWxsPSIjNmM4Y2ZmIi8+PHRleHQgeD0iNzgyIiB5PSIxOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjQ8L3RleHQ+PHRleHQgeD0iODU5IiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmMmY1ZmYiPlJldmVudWUgYW5kIGNvc3Q8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjMyMCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNhOGMyZGMiPkZvdXIgY29ubmVjdGVkIGlkZWFzIGZvciBzdHJ1Y3R1cmVkIHVuZGVyc3RhbmRpbmc8L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-management",
+        "sba-market-research"
+      ]
+    },
+    {
+      "id": "project-management",
+      "title": {
+        "fa": "پروژه تلاش موقتی برای ایجاد محصول، خدمت یا نتیجه‌ای مشخص است. || موقتی‌بودن به معنای کوتاه‌بودن نیست؛ پروژه آغاز و پایان تعریف‌شده دارد.\nعملیات جاری معمولاً تکرارشونده و مستمر است. || پروژه برای ایجاد تغییر یا خروجی یکتا سازمان‌دهی می‌شود.\nمدیریت پروژه کاربرد دانش، مهارت، ابزار و روش برای تحقق هدف‌های پروژه است. || موفقیت باید با معیارهای مورد توافق سنجیده شود.\nمنشور پروژه هدف کلی، توجیه، حامی و اختیار اولیه را مشخص می‌کند. || منشور به هم‌راستایی اولیه ذی‌نفعان کمک می‌کند.\nذی‌نفع هر فرد یا گروهی است که بر پروژه اثر می‌گذارد یا از آن اثر می‌پذیرد. || شناسایی زودهنگام ذی‌نفعان از غافلگیری‌های بعدی می‌کاهد.\nمحدوده پروژه تعیین می‌کند چه کاری در پروژه گنجانده شده و چه کاری خارج از آن است. || ابهام در محدوده می‌تواند به افزایش کنترل‌نشده کار منجر شود.\nخروجی قابل تحویل نتیجه‌ای قابل بررسی است که پروژه باید ارائه کند. || معیار پذیرش مشخص می‌کند خروجی چه زمانی قابل قبول محسوب می‌شود.\nساختار شکست کار پروژه را به بسته‌های کوچک‌تر و قابل مدیریت تقسیم می‌کند. || هر بسته کاری باید خروجی و مسئول روشن داشته باشد.\nزمان‌بندی فعالیت‌ها به ترتیب وابستگی‌ها و مدت آن‌ها توجه می‌کند. || برخی فعالیت‌ها می‌توانند هم‌زمان انجام شوند و برخی به پیش‌نیاز وابسته‌اند.\nمسیر بحرانی طولانی‌ترین مسیر وابستگی فعالیت‌ها در برنامه است. || تأخیر فعالیت بحرانی می‌تواند زمان پایان پروژه را جابه‌جا کند.\nبرآورد زمان و هزینه با عدم قطعیت همراه است. || ثبت فرض‌ها و دامنه برآورد به تصمیم‌گیرندگان کمک می‌کند.\nمنابع پروژه شامل افراد، زمان، تجهیزات، بودجه و اطلاعات است. || محدودیت منابع باید هنگام برنامه‌ریزی فعالیت‌ها در نظر گرفته شود.\nریسک رویداد یا شرایط نامطمئنی است که می‌تواند بر هدف پروژه اثر مثبت یا منفی بگذارد. || مسئله‌ای که رخ داده است دیگر ریسک نیست و باید به‌عنوان مشکل مدیریت شود.\nثبت ریسک می‌تواند احتمال، شدت اثر، نشانه‌ها و پاسخ پیشنهادی را نگهداری کند. || اولویت ریسک معمولاً با توجه به احتمال و پیامد ارزیابی می‌شود.\nپاسخ به ریسک منفی می‌تواند شامل اجتناب، کاهش، انتقال یا پذیرش باشد. || پاسخ به فرصت ممکن است شامل بهره‌برداری، تقویت یا پذیرش فرصت باشد.\nارتباطات باید اطلاعات درست را در زمان مناسب به مخاطب مناسب برساند. || برنامه ارتباطات، کانال، تناوب و مسئول ارسال اطلاعات را مشخص می‌کند.\nپایش پیشرفت با مقایسه عملکرد واقعی و برنامه انجام می‌شود. || انحراف‌ها باید علت‌یابی شوند، نه اینکه فقط ثبت شوند.\nمدیریت تغییر درخواست‌های تازه را از نظر اثر بر محدوده، زمان، هزینه و کیفیت بررسی می‌کند. || تغییر مهم باید از مسیر توافق‌شده تصویب شود.\nکیفیت یعنی خروجی با نیازها و معیارهای توافق‌شده سازگار باشد. || آزمون و بازبینی باید در طول پروژه انجام شوند، نه فقط در پایان.\nجلسه بازنگری پس از هر مرحله می‌تواند درس‌آموخته‌ها را ثبت کند. || یادگیری تیم به بهبود پروژه‌های بعدی کمک می‌کند.\nبستن پروژه شامل تحویل رسمی، ثبت اسناد، ارزیابی و آزادسازی منابع است. || تکمیل فعالیت‌ها بدون تأیید خروجی لزوماً به معنای خاتمه موفق پروژه نیست.",
+        "en": "A project is a temporary effort to create a defined product, service, or result. || Temporary does not mean short; a project has a defined beginning and end.\nOngoing operations are generally repetitive and continuous. || A project is organized to create a change or a distinct output.\nProject management applies knowledge, skills, tools, and methods to achieve project objectives. || Success should be assessed against agreed criteria.\nA project charter records the broad purpose, justification, sponsor, and initial authority. || It helps align stakeholders at the start.\nA stakeholder is a person or group that affects or is affected by a project. || Early stakeholder identification reduces later surprises.\nProject scope defines what work is included and excluded. || Ambiguous scope can lead to uncontrolled expansion of work.\nA deliverable is a verifiable result that the project must provide. || Acceptance criteria define when a deliverable is considered acceptable.\nA work breakdown structure divides the project into smaller manageable packages. || Each work package should have a clear output and owner.\nScheduling considers activity order, dependencies, and duration. || Some activities can run in parallel while others require prerequisites.\nThe critical path is the longest chain of dependent activities in a schedule. || A delay on a critical activity may move the project's finish date.\nTime and cost estimates involve uncertainty. || Recording assumptions and estimate ranges helps decision-makers.\nProject resources include people, time, equipment, budget, and information. || Resource limits should be considered when activities are planned.\nA risk is an uncertain event or condition that may affect project objectives positively or negatively. || An issue that has already occurred is no longer a risk and must be managed as an issue.\nA risk register can record probability, impact, warning signs, and proposed responses. || Risk priority is commonly assessed using likelihood and consequence.\nResponses to negative risks may include avoidance, mitigation, transfer, or acceptance. || Responses to opportunities may include exploiting, enhancing, or accepting them.\nCommunication should deliver accurate information to the right audience at the right time. || A communication plan identifies channels, frequency, and information owners.\nProgress monitoring compares actual performance with the plan. || Variances should be analyzed rather than merely recorded.\nChange control evaluates new requests for their effects on scope, time, cost, and quality. || Significant changes should follow an agreed approval process.\nQuality means that outputs meet agreed requirements and criteria. || Testing and review should occur throughout the project, not only at the end.\nA review after each phase can record lessons learned. || Team learning can improve later projects.\nProject closure includes formal handover, documentation, evaluation, and release of resources. || Completing tasks without acceptance of the output does not necessarily mean successful closure."
+      },
+      "description": {
+        "fa": "چرخه عمر پروژه، تعیین محدوده، زمان‌بندی، منابع، مدیریت ریسک، ارتباطات، پایش و ارزیابی نتایج را در چارچوب مدیریت پروژه معرفی می‌کند.",
+        "en": "Introduces the project life cycle, scope, scheduling, resources, risk management, communication, monitoring, and evaluation within project management."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "پروژه تلاش موقتی برای ایجاد محصول، خدمت یا نتیجه‌ای مشخص است.",
+          "موقتی‌بودن به معنای کوتاه‌بودن نیست؛ پروژه آغاز و پایان تعریف‌شده دارد.",
+          "عملیات جاری معمولاً تکرارشونده و مستمر است.",
+          "پروژه برای ایجاد تغییر یا خروجی یکتا سازمان‌دهی می‌شود.",
+          "مدیریت پروژه کاربرد دانش، مهارت، ابزار و روش برای تحقق هدف‌های پروژه است.",
+          "موفقیت باید با معیارهای مورد توافق سنجیده شود.",
+          "منشور پروژه هدف کلی، توجیه، حامی و اختیار اولیه را مشخص می‌کند.",
+          "منشور به هم‌راستایی اولیه ذی‌نفعان کمک می‌کند.",
+          "ذی‌نفع هر فرد یا گروهی است که بر پروژه اثر می‌گذارد یا از آن اثر می‌پذیرد.",
+          "شناسایی زودهنگام ذی‌نفعان از غافلگیری‌های بعدی می‌کاهد.",
+          "محدوده پروژه تعیین می‌کند چه کاری در پروژه گنجانده شده و چه کاری خارج از آن است.",
+          "ابهام در محدوده می‌تواند به افزایش کنترل‌نشده کار منجر شود.",
+          "خروجی قابل تحویل نتیجه‌ای قابل بررسی است که پروژه باید ارائه کند.",
+          "معیار پذیرش مشخص می‌کند خروجی چه زمانی قابل قبول محسوب می‌شود.",
+          "ساختار شکست کار پروژه را به بسته‌های کوچک‌تر و قابل مدیریت تقسیم می‌کند.",
+          "هر بسته کاری باید خروجی و مسئول روشن داشته باشد.",
+          "زمان‌بندی فعالیت‌ها به ترتیب وابستگی‌ها و مدت آن‌ها توجه می‌کند.",
+          "برخی فعالیت‌ها می‌توانند هم‌زمان انجام شوند و برخی به پیش‌نیاز وابسته‌اند.",
+          "مسیر بحرانی طولانی‌ترین مسیر وابستگی فعالیت‌ها در برنامه است.",
+          "تأخیر فعالیت بحرانی می‌تواند زمان پایان پروژه را جابه‌جا کند.",
+          "برآورد زمان و هزینه با عدم قطعیت همراه است.",
+          "ثبت فرض‌ها و دامنه برآورد به تصمیم‌گیرندگان کمک می‌کند.",
+          "منابع پروژه شامل افراد، زمان، تجهیزات، بودجه و اطلاعات است.",
+          "محدودیت منابع باید هنگام برنامه‌ریزی فعالیت‌ها در نظر گرفته شود.",
+          "ریسک رویداد یا شرایط نامطمئنی است که می‌تواند بر هدف پروژه اثر مثبت یا منفی بگذارد.",
+          "مسئله‌ای که رخ داده است دیگر ریسک نیست و باید به‌عنوان مشکل مدیریت شود.",
+          "ثبت ریسک می‌تواند احتمال، شدت اثر، نشانه‌ها و پاسخ پیشنهادی را نگهداری کند.",
+          "اولویت ریسک معمولاً با توجه به احتمال و پیامد ارزیابی می‌شود.",
+          "پاسخ به ریسک منفی می‌تواند شامل اجتناب، کاهش، انتقال یا پذیرش باشد.",
+          "پاسخ به فرصت ممکن است شامل بهره‌برداری، تقویت یا پذیرش فرصت باشد.",
+          "ارتباطات باید اطلاعات درست را در زمان مناسب به مخاطب مناسب برساند.",
+          "برنامه ارتباطات، کانال، تناوب و مسئول ارسال اطلاعات را مشخص می‌کند.",
+          "پایش پیشرفت با مقایسه عملکرد واقعی و برنامه انجام می‌شود.",
+          "انحراف‌ها باید علت‌یابی شوند، نه اینکه فقط ثبت شوند.",
+          "مدیریت تغییر درخواست‌های تازه را از نظر اثر بر محدوده، زمان، هزینه و کیفیت بررسی می‌کند.",
+          "تغییر مهم باید از مسیر توافق‌شده تصویب شود.",
+          "کیفیت یعنی خروجی با نیازها و معیارهای توافق‌شده سازگار باشد.",
+          "آزمون و بازبینی باید در طول پروژه انجام شوند، نه فقط در پایان.",
+          "جلسه بازنگری پس از هر مرحله می‌تواند درس‌آموخته‌ها را ثبت کند.",
+          "یادگیری تیم به بهبود پروژه‌های بعدی کمک می‌کند. بستن پروژه شامل تحویل رسمی، ثبت اسناد، ارزیابی و آزادسازی منابع است. تکمیل فعالیت‌ها بدون تأیید خروجی لزوماً به معنای خاتمه موفق پروژه نیست."
+        ],
+        "en": [
+          "A project is a temporary effort to create a defined product, service, or result.",
+          "Temporary does not mean short; a project has a defined beginning and end.",
+          "Ongoing operations are generally repetitive and continuous.",
+          "A project is organized to create a change or a distinct output.",
+          "Project management applies knowledge, skills, tools, and methods to achieve project objectives.",
+          "Success should be assessed against agreed criteria.",
+          "A project charter records the broad purpose, justification, sponsor, and initial authority.",
+          "It helps align stakeholders at the start.",
+          "A stakeholder is a person or group that affects or is affected by a project.",
+          "Early stakeholder identification reduces later surprises.",
+          "Project scope defines what work is included and excluded.",
+          "Ambiguous scope can lead to uncontrolled expansion of work.",
+          "A deliverable is a verifiable result that the project must provide.",
+          "Acceptance criteria define when a deliverable is considered acceptable.",
+          "A work breakdown structure divides the project into smaller manageable packages.",
+          "Each work package should have a clear output and owner.",
+          "Scheduling considers activity order, dependencies, and duration.",
+          "Some activities can run in parallel while others require prerequisites.",
+          "The critical path is the longest chain of dependent activities in a schedule.",
+          "A delay on a critical activity may move the project's finish date.",
+          "Time and cost estimates involve uncertainty.",
+          "Recording assumptions and estimate ranges helps decision-makers.",
+          "Project resources include people, time, equipment, budget, and information.",
+          "Resource limits should be considered when activities are planned.",
+          "A risk is an uncertain event or condition that may affect project objectives positively or negatively.",
+          "An issue that has already occurred is no longer a risk and must be managed as an issue.",
+          "A risk register can record probability, impact, warning signs, and proposed responses.",
+          "Risk priority is commonly assessed using likelihood and consequence.",
+          "Responses to negative risks may include avoidance, mitigation, transfer, or acceptance.",
+          "Responses to opportunities may include exploiting, enhancing, or accepting them.",
+          "Communication should deliver accurate information to the right audience at the right time.",
+          "A communication plan identifies channels, frequency, and information owners.",
+          "Progress monitoring compares actual performance with the plan.",
+          "Variances should be analyzed rather than merely recorded.",
+          "Change control evaluates new requests for their effects on scope, time, cost, and quality.",
+          "Significant changes should follow an agreed approval process.",
+          "Quality means that outputs meet agreed requirements and criteria.",
+          "Testing and review should occur throughout the project, not only at the end.",
+          "A review after each phase can record lessons learned.",
+          "Team learning can improve later projects. Project closure includes formal handover, documentation, evaluation, and release of resources. Completing tasks without acceptance of the output does not necessarily mean successful closure."
+        ]
+      },
+      "example": {
+        "fa": "برای ساخت یک وب‌سایت آموزشی، ابتدا هدف و کاربران مشخص می‌شوند؛ سپس محدوده نسخه نخست، خروجی‌های قابل تحویل، مسئولیت اعضا و زمان‌بندی تعریف می‌شود. در طول اجرا، پیشرفت و ریسک‌ها بررسی و تغییرهای مهم ثبت می‌شوند؛ در پایان، سایت آزمایش و به‌صورت رسمی تحویل داده می‌شود.",
+        "en": "For an educational website, the team first defines the goal and users, then sets the first-release scope, deliverables, responsibilities, and schedule. During execution, progress and risks are reviewed and major changes are recorded; finally, the site is tested and formally handed over."
+      },
+      "learningObjectives": {
+        "fa": [
+          "پروژه را از عملیات جاری متمایز کن.",
+          "محدوده، خروجی و معیار پذیرش را تعریف کن.",
+          "نقش ساختار شکست کار و مسیر بحرانی را توضیح بده.",
+          "ریسک و مسئله را از یکدیگر تفکیک کن.",
+          "مراحل پایش، کنترل تغییر و بستن پروژه را بیان کن."
+        ],
+        "en": [
+          "Distinguish projects from ongoing operations.",
+          "Define scope, deliverables, and acceptance criteria.",
+          "Explain the roles of a work breakdown structure and critical path.",
+          "Distinguish a risk from an issue.",
+          "Describe monitoring, change control, and project closure."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا موقتی‌بودن به معنای کوتاه‌بودن پروژه نیست؟",
+          "ساختار شکست کار چه کمکی به برنامه‌ریزی می‌کند؟",
+          "تفاوت ریسک و مسئله چیست؟",
+          "چه مواردی باید هنگام بستن پروژه ثبت شوند؟"
+        ],
+        "en": [
+          "Why does temporary not necessarily mean short?",
+          "How does a work breakdown structure support planning?",
+          "What is the difference between a risk and an issue?",
+          "What should be recorded during project closure?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "چرخه پروژه از آغاز و برنامه‌ریزی تا اجرا، پایش و خاتمه.",
+          "en": "The project life cycle from initiation and planning to execution, monitoring, and closure."
+        },
+        "alt": {
+          "fa": "چرخه پروژه از آغاز و برنامه‌ریزی تا اجرا، پایش و خاتمه.",
+          "en": "The project life cycle from initiation and planning to execution, monitoring, and closure."
+        },
+        "caption": {
+          "fa": "این تصویر یک نقشه مفهومی آموزشی است و جایگزین توضیح متن مقاله نیست.",
+          "en": "This is a conceptual learning diagram and does not replace the article text."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM1MCIgdmlld0JveD0iMCAwIDEwMDAgMzUwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzNTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkEgcHJvamVjdCBpcyBhIHRlbXBvcmFyeSBlZmZvcnQgdG8gY3JlYXRlIGEgZGVmaW5lZCBwcm9kdWN0LCBzZXJ2aWNlLCBvciByZXN1bHQuIHx8IFRlbXBvcmFyeSBkb2VzIG5vdCBtZWFuIHNob3J0OyBhIHByb2plY3QgaGFzIGEgZGVmaW5lZCBiZWdpbm5pbmcgYW5kIGVuZC4KT25nb2luZyBvcGVyYXRpb25zIGFyZSBnZW5lcmFsbHkgcmVwZXRpdGl2ZSBhbmQgY29udGludW91cy4gfHwgQSBwcm9qZWN0IGlzIG9yZ2FuaXplZCB0byBjcmVhdGUgYSBjaGFuZ2Ugb3IgYSBkaXN0aW5jdCBvdXRwdXQuClByb2plY3QgbWFuYWdlbWVudCBhcHBsaWVzIGtub3dsZWRnZSwgc2tpbGxzLCB0b29scywgYW5kIG1ldGhvZHMgdG8gYWNoaWV2ZSBwcm9qZWN0IG9iamVjdGl2ZXMuIHx8IFN1Y2Nlc3Mgc2hvdWxkIGJlIGFzc2Vzc2VkIGFnYWluc3QgYWdyZWVkIGNyaXRlcmlhLgpBIHByb2plY3QgY2hhcnRlciByZWNvcmRzIHRoZSBicm9hZCBwdXJwb3NlLCBqdXN0aWZpY2F0aW9uLCBzcG9uc29yLCBhbmQgaW5pdGlhbCBhdXRob3JpdHkuIHx8IEl0IGhlbHBzIGFsaWduIHN0YWtlaG9sZGVycyBhdCB0aGUgc3RhcnQuCkEgc3Rha2Vob2xkZXIgaXMgYSBwZXJzb24gb3IgZ3JvdXAgdGhhdCBhZmZlY3RzIG9yIGlzIGFmZmVjdGVkIGJ5IGEgcHJvamVjdC4gfHwgRWFybHkgc3Rha2Vob2xkZXIgaWRlbnRpZmljYXRpb24gcmVkdWNlcyBsYXRlciBzdXJwcmlzZXMuClByb2plY3Qgc2NvcGUgZGVmaW5lcyB3aGF0IHdvcmsgaXMgaW5jbHVkZWQgYW5kIGV4Y2x1ZGVkLiB8fCBBbWJpZ3VvdXMgc2NvcGUgY2FuIGxlYWQgdG8gdW5jb250cm9sbGVkIGV4cGFuc2lvbiBvZiB3b3JrLgpBIGRlbGl2ZXJhYmxlIGlzIGEgdmVyaWZpYWJsZSByZXN1bHQgdGhhdCB0aGUgcHJvamVjdCBtdXN0IHByb3ZpZGUuIHx8IEFjY2VwdGFuY2UgY3JpdGVyaWEgZGVmaW5lIHdoZW4gYSBkZWxpdmVyYWJsZSBpcyBjb25zaWRlcmVkIGFjY2VwdGFibGUuCkEgd29yayBicmVha2Rvd24gc3RydWN0dXJlIGRpdmlkZXMgdGhlIHByb2plY3QgaW50byBzbWFsbGVyIG1hbmFnZWFibGUgcGFja2FnZXMuIHx8IEVhY2ggd29yayBwYWNrYWdlIHNob3VsZCBoYXZlIGEgY2xlYXIgb3V0cHV0IGFuZCBvd25lci4KU2NoZWR1bGluZyBjb25zaWRlcnMgYWN0aXZpdHkgb3JkZXIsIGRlcGVuZGVuY2llcywgYW5kIGR1cmF0aW9uLiB8fCBTb21lIGFjdGl2aXRpZXMgY2FuIHJ1biBpbiBwYXJhbGxlbCB3aGlsZSBvdGhlcnMgcmVxdWlyZSBwcmVyZXF1aXNpdGVzLgpUaGUgY3JpdGljYWwgcGF0aCBpcyB0aGUgbG9uZ2VzdCBjaGFpbiBvZiBkZXBlbmRlbnQgYWN0aXZpdGllcyBpbiBhIHNjaGVkdWxlLiB8fCBBIGRlbGF5IG9uIGEgY3JpdGljYWwgYWN0aXZpdHkgbWF5IG1vdmUgdGhlIHByb2plY3QmI3gyNztzIGZpbmlzaCBkYXRlLgpUaW1lIGFuZCBjb3N0IGVzdGltYXRlcyBpbnZvbHZlIHVuY2VydGFpbnR5LiB8fCBSZWNvcmRpbmcgYXNzdW1wdGlvbnMgYW5kIGVzdGltYXRlIHJhbmdlcyBoZWxwcyBkZWNpc2lvbi1tYWtlcnMuClByb2plY3QgcmVzb3VyY2VzIGluY2x1ZGUgcGVvcGxlLCB0aW1lLCBlcXVpcG1lbnQsIGJ1ZGdldCwgYW5kIGluZm9ybWF0aW9uLiB8fCBSZXNvdXJjZSBsaW1pdHMgc2hvdWxkIGJlIGNvbnNpZGVyZWQgd2hlbiBhY3Rpdml0aWVzIGFyZSBwbGFubmVkLgpBIHJpc2sgaXMgYW4gdW5jZXJ0YWluIGV2ZW50IG9yIGNvbmRpdGlvbiB0aGF0IG1heSBhZmZlY3QgcHJvamVjdCBvYmplY3RpdmVzIHBvc2l0aXZlbHkgb3IgbmVnYXRpdmVseS4gfHwgQW4gaXNzdWUgdGhhdCBoYXMgYWxyZWFkeSBvY2N1cnJlZCBpcyBubyBsb25nZXIgYSByaXNrIGFuZCBtdXN0IGJlIG1hbmFnZWQgYXMgYW4gaXNzdWUuCkEgcmlzayByZWdpc3RlciBjYW4gcmVjb3JkIHByb2JhYmlsaXR5LCBpbXBhY3QsIHdhcm5pbmcgc2lnbnMsIGFuZCBwcm9wb3NlZCByZXNwb25zZXMuIHx8IFJpc2sgcHJpb3JpdHkgaXMgY29tbW9ubHkgYXNzZXNzZWQgdXNpbmcgbGlrZWxpaG9vZCBhbmQgY29uc2VxdWVuY2UuClJlc3BvbnNlcyB0byBuZWdhdGl2ZSByaXNrcyBtYXkgaW5jbHVkZSBhdm9pZGFuY2UsIG1pdGlnYXRpb24sIHRyYW5zZmVyLCBvciBhY2NlcHRhbmNlLiB8fCBSZXNwb25zZXMgdG8gb3Bwb3J0dW5pdGllcyBtYXkgaW5jbHVkZSBleHBsb2l0aW5nLCBlbmhhbmNpbmcsIG9yIGFjY2VwdGluZyB0aGVtLgpDb21tdW5pY2F0aW9uIHNob3VsZCBkZWxpdmVyIGFjY3VyYXRlIGluZm9ybWF0aW9uIHRvIHRoZSByaWdodCBhdWRpZW5jZSBhdCB0aGUgcmlnaHQgdGltZS4gfHwgQSBjb21tdW5pY2F0aW9uIHBsYW4gaWRlbnRpZmllcyBjaGFubmVscywgZnJlcXVlbmN5LCBhbmQgaW5mb3JtYXRpb24gb3duZXJzLgpQcm9ncmVzcyBtb25pdG9yaW5nIGNvbXBhcmVzIGFjdHVhbCBwZXJmb3JtYW5jZSB3aXRoIHRoZSBwbGFuLiB8fCBWYXJpYW5jZXMgc2hvdWxkIGJlIGFuYWx5emVkIHJhdGhlciB0aGFuIG1lcmVseSByZWNvcmRlZC4KQ2hhbmdlIGNvbnRyb2wgZXZhbHVhdGVzIG5ldyByZXF1ZXN0cyBmb3IgdGhlaXIgZWZmZWN0cyBvbiBzY29wZSwgdGltZSwgY29zdCwgYW5kIHF1YWxpdHkuIHx8IFNpZ25pZmljYW50IGNoYW5nZXMgc2hvdWxkIGZvbGxvdyBhbiBhZ3JlZWQgYXBwcm92YWwgcHJvY2Vzcy4KUXVhbGl0eSBtZWFucyB0aGF0IG91dHB1dHMgbWVldCBhZ3JlZWQgcmVxdWlyZW1lbnRzIGFuZCBjcml0ZXJpYS4gfHwgVGVzdGluZyBhbmQgcmV2aWV3IHNob3VsZCBvY2N1ciB0aHJvdWdob3V0IHRoZSBwcm9qZWN0LCBub3Qgb25seSBhdCB0aGUgZW5kLgpBIHJldmlldyBhZnRlciBlYWNoIHBoYXNlIGNhbiByZWNvcmQgbGVzc29ucyBsZWFybmVkLiB8fCBUZWFtIGxlYXJuaW5nIGNhbiBpbXByb3ZlIGxhdGVyIHByb2plY3RzLgpQcm9qZWN0IGNsb3N1cmUgaW5jbHVkZXMgZm9ybWFsIGhhbmRvdmVyLCBkb2N1bWVudGF0aW9uLCBldmFsdWF0aW9uLCBhbmQgcmVsZWFzZSBvZiByZXNvdXJjZXMuIHx8IENvbXBsZXRpbmcgdGFza3Mgd2l0aG91dCBhY2NlcHRhbmNlIG9mIHRoZSBvdXRwdXQgZG9lcyBub3QgbmVjZXNzYXJpbHkgbWVhbiBzdWNjZXNzZnVsIGNsb3N1cmUuPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIxMTIiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE2IiBmaWxsPSIjYThjMmRjIj5TdHVkeU1hdGUgfCBDb25jZXB0dWFsIGxlYXJuaW5nIG1hcDwvdGV4dD48cmVjdCB4PSIyOCIgeT0iMTU2IiB3aWR0aD0iMjEwIiBoZWlnaHQ9IjExMiIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiM1ZWU0ZTkiIHN0cm9rZS13aWR0aD0iMi41Ii8+PGNpcmNsZSBjeD0iNTYiIGN5PSIxODQiIHI9IjE0IiBmaWxsPSIjNmM4Y2ZmIi8+PHRleHQgeD0iNTYiIHk9IjE5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MTwvdGV4dD48dGV4dCB4PSIxMzMiIHk9IjIyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2YyZjVmZiI+SW5pdGlhdGU8L3RleHQ+PHBhdGggZD0iTTI0MCAyMTIgSDI2NCBtLTkgLTggbDkgOCAtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiNhOGMyZGMiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjcwIiB5PSIxNTYiIHdpZHRoPSIyMTAiIGhlaWdodD0iMTEyIiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzVlZTRlOSIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48Y2lyY2xlIGN4PSIyOTgiIGN5PSIxODQiIHI9IjE0IiBmaWxsPSIjNmM4Y2ZmIi8+PHRleHQgeD0iMjk4IiB5PSIxOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzc1IiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmMmY1ZmYiPlBsYW48L3RleHQ+PHBhdGggZD0iTTQ4MiAyMTIgSDUwNiBtLTkgLTggbDkgOCAtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiNhOGMyZGMiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNTEyIiB5PSIxNTYiIHdpZHRoPSIyMTAiIGhlaWdodD0iMTEyIiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzVlZTRlOSIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48Y2lyY2xlIGN4PSI1NDAiIGN5PSIxODQiIHI9IjE0IiBmaWxsPSIjNmM4Y2ZmIi8+PHRleHQgeD0iNTQwIiB5PSIxOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjM8L3RleHQ+PHRleHQgeD0iNjE3IiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmMmY1ZmYiPkV4ZWN1dGU8L3RleHQ+PHBhdGggZD0iTTcyNCAyMTIgSDc0OCBtLTkgLTggbDkgOCAtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiNhOGMyZGMiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzU0IiB5PSIxNTYiIHdpZHRoPSIyMTAiIGhlaWdodD0iMTEyIiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzVlZTRlOSIgc3Ryb2tlLXdpZHRoPSIyLjUiLz48Y2lyY2xlIGN4PSI3ODIiIGN5PSIxODQiIHI9IjE0IiBmaWxsPSIjNmM4Y2ZmIi8+PHRleHQgeD0iNzgyIiB5PSIxOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTUiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjQ8L3RleHQ+PHRleHQgeD0iODU5IiB5PSIyMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmMmY1ZmYiPk1vbml0b3IgYW5kIGNsb3NlPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIzMjAiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjYThjMmRjIj5Gb3VyIGNvbm5lY3RlZCBpZGVhcyBmb3Igc3RydWN0dXJlZCB1bmRlcnN0YW5kaW5nPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "pmi-project-management",
+        "openstax-management"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "openstax-economics-3e",
+      "authors": "Steven A. Greenlaw, David Shapiro, and Daniel MacDonald",
+      "year": 2022,
+      "title": "Principles of Economics 3e",
+      "type": "Open textbook",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/details/books/principles-economics-3e",
+      "supports": [
+        "scarcity",
+        "opportunity cost",
+        "supply and demand",
+        "market structures",
+        "inflation",
+        "GDP and economic growth"
+      ]
+    },
+    {
+      "id": "openstax-management",
+      "authors": "David S. Bright and Anastasia H. Cortes et al.",
+      "year": 2019,
+      "title": "Principles of Management",
+      "type": "Open textbook",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/details/books/principles-management",
+      "supports": [
+        "business models",
+        "management",
+        "organizational planning",
+        "project management concepts"
+      ]
+    },
+    {
+      "id": "imf-inflation",
+      "authors": "International Monetary Fund",
+      "title": "Inflation: Prices on the Rise",
+      "type": "Educational explainer",
+      "publisher": "Finance & Development, International Monetary Fund",
+      "url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Inflation",
+      "supports": [
+        "inflation",
+        "price levels",
+        "purchasing power",
+        "inflation measurement"
+      ]
+    },
+    {
+      "id": "worldbank-gdp",
+      "authors": "World Bank",
+      "title": "GDP (current US$) — World Development Indicators",
+      "type": "Statistical indicator",
+      "publisher": "World Bank Data",
+      "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+      "supports": [
+        "GDP data",
+        "national output",
+        "cross-country indicators"
+      ]
+    },
+    {
+      "id": "cfpb-budget",
+      "authors": "Consumer Financial Protection Bureau",
+      "title": "Budgeting",
+      "type": "Consumer education resource",
+      "publisher": "Consumer Financial Protection Bureau",
+      "url": "https://www.consumerfinance.gov/consumer-tools/budgeting/",
+      "supports": [
+        "personal budgeting",
+        "cash flow",
+        "spending plans",
+        "savings goals"
+      ]
+    },
+    {
+      "id": "pmi-project-management",
+      "authors": "Project Management Institute",
+      "title": "What Is Project Management?",
+      "type": "Professional explainer",
+      "publisher": "Project Management Institute",
+      "url": "https://www.pmi.org/about/what-is-project-management",
+      "supports": [
+        "project management",
+        "project life cycle",
+        "project outcomes",
+        "stakeholders"
+      ]
+    },
+    {
+      "id": "sba-market-research",
+      "authors": "U.S. Small Business Administration",
+      "title": "Market Research and Competitive Analysis",
+      "type": "Business guide",
+      "publisher": "U.S. Small Business Administration",
+      "url": "https://www.sba.gov/business-guide/plan-your-business/market-research-competitive-analysis",
+      "supports": [
+        "market research",
+        "customer segments",
+        "competition",
+        "business planning"
+      ]
+    },
+    {
+      "id": "stlouis-growth",
+      "authors": "Federal Reserve Bank of St. Louis",
+      "year": 2013,
+      "title": "What Are the Ingredients for Economic Growth?",
+      "type": "Educational explainer",
+      "publisher": "Page One Economics, Federal Reserve Bank of St. Louis",
+      "url": "https://www.stlouisfed.org/publications/page-one-economics/2013/09/01/what-are-the-ingredients-for-economic-growth/",
+      "supports": [
+        "economic growth",
+        "productivity",
+        "physical capital",
+        "human capital",
+        "technology"
+      ]
+    }
+  ],
+  "editorialNotes": [
+    "این بسته آموزشی عمومی است و برای تصمیم‌گیری مالی شخصی یا توصیه سرمایه‌گذاری طراحی نشده است.",
+    "هر مقاله دقیقاً ۴۰ واحد محتوایی فارسی و ۴۰ واحد محتوایی انگلیسی دارد.",
+    "تصاویر به‌صورت SVG داخلی در داده‌ها ذخیره شده‌اند و به سرویس خارجی نیاز ندارند.",
+    "منابع برای پشتیبانی مفهومی معرفی شده‌اند؛ داده‌های شاخص‌های اقتصادی باید با تاریخ و تعریف همان شاخص تفسیر شوند."
+  ]
+}

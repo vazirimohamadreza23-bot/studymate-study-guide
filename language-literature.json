@@ -1,0 +1,1384 @@
+{
+  "schemaVersion": "1.0.0",
+  "packId": "language-literature-v1",
+  "categoryId": "language-literature",
+  "category": {
+    "title": {
+      "fa": "زبان و ادبیات",
+      "en": "Language & Literature"
+    },
+    "description": {
+      "fa": "آشنایی علمی با ساختار زبان، آواها، دستور، واژگان، خواندن، نگارش و سنت‌های ادبی فارسی و جهان.",
+      "en": "An evidence-informed introduction to language structure, speech sounds, grammar, vocabulary, reading, writing, and Persian and world literary traditions."
+    },
+    "icon": "📚"
+  },
+  "editorialStandard": {
+    "contentLanguages": [
+      "fa",
+      "en"
+    ],
+    "unitsPerArticlePerLanguage": 40,
+    "articlePurpose": {
+      "fa": "آشنایی میان‌رشته‌ای و ساختن بنیان مفهومی؛ نه جایگزین آموزش تخصصی زبان‌شناسی یا نقد ادبی.",
+      "en": "Interdisciplinary orientation and conceptual foundations; not a substitute for specialist linguistics or literary criticism instruction."
+    },
+    "contentPrinciples": [
+      "evidence-informed",
+      "original-paraphrase",
+      "conceptual-accuracy",
+      "limitations-explicit",
+      "bilingual-equivalence"
+    ]
+  },
+  "articles": [
+    {
+      "id": "how-languages-work",
+      "title": {
+        "fa": "زبان‌ها چگونه کار می‌کنند؟",
+        "en": "How Languages Work"
+      },
+      "description": {
+        "fa": "زبان را به‌عنوان نظامی اجتماعی و شناختی معرفی می‌کند و رابطه صدا، ساخت، معنا، کاربرد و تغییر را توضیح می‌دهد.",
+        "en": "Introduces language as a social and cognitive system and explains how sound, structure, meaning, use, and change interact."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "زبان نظامی قراردادی و مشترک است که انسان‌ها با آن معنا را در تعامل اجتماعی منتقل می‌کنند.",
+          "زبان فقط مجموعه‌ای از واژه‌ها نیست؛ الگوهای صوتی، دستوری و معنایی نیز دارد.",
+          "زبان گفتاری، نوشتاری و اشاره‌ای می‌توانند از مسیرهای متفاوتی معنا بسازند.",
+          "زبان‌شناسی مطالعه علمی ساختار، کاربرد، یادگیری و تغییر زبان است.",
+          "زبان‌شناس داده‌های واقعی را بررسی می‌کند و از داوری سلیقه‌ای درباره درست‌بودن گویش‌ها پرهیز می‌کند.",
+          "هر زبان قواعدی دارد، حتی اگر قواعد آن در کتاب درسی نوشته نشده باشد.",
+          "قواعد زبان به کاربران کمک می‌کنند جمله‌های تازه بسازند و آن‌ها را بفهمند.",
+          "نشانه زبانی معمولاً از صورت قابل دریافت و معنای قراردادی تشکیل می‌شود.",
+          "رابطه میان بسیاری از صورت‌های واژه و معنای آن‌ها ذاتی نیست و به قرارداد اجتماعی وابسته است.",
+          "توانایی ساختن پیام‌های تازه، یکی از ویژگی‌های مهم زبان انسانی است.",
+          "واج‌ها واحدهای صوتی متمایزی هستند که می‌توانند تفاوت معنایی ایجاد کنند.",
+          "واژه‌ها از واحدهای معنادار کوچک‌تری به نام تکواژ ساخته می‌شوند.",
+          "نحو نشان می‌دهد واژه‌ها چگونه در گروه‌ها و جمله‌ها سازمان می‌یابند.",
+          "معناشناسی به معنای واژه‌ها و جمله‌ها در نظام زبان می‌پردازد.",
+          "کاربردشناسی نقش بافت، قصد گوینده و دانش مشترک را در تفسیر بررسی می‌کند.",
+          "یک جمله ممکن است از نظر ساخت دستوری درست باشد، اما در بافتی نامناسب به نظر برسد.",
+          "گویش‌ها گونه‌های نظام‌مند زبان‌اند و نباید آن‌ها را شکل‌های ناقص زبان دانست.",
+          "تفاوت‌های تلفظی، واژگانی و دستوری می‌توانند با منطقه و گروه اجتماعی ارتباط داشته باشند.",
+          "سبک گفتار با مخاطب، هدف ارتباطی و موقعیت رسمی یا غیررسمی تغییر می‌کند.",
+          "دو‌زبانگی می‌تواند شامل توانایی‌های نابرابر در مهارت‌های شنیدن، گفتن، خواندن و نوشتن باشد.",
+          "زبان‌ها در تماس با یکدیگر واژه‌ها، ساخت‌ها و الگوهای گفتاری را وام می‌گیرند.",
+          "وام‌گیری واژگانی پدیده‌ای عادی در تاریخ زبان‌هاست و نشانه ضعف زبان نیست.",
+          "زبان در طول زمان تغییر می‌کند و تلفظ، واژگان و دستور آن دگرگون می‌شوند.",
+          "تغییر زبانی معمولاً تدریجی است و در گروه‌های مختلف با سرعت یکسان رخ نمی‌دهد.",
+          "زبان‌شناسی تاریخی رابطه زبان‌ها و مسیر تحول آن‌ها را با شواهد مقایسه می‌کند.",
+          "زبان‌شناسی اجتماعی پیوند میان زبان، هویت، قدرت، طبقه و جامعه را بررسی می‌کند.",
+          "زبان‌شناسی روانی به فرایندهای ذهنی فهم، تولید و یادگیری زبان می‌پردازد.",
+          "زبان‌شناسی رایانشی از روش‌های محاسباتی برای تحلیل و پردازش زبان استفاده می‌کند.",
+          "پیکره زبانی مجموعه‌ای سازمان‌یافته از نمونه‌های واقعی گفتار یا نوشتار است.",
+          "پیکره‌ها به پژوهشگر کمک می‌کنند الگوهای واژگانی و دستوری را بر پایه شواهد بسنجد.",
+          "بسندگی زبانی تنها به دانستن قواعد محدود نیست و توانایی استفاده مناسب از آن‌ها را نیز دربرمی‌گیرد.",
+          "مهارت ارتباطی شامل انتخاب واژه، ساخت جمله و توجه به مخاطب و موقعیت است.",
+          "زبان و تفکر با هم ارتباط دارند، اما زبان تنها عامل شکل‌دهنده اندیشه نیست.",
+          "زبان‌ها می‌توانند جهان را از راه دسته‌بندی‌های متفاوت واژگانی توصیف کنند.",
+          "پژوهش درباره زبان باید تفاوت میان داده، تفسیر و فرضیه را روشن نگه دارد.",
+          "نمونه‌های محدود برای نتیجه‌گیری درباره همه گویشوران یک زبان کافی نیستند.",
+          "ثبت و مستندسازی زبان‌های کم‌گویشور به حفظ دانش زبانی و فرهنگی کمک می‌کند.",
+          "سیاست زبانی می‌تواند بر آموزش، رسانه و جایگاه اجتماعی زبان‌ها اثر بگذارد.",
+          "فناوری ابزار تازه‌ای برای تولید، ذخیره و تحلیل گفتار و نوشتار فراهم می‌کند.",
+          "شناخت ساختار زبان به یادگیری زبان دوم و آموزش سواد زبانی کمک می‌کند. مطالعه علمی زبان نشان می‌دهد تنوع زبانی بخشی طبیعی از توانایی انسانی است."
+        ],
+        "en": [
+          "Language is a shared conventional system through which people communicate meaning in social interaction.",
+          "Language is more than a list of words; it also contains sound, grammatical, and semantic patterns.",
+          "Spoken, written, and signed languages can create meaning through different channels.",
+          "Linguistics is the scientific study of language structure, use, acquisition, and change.",
+          "Linguists examine real data and avoid treating personal preference as evidence about dialect quality.",
+          "Every language has rules, even when those rules are not written in a textbook.",
+          "Language patterns help speakers create and understand new sentences.",
+          "A linguistic sign commonly links a perceivable form with a socially established meaning.",
+          "The relationship between many word forms and their meanings is conventional rather than naturally fixed.",
+          "The ability to create new messages is a central feature of human language.",
+          "Phonemes are distinctive sound units that can signal differences in meaning.",
+          "Words are built from smaller meaningful units called morphemes.",
+          "Syntax explains how words are organized into phrases and sentences.",
+          "Semantics studies the meanings of words and sentences within a language system.",
+          "Pragmatics examines how context, speaker intention, and shared knowledge shape interpretation.",
+          "A sentence may be grammatically well formed but inappropriate in a particular situation.",
+          "Dialects are systematic varieties of language, not defective versions of a standard.",
+          "Pronunciation, vocabulary, and grammar can vary with region and social group.",
+          "Speaking style changes with audience, communicative purpose, and formality.",
+          "Bilingual ability may be uneven across listening, speaking, reading, and writing.",
+          "Languages borrow words, structures, and speech patterns through contact.",
+          "Lexical borrowing is a normal historical process and does not indicate linguistic weakness.",
+          "Languages change over time as pronunciation, vocabulary, and grammar develop.",
+          "Language change is usually gradual and does not proceed at the same rate in every community.",
+          "Historical linguistics uses comparison and evidence to investigate language relationships and development.",
+          "Sociolinguistics studies connections among language, identity, power, social class, and community.",
+          "Psycholinguistics examines the mental processes involved in understanding, producing, and learning language.",
+          "Computational linguistics applies computational methods to analyze and process language.",
+          "A language corpus is an organized collection of real speech or writing samples.",
+          "Corpora allow researchers to examine lexical and grammatical patterns using evidence.",
+          "Linguistic competence involves more than knowing rules; it also includes using them appropriately.",
+          "Communicative ability includes word choice, sentence construction, audience awareness, and situational judgment.",
+          "Language and thought are connected, but language is not the only force shaping thought.",
+          "Languages may describe the world through different lexical categories and distinctions.",
+          "Language research should distinguish data, interpretation, and hypothesis.",
+          "A small sample cannot support conclusions about every speaker of a language.",
+          "Documenting languages with fewer speakers helps preserve linguistic and cultural knowledge.",
+          "Language policy can influence education, media, and the social position of languages.",
+          "Technology provides new ways to produce, store, and analyze speech and writing.",
+          "Understanding language structure can support second-language learning and literacy education. Scientific study shows that linguistic diversity is a natural part of human capacity."
+        ]
+      },
+      "example": {
+        "fa": "در یک گفت‌وگوی روزمره، گوینده با انتخاب واژه، ترتیب جمله و آهنگ صدا، پیام خود را با توجه به مخاطب تنظیم می‌کند. همین نمونه نشان می‌دهد معنا فقط از واژه‌ها به دست نمی‌آید؛ ساختار و بافت نیز نقش دارند.",
+        "en": "In an everyday conversation, a speaker adapts word choice, sentence order, and intonation to the listener. This shows that meaning comes not only from words but also from structure and context."
+      },
+      "learningObjectives": {
+        "fa": [
+          "زبان را به‌عنوان نظامی چندلایه تعریف کن.",
+          "شاخه‌های اصلی زبان‌شناسی را از یکدیگر متمایز کن.",
+          "نقش ساختار و بافت را در تولید معنا توضیح بده.",
+          "تنوع گویشی و تغییر زبانی را با شواهد تحلیل کن.",
+          "برای یک پرسش زبانی، داده مناسب و محدودیت نتیجه‌گیری را مشخص کن."
+        ],
+        "en": [
+          "Define language as a system with multiple interacting levels.",
+          "Distinguish the major branches of linguistics.",
+          "Explain how structure and context contribute to meaning.",
+          "Analyze dialect variation and language change using evidence.",
+          "Identify suitable data and limits for a linguistic question."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا زبان را نمی‌توان فقط فهرستی از واژه‌ها دانست؟",
+          "تفاوت معناشناسی و کاربردشناسی چیست؟",
+          "چرا گویش‌ها را نباید شکل‌های ناقص زبان تلقی کرد؟",
+          "پیکره زبانی چه کمکی به پژوهش می‌کند؟"
+        ],
+        "en": [
+          "Why is language more than a list of words?",
+          "How do semantics and pragmatics differ?",
+          "Why should dialects not be treated as defective language forms?",
+          "How can a corpus support linguistic research?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی آموزشی: زبان‌ها چگونه کار می‌کنند؟",
+          "en": "Concept map: How Languages Work"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی چهارمرحله‌ای درباره زبان‌ها چگونه کار می‌کنند؟.",
+          "en": "A four-part conceptual diagram about How Languages Work."
+        },
+        "caption": {
+          "fa": "این نمودار برای سازمان‌دهی مفاهیم کلیدی است و همه جزئیات مقاله را نمایش نمی‌دهد.",
+          "en": "This diagram organizes key concepts and does not display every detail discussed in the article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM2MCIgdmlld0JveD0iMCAwIDEwMDAgMzYwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzNjAiIHJ4PSIyOCIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwMCIgeT0iNTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5Ib3cgTGFuZ3VhZ2VzIFdvcms8L3RleHQ+PHJlY3QgeD0iMjguMCIgeT0iMTE2IiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTUwIiByeD0iMTgiIGZpbGw9IiMxMDI3NDQiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMTM5LjIiIHk9IjE3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkZvcm08L3RleHQ+PHRleHQgeD0iMTM5LjIiIHk9IjI0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNhOGMyZGMiPlN0YWdlIDE8L3RleHQ+PHBhdGggZD0iTSAyNTQuNSAxOTEgaCAxMCBtIC03IC03IGwgNyA3IC03IDciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSIyNjguNSIgeT0iMTE2IiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTUwIiByeD0iMTgiIGZpbGw9IiMxMDI3NDQiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMzc5LjgiIHk9IjE3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPlN0cnVjdHVyZTwvdGV4dD48dGV4dCB4PSIzNzkuOCIgeT0iMjQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2E4YzJkYyI+U3RhZ2UgMjwvdGV4dD48cGF0aCBkPSJNIDQ5NS4wIDE5MSBoIDEwIG0gLTcgLTcgbCA3IDcgLTcgNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjUwOS4wIiB5PSIxMTYiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxNTAiIHJ4PSIxOCIgZmlsbD0iIzEwMjc0NCIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI2MjAuMiIgeT0iMTc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+TWVhbmluZzwvdGV4dD48dGV4dCB4PSI2MjAuMiIgeT0iMjQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2E4YzJkYyI+U3RhZ2UgMzwvdGV4dD48cGF0aCBkPSJNIDczNS41IDE5MSBoIDEwIG0gLTcgLTcgbCA3IDcgLTcgNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc0OS41IiB5PSIxMTYiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxNTAiIHJ4PSIxOCIgZmlsbD0iIzEwMjc0NCIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI4NjAuOCIgeT0iMTc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+Q29udGV4dDwvdGV4dD48dGV4dCB4PSI4NjAuOCIgeT0iMjQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2E4YzJkYyI+U3RhZ2UgNDwvdGV4dD48dGV4dCB4PSI1MDAiIHk9IjMyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTUiIGZpbGw9IiNhOGMyZGMiPkEgc2ltcGxpZmllZCBsZWFybmluZyBtYXAg4oCiIENvbmNlcHRzIG1heSBpbnRlcmFjdCByYXRoZXIgdGhhbiBvY2N1ciBpbiBhIHN0cmljdCBzZXF1ZW5jZS48L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "lsa-linguistics",
+        "language-files"
+      ]
+    },
+    {
+      "id": "phonetics-phonology",
+      "title": {
+        "fa": "آواشناسی و واج‌شناسی",
+        "en": "Phonetics and Phonology"
+      },
+      "description": {
+        "fa": "تولید، انتقال و دریافت آواهای گفتار را از الگوهای صوتی یک زبان و نقش واج‌ها جدا می‌کند.",
+        "en": "Distinguishes the production, transmission, and perception of speech sounds from the sound patterns and phonological organization of a language."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "آواشناسی مطالعه علمی ویژگی‌های فیزیکی صداهای گفتار است.",
+          "آواشناسی تولیدی بررسی می‌کند اندام‌های گفتار چگونه صداها را می‌سازند.",
+          "آواشناسی آکوستیکی ویژگی‌هایی مانند بسامد، شدت و مدت موج صوتی را تحلیل می‌کند.",
+          "آواشناسی شنیداری به دریافت و پردازش صدا توسط دستگاه شنوایی می‌پردازد.",
+          "واج‌شناسی بررسی می‌کند صداها در یک زبان چگونه سازمان می‌یابند و با هم تقابل دارند.",
+          "اندام‌های گفتار شامل زبان، لب‌ها، دندان‌ها، کام و حنجره هستند.",
+          "جریان هوا در بسیاری از صداهای گفتاری از ریه‌ها آغاز می‌شود.",
+          "تارآواها زمانی تولید می‌شوند که جریان هوا در مجرای گفتار محدود یا مسدود شود.",
+          "جایگاه تولید به محل ایجاد تنگی یا تماس در مجرای گفتار اشاره دارد.",
+          "شیوه تولید نشان می‌دهد هوا چگونه از محل تولید عبور می‌کند.",
+          "واک‌داری به ارتعاش یا نبود ارتعاش تارهای صوتی در تولید صدا مربوط است.",
+          "همخوان‌ها را می‌توان بر اساس جایگاه، شیوه و واک‌داری طبقه‌بندی کرد.",
+          "واکه‌ها معمولاً با عبور نسبتاً آزاد هوا از مجرای گفتار تولید می‌شوند.",
+          "ارتفاع زبان، پسین یا پیشین بودن آن و گردی لب در توصیف واکه‌ها کاربرد دارند.",
+          "الفبای آوانگاری بین‌المللی برای ثبت دقیق‌تر صداهای گفتار طراحی شده است.",
+          "نماد آوانگاری به صدا اشاره می‌کند و لزوماً با حرف نوشتاری برابر نیست.",
+          "واج کوچک‌ترین واحد صوتی تمایزگذار در یک زبان است.",
+          "دو واژه که تنها در یک واج تفاوت دارند می‌توانند جفت کمینه بسازند.",
+          "واج‌گونه صورت‌های آوایی متفاوت یک واج هستند که معنای واژه را تغییر نمی‌دهند.",
+          "توزیع مکمل زمانی رخ می‌دهد که دو صورت در محیط‌های آوایی متفاوت ظاهر شوند.",
+          "واج‌شناسی ویژگی‌های فراتر از یک صدا مانند تکیه و آهنگ را نیز بررسی می‌کند.",
+          "تکیه برجستگی نسبی یک هجا یا واژه در جریان گفتار است.",
+          "آهنگ گفتار تغییر زیر و بمی صدا در طول عبارت یا جمله است.",
+          "هجا واحدی سازمان‌یافته پیرامون یک هسته، معمولاً واکه، به شمار می‌آید.",
+          "آغاز و پایان هجا می‌توانند از همخوان‌ها تشکیل شوند.",
+          "الگوهای مجاز توالی صداها در هر زبان بخشی از قواعد واج‌آرایی آن زبان هستند.",
+          "همگون‌سازی زمانی رخ می‌دهد که یک صدا تحت تأثیر صدای مجاور شبیه‌تر شود.",
+          "ناهمگون‌سازی تغییر در جهت متفاوت‌تر شدن صداهای نزدیک به یکدیگر است.",
+          "حذف آوا ممکن است در گفتار سریع یا در گونه‌های خاص رخ دهد.",
+          "افزایش آوا گاهی برای آسان‌ترشدن تلفظ یک توالی دشوار روی می‌دهد.",
+          "تغییرهای آوایی می‌توانند به بافت، سرعت گفتار و سبک تلفظ وابسته باشند.",
+          "مرز واژه در گفتار پیوسته همیشه با سکوت مشخص نمی‌شود.",
+          "شنونده از دانش واج‌شناختی برای تشخیص واژه‌ها در جریان گفتار پیوسته استفاده می‌کند.",
+          "لهجه می‌تواند در واکه‌ها، همخوان‌ها، تکیه و آهنگ تفاوت ایجاد کند.",
+          "ویژگی‌های آوایی یک گویش را باید بدون برتری‌دادن سلیقه‌ای توصیف کرد.",
+          "آوانویسی باریک جزئیات آوایی بیشتری از آوانویسی گسترده نشان می‌دهد.",
+          "آوانویسی گسترده معمولاً بر تفاوت‌های واجی مهم تمرکز می‌کند.",
+          "تحلیل واجی باید بر نمونه‌های کافی و مقایسه محیط‌های صوتی تکیه داشته باشد.",
+          "داده‌های ضبط‌شده به بررسی دقیق‌تر ویژگی‌های صوتی کمک می‌کنند.",
+          "تمایز آواشناسی و واج‌شناسی برای آموزش تلفظ و تحلیل زبان ضروری است."
+        ],
+        "en": [
+          "Phonetics is the scientific study of the physical properties of speech sounds.",
+          "Articulatory phonetics examines how speech organs produce sounds.",
+          "Acoustic phonetics analyzes properties such as frequency, intensity, and duration of sound waves.",
+          "Auditory phonetics studies how the hearing system receives and processes speech sounds.",
+          "Phonology examines how sounds are organized and contrasted within a language.",
+          "Speech organs include the tongue, lips, teeth, palate, and larynx.",
+          "For many speech sounds, airflow begins in the lungs.",
+          "Consonants are produced when airflow is restricted or blocked in the vocal tract.",
+          "Place of articulation identifies where a constriction or contact is made.",
+          "Manner of articulation describes how air passes through the place of articulation.",
+          "Voicing concerns whether the vocal folds vibrate during sound production.",
+          "Consonants can be classified by place, manner, and voicing.",
+          "Vowels are generally produced with a relatively open vocal tract.",
+          "Tongue height, frontness or backness, and lip rounding describe vowel quality.",
+          "The International Phonetic Alphabet provides a system for representing speech sounds precisely.",
+          "A phonetic symbol represents a sound and does not necessarily equal a spelling letter.",
+          "A phoneme is the smallest sound unit that distinguishes meaning in a language.",
+          "Two words differing in one phoneme can form a minimal pair.",
+          "Allophones are phonetic variants of one phoneme that do not change word meaning.",
+          "Complementary distribution occurs when two forms appear in different phonetic environments.",
+          "Phonology also examines features beyond individual sounds, including stress and intonation.",
+          "Stress is the relative prominence of a syllable or word in speech.",
+          "Intonation is the movement of pitch across a phrase or sentence.",
+          "A syllable is an organized unit built around a nucleus, usually a vowel.",
+          "Syllable onsets and codas may contain consonants.",
+          "A language’s permitted sound sequences are part of its phonotactic patterns.",
+          "Assimilation occurs when a sound becomes more similar to a neighboring sound.",
+          "Dissimilation is a change that makes nearby sounds less similar.",
+          "Sound deletion may occur in rapid speech or in particular varieties.",
+          "Sound insertion can sometimes make a difficult sequence easier to pronounce.",
+          "Phonetic changes may depend on context, speech rate, and speaking style.",
+          "Word boundaries in connected speech are not always marked by silence.",
+          "Listeners use phonological knowledge to recognize words in continuous speech.",
+          "Accents may differ in vowels, consonants, stress, and intonation.",
+          "A dialect’s sound features should be described without subjective ranking.",
+          "Narrow transcription represents more phonetic detail than broad transcription.",
+          "Broad transcription usually focuses on important phonemic distinctions.",
+          "Phonological analysis should rely on sufficient examples and comparisons of sound environments.",
+          "Recorded data help researchers examine acoustic properties more carefully.",
+          "The distinction between phonetics and phonology is essential for pronunciation teaching and language analysis."
+        ]
+      },
+      "example": {
+        "fa": "برای بررسی تفاوت دو تلفظ، پژوهشگر چند واژه را ضبط می‌کند، جایگاه تولید و ویژگی آکوستیکی صداها را مقایسه می‌کند و سپس می‌سنجد آیا تفاوت شنیده‌شده در آن زبان معنای واژه را تغییر می‌دهد یا نه.",
+        "en": "To investigate two pronunciations, a researcher records several words, compares articulation and acoustic properties, and then checks whether the perceived difference changes word meaning in that language."
+      },
+      "learningObjectives": {
+        "fa": [
+          "سه شاخه آواشناسی را از نظر موضوع بررسی مقایسه کن.",
+          "همخوان‌ها را بر اساس جایگاه، شیوه و واک‌داری طبقه‌بندی کن.",
+          "واج، واج‌گونه و جفت کمینه را تعریف کن.",
+          "نقش تکیه، آهنگ و ساخت هجا را توضیح بده.",
+          "یک تحلیل ساده آوایی را بر اساس داده معتبر انجام بده."
+        ],
+        "en": [
+          "Compare the three branches of phonetics by their focus.",
+          "Classify consonants by place, manner, and voicing.",
+          "Define phoneme, allophone, and minimal pair.",
+          "Explain the roles of stress, intonation, and syllable structure.",
+          "Conduct a simple phonetic analysis using reliable data."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "آواشناسی آکوستیکی چه ویژگی‌هایی را بررسی می‌کند؟",
+          "چگونه می‌توان دو واج را با جفت کمینه تشخیص داد؟",
+          "تفاوت آوانویسی گسترده و باریک چیست؟",
+          "همگون‌سازی در گفتار به چه معناست؟"
+        ],
+        "en": [
+          "Which properties does acoustic phonetics examine?",
+          "How can a minimal pair help identify two phonemes?",
+          "How do broad and narrow transcription differ?",
+          "What does assimilation mean in speech?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی آموزشی: آواشناسی و واج‌شناسی",
+          "en": "Concept map: Phonetics and Phonology"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی چهارمرحله‌ای درباره آواشناسی و واج‌شناسی.",
+          "en": "A four-part conceptual diagram about Phonetics and Phonology."
+        },
+        "caption": {
+          "fa": "این نمودار برای سازمان‌دهی مفاهیم کلیدی است و همه جزئیات مقاله را نمایش نمی‌دهد.",
+          "en": "This diagram organizes key concepts and does not display every detail discussed in the article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM2MCIgdmlld0JveD0iMCAwIDEwMDAgMzYwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzNjAiIHJ4PSIyOCIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwMCIgeT0iNTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5QaG9uZXRpY3MgYW5kIFBob25vbG9neTwvdGV4dD48cmVjdCB4PSIyOC4wIiB5PSIxMTYiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxNTAiIHJ4PSIxOCIgZmlsbD0iIzEwMjc0NCIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxMzkuMiIgeT0iMTc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+QXJ0aWN1bGF0aW9uPC90ZXh0Pjx0ZXh0IHg9IjEzOS4yIiB5PSIyNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjYThjMmRjIj5TdGFnZSAxPC90ZXh0PjxwYXRoIGQ9Ik0gMjU0LjUgMTkxIGggMTAgbSAtNyAtNyBsIDcgNyAtNyA3IiBmaWxsPSJub25lIiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjY4LjUiIHk9IjExNiIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjE1MCIgcng9IjE4IiBmaWxsPSIjMTAyNzQ0IiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjM3OS44IiB5PSIxNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5Tb3VuZCB3YXZlczwvdGV4dD48dGV4dCB4PSIzNzkuOCIgeT0iMjQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2E4YzJkYyI+U3RhZ2UgMjwvdGV4dD48cGF0aCBkPSJNIDQ5NS4wIDE5MSBoIDEwIG0gLTcgLTcgbCA3IDcgLTcgNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjUwOS4wIiB5PSIxMTYiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxNTAiIHJ4PSIxOCIgZmlsbD0iIzEwMjc0NCIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI2MjAuMiIgeT0iMTc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+UGhvbmVtZXM8L3RleHQ+PHRleHQgeD0iNjIwLjIiIHk9IjI0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNhOGMyZGMiPlN0YWdlIDM8L3RleHQ+PHBhdGggZD0iTSA3MzUuNSAxOTEgaCAxMCBtIC03IC03IGwgNyA3IC03IDciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI3NDkuNSIgeT0iMTE2IiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTUwIiByeD0iMTgiIGZpbGw9IiMxMDI3NDQiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iODYwLjgiIHk9IjE3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPlByb3NvZHk8L3RleHQ+PHRleHQgeD0iODYwLjgiIHk9IjI0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNhOGMyZGMiPlN0YWdlIDQ8L3RleHQ+PHRleHQgeD0iNTAwIiB5PSIzMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE1IiBmaWxsPSIjYThjMmRjIj5BIHNpbXBsaWZpZWQgbGVhcm5pbmcgbWFwIOKAoiBDb25jZXB0cyBtYXkgaW50ZXJhY3QgcmF0aGVyIHRoYW4gb2NjdXIgaW4gYSBzdHJpY3Qgc2VxdWVuY2UuPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "language-files",
+        "ipa-chart",
+        "lsa-linguistics"
+      ]
+    },
+    {
+      "id": "grammar-syntax",
+      "title": {
+        "fa": "دستور زبان و نحو",
+        "en": "Grammar and Syntax"
+      },
+      "description": {
+        "fa": "ساخت واژه و جمله را از راه واج‌شناسی، صرف، دسته‌های واژگانی و روابط نحوی معرفی می‌کند.",
+        "en": "Introduces word and sentence structure through morphology, word classes, phrase organization, and syntactic relations."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "دستور زبان مجموعه الگوهایی است که ساخت واژه‌ها و جمله‌های یک زبان را توصیف می‌کند.",
+          "دستور توصیفی می‌پرسد گویشوران واقعاً چگونه از زبان استفاده می‌کنند.",
+          "دستور تجویزی توصیه می‌کند در موقعیت‌های خاص چه صورت‌هایی معیار شمرده شوند.",
+          "صرف شاخه‌ای از زبان‌شناسی است که ساخت درونی واژه‌ها را بررسی می‌کند.",
+          "تکواژ کوچک‌ترین واحد زبانی دارای معنا یا کارکرد دستوری است.",
+          "تکواژ آزاد می‌تواند به‌تنهایی واژه باشد، اما تکواژ وابسته به واحد دیگری نیاز دارد.",
+          "پیشوند و پسوند نمونه‌هایی از تکواژهای وابسته هستند.",
+          "صرف اشتقاقی واژه تازه یا مقوله واژگانی متفاوت می‌سازد.",
+          "صرف تصریفی اطلاعات دستوری مانند شمار، زمان یا شخص را نشان می‌دهد.",
+          "ریشه بخش مرکزی واژه است که هسته معنایی را حمل می‌کند.",
+          "واژه‌ها را می‌توان بر اساس نقش‌هایی مانند اسم، فعل، صفت و قید دسته‌بندی کرد.",
+          "مقوله واژگانی با نقش نحوی و رفتار توزیعی واژه ارتباط دارد.",
+          "نحو مطالعه چگونگی ترکیب واژه‌ها در گروه‌ها و جمله‌هاست.",
+          "گروه نحوی واحدی است که پیرامون یک هسته سازمان می‌یابد.",
+          "هسته گروه نوع و ویژگی‌های اصلی آن گروه را تعیین می‌کند.",
+          "گروه اسمی معمولاً پیرامون اسم یا ضمیر شکل می‌گیرد.",
+          "گروه فعلی فعل و وابسته‌های آن را در بر می‌گیرد.",
+          "فاعل، مفعول و متمم نقش‌هایی هستند که روابط ساختاری را نشان می‌دهند.",
+          "ترتیب واژه‌ها در زبان‌ها متفاوت است و می‌تواند در تفسیر نقش داشته باشد.",
+          "بعضی زبان‌ها برای نشان‌دادن نقش‌ها از نشانه‌های حالت دستوری استفاده می‌کنند.",
+          "مطابقت یعنی هماهنگی ویژگی‌هایی مانند شخص یا شمار میان اجزای مرتبط جمله.",
+          "جمله‌واره می‌تواند ساختی مستقل یا وابسته داشته باشد.",
+          "هم‌پایگی دو ساخت هم‌سطح را به یکدیگر پیوند می‌دهد.",
+          "وابستگی یک جمله‌واره را از نظر ساختی به جمله‌واره یا عبارت دیگری مرتبط می‌کند.",
+          "نمودار درختی روابط سلسله‌مراتبی اجزای جمله را نمایش می‌دهد.",
+          "تحلیل سازه‌ای نشان می‌دهد کدام واژه‌ها با هم یک واحد نحوی می‌سازند.",
+          "ابهام نحوی زمانی رخ می‌دهد که یک رشته واژگانی چند ساخت ممکن داشته باشد.",
+          "جمله‌های پرسشی، خبری، امری و تعجبی می‌توانند الگوهای ساختی متفاوتی داشته باشند.",
+          "ساخت معلوم و مجهول شیوه‌های متفاوتی برای سازمان‌دهی اطلاعات جمله فراهم می‌کنند.",
+          "نحو تنها ترتیب خطی واژه‌ها نیست و روابط سلسله‌مراتبی نیز اهمیت دارند.",
+          "زبان‌ها در میزان آزادی ترتیب واژه‌ها و شیوه نشان‌دادن نقش‌ها متفاوت‌اند.",
+          "قواعد دستوری باید با نمونه‌های واقعی و داوری گویشوران بررسی شوند.",
+          "یک جمله ممکن است در گویشی پذیرفتنی و در گویشی دیگر نامأنوس باشد.",
+          "تفاوت میان خطای نوشتاری و تنوع دستوری باید روشن نگه داشته شود.",
+          "تجزیه جمله به فهم رابطه میان اجزای پیچیده کمک می‌کند.",
+          "دانش صرفی می‌تواند در تشخیص معنی واژه‌های ناآشنا مؤثر باشد.",
+          "دانش نحوی به پیش‌بینی نقش واژه‌ها در جمله کمک می‌کند.",
+          "زبان‌آموزان با مقایسه ساخت‌ها می‌توانند الگوهای دستوری را بهتر درک کنند.",
+          "تحلیل دستور باید معنا، بافت و ساخت را در کنار هم ببیند.",
+          "دستور زبان توصیفی ابزاری برای فهم نظام زبان است، نه داوری درباره ارزش گویشوران."
+        ],
+        "en": [
+          "Grammar is the set of patterns that describes how words and sentences are structured in a language.",
+          "Descriptive grammar asks how speakers actually use a language.",
+          "Prescriptive grammar recommends forms considered appropriate in particular contexts.",
+          "Morphology is the branch of linguistics that studies the internal structure of words.",
+          "A morpheme is the smallest linguistic unit with meaning or grammatical function.",
+          "A free morpheme can stand alone as a word, while a bound morpheme cannot.",
+          "Prefixes and suffixes are examples of bound morphemes.",
+          "Derivational morphology creates a new word or a different lexical category.",
+          "Inflectional morphology marks grammatical information such as number, tense, or person.",
+          "A root is the central part of a word carrying its core meaning.",
+          "Words can be grouped into categories such as nouns, verbs, adjectives, and adverbs.",
+          "Lexical category relates to a word’s syntactic role and distributional behavior.",
+          "Syntax studies how words combine into phrases and sentences.",
+          "A syntactic phrase is a unit organized around a head.",
+          "The head determines important properties of the phrase.",
+          "A noun phrase is commonly organized around a noun or pronoun.",
+          "A verb phrase includes a verb and its dependents.",
+          "Subject, object, and complement are roles that describe structural relationships.",
+          "Word order varies across languages and can contribute to interpretation.",
+          "Some languages use grammatical case marking to signal relationships.",
+          "Agreement is the matching of features such as person or number across related elements.",
+          "A clause may be independent or dependent in structure.",
+          "Coordination links two structures of similar status.",
+          "Subordination connects one clause structurally to another phrase or clause.",
+          "A tree diagram represents hierarchical relationships among sentence constituents.",
+          "Constituency analysis identifies which words form a single syntactic unit.",
+          "Syntactic ambiguity occurs when one word sequence allows multiple structures.",
+          "Statements, questions, commands, and exclamations may use different structural patterns.",
+          "Active and passive constructions offer different ways to organize sentence information.",
+          "Syntax is not only the linear order of words; hierarchical relations also matter.",
+          "Languages differ in word-order flexibility and in how they mark grammatical roles.",
+          "Grammar rules should be investigated with real examples and speaker judgments.",
+          "A sentence may be acceptable in one dialect and unfamiliar in another.",
+          "The difference between a writing error and grammatical variation should remain clear.",
+          "Parsing a sentence helps readers understand relationships among complex components.",
+          "Morphological knowledge can help readers infer unfamiliar word meanings.",
+          "Syntactic knowledge helps readers predict the roles of words in sentences.",
+          "Language learners can understand grammatical patterns by comparing structures.",
+          "Grammar analysis should consider meaning, context, and structure together.",
+          "Descriptive grammar is a tool for understanding language systems, not judging speakers."
+        ]
+      },
+      "example": {
+        "fa": "در جمله‌ای که ترتیب واژه‌ها تغییر می‌کند، بررسی نشانه‌های حالت، مطابقت و نقش‌های نحوی به تحلیلگر کمک می‌کند بفهمد چه کسی کنش را انجام داده و چه کسی آن را دریافت کرده است.",
+        "en": "When word order changes in a sentence, examining case marking, agreement, and syntactic roles helps an analyst identify who performs an action and who receives it."
+      },
+      "learningObjectives": {
+        "fa": [
+          "تفاوت دستور توصیفی و تجویزی را توضیح بده.",
+          "تکواژ آزاد، وابسته، اشتقاقی و تصریفی را تشخیص بده.",
+          "گروه‌های نحوی و نقش‌های اصلی جمله را تحلیل کن.",
+          "ابهام نحوی و روابط سلسله‌مراتبی را با مثال توضیح بده.",
+          "تنوع دستوری را از خطای نوشتاری جدا کن."
+        ],
+        "en": [
+          "Explain the difference between descriptive and prescriptive grammar.",
+          "Identify free, bound, derivational, and inflectional morphemes.",
+          "Analyze syntactic phrases and major sentence roles.",
+          "Explain syntactic ambiguity and hierarchical relations with examples.",
+          "Distinguish grammatical variation from writing errors."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "تکواژ چه تفاوتی با واژه دارد؟",
+          "هسته یک گروه نحوی چه نقشی دارد؟",
+          "چرا ترتیب واژه‌ها در همه زبان‌ها یکسان نیست؟",
+          "ابهام نحوی چگونه ایجاد می‌شود؟"
+        ],
+        "en": [
+          "How does a morpheme differ from a word?",
+          "What role does the head of a phrase play?",
+          "Why is word order not identical across all languages?",
+          "How does syntactic ambiguity arise?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی آموزشی: دستور زبان و نحو",
+          "en": "Concept map: Grammar and Syntax"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی چهارمرحله‌ای درباره دستور زبان و نحو.",
+          "en": "A four-part conceptual diagram about Grammar and Syntax."
+        },
+        "caption": {
+          "fa": "این نمودار برای سازمان‌دهی مفاهیم کلیدی است و همه جزئیات مقاله را نمایش نمی‌دهد.",
+          "en": "This diagram organizes key concepts and does not display every detail discussed in the article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM2MCIgdmlld0JveD0iMCAwIDEwMDAgMzYwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzNjAiIHJ4PSIyOCIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwMCIgeT0iNTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5HcmFtbWFyIGFuZCBTeW50YXg8L3RleHQ+PHJlY3QgeD0iMjguMCIgeT0iMTE2IiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTUwIiByeD0iMTgiIGZpbGw9IiMxMDI3NDQiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMTM5LjIiIHk9IjE3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPk1vcnBoZW1lczwvdGV4dD48dGV4dCB4PSIxMzkuMiIgeT0iMjQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2E4YzJkYyI+U3RhZ2UgMTwvdGV4dD48cGF0aCBkPSJNIDI1NC41IDE5MSBoIDEwIG0gLTcgLTcgbCA3IDcgLTcgNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjI2OC41IiB5PSIxMTYiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxNTAiIHJ4PSIxOCIgZmlsbD0iIzEwMjc0NCIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIzNzkuOCIgeT0iMTc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+V29yZCBjbGFzc2VzPC90ZXh0Pjx0ZXh0IHg9IjM3OS44IiB5PSIyNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjYThjMmRjIj5TdGFnZSAyPC90ZXh0PjxwYXRoIGQ9Ik0gNDk1LjAgMTkxIGggMTAgbSAtNyAtNyBsIDcgNyAtNyA3IiBmaWxsPSJub25lIiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNTA5LjAiIHk9IjExNiIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjE1MCIgcng9IjE4IiBmaWxsPSIjMTAyNzQ0IiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjYyMC4yIiB5PSIxNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5QaHJhc2VzPC90ZXh0Pjx0ZXh0IHg9IjYyMC4yIiB5PSIyNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjYThjMmRjIj5TdGFnZSAzPC90ZXh0PjxwYXRoIGQ9Ik0gNzM1LjUgMTkxIGggMTAgbSAtNyAtNyBsIDcgNyAtNyA3IiBmaWxsPSJub25lIiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzQ5LjUiIHk9IjExNiIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjE1MCIgcng9IjE4IiBmaWxsPSIjMTAyNzQ0IiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9Ijg2MC44IiB5PSIxNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5TZW50ZW5jZSBzdHJ1Y3R1cmU8L3RleHQ+PHRleHQgeD0iODYwLjgiIHk9IjI0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNhOGMyZGMiPlN0YWdlIDQ8L3RleHQ+PHRleHQgeD0iNTAwIiB5PSIzMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE1IiBmaWxsPSIjYThjMmRjIj5BIHNpbXBsaWZpZWQgbGVhcm5pbmcgbWFwIOKAoiBDb25jZXB0cyBtYXkgaW50ZXJhY3QgcmF0aGVyIHRoYW4gb2NjdXIgaW4gYSBzdHJpY3Qgc2VxdWVuY2UuPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "language-files",
+        "lsa-linguistics"
+      ]
+    },
+    {
+      "id": "vocabulary-acquisition",
+      "title": {
+        "fa": "یادگیری واژگان",
+        "en": "Vocabulary Acquisition"
+      },
+      "description": {
+        "fa": "یادگیری واژه را فرایندی تدریجی از شناخت صورت و معنا تا بازیابی، کاربرد و گسترش شبکه واژگانی بررسی می‌کند.",
+        "en": "Explores vocabulary learning as a gradual process from recognizing form and meaning to retrieval, use, and development of a lexical network."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "دانستن یک واژه فقط به معنی دیدن یا شنیدن آن و تشخیص تقریبی معنایش نیست.",
+          "دانش واژگانی شامل صورت نوشتاری، تلفظ، معنی و کاربرد واژه است.",
+          "دانش دریافتی یعنی توانایی شناخت واژه هنگام خواندن یا شنیدن.",
+          "دانش تولیدی یعنی توانایی بازیابی و استفاده مناسب از واژه در گفتار یا نوشتار.",
+          "عمق دانش واژگانی به شناخت رابطه‌ها، هم‌آیی‌ها، سبک و کاربردهای مختلف واژه مربوط است.",
+          "گستره واژگان به تعداد واژه‌هایی اشاره دارد که فرد تا حدی می‌شناسد.",
+          "واژه‌های پربسامد معمولاً برای فهم متون عمومی اهمیت بیشتری دارند.",
+          "اولویت یادگیری باید با هدف، سطح زبان‌آموز و نوع متن هماهنگ باشد.",
+          "مواجهه با واژه در متن، سرنخ‌هایی درباره معنی و کاربرد آن فراهم می‌کند.",
+          "بافت به‌تنهایی همیشه معنی دقیق واژه را مشخص نمی‌کند.",
+          "فرهنگ لغت معتبر اطلاعاتی درباره تلفظ، معنی، نقش دستوری و کاربرد می‌دهد.",
+          "نمونه‌های جمله‌ای نشان می‌دهند واژه در چه ساخت‌هایی به کار می‌رود.",
+          "هم‌آیی‌ها ترکیب‌های رایج واژه‌ها هستند و طبیعی‌بودن بیان را افزایش می‌دهند.",
+          "خانواده واژگانی شامل واژه‌هایی است که از یک ریشه یا پایه مشترک ساخته شده‌اند.",
+          "پیشوندها و پسوندها می‌توانند سرنخ‌هایی برای حدس معنی واژه بدهند.",
+          "چندمعنایی زمانی رخ می‌دهد که یک واژه چند معنی مرتبط داشته باشد.",
+          "هم‌آواها یا هم‌نویسه‌ها ممکن است صورت مشابه اما معنی متفاوت داشته باشند.",
+          "مترادف‌ها معمولاً در شدت، سبک یا بافت دقیقاً قابل جایگزینی نیستند.",
+          "متضادها رابطه معنایی تقابل میان دو واژه را نشان می‌دهند.",
+          "ثبت واژه همراه با جمله نمونه از حفظ‌کردن ترجمه تنها مفیدتر است.",
+          "بازیابی فعال یعنی تلاش برای به‌یادآوردن معنی یا کاربرد بدون دیدن پاسخ.",
+          "مرور فاصله‌دار فرصت بازبینی واژه‌ها را در زمان‌های جداگانه توزیع می‌کند.",
+          "فهرست واژگان زمانی مؤثرتر است که بر اساس هدف و خطاهای واقعی تنظیم شود.",
+          "فلش‌کارت باید از پاسخ‌گویی صرفاً با نشانه‌های ظاهری جلوگیری کند.",
+          "تمرین تولید جمله به انتقال دانش واژگانی به کاربرد واقعی کمک می‌کند.",
+          "خواندن گسترده مواجهه مکرر با واژه‌ها را در زمینه‌های متنوع افزایش می‌دهد.",
+          "شنیدن منابع مناسب به شناخت تلفظ، آهنگ و هم‌نشینی واژه‌ها کمک می‌کند.",
+          "یادگیری ضمنی از مواجهه اتفاقی با واژه در فعالیت معنادار رخ می‌دهد.",
+          "یادگیری عمدی زمانی است که فرد برای یک واژه هدفمند تمرین می‌کند.",
+          "ترکیب یادگیری عمدی و ضمنی می‌تواند فرصت‌های یادگیری را گسترش دهد.",
+          "واژه‌های تخصصی باید همراه با مفهوم رشته و نمونه کاربردی آموخته شوند.",
+          "ثبت نقش دستوری و الگوی کاربرد از اشتباه در ساخت جمله جلوگیری می‌کند.",
+          "سطح رسمی یا غیررسمی واژه باید با مخاطب و موقعیت هماهنگ باشد.",
+          "تلفظ واژه را بهتر است همراه با شنیدن و تولید آوایی تمرین کرد.",
+          "فراموشی واژه طبیعی است و به معنی ناتوانی ثابت در یادگیری نیست.",
+          "خطاهای بازیابی نشان می‌دهند کدام بخش دانش واژگانی به مرور بیشتر نیاز دارد.",
+          "تکرار مکانیکی بدون معنا ممکن است شناخت کوتاه‌مدت بسازد اما کاربرد را تضمین نمی‌کند.",
+          "مرور باید از تشخیص ساده به یادآوری و استفاده در بافت گسترش یابد.",
+          "پیشرفت واژگان را می‌توان با فهم متن، بازیابی و کاربرد مناسب سنجید.",
+          "هدف یادگیری واژگان، ساخت شبکه‌ای منعطف برای فهم و بیان دقیق‌تر است."
+        ],
+        "en": [
+          "Knowing a word means more than seeing it and recognizing an approximate definition.",
+          "Vocabulary knowledge includes a word’s written form, pronunciation, meaning, and use.",
+          "Receptive knowledge is the ability to recognize a word while reading or listening.",
+          "Productive knowledge is the ability to retrieve and use a word appropriately in speech or writing.",
+          "Vocabulary depth concerns relationships, collocations, register, and different uses of a word.",
+          "Vocabulary breadth refers to the number of words a learner knows to some degree.",
+          "High-frequency words are often especially important for understanding general texts.",
+          "Learning priorities should match the learner’s goals, level, and reading materials.",
+          "Encountering a word in context provides clues about its meaning and use.",
+          "Context alone does not always identify a word’s exact meaning.",
+          "A reliable dictionary provides information about pronunciation, meaning, grammatical category, and usage.",
+          "Example sentences show the structures in which a word commonly appears.",
+          "Collocations are frequent word combinations that make expression sound more natural.",
+          "A word family contains words derived from a shared root or base.",
+          "Prefixes and suffixes can provide clues for inferring an unfamiliar word.",
+          "Polysemy occurs when one word has several related meanings.",
+          "Homophones or homographs may have similar forms but different meanings.",
+          "Synonyms are not always interchangeable in intensity, register, or context.",
+          "Antonyms express a relationship of semantic contrast between words.",
+          "Recording a word with an example sentence is more useful than memorizing a translation alone.",
+          "Active retrieval means trying to recall a meaning or use without looking at the answer.",
+          "Spaced review distributes opportunities to revisit words over separate time intervals.",
+          "A vocabulary list is more effective when tailored to goals and actual errors.",
+          "Flashcards should prevent learners from answering only through superficial visual cues.",
+          "Sentence-production practice helps transfer vocabulary knowledge into real use.",
+          "Extensive reading increases repeated encounters with words across varied contexts.",
+          "Listening to suitable materials supports knowledge of pronunciation, intonation, and word combinations.",
+          "Incidental learning occurs when words are encountered during meaningful activities.",
+          "Intentional learning involves deliberate practice focused on a target word.",
+          "Combining intentional and incidental learning can expand learning opportunities.",
+          "Technical vocabulary should be learned with its disciplinary concept and practical example.",
+          "Recording grammatical category and usage patterns helps prevent sentence errors.",
+          "A word’s formal or informal register should fit the audience and situation.",
+          "Pronunciation is best practiced through both listening and spoken production.",
+          "Forgetting words is natural and does not indicate a fixed inability to learn.",
+          "Retrieval errors reveal which parts of vocabulary knowledge need more review.",
+          "Mechanical repetition without meaning may create short-term familiarity but does not guarantee use.",
+          "Review should progress from simple recognition to recall and contextual use.",
+          "Vocabulary growth can be assessed through comprehension, retrieval, and appropriate use.",
+          "The goal is to build a flexible lexical network for clearer understanding and expression."
+        ]
+      },
+      "example": {
+        "fa": "زبان‌آموز واژه جدیدی را در یک متن می‌بیند، معنی احتمالی را از بافت حدس می‌زند، آن را در فرهنگ بررسی می‌کند، سپس با یک فلش‌کارت و جمله‌سازی در روزهای بعد بازیابی و استفاده از آن را تمرین می‌کند.",
+        "en": "A learner meets a new word in a text, infers a possible meaning from context, checks a dictionary, and later practices retrieval and use through a flashcard and original sentences."
+      },
+      "learningObjectives": {
+        "fa": [
+          "ابعاد اصلی دانش واژگانی را توضیح بده.",
+          "دانش دریافتی و تولیدی را مقایسه کن.",
+          "از بافت، فرهنگ لغت و هم‌آیی برای یادگیری واژه استفاده کن.",
+          "یک روش مرور فاصله‌دار و بازیابی فعال طراحی کن.",
+          "یادگیری واژه را با فهم متن و کاربرد واقعی بسنج."
+        ],
+        "en": [
+          "Explain the main dimensions of vocabulary knowledge.",
+          "Compare receptive and productive vocabulary knowledge.",
+          "Use context, dictionaries, and collocations to learn words.",
+          "Design a spaced-review and active-retrieval routine.",
+          "Assess vocabulary through comprehension and authentic use."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا دانستن ترجمه یک واژه برای تسلط کامل کافی نیست؟",
+          "هم‌آیی چه نقشی در طبیعی‌بودن زبان دارد؟",
+          "تفاوت یادگیری عمدی و ضمنی چیست؟",
+          "چرا بازیابی فعال از بازخوانی صرف متمایز است؟"
+        ],
+        "en": [
+          "Why is knowing a translation insufficient for full word knowledge?",
+          "How do collocations contribute to natural language use?",
+          "How do intentional and incidental learning differ?",
+          "Why is active retrieval different from simply rereading?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی آموزشی: یادگیری واژگان",
+          "en": "Concept map: Vocabulary Acquisition"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی چهارمرحله‌ای درباره یادگیری واژگان.",
+          "en": "A four-part conceptual diagram about Vocabulary Acquisition."
+        },
+        "caption": {
+          "fa": "این نمودار برای سازمان‌دهی مفاهیم کلیدی است و همه جزئیات مقاله را نمایش نمی‌دهد.",
+          "en": "This diagram organizes key concepts and does not display every detail discussed in the article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM2MCIgdmlld0JveD0iMCAwIDEwMDAgMzYwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzNjAiIHJ4PSIyOCIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwMCIgeT0iNTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5Wb2NhYnVsYXJ5IEFjcXVpc2l0aW9uPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjExNiIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjE1MCIgcng9IjE4IiBmaWxsPSIjMTAyNzQ0IiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjEzOS4yIiB5PSIxNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5Gb3JtPC90ZXh0Pjx0ZXh0IHg9IjEzOS4yIiB5PSIyNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjYThjMmRjIj5TdGFnZSAxPC90ZXh0PjxwYXRoIGQ9Ik0gMjU0LjUgMTkxIGggMTAgbSAtNyAtNyBsIDcgNyAtNyA3IiBmaWxsPSJub25lIiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjY4LjUiIHk9IjExNiIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjE1MCIgcng9IjE4IiBmaWxsPSIjMTAyNzQ0IiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjM3OS44IiB5PSIxNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5NZWFuaW5nPC90ZXh0Pjx0ZXh0IHg9IjM3OS44IiB5PSIyNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjYThjMmRjIj5TdGFnZSAyPC90ZXh0PjxwYXRoIGQ9Ik0gNDk1LjAgMTkxIGggMTAgbSAtNyAtNyBsIDcgNyAtNyA3IiBmaWxsPSJub25lIiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNTA5LjAiIHk9IjExNiIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjE1MCIgcng9IjE4IiBmaWxsPSIjMTAyNzQ0IiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjYyMC4yIiB5PSIxNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5Db250ZXh0PC90ZXh0Pjx0ZXh0IHg9IjYyMC4yIiB5PSIyNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjYThjMmRjIj5TdGFnZSAzPC90ZXh0PjxwYXRoIGQ9Ik0gNzM1LjUgMTkxIGggMTAgbSAtNyAtNyBsIDcgNyAtNyA3IiBmaWxsPSJub25lIiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzQ5LjUiIHk9IjExNiIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjE1MCIgcng9IjE4IiBmaWxsPSIjMTAyNzQ0IiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9Ijg2MC44IiB5PSIxNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5SZXRyaWV2YWwgYW5kIHVzZTwvdGV4dD48dGV4dCB4PSI4NjAuOCIgeT0iMjQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2E4YzJkYyI+U3RhZ2UgNDwvdGV4dD48dGV4dCB4PSI1MDAiIHk9IjMyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTUiIGZpbGw9IiNhOGMyZGMiPkEgc2ltcGxpZmllZCBsZWFybmluZyBtYXAg4oCiIENvbmNlcHRzIG1heSBpbnRlcmFjdCByYXRoZXIgdGhhbiBvY2N1ciBpbiBhIHN0cmljdCBzZXF1ZW5jZS48L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "language-files",
+        "nrc-reading",
+        "purdue-owl"
+      ]
+    },
+    {
+      "id": "reading-comprehension",
+      "title": {
+        "fa": "درک مطلب",
+        "en": "Reading Comprehension"
+      },
+      "description": {
+        "fa": "درک مطلب را فرایندی فعال از رمزگشایی و ساخت معنا تا استنباط، ارزیابی و ترکیب اطلاعات توضیح می‌دهد.",
+        "en": "Explains reading comprehension as an active process moving from decoding and meaning construction to inference, evaluation, and synthesis."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "درک مطلب یعنی ساختن معنای منسجم از متن با استفاده از نشانه‌های زبانی و دانش قبلی.",
+          "خواندن فقط تلفظ واژه‌ها نیست و به فهم رابطه میان ایده‌ها نیاز دارد.",
+          "رمزگشایی دقیق به تشخیص واژه‌های نوشته‌شده کمک می‌کند.",
+          "روان‌خوانی ترکیبی از دقت، سرعت مناسب و آهنگ طبیعی خواندن است.",
+          "دانش واژگانی در فهم جمله‌ها و پیوند ایده‌ها نقش دارد.",
+          "دانش پیشین به خواننده کمک می‌کند اطلاعات تازه را در چارچوبی معنادار قرار دهد.",
+          "هدف خواندن بر نوع توجه و راهبردهای مورد استفاده اثر می‌گذارد.",
+          "خواننده برای یافتن یک داده مشخص، متن را متفاوت از مطالعه انتقادی می‌خواند.",
+          "ساختار متن به خواننده نشان می‌دهد اطلاعات چگونه سازمان یافته‌اند.",
+          "عنوان‌ها، زیرعنوان‌ها و جمله موضوعی سرنخ‌هایی برای یافتن ایده اصلی هستند.",
+          "جمله‌های پشتیبان، توضیح، مثال یا شواهدی برای ایده اصلی فراهم می‌کنند.",
+          "پیوندگرها روابطی مانند علت، تضاد، نتیجه و توالی را مشخص می‌کنند.",
+          "انسجام زمانی شکل می‌گیرد که جمله‌ها و بخش‌ها از نظر معنا به هم مربوط باشند.",
+          "ارجاع ضمیرها و عبارت‌های اشاره‌ای باید با مرجع مناسب پیوند داده شود.",
+          "استنباط یعنی نتیجه‌گیری از ترکیب اطلاعات متن و دانش مرتبط.",
+          "استنباط معتبر باید به شواهد متن متکی باشد و از حدس آزاد جدا شود.",
+          "تشخیص ادعا از شاهد برای فهم متن استدلالی اهمیت دارد.",
+          "لحن نویسنده می‌تواند نگرش، فاصله یا میزان اطمینان او را نشان دهد.",
+          "مقایسه چند بخش متن به تشخیص شباهت‌ها و تفاوت‌های ایده‌ها کمک می‌کند.",
+          "خلاصه‌نویسی باید ایده‌های اصلی را حفظ کند و جزئیات کم‌اهمیت را کنار بگذارد.",
+          "یادداشت‌برداری بهتر است رابطه مفاهیم را ثبت کند، نه اینکه همه متن را رونویسی کند.",
+          "حاشیه‌نویسی می‌تواند پرسش، تعریف، شاهد یا ابهام را مشخص کند.",
+          "تصویرها، نمودارها و جدول‌ها بخشی از اطلاعات متن‌های چندوجهی هستند.",
+          "خواننده باید پیام تصویر را با متن و عنوان آن تطبیق دهد.",
+          "پرسش‌سازی هنگام خواندن توجه را به هدف و ساختار متن هدایت می‌کند.",
+          "پایش فهم یعنی خواننده تشخیص دهد کجا معنای متن را از دست داده است.",
+          "هنگام ابهام می‌توان جمله را دوباره خواند، سرعت را کاهش داد یا منبع را بررسی کرد.",
+          "راهبرد مناسب باید با دشواری متن و هدف مطالعه هماهنگ باشد.",
+          "متن روایی معمولاً شخصیت، رویداد، زمان و دیدگاه روایی دارد.",
+          "متن توضیحی از تعریف، طبقه‌بندی، توصیف یا رابطه علت و معلول بهره می‌گیرد.",
+          "متن استدلالی ادعاها را با دلیل و شواهد پشتیبانی می‌کند.",
+          "ارزیابی منبع شامل بررسی نویسنده، تاریخ، شواهد و هدف انتشار است.",
+          "یک وب‌سایت معتبر نیز ممکن است در یک موضوع خاص اطلاعات ناقص داشته باشد.",
+          "تطبیق ادعا با چند منبع مستقل می‌تواند خطای اطلاعاتی را کاهش دهد.",
+          "سوگیری نویسنده را باید با شواهد و شیوه ارائه اطلاعات بررسی کرد.",
+          "خواندن انتقادی به معنی رد همه متن‌ها نیست؛ یعنی بررسی سنجیده آن‌هاست.",
+          "مطالعه گسترده می‌تواند دانش زمینه‌ای و آشنایی با گونه‌های متنی را افزایش دهد.",
+          "مطالعه عمیق برای بررسی استدلال‌ها و جزئیات پیچیده زمان بیشتری نیاز دارد.",
+          "پس از خواندن، بازگویی مطلب از حافظه می‌تواند میزان فهم را آشکار کند.",
+          "درک مطلب مهارتی چندجزئی است و با تمرین هدفمند و بازخورد رشد می‌کند."
+        ],
+        "en": [
+          "Reading comprehension is the construction of coherent meaning using linguistic cues and prior knowledge.",
+          "Reading is more than pronouncing words; it requires understanding relationships among ideas.",
+          "Accurate decoding helps readers identify written words.",
+          "Fluency combines accuracy, appropriate pace, and natural phrasing.",
+          "Vocabulary knowledge supports understanding of sentences and connections among ideas.",
+          "Prior knowledge helps readers place new information into a meaningful framework.",
+          "The purpose of reading influences attention and the strategies a reader uses.",
+          "Searching for a specific fact differs from critical reading.",
+          "Text structure shows readers how information is organized.",
+          "Titles, headings, and topic sentences provide clues to central ideas.",
+          "Supporting sentences provide explanations, examples, or evidence for a main idea.",
+          "Connectors signal relations such as cause, contrast, result, and sequence.",
+          "Cohesion develops when sentences and sections are meaningfully connected.",
+          "Pronouns and demonstratives must be linked to their appropriate references.",
+          "Inference combines information in the text with relevant knowledge.",
+          "A sound inference must be supported by textual evidence rather than free guessing.",
+          "Distinguishing claims from evidence is important when reading arguments.",
+          "An author’s tone may reveal attitude, distance, or degree of certainty.",
+          "Comparing sections helps identify similarities and differences among ideas.",
+          "A summary should preserve main ideas while omitting less important details.",
+          "Notes should record relationships among concepts rather than copy the entire text.",
+          "Annotation can mark a question, definition, piece of evidence, or uncertainty.",
+          "Images, charts, and tables contribute information in multimodal texts.",
+          "Readers should compare the message of a visual with its text and caption.",
+          "Generating questions while reading directs attention toward purpose and structure.",
+          "Comprehension monitoring means noticing when the meaning of a text has been lost.",
+          "When confused, a reader can reread, slow down, or consult another source.",
+          "A useful strategy should fit the text’s difficulty and the reader’s goal.",
+          "Narrative texts commonly include characters, events, time, and a narrative viewpoint.",
+          "Expository texts use definition, classification, description, or cause-and-effect relations.",
+          "Argumentative texts support claims with reasons and evidence.",
+          "Source evaluation considers authorship, date, evidence, and publication purpose.",
+          "Even a credible website may provide incomplete information on a particular topic.",
+          "Checking a claim across independent sources can reduce information errors.",
+          "Author bias should be examined through evidence and presentation choices.",
+          "Critical reading does not mean rejecting every text; it means evaluating carefully.",
+          "Extensive reading can increase background knowledge and familiarity with genres.",
+          "Close reading requires more time to examine arguments and complex details.",
+          "After reading, recalling the text in one’s own words can reveal understanding.",
+          "Comprehension is a multi-component skill that develops through purposeful practice and feedback."
+        ]
+      },
+      "example": {
+        "fa": "دانش‌آموز ابتدا عنوان و زیرعنوان‌های یک مقاله را مرور می‌کند، هنگام خواندن ادعاها و شواهد را علامت می‌زند و در پایان بدون نگاه‌کردن به متن، ایده اصلی را در چند جمله بازگو می‌کند.",
+        "en": "A student previews an article’s title and headings, marks claims and evidence while reading, and then summarizes the main idea in a few sentences without looking at the text."
+      },
+      "learningObjectives": {
+        "fa": [
+          "اجزای اصلی درک مطلب را توضیح بده.",
+          "ایده اصلی، جزئیات پشتیبان و استنباط را از هم تشخیص بده.",
+          "برای یک متن، راهبرد خواندن متناسب با هدف انتخاب کن.",
+          "اعتبار و سوگیری منابع را به‌صورت انتقادی ارزیابی کن.",
+          "پس از خواندن، فهم متن را با بازگویی و خلاصه‌نویسی بسنج."
+        ],
+        "en": [
+          "Explain the main components of reading comprehension.",
+          "Distinguish a main idea, supporting details, and an inference.",
+          "Choose a reading strategy that fits a text’s purpose.",
+          "Critically evaluate source credibility and bias.",
+          "Assess comprehension through recall and summarization."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "تفاوت روان‌خوانی و درک مطلب چیست؟",
+          "یک استنباط معتبر چه ویژگی‌ای دارد؟",
+          "چرا باید ادعا را از شاهد جدا کرد؟",
+          "چگونه می‌توان فهم متن را هنگام خواندن پایش کرد؟"
+        ],
+        "en": [
+          "How does fluency differ from comprehension?",
+          "What makes an inference well supported?",
+          "Why should a claim be distinguished from its evidence?",
+          "How can a reader monitor comprehension while reading?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی آموزشی: درک مطلب",
+          "en": "Concept map: Reading Comprehension"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی چهارمرحله‌ای درباره درک مطلب.",
+          "en": "A four-part conceptual diagram about Reading Comprehension."
+        },
+        "caption": {
+          "fa": "این نمودار برای سازمان‌دهی مفاهیم کلیدی است و همه جزئیات مقاله را نمایش نمی‌دهد.",
+          "en": "This diagram organizes key concepts and does not display every detail discussed in the article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM2MCIgdmlld0JveD0iMCAwIDEwMDAgMzYwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzNjAiIHJ4PSIyOCIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwMCIgeT0iNTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5SZWFkaW5nIENvbXByZWhlbnNpb248L3RleHQ+PHJlY3QgeD0iMjguMCIgeT0iMTE2IiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTUwIiByeD0iMTgiIGZpbGw9IiMxMDI3NDQiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMTM5LjIiIHk9IjE3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkRlY29kZTwvdGV4dD48dGV4dCB4PSIxMzkuMiIgeT0iMjQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2E4YzJkYyI+U3RhZ2UgMTwvdGV4dD48cGF0aCBkPSJNIDI1NC41IDE5MSBoIDEwIG0gLTcgLTcgbCA3IDcgLTcgNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjI2OC41IiB5PSIxMTYiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxNTAiIHJ4PSIxOCIgZmlsbD0iIzEwMjc0NCIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIzNzkuOCIgeT0iMTc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+Q29ubmVjdCBpZGVhczwvdGV4dD48dGV4dCB4PSIzNzkuOCIgeT0iMjQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2E4YzJkYyI+U3RhZ2UgMjwvdGV4dD48cGF0aCBkPSJNIDQ5NS4wIDE5MSBoIDEwIG0gLTcgLTcgbCA3IDcgLTcgNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjUwOS4wIiB5PSIxMTYiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxNTAiIHJ4PSIxOCIgZmlsbD0iIzEwMjc0NCIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI2MjAuMiIgeT0iMTc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+SW5mZXI8L3RleHQ+PHRleHQgeD0iNjIwLjIiIHk9IjI0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNhOGMyZGMiPlN0YWdlIDM8L3RleHQ+PHBhdGggZD0iTSA3MzUuNSAxOTEgaCAxMCBtIC03IC03IGwgNyA3IC03IDciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI3NDkuNSIgeT0iMTE2IiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTUwIiByeD0iMTgiIGZpbGw9IiMxMDI3NDQiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iODYwLjgiIHk9IjE3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkV2YWx1YXRlPC90ZXh0Pjx0ZXh0IHg9Ijg2MC44IiB5PSIyNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjYThjMmRjIj5TdGFnZSA0PC90ZXh0Pjx0ZXh0IHg9IjUwMCIgeT0iMzI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNSIgZmlsbD0iI2E4YzJkYyI+QSBzaW1wbGlmaWVkIGxlYXJuaW5nIG1hcCDigKIgQ29uY2VwdHMgbWF5IGludGVyYWN0IHJhdGhlciB0aGFuIG9jY3VyIGluIGEgc3RyaWN0IHNlcXVlbmNlLjwvdGV4dD48L3N2Zz4=",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "nrc-reading",
+        "purdue-owl",
+        "britannica-literature"
+      ]
+    },
+    {
+      "id": "academic-writing",
+      "title": {
+        "fa": "نگارش دانشگاهی",
+        "en": "Academic Writing"
+      },
+      "description": {
+        "fa": "فرایند نگارش دانشگاهی را از تعیین مسئله و ساخت استدلال تا استفاده اخلاقی از منابع و بازنگری متن بررسی می‌کند.",
+        "en": "Examines academic writing from defining a question and building an argument to ethical source use and revision."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "نگارش دانشگاهی برای انتقال روشن، دقیق و قابل ارزیابی دانش و استدلال به کار می‌رود.",
+          "هدف متن باید پیش از آغاز نوشتن مشخص شود.",
+          "پرسش پژوهش دامنه موضوع را محدود و مسیر جست‌وجو را روشن می‌کند.",
+          "مخاطب بر میزان توضیح، واژگان و سطح تخصص متن اثر می‌گذارد.",
+          "تز یا مدعای اصلی موضعی روشن و قابل پشتیبانی درباره موضوع است.",
+          "مدعای خوب باید محدود، روشن و متناسب با شواهد در دسترس باشد.",
+          "طرح کلی به سازمان‌دهی ایده‌ها پیش از نوشتن متن کامل کمک می‌کند.",
+          "مقدمه زمینه، مسئله و جهت کلی نوشته را معرفی می‌کند.",
+          "پاراگراف بدنه معمولاً حول یک ایده مرکزی سازمان می‌یابد.",
+          "جمله موضوعی مسیر اصلی پاراگراف را به خواننده نشان می‌دهد.",
+          "شواهد می‌توانند شامل داده، پژوهش، متن اولیه یا نمونه معتبر باشند.",
+          "توضیح نویسنده باید روشن کند چرا شاهد از مدعا پشتیبانی می‌کند.",
+          "پاراگراف منسجم از پرش ناگهانی میان ایده‌های نامرتبط پرهیز می‌کند.",
+          "پیوند میان پاراگراف‌ها به خواننده کمک می‌کند مسیر استدلال را دنبال کند.",
+          "نتیجه‌گیری باید پاسخ کلی نوشته را جمع‌بندی کند و ادعای تازه و بی‌پشتوانه نسازد.",
+          "سبک دانشگاهی بر دقت، وضوح و تناسب لحن تأکید دارد.",
+          "جمله‌های بیش از حد طولانی ممکن است روابط منطقی را پنهان کنند.",
+          "واژگان تخصصی باید در جای لازم و با تعریف روشن استفاده شوند.",
+          "منبع‌خوانی باید با ثبت دقیق اطلاعات کتاب‌شناختی همراه باشد.",
+          "نقل‌قول مستقیم باید دقیق، محدود و با ارجاع روشن باشد.",
+          "بازنویسی یعنی بیان ایده منبع با ساختار و واژگان خود نویسنده، همراه با ارجاع.",
+          "بازنویسی نباید تنها با جایگزینی چند واژه در جمله اصلی انجام شود.",
+          "خلاصه‌سازی بخش‌های مهم منبع را در قالبی فشرده و وفادار ارائه می‌کند.",
+          "ترکیب منابع یعنی مقایسه و پیوند یافته‌های چند منبع برای پاسخ به یک پرسش.",
+          "ارجاع‌دهی امکان بررسی منشأ اطلاعات و دنبال‌کردن مطالعات پیشین را می‌دهد.",
+          "سبک ارجاع باید با دستورالعمل درس یا نشریه هماهنگ باشد.",
+          "سرقت ادبی شامل ارائه ایده یا عبارت دیگران به‌عنوان کار خود است.",
+          "یادداشت‌برداری دقیق خطر فراموش‌کردن منشأ ایده‌ها را کاهش می‌دهد.",
+          "پیش‌نویس نخست معمولاً برای کامل‌کردن ایده‌هاست و نیاز به بازنگری دارد.",
+          "بازنگری محتوایی بر استدلال، ساختار و کفایت شواهد تمرکز می‌کند.",
+          "ویرایش زبانی بر جمله‌بندی، واژگان، دستور و نشانه‌گذاری متمرکز است.",
+          "بازخوانی نهایی خطاهای تایپی، قالب‌بندی و ارجاعات را بررسی می‌کند.",
+          "بازخورد همتا می‌تواند ابهام‌هایی را آشکار کند که نویسنده متوجه آن‌ها نشده است.",
+          "بازخورد مفید باید مشخص، محترمانه و مرتبط با هدف متن باشد.",
+          "نوشتن با زمان‌بندی کوتاه و بازبینی چندمرحله‌ای قابل مدیریت‌تر می‌شود.",
+          "پژوهشگر باید میان مشاهده، تفسیر و نتیجه‌گیری تمایز بگذارد.",
+          "محدودیت داده‌ها باید صادقانه بیان شود و پنهان نماند.",
+          "جدول و شکل باید عنوان روشن و ارجاع در متن داشته باشند.",
+          "ابزارهای دیجیتال می‌توانند در سازمان‌دهی و ویرایش کمک کنند، اما مسئولیت دقت با نویسنده است.",
+          "نگارش علمی خوب حاصل چرخه برنامه‌ریزی، نوشتن، ارزیابی و بازنگری است."
+        ],
+        "en": [
+          "Academic writing communicates knowledge and reasoning clearly, precisely, and in an assessable form.",
+          "The purpose of a text should be defined before drafting begins.",
+          "A research question narrows the topic and clarifies the search process.",
+          "The audience influences the amount of explanation, vocabulary, and technical depth.",
+          "A thesis is a clear position that can be supported with evidence.",
+          "A strong thesis is focused, clear, and appropriate to the available evidence.",
+          "An outline organizes ideas before the full text is written.",
+          "An introduction presents context, the problem, and the direction of the paper.",
+          "A body paragraph is usually organized around one central idea.",
+          "A topic sentence signals the main direction of a paragraph.",
+          "Evidence may include data, research, primary texts, or credible examples.",
+          "The writer’s explanation shows why the evidence supports the claim.",
+          "A coherent paragraph avoids sudden shifts among unrelated ideas.",
+          "Transitions help readers follow the progression of an argument.",
+          "A conclusion synthesizes the overall answer without adding unsupported new claims.",
+          "Academic style values precision, clarity, and an appropriate tone.",
+          "Overly long sentences can hide logical relationships.",
+          "Technical vocabulary should be used when necessary and defined clearly.",
+          "Source reading should be accompanied by accurate bibliographic notes.",
+          "A direct quotation must be accurate, limited, and clearly cited.",
+          "Paraphrasing expresses a source idea in the writer’s own structure and wording while giving credit.",
+          "Paraphrasing should not consist only of replacing a few words in the original sentence.",
+          "A summary presents important source ideas in a concise and faithful form.",
+          "Synthesis connects and compares findings from multiple sources to answer a question.",
+          "Citation allows readers to trace information and follow earlier research.",
+          "The citation style should match the course or publication requirements.",
+          "Plagiarism includes presenting another person’s ideas or wording as one’s own.",
+          "Careful note-taking reduces the risk of losing track of idea origins.",
+          "A first draft is usually for developing ideas and requires revision.",
+          "Content revision focuses on argument, structure, and sufficiency of evidence.",
+          "Editing focuses on sentences, vocabulary, grammar, and punctuation.",
+          "Final proofreading checks typographical errors, formatting, and citations.",
+          "Peer feedback can reveal ambiguities that the writer has overlooked.",
+          "Useful feedback should be specific, respectful, and aligned with the text’s purpose.",
+          "Writing becomes more manageable through short work sessions and staged review.",
+          "Researchers should distinguish observation, interpretation, and conclusion.",
+          "Data limitations should be stated honestly rather than hidden.",
+          "Tables and figures should have clear titles and be referenced in the text.",
+          "Digital tools can support organization and editing, but accuracy remains the writer’s responsibility.",
+          "Good academic writing emerges from planning, drafting, evaluation, and revision."
+        ]
+      },
+      "example": {
+        "fa": "برای نوشتن مقاله‌ای درباره آلودگی هوا، نویسنده ابتدا پرسش پژوهش را محدود می‌کند، سپس از چند منبع مستقل داده می‌گیرد، ادعای اصلی را با شواهد پشتیبانی می‌کند و در پایان ارجاع‌ها و محدودیت‌ها را بازبینی می‌کند.",
+        "en": "To write a paper about air pollution, a writer narrows the research question, gathers data from independent sources, supports a thesis with evidence, and then checks citations and limitations."
+      },
+      "learningObjectives": {
+        "fa": [
+          "هدف، مخاطب و پرسش پژوهش را مشخص کن.",
+          "تز روشن و پاراگراف‌های منسجم بنویس.",
+          "شواهد را تحلیل کن و پیوند آن‌ها با مدعا را توضیح بده.",
+          "منابع را به‌درستی بازنویسی، خلاصه و ارجاع‌دهی کن.",
+          "متن را در چند مرحله بازنگری و ویرایش کن."
+        ],
+        "en": [
+          "Define the purpose, audience, and research question.",
+          "Write a clear thesis and coherent paragraphs.",
+          "Analyze evidence and explain how it supports a claim.",
+          "Paraphrase, summarize, and cite sources accurately.",
+          "Revise and edit the text in several stages."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "تفاوت بازنگری محتوایی و ویرایش زبانی چیست؟",
+          "چرا بازنویسی همچنان به ارجاع نیاز دارد؟",
+          "یک پاراگراف منسجم چه اجزایی دارد؟",
+          "چگونه می‌توان محدودیت‌های پژوهش را بیان کرد؟"
+        ],
+        "en": [
+          "How does content revision differ from language editing?",
+          "Why does a paraphrase still require a citation?",
+          "What elements make a paragraph coherent?",
+          "How should research limitations be reported?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی آموزشی: نگارش دانشگاهی",
+          "en": "Concept map: Academic Writing"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی چهارمرحله‌ای درباره نگارش دانشگاهی.",
+          "en": "A four-part conceptual diagram about Academic Writing."
+        },
+        "caption": {
+          "fa": "این نمودار برای سازمان‌دهی مفاهیم کلیدی است و همه جزئیات مقاله را نمایش نمی‌دهد.",
+          "en": "This diagram organizes key concepts and does not display every detail discussed in the article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM2MCIgdmlld0JveD0iMCAwIDEwMDAgMzYwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzNjAiIHJ4PSIyOCIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwMCIgeT0iNTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5BY2FkZW1pYyBXcml0aW5nPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjExNiIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjE1MCIgcng9IjE4IiBmaWxsPSIjMTAyNzQ0IiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjEzOS4yIiB5PSIxNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5RdWVzdGlvbiBhbmQ8L3RleHQ+PHRleHQgeD0iMTM5LjIiIHk9IjIwOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiNkYmVhZmUiPnRoZXNpczwvdGV4dD48dGV4dCB4PSIxMzkuMiIgeT0iMjQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2E4YzJkYyI+U3RhZ2UgMTwvdGV4dD48cGF0aCBkPSJNIDI1NC41IDE5MSBoIDEwIG0gLTcgLTcgbCA3IDcgLTcgNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjI2OC41IiB5PSIxMTYiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxNTAiIHJ4PSIxOCIgZmlsbD0iIzEwMjc0NCIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIzNzkuOCIgeT0iMTc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+RXZpZGVuY2U8L3RleHQ+PHRleHQgeD0iMzc5LjgiIHk9IjI0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNhOGMyZGMiPlN0YWdlIDI8L3RleHQ+PHBhdGggZD0iTSA0OTUuMCAxOTEgaCAxMCBtIC03IC03IGwgNyA3IC03IDciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI1MDkuMCIgeT0iMTE2IiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTUwIiByeD0iMTgiIGZpbGw9IiMxMDI3NDQiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNjIwLjIiIHk9IjE3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNpdGF0aW9uPC90ZXh0Pjx0ZXh0IHg9IjYyMC4yIiB5PSIyNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjYThjMmRjIj5TdGFnZSAzPC90ZXh0PjxwYXRoIGQ9Ik0gNzM1LjUgMTkxIGggMTAgbSAtNyAtNyBsIDcgNyAtNyA3IiBmaWxsPSJub25lIiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzQ5LjUiIHk9IjExNiIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjE1MCIgcng9IjE4IiBmaWxsPSIjMTAyNzQ0IiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9Ijg2MC44IiB5PSIxNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5SZXZpc2lvbjwvdGV4dD48dGV4dCB4PSI4NjAuOCIgeT0iMjQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2E4YzJkYyI+U3RhZ2UgNDwvdGV4dD48dGV4dCB4PSI1MDAiIHk9IjMyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTUiIGZpbGw9IiNhOGMyZGMiPkEgc2ltcGxpZmllZCBsZWFybmluZyBtYXAg4oCiIENvbmNlcHRzIG1heSBpbnRlcmFjdCByYXRoZXIgdGhhbiBvY2N1ciBpbiBhIHN0cmljdCBzZXF1ZW5jZS48L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "purdue-owl",
+        "mla-style",
+        "britannica-literature"
+      ]
+    },
+    {
+      "id": "persian-literature",
+      "title": {
+        "fa": "سنت‌های ادبی فارسی",
+        "en": "Persian Literary Traditions"
+      },
+      "description": {
+        "fa": "سیر و گونه‌های ادبیات فارسی را با توجه به شعر، نثر، قالب‌ها، چهره‌ها و زمینه‌های تاریخی معرفی می‌کند.",
+        "en": "Introduces the history and genres of Persian literature through poetry, prose, forms, major authors, and historical contexts."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "ادبیات فارسی مجموعه‌ای تاریخی و متنوع از آثار شفاهی و مکتوب به زبان فارسی است.",
+          "این سنت ادبی در دوره‌ها و مناطق گوناگون رشد کرده و با فرهنگ‌های همسایه تعامل داشته است.",
+          "ادبیات فارسی هم شعر و هم گونه‌های متنوع نثر را دربرمی‌گیرد.",
+          "شعر کلاسیک فارسی معمولاً از وزن، قافیه و الگوهای بلاغی بهره می‌برد.",
+          "عروض نظامی برای توصیف الگوهای کمّی و آهنگین وزن شعر فارسی به کار می‌رود.",
+          "قافیه و ردیف می‌توانند موسیقی و پیوند ساختاری شعر را تقویت کنند.",
+          "غزل غالباً بر مضمون‌های عاشقانه، عرفانی، اخلاقی یا تأملی تمرکز دارد.",
+          "مثنوی قالبی است که هر بیت آن قافیه مستقل دارد و برای روایت مناسب است.",
+          "رباعی قالبی چهارمصراعی با وزن شناخته‌شده و بیان فشرده اندیشه است.",
+          "قصیده معمولاً ساختی بلندتر دارد و در سنت کلاسیک کارکردهای گوناگون یافته است.",
+          "شاهنامه فردوسی یکی از آثار بنیادین حماسه ملی فارسی است.",
+          "حماسه با قهرمانان، روایت‌های بزرگ و پرسش‌های مربوط به هویت جمعی پیوند دارد.",
+          "نظامی گنجوی در گسترش روایت منظوم عاشقانه و داستانی نقش مهمی داشته است.",
+          "سعدی در شعر و نثر به ایجاز، حکمت و مشاهده اجتماعی توجه نشان می‌دهد.",
+          "حافظ غزل فارسی را با چندلایگی معنایی و ظرافت بلاغی غنی کرده است.",
+          "مولوی در آثار منظوم و منثور خود از روایت، تمثیل و تأمل عرفانی بهره می‌گیرد.",
+          "سنایی و عطار در تحول شعر عرفانی فارسی جایگاه مهمی دارند.",
+          "تذکره‌ها زندگی و آثار شاعران را ثبت و دسته‌بندی می‌کردند.",
+          "نثر فارسی در قالب‌هایی مانند تاریخ‌نگاری، سفرنامه، اندرزنامه و داستان رشد کرده است.",
+          "گلستان سعدی نمونه‌ای شناخته‌شده از نثر آمیخته با حکایت و عبارت‌های آهنگین است.",
+          "تاریخ‌نگاری ادبی باید اثر را در زمان و شرایط تولید آن بررسی کند.",
+          "زبان فارسی در جغرافیای گسترده‌ای از ایران تا آسیای میانه و شبه‌قاره حضور داشته است.",
+          "زبان فارسی در دوره‌های مختلف با زبان‌ها و سنت‌های ادبی دیگر تبادل داشته است.",
+          "سبک خراسانی با ویژگی‌های زبانی و تصویری خاصی در شعر فارسی شناخته می‌شود.",
+          "سبک عراقی در بسیاری از نمونه‌ها به ظرافت‌های غنایی و عرفانی گرایش دارد.",
+          "سبک هندی از تخیل فشرده، مضمون‌سازی و پیوندهای تصویری پیچیده بهره می‌گیرد.",
+          "این نام‌گذاری‌های سبکی ابزار آموزشی‌اند و مرزهای کاملاً ثابت و بی‌استثنا نیستند.",
+          "آرایه‌هایی مانند استعاره، تشبیه، کنایه و تضاد لایه‌های معنایی می‌سازند.",
+          "نماد در شعر می‌تواند معنایی فراتر از معنای مستقیم داشته باشد.",
+          "خواندن شعر نیازمند توجه هم‌زمان به واژه، وزن، تصویر و بافت تاریخی است.",
+          "یک بیت ممکن است چند تفسیر موجه داشته باشد، اگر شواهد متنی آن‌ها را پشتیبانی کنند.",
+          "ادبیات مشروطه موضوع‌هایی مانند قانون، آزادی، آموزش و جامعه را برجسته کرد.",
+          "ادبیات معاصر فارسی از قالب‌ها و تجربه‌های تازه روایی و شعری بهره گرفت.",
+          "شعر نو فارسی با تغییر در شکل سطر، وزن و بیان شاعرانه همراه شد.",
+          "نیما یوشیج در دگرگونی شعر فارسی معاصر نقشی اثرگذار داشت.",
+          "داستان‌نویسی مدرن فارسی به تجربه‌های شهری، اجتماعی و فردی توجه کرده است.",
+          "ترجمه ادبیات فارسی به زبان‌های دیگر به گسترش گفت‌وگوی فرهنگی کمک می‌کند.",
+          "ترجمه شعر با مسئله انتقال موسیقی، تصویر و چندمعنایی روبه‌رو است.",
+          "نسخه‌شناسی و تصحیح متن برای شناخت تفاوت نسخه‌های آثار اهمیت دارد.",
+          "حفظ میراث ادبی نیازمند پژوهش دقیق و دسترسی مسئولانه به نسخه‌ها و منابع است. خوانش ادبی می‌تواند هم زیبایی‌شناختی باشد و هم تاریخی و انتقادی."
+        ],
+        "en": [
+          "Persian literature is a diverse historical body of oral and written works in the Persian language.",
+          "The literary tradition developed across different periods and regions and interacted with neighboring cultures.",
+          "Persian literature includes poetry as well as varied forms of prose.",
+          "Classical Persian poetry commonly uses meter, rhyme, and rhetorical patterns.",
+          "Prosody describes quantitative and rhythmic patterns in Persian verse.",
+          "Rhyme and radif can strengthen a poem’s musicality and structural links.",
+          "The ghazal often explores romantic, mystical, ethical, or reflective themes.",
+          "The masnavi gives each couplet its own rhyme and is well suited to narrative.",
+          "The rubai is a compact four-line form used to express a concentrated idea.",
+          "The qasida is usually longer and developed several functions in classical literature.",
+          "Ferdowsi’s Shahnameh is a foundational work of Persian national epic.",
+          "Epic literature connects heroic narratives with questions of collective identity.",
+          "Nezami Ganjavi made major contributions to narrative and romantic poetry.",
+          "Saadi’s poetry and prose are noted for concision, wisdom, and social observation.",
+          "Hafez enriched the Persian ghazal through semantic layers and rhetorical subtlety.",
+          "Rumi uses narrative, allegory, and mystical reflection in poetry and prose.",
+          "Sanai and Attar hold important positions in the development of Persian mystical poetry.",
+          "Tazkiras recorded and organized the lives and works of poets.",
+          "Persian prose developed in forms such as historiography, travel writing, advice literature, and stories.",
+          "Saadi’s Golestan is a well-known example of prose combining anecdotes with rhythmic expression.",
+          "Literary history should examine works within the time and conditions of their production.",
+          "Persian has been used across a wide geography from Iran to Central Asia and the Indian subcontinent.",
+          "Persian interacted with other languages and literary traditions in different historical periods.",
+          "The Khorasani style is recognized through particular linguistic and imagistic features.",
+          "The Iraqi style often shows a tendency toward lyrical and mystical subtlety.",
+          "The Indian style uses compressed imagination, elaborate conceits, and complex images.",
+          "These style labels are educational tools rather than perfectly fixed boundaries.",
+          "Figures such as metaphor, simile, metonymy, and contrast create layers of meaning.",
+          "A symbol in poetry may suggest more than its literal meaning.",
+          "Reading poetry requires attention to words, meter, imagery, and historical context.",
+          "A couplet may allow several reasonable interpretations when textual evidence supports them.",
+          "Constitutional-era literature highlighted law, freedom, education, and society.",
+          "Modern Persian literature adopted new poetic forms and narrative experiences.",
+          "Modernist Persian poetry changed line structure, meter, and poetic expression.",
+          "Nima Yushij played an influential role in the transformation of modern Persian poetry.",
+          "Modern Persian fiction has explored urban, social, and individual experiences.",
+          "Translating Persian literature into other languages supports cultural dialogue.",
+          "Poetry translation faces the challenge of transferring music, imagery, and ambiguity.",
+          "Textual criticism examines manuscript variation and establishes reliable editions.",
+          "Preserving literary heritage requires careful scholarship and responsible access to manuscripts and sources. Literary interpretation can be aesthetic, historical, and critical at the same time."
+        ]
+      },
+      "example": {
+        "fa": "در خواندن یک غزل، خواننده ابتدا واژه‌های دشوار و ردیف و قافیه را مشخص می‌کند، سپس تصویرها و ارجاعات فرهنگی را می‌سنجد و در پایان تفسیری ارائه می‌دهد که به شواهد خود شعر تکیه دارد.",
+        "en": "When reading a ghazal, a reader first identifies difficult words, radif, and rhyme, then examines imagery and cultural references, and finally offers an interpretation grounded in the poem itself."
+      },
+      "learningObjectives": {
+        "fa": [
+          "قالب‌های اصلی شعر کلاسیک فارسی را از هم تشخیص بده.",
+          "نقش وزن، قافیه، ردیف و آرایه‌های ادبی را توضیح بده.",
+          "چند چهره مهم ادبیات فارسی و سهم آن‌ها را معرفی کن.",
+          "یک اثر را در بافت تاریخی و فرهنگی خود تحلیل کن.",
+          "برای تفسیر ادبی از شواهد زبانی و متنی استفاده کن."
+        ],
+        "en": [
+          "Distinguish major forms of classical Persian poetry.",
+          "Explain the roles of meter, rhyme, radif, and literary devices.",
+          "Identify major figures in Persian literature and their contributions.",
+          "Analyze a work within its historical and cultural context.",
+          "Use linguistic and textual evidence to support literary interpretation."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "مثنوی از نظر قافیه چه تفاوتی با غزل دارد؟",
+          "چرا بافت تاریخی در تفسیر شعر اهمیت دارد؟",
+          "نسخه‌شناسی چه کمکی به مطالعه ادبیات می‌کند؟",
+          "چرا ترجمه شعر با دشواری‌های ویژه روبه‌رو است؟"
+        ],
+        "en": [
+          "How does the rhyme scheme of a masnavi differ from a ghazal?",
+          "Why does historical context matter in interpreting poetry?",
+          "How does textual criticism support literary study?",
+          "Why does poetry translation face distinctive challenges?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی آموزشی: سنت‌های ادبی فارسی",
+          "en": "Concept map: Persian Literary Traditions"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی چهارمرحله‌ای درباره سنت‌های ادبی فارسی.",
+          "en": "A four-part conceptual diagram about Persian Literary Traditions."
+        },
+        "caption": {
+          "fa": "این نمودار برای سازمان‌دهی مفاهیم کلیدی است و همه جزئیات مقاله را نمایش نمی‌دهد.",
+          "en": "This diagram organizes key concepts and does not display every detail discussed in the article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM2MCIgdmlld0JveD0iMCAwIDEwMDAgMzYwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzNjAiIHJ4PSIyOCIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwMCIgeT0iNTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5QZXJzaWFuIExpdGVyYXJ5IFRyYWRpdGlvbnM8L3RleHQ+PHJlY3QgeD0iMjguMCIgeT0iMTE2IiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTUwIiByeD0iMTgiIGZpbGw9IiMxMDI3NDQiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMTM5LjIiIHk9IjE3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkZvcm1zIGFuZCBtZXRlcnM8L3RleHQ+PHRleHQgeD0iMTM5LjIiIHk9IjI0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNhOGMyZGMiPlN0YWdlIDE8L3RleHQ+PHBhdGggZD0iTSAyNTQuNSAxOTEgaCAxMCBtIC03IC03IGwgNyA3IC03IDciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSIyNjguNSIgeT0iMTE2IiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTUwIiByeD0iMTgiIGZpbGw9IiMxMDI3NDQiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMzc5LjgiIHk9IjE3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPk1ham9yIHBvZXRzPC90ZXh0Pjx0ZXh0IHg9IjM3OS44IiB5PSIyNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjYThjMmRjIj5TdGFnZSAyPC90ZXh0PjxwYXRoIGQ9Ik0gNDk1LjAgMTkxIGggMTAgbSAtNyAtNyBsIDcgNyAtNyA3IiBmaWxsPSJub25lIiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNTA5LjAiIHk9IjExNiIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjE1MCIgcng9IjE4IiBmaWxsPSIjMTAyNzQ0IiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjYyMC4yIiB5PSIxNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5JbWFnZXJ5IGFuZDwvdGV4dD48dGV4dCB4PSI2MjAuMiIgeT0iMjA4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNyIgZmlsbD0iI2RiZWFmZSI+Y29udGV4dDwvdGV4dD48dGV4dCB4PSI2MjAuMiIgeT0iMjQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2E4YzJkYyI+U3RhZ2UgMzwvdGV4dD48cGF0aCBkPSJNIDczNS41IDE5MSBoIDEwIG0gLTcgLTcgbCA3IDcgLTcgNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc0OS41IiB5PSIxMTYiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxNTAiIHJ4PSIxOCIgZmlsbD0iIzEwMjc0NCIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI4NjAuOCIgeT0iMTc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+TW9kZXJuIGxpdGVyYXR1cmU8L3RleHQ+PHRleHQgeD0iODYwLjgiIHk9IjI0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNhOGMyZGMiPlN0YWdlIDQ8L3RleHQ+PHRleHQgeD0iNTAwIiB5PSIzMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE1IiBmaWxsPSIjYThjMmRjIj5BIHNpbXBsaWZpZWQgbGVhcm5pbmcgbWFwIOKAoiBDb25jZXB0cyBtYXkgaW50ZXJhY3QgcmF0aGVyIHRoYW4gb2NjdXIgaW4gYSBzdHJpY3Qgc2VxdWVuY2UuPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "iranica-persian-lit",
+        "britannica-literature",
+        "language-files"
+      ]
+    },
+    {
+      "id": "world-literature",
+      "title": {
+        "fa": "ادبیات جهان",
+        "en": "World Literature"
+      },
+      "description": {
+        "fa": "ادبیات جهان را به‌عنوان گفت‌وگویی میان آثار، زبان‌ها و فرهنگ‌ها بررسی می‌کند و شیوه‌های مقایسه و ترجمه را معرفی می‌کند.",
+        "en": "Explores world literature as dialogue among works, languages, and cultures and introduces comparative reading and translation."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "ادبیات جهان به آثاری اشاره دارد که فراتر از زمینه ملی یا زبانی خود خوانده و بررسی می‌شوند.",
+          "این مفهوم صرفاً فهرستی از آثار مشهور کشورهای مختلف نیست.",
+          "پژوهش ادبیات جهان مسیرهای گردش، ترجمه و دریافت آثار را نیز بررسی می‌کند.",
+          "ادبیات شفاهی در بسیاری از فرهنگ‌ها پیش از تثبیت سنت مکتوب وجود داشته است.",
+          "حماسه‌ها روایت‌هایی گسترده درباره قهرمانان، جامعه و حافظه جمعی ارائه می‌کنند.",
+          "تراژدی معمولاً با تعارض‌های دشوار، انتخاب و پیامدهای انسانی سروکار دارد.",
+          "کمدی از موقعیت، شخصیت یا ساخت اجتماعی برای ایجاد طنز بهره می‌گیرد.",
+          "رمان امکان پرداخت گسترده شخصیت، زمان، جامعه و دیدگاه را فراهم می‌کند.",
+          "داستان کوتاه معمولاً بر موقعیتی محدود و اثری فشرده تمرکز دارد.",
+          "نمایشنامه از گفت‌وگو، کنش و دستور صحنه برای پیشبرد روایت استفاده می‌کند.",
+          "ادبیات تمثیلی از روایت نمادین برای بیان مسئله‌ای اخلاقی یا فکری بهره می‌گیرد.",
+          "واقع‌گرایی به بازنمایی تجربه‌های اجتماعی و زندگی روزمره توجه نشان می‌دهد.",
+          "رمانتیسم بر تخیل، احساس، طبیعت و فردیت تأکید می‌کند.",
+          "مدرنیسم در بسیاری از آثار خود فرم، زمان و زاویه دید سنتی را به چالش می‌کشد.",
+          "ادبیات پسااستعماری رابطه قدرت، زبان، هویت و میراث استعمار را بررسی می‌کند.",
+          "ادبیات مهاجرت به تجربه جابه‌جایی، تعلق و چندگانگی هویتی می‌پردازد.",
+          "سنت‌های ادبی در تعامل با تاریخ، دین، اقتصاد و ساختارهای اجتماعی شکل می‌گیرند.",
+          "مقایسه ادبی باید شباهت‌ها را در کنار تفاوت‌های تاریخی و فرهنگی ببیند.",
+          "موضوع مشابه در دو اثر الزاماً معنای یکسانی ندارد.",
+          "ترجمه ادبی راهی مهم برای گردش آثار میان زبان‌هاست.",
+          "ترجمه می‌تواند لحن، بازی زبانی و ارجاع فرهنگی را تغییر دهد.",
+          "مترجم باید میان وفاداری به متن و خوانایی در زبان مقصد تصمیم‌گیری کند.",
+          "ترجمه‌های متفاوت از یک اثر می‌توانند جنبه‌های گوناگون متن را برجسته کنند.",
+          "کانن ادبی مجموعه‌ای از آثار است که نهادهای آموزشی و فرهنگی برجسته می‌کنند.",
+          "کانن‌ها ثابت و بی‌طرف نیستند و با تغییر معیارها بازنگری می‌شوند.",
+          "صدای نویسندگان حاشیه‌مانده ممکن است در تاریخ‌نگاری سنتی کمتر دیده شده باشد.",
+          "خوانش بینافرهنگی باید از تعمیم‌دادن یک تجربه به همه اعضای یک فرهنگ پرهیز کند.",
+          "استعاره‌ها و نمادها ممکن است در فرهنگ‌های مختلف تداعی‌های متفاوت داشته باشند.",
+          "راوی اول‌شخص اطلاعات را از موقعیت محدود خود ارائه می‌کند.",
+          "راوی سوم‌شخص می‌تواند به ذهن یک شخصیت نزدیک شود یا فاصله بیشتری حفظ کند.",
+          "زاویه دید بر میزان اطلاعات و همدلی خواننده اثر می‌گذارد.",
+          "زمان روایت می‌تواند خطی، بازگشتی یا چندلایه سازمان یابد.",
+          "ساختار غیرخطی خواننده را به بازسازی رابطه میان رویدادها دعوت می‌کند.",
+          "خواندن تطبیقی به مقایسه شکل، مضمون، روایت و زمینه آثار می‌پردازد.",
+          "منابع معتبر ادبی باید با توجه به نویسنده، ناشر، نسخه و تاریخ بررسی شوند.",
+          "خلاصه داستان جایگزین تحلیل زبان، فرم و ساختار اثر نیست.",
+          "اقتباس سینمایی یا نمایشی تفسیر تازه‌ای از متن ادبی ارائه می‌دهد.",
+          "مطالعه اقتباس باید تفاوت امکانات رسانه‌ها را در نظر بگیرد.",
+          "ادبیات می‌تواند تجربه‌های دور از زندگی خواننده را قابل تصور و بررسی کند.",
+          "گفت‌وگوی ادبیات جهان بر ارتباط میان سنت‌ها تأکید دارد، نه حذف تفاوت‌ها. مطالعه مسئولانه ادبیات جهان به تنوع زبان‌ها و تاریخ‌ها احترام می‌گذارد."
+        ],
+        "en": [
+          "World literature refers to works read and studied beyond their original national or linguistic settings.",
+          "It is not simply a list of famous works from different countries.",
+          "World-literature studies also examine circulation, translation, and reception.",
+          "Oral literature existed in many cultures before written traditions became established.",
+          "Epics offer extended narratives about heroes, communities, and collective memory.",
+          "Tragedy commonly explores difficult conflicts, choices, and human consequences.",
+          "Comedy uses situations, characters, or social structures to create humor.",
+          "The novel allows extended treatment of character, time, society, and viewpoint.",
+          "A short story often focuses on a limited situation and a concentrated effect.",
+          "Drama uses dialogue, action, and stage directions to develop a narrative.",
+          "Allegorical literature uses symbolic stories to express ethical or intellectual questions.",
+          "Realism pays attention to social representation and everyday life.",
+          "Romanticism emphasizes imagination, emotion, nature, and individuality.",
+          "Modernism in many works challenges traditional form, time, and point of view.",
+          "Postcolonial literature examines power, language, identity, and colonial legacies.",
+          "Migration literature explores movement, belonging, and multiple identities.",
+          "Literary traditions develop through interaction with history, religion, economics, and social structures.",
+          "Comparative reading should consider similarities alongside historical and cultural differences.",
+          "A shared theme does not necessarily carry the same meaning in two works.",
+          "Literary translation is a major route through which works circulate across languages.",
+          "Translation can change tone, wordplay, and cultural references.",
+          "A translator makes decisions between fidelity to a source and readability in the target language.",
+          "Different translations of one work may highlight different aspects of the text.",
+          "A literary canon is a group of works emphasized by educational and cultural institutions.",
+          "Canons are not fixed or neutral and may change as criteria are reconsidered.",
+          "Voices of marginalized writers may be less visible in traditional literary histories.",
+          "Cross-cultural reading should avoid generalizing one experience to every member of a culture.",
+          "Metaphors and symbols may carry different associations across cultures.",
+          "A first-person narrator presents information from a limited position.",
+          "A third-person narrator may move close to one character’s mind or maintain greater distance.",
+          "Point of view affects the information available and the reader’s sympathy.",
+          "Narrative time may be organized linearly, retrospectively, or through multiple layers.",
+          "Nonlinear structure invites readers to reconstruct relations among events.",
+          "Comparative literature examines form, theme, narration, and context across works.",
+          "Reliable literary sources should be checked for author, publisher, edition, and date.",
+          "A plot summary cannot replace analysis of language, form, and structure.",
+          "A film or stage adaptation offers a new interpretation of a literary text.",
+          "Studying adaptation requires attention to the different possibilities of each medium.",
+          "Literature can make distant human experiences imaginable and open to inquiry.",
+          "World literature emphasizes connections among traditions without erasing their differences. Responsible study of world literature respects linguistic and historical diversity."
+        ]
+      },
+      "example": {
+        "fa": "برای مقایسه دو روایت از یک افسانه، پژوهشگر ساختار داستان، نقش شخصیت‌ها، ارزش‌های فرهنگی و تفاوت نسخه‌ها را بررسی می‌کند و از نتیجه‌گیری درباره کل یک فرهنگ بر اساس یک اثر پرهیز می‌کند.",
+        "en": "To compare two versions of a folktale, a researcher examines plot structure, character roles, cultural values, and textual differences while avoiding conclusions about an entire culture from one work."
+      },
+      "learningObjectives": {
+        "fa": [
+          "گونه‌های اصلی ادبی و ویژگی‌های آن‌ها را تشخیص بده.",
+          "نقش ترجمه و گردش آثار را در ادبیات جهان توضیح بده.",
+          "زاویه دید، زمان و ساختار روایت را تحلیل کن.",
+          "آثار را با توجه به زمینه فرهنگی و تاریخی مقایسه کن.",
+          "از تعمیم فرهنگی و اتکای صرف به خلاصه داستان پرهیز کن."
+        ],
+        "en": [
+          "Identify major literary genres and their characteristics.",
+          "Explain the role of translation and circulation in world literature.",
+          "Analyze narrative viewpoint, time, and structure.",
+          "Compare works in their cultural and historical contexts.",
+          "Avoid cultural overgeneralization and reliance on plot summaries alone."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا ادبیات جهان فقط مجموعه‌ای از شاهکارهای ملی نیست؟",
+          "ترجمه چگونه می‌تواند بر دریافت یک اثر اثر بگذارد؟",
+          "تفاوت راوی اول‌شخص و سوم‌شخص چیست؟",
+          "چرا مقایسه ادبی باید زمینه تاریخی را در نظر بگیرد؟"
+        ],
+        "en": [
+          "Why is world literature more than a collection of national masterpieces?",
+          "How can translation influence the reception of a work?",
+          "How do first-person and third-person narrators differ?",
+          "Why must comparative literature consider historical context?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی آموزشی: ادبیات جهان",
+          "en": "Concept map: World Literature"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی چهارمرحله‌ای درباره ادبیات جهان.",
+          "en": "A four-part conceptual diagram about World Literature."
+        },
+        "caption": {
+          "fa": "این نمودار برای سازمان‌دهی مفاهیم کلیدی است و همه جزئیات مقاله را نمایش نمی‌دهد.",
+          "en": "This diagram organizes key concepts and does not display every detail discussed in the article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM2MCIgdmlld0JveD0iMCAwIDEwMDAgMzYwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzNjAiIHJ4PSIyOCIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwMCIgeT0iNTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5Xb3JsZCBMaXRlcmF0dXJlPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjExNiIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjE1MCIgcng9IjE4IiBmaWxsPSIjMTAyNzQ0IiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjEzOS4yIiB5PSIxNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5HZW5yZXM8L3RleHQ+PHRleHQgeD0iMTM5LjIiIHk9IjI0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNhOGMyZGMiPlN0YWdlIDE8L3RleHQ+PHBhdGggZD0iTSAyNTQuNSAxOTEgaCAxMCBtIC03IC03IGwgNyA3IC03IDciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSIyNjguNSIgeT0iMTE2IiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTUwIiByeD0iMTgiIGZpbGw9IiMxMDI3NDQiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMzc5LjgiIHk9IjE3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPlRyYW5zbGF0aW9uPC90ZXh0Pjx0ZXh0IHg9IjM3OS44IiB5PSIyNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjYThjMmRjIj5TdGFnZSAyPC90ZXh0PjxwYXRoIGQ9Ik0gNDk1LjAgMTkxIGggMTAgbSAtNyAtNyBsIDcgNyAtNyA3IiBmaWxsPSJub25lIiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNTA5LjAiIHk9IjExNiIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjE1MCIgcng9IjE4IiBmaWxsPSIjMTAyNzQ0IiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjYyMC4yIiB5PSIxNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5OYXJyYXRpdmUgZm9ybTwvdGV4dD48dGV4dCB4PSI2MjAuMiIgeT0iMjQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2E4YzJkYyI+U3RhZ2UgMzwvdGV4dD48cGF0aCBkPSJNIDczNS41IDE5MSBoIDEwIG0gLTcgLTcgbCA3IDcgLTcgNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc0OS41IiB5PSIxMTYiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxNTAiIHJ4PSIxOCIgZmlsbD0iIzEwMjc0NCIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI4NjAuOCIgeT0iMTc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+Q3Jvc3MtY3VsdHVyYWw8L3RleHQ+PHRleHQgeD0iODYwLjgiIHk9IjIwOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiNkYmVhZmUiPnJlYWRpbmc8L3RleHQ+PHRleHQgeD0iODYwLjgiIHk9IjI0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNhOGMyZGMiPlN0YWdlIDQ8L3RleHQ+PHRleHQgeD0iNTAwIiB5PSIzMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE1IiBmaWxsPSIjYThjMmRjIj5BIHNpbXBsaWZpZWQgbGVhcm5pbmcgbWFwIOKAoiBDb25jZXB0cyBtYXkgaW50ZXJhY3QgcmF0aGVyIHRoYW4gb2NjdXIgaW4gYSBzdHJpY3Qgc2VxdWVuY2UuPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "britannica-literature",
+        "iranica-persian-lit",
+        "mla-style"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "lsa-linguistics",
+      "authors": "Linguistic Society of America",
+      "title": "What is Linguistics?",
+      "type": "Professional educational resource",
+      "publisher": "Linguistic Society of America",
+      "url": "https://www.lsadc.org/what-is-linguistics",
+      "supports": [
+        "language as a system",
+        "linguistic subfields",
+        "language variation",
+        "language and society"
+      ]
+    },
+    {
+      "id": "language-files",
+      "authors": "Department of Linguistics, The Ohio State University",
+      "title": "Language Files: Materials for an Introduction to Language and Linguistics",
+      "type": "University textbook",
+      "publisher": "The Ohio State University Press",
+      "url": "https://ohiostatepress.org/books/titles/9780814258354.html",
+      "supports": [
+        "phonetics",
+        "phonology",
+        "morphology",
+        "syntax",
+        "semantics",
+        "pragmatics"
+      ]
+    },
+    {
+      "id": "ipa-chart",
+      "authors": "International Phonetic Association",
+      "title": "The International Phonetic Alphabet (IPA) Chart",
+      "type": "Reference chart",
+      "publisher": "International Phonetic Association",
+      "url": "https://www.internationalphoneticassociation.org/content/ipa-chart",
+      "supports": [
+        "speech sounds",
+        "phonetic transcription",
+        "articulation",
+        "vowels and consonants"
+      ]
+    },
+    {
+      "id": "purdue-owl",
+      "authors": "Purdue Online Writing Lab",
+      "title": "General Writing",
+      "type": "University writing resource",
+      "publisher": "Purdue University",
+      "url": "https://owl.purdue.edu/owl/general_writing/index.html",
+      "supports": [
+        "academic writing",
+        "paragraphs",
+        "revision",
+        "style",
+        "source use"
+      ]
+    },
+    {
+      "id": "mla-style",
+      "authors": "Modern Language Association",
+      "title": "MLA Style Center",
+      "type": "Academic style guide",
+      "publisher": "Modern Language Association",
+      "url": "https://style.mla.org/",
+      "supports": [
+        "citation",
+        "research writing",
+        "quotations",
+        "documentation"
+      ]
+    },
+    {
+      "id": "nrc-reading",
+      "authors": "National Reading Panel",
+      "year": 2000,
+      "title": "Teaching Children to Read: An Evidence-Based Assessment",
+      "type": "Research report",
+      "publisher": "National Institute of Child Health and Human Development",
+      "url": "https://www.nichd.nih.gov/sites/default/files/publications/pubs/nrp/Documents/report.pdf",
+      "supports": [
+        "reading comprehension",
+        "fluency",
+        "vocabulary",
+        "phonemic awareness",
+        "instructional evidence"
+      ]
+    },
+    {
+      "id": "iranica-persian-lit",
+      "authors": "Encyclopaedia Iranica Foundation",
+      "title": "Persian Literature",
+      "type": "Scholarly encyclopedia",
+      "publisher": "Encyclopaedia Iranica",
+      "url": "https://iranicaonline.org/",
+      "supports": [
+        "Persian literary history",
+        "Persian poetry",
+        "literary genres",
+        "historical context"
+      ]
+    },
+    {
+      "id": "britannica-literature",
+      "authors": "The Editors of Encyclopaedia Britannica",
+      "title": "Literature",
+      "type": "Reference encyclopedia",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/art/literature",
+      "supports": [
+        "literary forms",
+        "world literature",
+        "literary history",
+        "interpretation"
+      ]
+    }
+  ],
+  "editorialNotes": [
+    "این بسته شامل هشت مقاله مطابق شناسه‌های رسمی دسته زبان و ادبیات است.",
+    "هر مقاله دقیقاً ۴۰ واحد محتوایی فارسی و ۴۰ واحد محتوایی انگلیسی دارد.",
+    "مقاله‌های ادبی با توضیح و تحلیل مستقل نوشته شده‌اند و متن طولانیِ دارای حق نشر را بازتولید نمی‌کنند.",
+    "تصاویر مفهومی هر مقاله به‌صورت SVG درون فایل JSON جاسازی شده‌اند و فایل تصویری جداگانه لازم نیست.",
+    "منابع برای مطالعه بیشتر معرفی شده‌اند؛ تفسیرهای ادبی باید با متن و شواهد همان اثر سنجیده شوند."
+  ]
+}

@@ -1,0 +1,1446 @@
+{
+  "schemaVersion": "1.0.0",
+  "packId": "arts-education-v1",
+  "categoryId": "arts-education",
+  "category": {
+    "title": {
+      "fa": "هنر و آموزش",
+      "en": "Arts & Education"
+    },
+    "description": {
+      "fa": "کاوش در عناصر طراحی بصری، نظریه رنگ، ریتم موسیقی، روایت سینمایی، اصول طراحی و روش‌های علمی یادگیری و ارزشیابی.",
+      "en": "An exploration of visual design, color theory, musical rhythm, cinematic storytelling, design principles, and evidence-informed learning and assessment."
+    },
+    "icon": "🎨"
+  },
+  "editorialStandard": {
+    "contentLanguages": [
+      "fa",
+      "en"
+    ],
+    "unitsPerArticlePerLanguage": 40,
+    "articlePurpose": {
+      "fa": "آشنایی میان‌رشته‌ای و ساختن بنیان مفهومی؛ نه جایگزین آموزش تخصصی هنر، موسیقی، فیلم یا علوم تربیتی.",
+      "en": "Interdisciplinary orientation and conceptual foundations; not a substitute for specialist instruction in art, music, film, or education."
+    },
+    "contentPrinciples": [
+      "evidence-informed",
+      "original-paraphrase",
+      "conceptual-accuracy",
+      "limitations-explicit",
+      "bilingual-equivalence"
+    ]
+  },
+  "articles": [
+    {
+      "id": "visual-design-elements",
+      "title": {
+        "fa": "عناصر طراحی بصری",
+        "en": "Elements of Visual Design"
+      },
+      "description": {
+        "fa": "عناصر پایه‌ای تصویر را معرفی می‌کند و نشان می‌دهد خط، شکل، رنگ، بافت، فضا و مقیاس چگونه معنا و سازمان بصری می‌سازند.",
+        "en": "Introduces the basic components of visual composition and explains how line, shape, color, texture, space, and scale create visual meaning and organization."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "نقطه ساده‌ترین نشانه دیداری و محل تمرکز توجه در یک صفحه است.",
+          "خط از حرکت نقطه پدید می‌آید و می‌تواند مسیر، جهت یا مرز را نشان دهد.",
+          "خطوط افقی اغلب حس سکون و امتداد ایجاد می‌کنند، اما برداشت به بافت وابسته است.",
+          "خطوط عمودی می‌توانند بر ارتفاع، استواری یا تأکید بصری دلالت کنند.",
+          "خط مورب معمولاً احساس حرکت و تنش بیشتری ایجاد می‌کند.",
+          "خط پیوسته، شکسته، منحنی یا ضخیم ویژگی‌های بیانی متفاوتی دارد.",
+          "شکل سطحی دوبعدی است که با مرز یا تغییر رنگ قابل تشخیص می‌شود.",
+          "شکل هندسی معمولاً نظم و ساختار قابل پیش‌بینی دارد.",
+          "شکل ارگانیک به فرم‌های طبیعی و نامنظم شباهت دارد.",
+          "فرم سه‌بعدی دارای حجم و رابطه با طول، عرض و عمق است.",
+          "حجم در تصویر دوبعدی با سایه، پرسپکتیو و هم‌پوشانی القا می‌شود.",
+          "رنگ از ویژگی‌های برجسته تصویر است و بر توجه و تداعی اثر می‌گذارد.",
+          "روشنایی یا ارزش رنگ نشان می‌دهد یک رنگ تا چه اندازه روشن یا تیره است.",
+          "بافت کیفیت سطح را نشان می‌دهد؛ ممکن است واقعی یا فقط بصری باشد.",
+          "بافت واقعی با لمس قابل احساس است، اما بافت بصری از راه دید دریافت می‌شود.",
+          "فضای مثبت به بخش‌های اشغال‌شده توسط موضوع یا شکل‌ها اشاره دارد.",
+          "فضای منفی فاصله‌های خالی پیرامون یا میان عناصر است.",
+          "فضای منفی می‌تواند به اندازه خود موضوع در ترکیب‌بندی اهمیت داشته باشد.",
+          "مقیاس اندازه یک عنصر را نسبت به عناصر دیگر یا کل اثر نشان می‌دهد.",
+          "تناسب به رابطه اندازه اجزای یک شیء یا ترکیب اشاره دارد.",
+          "تکرار عناصر مشابه می‌تواند ریتم و وحدت ایجاد کند.",
+          "تفاوت اندازه یا شکل می‌تواند سلسله‌مراتب بصری بسازد.",
+          "کنتراست از تفاوت قابل توجه میان عناصر برای جلب توجه استفاده می‌کند.",
+          "هم‌پوشانی ترتیب فضایی و رابطه جلو و عقب را نشان می‌دهد.",
+          "پرسپکتیو خطی با همگرایی خطوط، عمق فضایی را القا می‌کند.",
+          "پرسپکتیو جوی با تغییر وضوح و کنتراست، فاصله را نشان می‌دهد.",
+          "نقطه کانونی بخشی است که نگاه بیننده ابتدا یا بیشتر به آن جلب می‌شود.",
+          "سلسله‌مراتب بصری مسیر احتمالی نگاه را در اثر سازمان‌دهی می‌کند.",
+          "تراکم اطلاعات باید با هدف ارتباطی و ظرفیت توجه مخاطب هماهنگ باشد.",
+          "ترکیب‌بندی چگونگی قرارگیری و رابطه عناصر در قاب یا صفحه است.",
+          "تعادل بصری می‌تواند متقارن، نامتقارن یا شعاعی باشد.",
+          "تعادل متقارن معمولاً نظم رسمی و تعادل نامتقارن پویایی ایجاد می‌کند.",
+          "ترازکردن عناصر به نظم و پیوند دیداری میان آن‌ها کمک می‌کند.",
+          "شبکه‌بندی ساختاری برای قرارگیری منظم متن و تصویر فراهم می‌کند.",
+          "لبه، قاب و حاشیه بر تمرکز و خوانایی اثر می‌گذارند.",
+          "سادگی بصری به معنی حذف همه جزئیات نیست؛ یعنی حذف عناصر بی‌کارکرد.",
+          "عنصر تزئینی زمانی مفید است که با هدف ارتباطی اثر هماهنگ باشد.",
+          "تفسیر عناصر بصری به فرهنگ، تجربه و زمینه مشاهده وابسته است.",
+          "تحلیل طراحی باید رابطه عناصر را بررسی کند، نه فقط نام‌بردن آن‌ها.",
+          "یک طراحی موفق میان هدف، مخاطب و سازمان بصری تناسب برقرار می‌کند."
+        ],
+        "en": [
+          "A point is the simplest visual mark and can focus attention on a surface.",
+          "A line develops from the movement of a point and can indicate path, direction, or boundary.",
+          "Horizontal lines often suggest stillness or extension, although interpretation depends on context.",
+          "Vertical lines may suggest height, stability, or visual emphasis.",
+          "Diagonal lines commonly create a stronger sense of movement and tension.",
+          "Continuous, broken, curved, and thick lines have different expressive qualities.",
+          "A shape is a two-dimensional area recognized by a boundary or a change in color.",
+          "Geometric shapes usually provide predictable order and structure.",
+          "Organic shapes resemble natural and irregular forms.",
+          "A form is three-dimensional and has relationships among length, width, and depth.",
+          "Volume can be suggested in two-dimensional images through shading, perspective, and overlap.",
+          "Color is a prominent visual property that affects attention and association.",
+          "Value describes how light or dark a color appears.",
+          "Texture communicates the quality of a surface and may be actual or visual.",
+          "Actual texture can be felt by touch, while visual texture is perceived through sight.",
+          "Positive space refers to areas occupied by subjects or forms.",
+          "Negative space refers to empty areas around or between elements.",
+          "Negative space can be as important to composition as the subject itself.",
+          "Scale describes the size of one element relative to others or to the whole work.",
+          "Proportion concerns the size relationships among parts of an object or composition.",
+          "Repeating similar elements can create rhythm and unity.",
+          "Differences in size or shape can establish visual hierarchy.",
+          "Contrast uses noticeable differences among elements to attract attention.",
+          "Overlap communicates spatial order and front-to-back relationships.",
+          "Linear perspective suggests depth through converging lines.",
+          "Atmospheric perspective suggests distance through changes in clarity and contrast.",
+          "A focal point is an area that attracts the viewer’s attention first or most strongly.",
+          "Visual hierarchy organizes the likely path of a viewer’s gaze.",
+          "Information density should match the communication goal and audience attention.",
+          "Composition is the arrangement and relationship of elements within a frame or page.",
+          "Visual balance may be symmetrical, asymmetrical, or radial.",
+          "Symmetrical balance often feels formal, while asymmetrical balance can feel dynamic.",
+          "Alignment supports order and visual relationships among elements.",
+          "A grid provides a structure for arranging text and images consistently.",
+          "Edges, frames, and margins influence focus and readability.",
+          "Visual simplicity does not mean removing all detail; it means removing elements without a purpose.",
+          "A decorative element is useful when it supports the communication goal.",
+          "Visual interpretation depends on culture, experience, and viewing context.",
+          "Design analysis should examine relationships among elements, not merely name them.",
+          "Effective design aligns purpose, audience, and visual organization."
+        ]
+      },
+      "example": {
+        "fa": "در یک پوستر آموزشی، تیتر با اندازه بزرگ، تصویر اصلی در مرکز و فضای خالی پیرامون آن قرار می‌گیرد. تفاوت اندازه و کنتراست، مسیر نگاه را از عنوان به پیام و سپس اطلاعات تکمیلی هدایت می‌کند.",
+        "en": "In an educational poster, a large headline, a central image, and surrounding negative space establish a clear composition. Differences in scale and contrast guide the viewer from the title to the message and supporting details."
+      },
+      "learningObjectives": {
+        "fa": [
+          "عناصر اصلی طراحی بصری را نام ببر و کارکرد هرکدام را توضیح بده.",
+          "فضای مثبت و منفی را در یک ترکیب‌بندی تشخیص بده.",
+          "نقش کنتراست، مقیاس و سلسله‌مراتب را تحلیل کن.",
+          "تعادل متقارن و نامتقارن را مقایسه کن.",
+          "یک ترکیب‌بندی ساده متناسب با مخاطب طراحی کن."
+        ],
+        "en": [
+          "Identify the main elements of visual design and explain their functions.",
+          "Distinguish positive and negative space in a composition.",
+          "Analyze the roles of contrast, scale, and hierarchy.",
+          "Compare symmetrical and asymmetrical balance.",
+          "Create a simple composition suited to an audience."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "فضای منفی چه نقشی در خوانایی دارد؟",
+          "چگونه می‌توان در یک تصویر دوبعدی حجم را القا کرد؟",
+          "تفاوت تعادل متقارن و نامتقارن چیست؟",
+          "چرا نام‌بردن عناصر برای تحلیل طراحی کافی نیست؟"
+        ],
+        "en": [
+          "How does negative space contribute to readability?",
+          "How can a two-dimensional image suggest volume?",
+          "How do symmetrical and asymmetrical balance differ?",
+          "Why is merely naming design elements insufficient for analysis?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی آموزشی: عناصر طراحی بصری",
+          "en": "Concept map: Elements of Visual Design"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی چهارمرحله‌ای درباره عناصر طراحی بصری.",
+          "en": "A four-part conceptual diagram about Elements of Visual Design."
+        },
+        "caption": {
+          "fa": "این نمودار برای سازمان‌دهی مفاهیم کلیدی است و همه جزئیات مقاله را نمایش نمی‌دهد.",
+          "en": "This diagram organizes key concepts and does not display every detail discussed in the article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM2MCIgdmlld0JveD0iMCAwIDEwMDAgMzYwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzNjAiIHJ4PSIyOCIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwMCIgeT0iNTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5FbGVtZW50cyBvZiBWaXN1YWwgRGVzaWduPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjExNiIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjE1MCIgcng9IjE4IiBmaWxsPSIjMTAyNzQ0IiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjEzOS4yIiB5PSIxNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5MaW5lIGFuZCBzaGFwZTwvdGV4dD48dGV4dCB4PSIxMzkuMiIgeT0iMjQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2E4YzJkYyI+U3RhZ2UgMTwvdGV4dD48cGF0aCBkPSJNIDI1NC41IDE5MSBoIDEwIG0gLTcgLTcgbCA3IDcgLTcgNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjI2OC41IiB5PSIxMTYiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxNTAiIHJ4PSIxOCIgZmlsbD0iIzEwMjc0NCIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIzNzkuOCIgeT0iMTc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+Q29sb3IgYW5kIHRleHR1cmU8L3RleHQ+PHRleHQgeD0iMzc5LjgiIHk9IjI0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNhOGMyZGMiPlN0YWdlIDI8L3RleHQ+PHBhdGggZD0iTSA0OTUuMCAxOTEgaCAxMCBtIC03IC03IGwgNyA3IC03IDciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI1MDkuMCIgeT0iMTE2IiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTUwIiByeD0iMTgiIGZpbGw9IiMxMDI3NDQiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNjIwLjIiIHk9IjE3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPlNwYWNlIGFuZCBzY2FsZTwvdGV4dD48dGV4dCB4PSI2MjAuMiIgeT0iMjQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2E4YzJkYyI+U3RhZ2UgMzwvdGV4dD48cGF0aCBkPSJNIDczNS41IDE5MSBoIDEwIG0gLTcgLTcgbCA3IDcgLTcgNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc0OS41IiB5PSIxMTYiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxNTAiIHJ4PSIxOCIgZmlsbD0iIzEwMjc0NCIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI4NjAuOCIgeT0iMTc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+Q29tcG9zaXRpb248L3RleHQ+PHRleHQgeD0iODYwLjgiIHk9IjI0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNhOGMyZGMiPlN0YWdlIDQ8L3RleHQ+PHRleHQgeD0iNTAwIiB5PSIzMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE1IiBmaWxsPSIjYThjMmRjIj5BIHNpbXBsaWZpZWQgbGVhcm5pbmcgbWFwIOKAoiBDb25jZXB0cyBtYXkgaW50ZXJhY3QgcmF0aGVyIHRoYW4gb2NjdXIgaW4gYSBzdHJpY3Qgc2VxdWVuY2UuPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-psychology",
+        "wcag",
+        "nng-heuristics"
+      ]
+    },
+    {
+      "id": "color-theory",
+      "title": {
+        "fa": "نظریه رنگ",
+        "en": "Color Theory"
+      },
+      "description": {
+        "fa": "ویژگی‌های رنگ، روابط چرخه رنگ، ترکیب رنگ، کنتراست و نقش زمینه و دسترس‌پذیری را توضیح می‌دهد.",
+        "en": "Explains color properties, color-wheel relationships, color mixing, contrast, context, and accessibility."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "رنگ تجربه‌ای دیداری است که از تعامل نور، سطح، دستگاه بینایی و مغز شکل می‌گیرد.",
+          "رنگدانه‌ها بخشی از نور را جذب و بخشی را بازتاب می‌کنند.",
+          "در نمایشگرها نورهای رنگی با ترکیب افزایشی به هم می‌پیوندند.",
+          "در رنگ‌دانه‌ها ترکیب معمولاً از نوع کاهشی است و جذب نور اهمیت دارد.",
+          "فام نام خانواده رنگی مانند قرمز، آبی یا سبز است.",
+          "ارزش رنگ میزان روشن یا تیره‌بودن آن را نشان می‌دهد.",
+          "اشباع به خلوص یا شدت نسبی فام اشاره دارد.",
+          "چرخه رنگ ابزاری برای سازمان‌دهی رابطه میان فام‌هاست.",
+          "رنگ‌های اصلی در یک مدل رنگی مشخص تعریف می‌شوند و در همه مدل‌ها یکسان نیستند.",
+          "رنگ‌های ثانویه از ترکیب رنگ‌های اصلی همان مدل به دست می‌آیند.",
+          "رنگ‌های مکمل در چرخه رنگ روبه‌روی یکدیگر قرار می‌گیرند.",
+          "کنارهم‌قرارگرفتن رنگ‌های مکمل می‌تواند کنتراست زیادی ایجاد کند.",
+          "رنگ‌های هم‌جوار در چرخه رنگ معمولاً هماهنگی بصری آرام‌تری می‌سازند.",
+          "ترکیب سه‌گانه از سه فام با فاصله تقریباً برابر در چرخه استفاده می‌کند.",
+          "طرح تک‌رنگ از تغییرات ارزش و اشباع یک فام بهره می‌گیرد.",
+          "رنگ گرم و سرد توصیف‌هایی نسبی برای تجربه بصری رنگ‌ها هستند.",
+          "زمینه می‌تواند برداشت ما از یک رنگ را تغییر دهد.",
+          "یک رنگ یکسان روی دو زمینه متفاوت ممکن است متفاوت به نظر برسد.",
+          "کنتراست هم‌زمان زمانی رخ می‌دهد که رنگ‌های مجاور بر ادراک یکدیگر اثر بگذارند.",
+          "تضاد روشنایی برای خوانایی متن و نشانه‌ها اهمیت دارد.",
+          "کنتراست کافی میان متن و پس‌زمینه به افراد بیشتری امکان خواندن می‌دهد.",
+          "اطلاعات مهم نباید فقط با رنگ منتقل شوند.",
+          "استفاده از نماد، برچسب یا شکل در کنار رنگ دسترس‌پذیری را افزایش می‌دهد.",
+          "کوررنگی یک وضعیت یکسان و واحد نیست و انواع متفاوتی دارد.",
+          "برخی افراد در تشخیص جفت‌های خاص رنگی دشواری بیشتری دارند.",
+          "رنگ در فرهنگ‌های مختلف ممکن است تداعی‌های متفاوتی داشته باشد.",
+          "هیچ معنی نمادین جهانی و ثابتی برای همه رنگ‌ها وجود ندارد.",
+          "انتخاب پالت باید با مخاطب، رسانه و هدف ارتباطی هماهنگ باشد.",
+          "نور محیط می‌تواند ظاهر رنگ چاپی یا نمایشگر را تغییر دهد.",
+          "کالیبراسیون نمایشگر به نزدیک‌ترشدن نمایش رنگ به مرجع کمک می‌کند.",
+          "چاپ و نمایشگر از فضاهای رنگی متفاوتی استفاده می‌کنند.",
+          "رنگ سازمانی باید در کنار خوانایی و دسترس‌پذیری ارزیابی شود.",
+          "تعداد زیاد رنگ‌های برجسته می‌تواند رقابت بصری و آشفتگی ایجاد کند.",
+          "پالت محدود معمولاً به ایجاد وحدت کمک می‌کند.",
+          "رنگ تأکیدی برای برجسته‌کردن عنصر مهم استفاده می‌شود.",
+          "تغییر ارزش رنگ می‌تواند سلسله‌مراتب را بدون تغییر فام ایجاد کند.",
+          "آزمون رنگ در اندازه و زمینه واقعی از اتکای صرف به صفحه انتخاب رنگ بهتر است.",
+          "در طراحی داده‌نما، رنگ باید دسته‌ها را روشن و مقایسه را دقیق کند.",
+          "نقشه‌های رنگی پیوسته و گسسته برای انواع داده متفاوت مناسب‌اند.",
+          "نظریه رنگ مجموعه‌ای از ابزارهای تصمیم‌گیری است، نه فرمول قطعی زیبایی. طراحی رنگ موفق میان ادراک، معنا، خوانایی و زمینه تعادل ایجاد می‌کند."
+        ],
+        "en": [
+          "Color is a visual experience created through interactions among light, surfaces, the visual system, and the brain.",
+          "Pigments absorb some wavelengths of light and reflect others.",
+          "Colored lights combine through an additive process in displays.",
+          "Pigments generally mix subtractively, making light absorption important.",
+          "Hue identifies a color family such as red, blue, or green.",
+          "Value describes how light or dark a color appears.",
+          "Saturation refers to the relative purity or intensity of a hue.",
+          "A color wheel is a tool for organizing relationships among hues.",
+          "Primary colors are defined within a particular color model and are not identical in every model.",
+          "Secondary colors are produced by combining primary colors within the same model.",
+          "Complementary colors are positioned opposite one another on a color wheel.",
+          "Placing complementary colors together can create strong contrast.",
+          "Adjacent hues on the color wheel often create calmer visual harmony.",
+          "A triadic scheme uses three hues spaced approximately evenly around the wheel.",
+          "A monochromatic scheme uses variations in the value and saturation of one hue.",
+          "Warm and cool are relative descriptions of color experience.",
+          "Surrounding colors can change how a color is perceived.",
+          "The same color may appear different on two different backgrounds.",
+          "Simultaneous contrast occurs when neighboring colors influence one another’s appearance.",
+          "Lightness contrast is important for readable text and symbols.",
+          "Sufficient contrast between text and background allows more people to read content.",
+          "Important information should not be communicated through color alone.",
+          "Using symbols, labels, or shapes alongside color improves accessibility.",
+          "Color vision deficiency is not one single condition and has several forms.",
+          "Some people have greater difficulty distinguishing particular color pairs.",
+          "Colors may carry different associations across cultures.",
+          "No symbolic meaning of color is universal and fixed for everyone.",
+          "Palette selection should fit the audience, medium, and communication goal.",
+          "Ambient light can change the appearance of printed and displayed colors.",
+          "Display calibration helps bring screen color closer to a reference.",
+          "Print and digital displays use different color spaces.",
+          "Brand colors should be assessed alongside readability and accessibility.",
+          "Too many competing accent colors can create visual noise.",
+          "A limited palette often supports unity.",
+          "An accent color can highlight an important element.",
+          "Changing color value can establish hierarchy without changing hue.",
+          "Testing colors at their actual size and context is better than relying only on a picker.",
+          "In data visualization, color should clarify categories and support accurate comparison.",
+          "Sequential and categorical palettes are suited to different types of data.",
+          "Color theory is a set of decision-making tools, not a fixed formula for beauty. Successful color design balances perception, meaning, readability, and context."
+        ]
+      },
+      "example": {
+        "fa": "برای طراحی نمودار آموزشی، طراح از یک رنگ برای عنوان‌ها، رنگی متفاوت برای داده‌های مهم و پس‌زمینه‌ای با کنتراست کافی استفاده می‌کند. او شکل یا برچسب را نیز اضافه می‌کند تا معنا فقط به تشخیص رنگ وابسته نباشد.",
+        "en": "For an educational chart, a designer uses one color for headings, another for important data, and a background with sufficient contrast. Shapes or labels are also added so meaning does not depend on color recognition alone."
+      },
+      "learningObjectives": {
+        "fa": [
+          "فام، ارزش و اشباع را از هم متمایز کن.",
+          "ترکیب افزایشی و کاهشی رنگ را مقایسه کن.",
+          "طرح‌های مکمل، هم‌جوار و تک‌رنگ را تشخیص بده.",
+          "اهمیت کنتراست و دسترس‌پذیری را در انتخاب رنگ توضیح بده.",
+          "یک پالت رنگ متناسب با هدف طراحی انتخاب کن."
+        ],
+        "en": [
+          "Distinguish hue, value, and saturation.",
+          "Compare additive and subtractive color mixing.",
+          "Identify complementary, analogous, and monochromatic schemes.",
+          "Explain the importance of contrast and accessibility in color selection.",
+          "Choose a palette suited to a design goal."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "فام چه تفاوتی با ارزش رنگ دارد؟",
+          "چرا نباید اطلاعات فقط با رنگ منتقل شود؟",
+          "رنگ‌های مکمل در چرخه رنگ چه رابطه‌ای دارند؟",
+          "زمینه چگونه برداشت ما از رنگ را تغییر می‌دهد؟"
+        ],
+        "en": [
+          "How does hue differ from color value?",
+          "Why should information not be conveyed by color alone?",
+          "What relationship do complementary colors have on the wheel?",
+          "How can context change color perception?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی آموزشی: نظریه رنگ",
+          "en": "Concept map: Color Theory"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی چهارمرحله‌ای درباره نظریه رنگ.",
+          "en": "A four-part conceptual diagram about Color Theory."
+        },
+        "caption": {
+          "fa": "این نمودار برای سازمان‌دهی مفاهیم کلیدی است و همه جزئیات مقاله را نمایش نمی‌دهد.",
+          "en": "This diagram organizes key concepts and does not display every detail discussed in the article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM2MCIgdmlld0JveD0iMCAwIDEwMDAgMzYwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzNjAiIHJ4PSIyOCIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwMCIgeT0iNTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5Db2xvciBUaGVvcnk8L3RleHQ+PHJlY3QgeD0iMjguMCIgeT0iMTE2IiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTUwIiByeD0iMTgiIGZpbGw9IiMxMDI3NDQiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMTM5LjIiIHk9IjE3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkh1ZSwgdmFsdWUsPC90ZXh0Pjx0ZXh0IHg9IjEzOS4yIiB5PSIyMDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE3IiBmaWxsPSIjZGJlYWZlIj5zYXR1cmF0aW9uPC90ZXh0Pjx0ZXh0IHg9IjEzOS4yIiB5PSIyNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjYThjMmRjIj5TdGFnZSAxPC90ZXh0PjxwYXRoIGQ9Ik0gMjU0LjUgMTkxIGggMTAgbSAtNyAtNyBsIDcgNyAtNyA3IiBmaWxsPSJub25lIiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjY4LjUiIHk9IjExNiIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjE1MCIgcng9IjE4IiBmaWxsPSIjMTAyNzQ0IiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjM3OS44IiB5PSIxNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5Db2xvciB3aGVlbDwvdGV4dD48dGV4dCB4PSIzNzkuOCIgeT0iMjQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2E4YzJkYyI+U3RhZ2UgMjwvdGV4dD48cGF0aCBkPSJNIDQ5NS4wIDE5MSBoIDEwIG0gLTcgLTcgbCA3IDcgLTcgNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjUwOS4wIiB5PSIxMTYiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxNTAiIHJ4PSIxOCIgZmlsbD0iIzEwMjc0NCIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI2MjAuMiIgeT0iMTc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+Q29udHJhc3Q8L3RleHQ+PHRleHQgeD0iNjIwLjIiIHk9IjI0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNhOGMyZGMiPlN0YWdlIDM8L3RleHQ+PHBhdGggZD0iTSA3MzUuNSAxOTEgaCAxMCBtIC03IC03IGwgNyA3IC03IDciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI3NDkuNSIgeT0iMTE2IiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTUwIiByeD0iMTgiIGZpbGw9IiMxMDI3NDQiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iODYwLjgiIHk9IjE3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkFjY2Vzc2libGUgcGFsZXR0ZTwvdGV4dD48dGV4dCB4PSI4NjAuOCIgeT0iMjQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2E4YzJkYyI+U3RhZ2UgNDwvdGV4dD48dGV4dCB4PSI1MDAiIHk9IjMyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTUiIGZpbGw9IiNhOGMyZGMiPkEgc2ltcGxpZmllZCBsZWFybmluZyBtYXAg4oCiIENvbmNlcHRzIG1heSBpbnRlcmFjdCByYXRoZXIgdGhhbiBvY2N1ciBpbiBhIHN0cmljdCBzZXF1ZW5jZS48L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "interaction-of-color",
+        "wcag",
+        "openstax-psychology"
+      ]
+    },
+    {
+      "id": "music-rhythm",
+      "title": {
+        "fa": "موسیقی و ریتم",
+        "en": "Music and Rhythm"
+      },
+      "description": {
+        "fa": "ریتم را در ارتباط با ضرب، زمان‌بندی، میزان، تقسیمات، تأکید، سکوت و سازمان موسیقایی بررسی می‌کند.",
+        "en": "Examines rhythm in relation to beat, timing, meter, subdivisions, accents, rests, and musical organization."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "موسیقی سازمان‌دهی صدا و سکوت در زمان است و عناصر گوناگونی دارد.",
+          "ریتم به الگوی زمانی رخدادهای صوتی و سکوت اشاره می‌کند.",
+          "ضرب تپش منظم یا چارچوب زمانی است که شنونده می‌تواند آن را دنبال کند.",
+          "تمپو سرعت کلی ضرب‌ها را نشان می‌دهد.",
+          "تمپو را می‌توان با تعداد ضرب در دقیقه اندازه‌گیری کرد.",
+          "میزان‌بندی ضرب‌ها را در گروه‌های منظم سازمان می‌دهد.",
+          "کسر میزان تعداد ضرب‌ها و نوع واحد ضرب را مشخص می‌کند.",
+          "ضرب قوی و ضعیف در ایجاد حس گروه‌بندی نقش دارند.",
+          "تقسیم ضرب به واحدهای کوچک‌تر امکان ساخت الگوهای متنوع را فراهم می‌کند.",
+          "نت‌ها مدت نسبی صدا را در نظام نت‌نویسی نشان می‌دهند.",
+          "سکوت نشان می‌دهد در مدت مشخصی صدای نت‌نویسی‌شده اجرا نمی‌شود.",
+          "الگوی ریتم از ترتیب و مدت نت‌ها و سکوت‌ها ساخته می‌شود.",
+          "سنکوپ زمانی رخ می‌دهد که تأکید به جایگاه غیرمنتظره یا ضعیف منتقل شود.",
+          "تأکید می‌تواند با شدت، طول، زیر و بمی یا تغییر بافت ایجاد شود.",
+          "گروه‌بندی ریتمی به شنونده کمک می‌کند الگوها را پیش‌بینی کند.",
+          "متر موسیقایی الگوی ادراکی ضرب‌های قوی و ضعیف است.",
+          "میزان‌های دوتایی، سه‌تایی و چهارتایی الگوهای رایجی از گروه‌بندی ضرب هستند.",
+          "میزان‌های مرکب ضرب را به تقسیمات سه‌تایی سازمان می‌دهند.",
+          "میزان‌های ساده معمولاً ضرب را به دو بخش برابر تقسیم می‌کنند.",
+          "ریتم آزاد ممکن است از ضرب منظم و میزان‌بندی ثابت پیروی نکند.",
+          "ریتم در موسیقی فرهنگ‌های مختلف ساختارها و کارکردهای متنوع دارد.",
+          "الگوهای طبل‌نوازی می‌توانند زمان‌بندی گروهی و پاسخ‌گویی موسیقایی را سازمان دهند.",
+          "چندریتمی به هم‌زمانی دو یا چند الگوی ریتمی متفاوت گفته می‌شود.",
+          "گروو به حس حرکت و پیوستگی ریتم در اجرای موسیقی اشاره دارد.",
+          "نوسان اندک در زمان‌بندی اجرا می‌تواند بیان موسیقایی ایجاد کند.",
+          "تطابق دقیق با مترونوم برای همه سبک‌های موسیقی هدف نهایی نیست.",
+          "ملودی توالی سازمان‌یافته‌ای از زیر و بمی‌هاست که با ریتم پیوند دارد.",
+          "هارمونی از هم‌زمانی یا توالی آکوردها و روابط زیروبمی شکل می‌گیرد.",
+          "فرم موسیقی سازمان کلی بخش‌ها و بازگشت ایده‌ها را نشان می‌دهد.",
+          "عبارت موسیقایی واحدی قابل تشخیص از حرکت ملودیک و ریتمیک است.",
+          "تکرار می‌تواند الگوی شنیداری را تثبیت و انتظار ایجاد کند.",
+          "تغییر یک الگوی آشنا می‌تواند تنش یا تازگی ایجاد کند.",
+          "نت‌نویسی راهی برای ثبت و انتقال بخشی از اطلاعات موسیقایی است.",
+          "اجرای ریتم با دست‌زدن یا گفتن هجاها می‌تواند فهم زمان‌بندی را تقویت کند.",
+          "شنیدن فعال شامل توجه به ضرب، تأکید، سکوت و تکرار است.",
+          "ضبط اجرا امکان بازبینی زمان‌بندی و دقت ریتم را فراهم می‌کند.",
+          "تمرین آهسته می‌تواند دقت حرکتی را پیش از افزایش سرعت تقویت کند.",
+          "سرعت مناسب تمرین باید چالش‌برانگیز اما قابل کنترل باشد.",
+          "تحلیل ریتم باید هم نمادهای نوشتاری و هم صدای واقعی را در نظر بگیرد.",
+          "شناخت ریتم به شنیدن دقیق‌تر و اجرای آگاهانه‌تر موسیقی کمک می‌کند."
+        ],
+        "en": [
+          "Music is the organization of sound and silence in time and contains several elements.",
+          "Rhythm refers to the temporal pattern of sound events and silences.",
+          "A beat is a regular pulse or time framework that listeners can follow.",
+          "Tempo indicates the overall speed of the beats.",
+          "Tempo can be measured in beats per minute.",
+          "Meter organizes beats into recurring groups.",
+          "A time signature identifies the number of beats and the type of beat unit.",
+          "Strong and weak beats contribute to grouping.",
+          "Subdividing a beat creates smaller units for varied rhythmic patterns.",
+          "Note values represent relative sound durations in musical notation.",
+          "A rest indicates that no notated note is sounded for a specified duration.",
+          "A rhythmic pattern is formed by the order and duration of notes and rests.",
+          "Syncopation shifts emphasis toward an unexpected or weaker position.",
+          "Accent can be created through intensity, duration, pitch, or a change in texture.",
+          "Rhythmic grouping helps listeners predict patterns.",
+          "Musical meter is the perceived pattern of strong and weak beats.",
+          "Duple, triple, and quadruple meters are common beat groupings.",
+          "Compound meter organizes beats into groups of three subdivisions.",
+          "Simple meter commonly divides each beat into two equal parts.",
+          "Free rhythm may not follow a regular beat or fixed meter.",
+          "Rhythm has diverse structures and functions across musical cultures.",
+          "Drumming patterns can organize group timing and musical call-and-response.",
+          "Polyrhythm is the simultaneous use of two or more different rhythmic patterns.",
+          "Groove refers to the sense of rhythmic movement and continuity in performance.",
+          "Small timing variations can contribute to musical expression.",
+          "Exact alignment with a metronome is not the ultimate goal in every musical style.",
+          "Melody is an organized sequence of pitches connected with rhythm.",
+          "Harmony develops through simultaneous or successive chords and pitch relationships.",
+          "Musical form describes the overall organization of sections and returning ideas.",
+          "A musical phrase is a recognizable unit of melodic and rhythmic movement.",
+          "Repetition can stabilize an auditory pattern and create expectation.",
+          "Changing a familiar pattern can create tension or novelty.",
+          "Notation provides a way to record and communicate some musical information.",
+          "Performing rhythms by clapping or speaking syllables can improve timing awareness.",
+          "Active listening involves attention to beat, accent, silence, and repetition.",
+          "Recording a performance allows review of timing and rhythmic accuracy.",
+          "Slow practice can build motor accuracy before speed increases.",
+          "A useful practice tempo should be challenging but manageable.",
+          "Rhythm analysis should consider both written symbols and actual sound.",
+          "Understanding rhythm supports more attentive listening and more deliberate performance."
+        ]
+      },
+      "example": {
+        "fa": "نوازنده ابتدا ریتم یک قطعه را با دست‌زدن به ضرب ثابت دنبال می‌کند، سپس تقسیمات ریزتر و محل تأکیدها را جداگانه تمرین می‌کند و در پایان الگو را همراه موسیقی اجرا می‌کند.",
+        "en": "A musician first follows a piece by clapping its steady beat, then practices smaller subdivisions and accents separately, and finally performs the pattern with the music."
+      },
+      "learningObjectives": {
+        "fa": [
+          "ضرب، تمپو و میزان‌بندی را تعریف کن.",
+          "نت، سکوت، تقسیم ضرب و سنکوپ را تشخیص بده.",
+          "میزان ساده و مرکب را مقایسه کن.",
+          "رابطه ریتم با ملودی، هارمونی و فرم را توضیح بده.",
+          "یک الگوی ریتمیک را بشنو، ثبت و اجرا کن."
+        ],
+        "en": [
+          "Define beat, tempo, and meter.",
+          "Identify notes, rests, subdivisions, and syncopation.",
+          "Compare simple and compound meter.",
+          "Explain the relationship of rhythm to melody, harmony, and form.",
+          "Listen to, notate, and perform a rhythmic pattern."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "سنکوپ چه تغییری در تأکید ریتم ایجاد می‌کند؟",
+          "تفاوت تمپو و میزان‌بندی چیست؟",
+          "چندریتمی به چه معناست؟",
+          "چرا تمرین آهسته می‌تواند اجرای سریع‌تر را بهبود دهد؟"
+        ],
+        "en": [
+          "How does syncopation change rhythmic emphasis?",
+          "How do tempo and meter differ?",
+          "What does polyrhythm mean?",
+          "Why can slow practice improve faster performance?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی آموزشی: موسیقی و ریتم",
+          "en": "Concept map: Music and Rhythm"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی چهارمرحله‌ای درباره موسیقی و ریتم.",
+          "en": "A four-part conceptual diagram about Music and Rhythm."
+        },
+        "caption": {
+          "fa": "این نمودار برای سازمان‌دهی مفاهیم کلیدی است و همه جزئیات مقاله را نمایش نمی‌دهد.",
+          "en": "This diagram organizes key concepts and does not display every detail discussed in the article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM2MCIgdmlld0JveD0iMCAwIDEwMDAgMzYwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzNjAiIHJ4PSIyOCIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwMCIgeT0iNTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5NdXNpYyBhbmQgUmh5dGhtPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjExNiIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjE1MCIgcng9IjE4IiBmaWxsPSIjMTAyNzQ0IiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjEzOS4yIiB5PSIxNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5QdWxzZTwvdGV4dD48dGV4dCB4PSIxMzkuMiIgeT0iMjQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2E4YzJkYyI+U3RhZ2UgMTwvdGV4dD48cGF0aCBkPSJNIDI1NC41IDE5MSBoIDEwIG0gLTcgLTcgbCA3IDcgLTcgNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjI2OC41IiB5PSIxMTYiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxNTAiIHJ4PSIxOCIgZmlsbD0iIzEwMjc0NCIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIzNzkuOCIgeT0iMTc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+U3ViZGl2aXNpb248L3RleHQ+PHRleHQgeD0iMzc5LjgiIHk9IjI0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNhOGMyZGMiPlN0YWdlIDI8L3RleHQ+PHBhdGggZD0iTSA0OTUuMCAxOTEgaCAxMCBtIC03IC03IGwgNyA3IC03IDciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI1MDkuMCIgeT0iMTE2IiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTUwIiByeD0iMTgiIGZpbGw9IiMxMDI3NDQiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNjIwLjIiIHk9IjE3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkFjY2VudCBhbmQ8L3RleHQ+PHRleHQgeD0iNjIwLjIiIHk9IjIwOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiNkYmVhZmUiPnN5bmNvcGF0aW9uPC90ZXh0Pjx0ZXh0IHg9IjYyMC4yIiB5PSIyNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjYThjMmRjIj5TdGFnZSAzPC90ZXh0PjxwYXRoIGQ9Ik0gNzM1LjUgMTkxIGggMTAgbSAtNyAtNyBsIDcgNyAtNyA3IiBmaWxsPSJub25lIiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzQ5LjUiIHk9IjExNiIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjE1MCIgcng9IjE4IiBmaWxsPSIjMTAyNzQ0IiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9Ijg2MC44IiB5PSIxNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5NdXNpY2FsIHBocmFzZTwvdGV4dD48dGV4dCB4PSI4NjAuOCIgeT0iMjQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2E4YzJkYyI+U3RhZ2UgNDwvdGV4dD48dGV4dCB4PSI1MDAiIHk9IjMyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTUiIGZpbGw9IiNhOGMyZGMiPkEgc2ltcGxpZmllZCBsZWFybmluZyBtYXAg4oCiIENvbmNlcHRzIG1heSBpbnRlcmFjdCByYXRoZXIgdGhhbiBvY2N1ciBpbiBhIHN0cmljdCBzZXF1ZW5jZS48L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "music-theory-21c",
+        "britannica-music"
+      ]
+    },
+    {
+      "id": "film-storytelling",
+      "title": {
+        "fa": "سینما چگونه داستان می‌گوید؟",
+        "en": "How Film Tells Stories"
+      },
+      "description": {
+        "fa": "زبان سینما را از راه روایت، میزانسن، قاب‌بندی، حرکت دوربین، تدوین، صدا و زاویه دید معرفی می‌کند.",
+        "en": "Introduces cinematic storytelling through narrative, mise-en-scène, framing, camera movement, editing, sound, and point of view."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "فیلم با تصویر متحرک و صدا تجربه‌ای زمانی و دیداری برای مخاطب می‌سازد.",
+          "داستان مجموعه رویدادهایی است که در جهان روایت رخ می‌دهند.",
+          "پیرنگ چگونگی انتخاب و سازمان‌دهی رویدادها در اثر است.",
+          "پیرنگ می‌تواند همه رخدادهای داستان را به ترتیب زمانی نمایش ندهد.",
+          "شخصیت با هدف، ویژگی، تصمیم و تغییر خود در روایت نقش می‌گیرد.",
+          "تعارض مانعی است که مسیر هدف شخصیت را دشوار می‌کند.",
+          "ساختار روایی می‌تواند آغاز، گسترش، نقطه اوج و فرجام داشته باشد.",
+          "این الگو یک ابزار تحلیلی است و همه فیلم‌ها دقیقاً از آن پیروی نمی‌کنند.",
+          "صحنه واحدی از روایت است که در زمان و مکان نسبتاً مشخصی رخ می‌دهد.",
+          "سکانس مجموعه‌ای از صحنه‌های مرتبط است که یک بخش بزرگ‌تر روایت را شکل می‌دهد.",
+          "میزانسن به سازمان‌دهی عناصر مقابل دوربین در فضای صحنه اشاره دارد.",
+          "عناصر میزانسن شامل بازیگر، نور، دکور، لباس، اشیا و جایگاه آن‌هاست.",
+          "قاب‌بندی تعیین می‌کند چه چیزی در محدوده تصویر دیده شود.",
+          "اندازه نما بر میزان نزدیکی مخاطب به سوژه اثر می‌گذارد.",
+          "نمای باز محیط و رابطه شخصیت با فضا را نشان می‌دهد.",
+          "نمای نزدیک جزئیات چهره یا شیء را برجسته می‌کند.",
+          "زاویه دوربین می‌تواند برداشت مخاطب از قدرت یا موقعیت شخصیت را تغییر دهد.",
+          "حرکت دوربین ممکن است اطلاعات تازه آشکار کند یا حس همراهی ایجاد کند.",
+          "نورپردازی بر وضوح، فضا و توجه بصری اثر می‌گذارد.",
+          "رنگ در طراحی صحنه و لباس می‌تواند به وحدت یا تقابل معنایی کمک کند.",
+          "تدوین ترتیب و مدت نماها را برای ساخت روایت تنظیم می‌کند.",
+          "برش پیوسته می‌کوشد ارتباط فضایی و زمانی نماها را قابل دنبال‌کردن نگه دارد.",
+          "مونتاژ از کنارهم‌گذاری نماها معنایی تازه یا رابطه‌ای فکری می‌سازد.",
+          "ریتم تدوین به طول نماها و سرعت تغییر تصویر وابسته است.",
+          "تدوین سریع الزاماً به معنای هیجان بیشتر نیست و به زمینه بستگی دارد.",
+          "صدای درون‌داستانی از جهان روایت می‌آید و شخصیت‌ها ممکن است آن را بشنوند.",
+          "صدای برون‌داستانی مانند موسیقی زمینه ممکن است فقط برای مخاطب باشد.",
+          "سکوت نیز می‌تواند کارکرد روایی و عاطفی داشته باشد.",
+          "گفت‌وگو اطلاعات، رابطه شخصیت‌ها و تعارض را آشکار می‌کند.",
+          "صدای محیط به باورپذیری جهان داستان کمک می‌کند.",
+          "راوی و زاویه دید تعیین می‌کنند مخاطب چه میزان اطلاعات دریافت کند.",
+          "اطلاعات محدود می‌تواند تعلیق یا ابهام ایجاد کند.",
+          "پیش‌آگاهی نشانه‌ای است که به رخداد بعدی اشاره می‌کند.",
+          "نماد یا موتیف تکرارشونده می‌تواند مضمون را در بخش‌های مختلف پیوند دهد.",
+          "مضمون پرسشی یا ایده مرکزی است که اثر آن را کاوش می‌کند.",
+          "ژانر مجموعه‌ای از انتظارها و قراردادهای روایی و سبکی ایجاد می‌کند.",
+          "فیلم مستند نیز انتخاب، قاب‌بندی و سازمان‌دهی روایی دارد.",
+          "تحلیل فیلم باید از مشاهده عناصر به تفسیر کارکرد آن‌ها حرکت کند.",
+          "یک نما به‌تنهایی معنای ثابت ندارد و در رابطه با نماهای دیگر فهمیده می‌شود.",
+          "سواد سینمایی به مخاطب کمک می‌کند ساخت معنا و انتخاب‌های سازندگان را ارزیابی کند."
+        ],
+        "en": [
+          "Film uses moving images and sound to create a temporal and visual experience for an audience.",
+          "Story refers to the events that occur in the world of a narrative.",
+          "Plot is the selection and arrangement of events in a work.",
+          "A plot does not always present every story event in chronological order.",
+          "A character contributes through goals, traits, decisions, and change.",
+          "Conflict is an obstacle that makes a character’s goal difficult to achieve.",
+          "Narrative structure may include an opening, development, climax, and resolution.",
+          "This pattern is an analytical tool, and not every film follows it exactly.",
+          "A scene is a narrative unit occurring in a relatively specific time and place.",
+          "A sequence is a group of related scenes forming a larger narrative section.",
+          "Mise-en-scène concerns the arrangement of elements before the camera.",
+          "Mise-en-scène includes performers, lighting, sets, costumes, objects, and their placement.",
+          "Framing determines what is visible within the image boundaries.",
+          "Shot scale affects how close the audience feels to a subject.",
+          "A wide shot shows the environment and a character’s relation to space.",
+          "A close-up emphasizes details of a face or object.",
+          "Camera angle can change the audience’s impression of a character’s power or position.",
+          "Camera movement may reveal new information or create a sense of accompaniment.",
+          "Lighting affects clarity, atmosphere, and visual attention.",
+          "Color in sets and costumes can support unity or meaningful contrast.",
+          "Editing arranges the order and duration of shots to construct a narrative.",
+          "Continuity editing tries to keep spatial and temporal relations understandable.",
+          "Montage creates a new meaning or intellectual relation through the juxtaposition of shots.",
+          "Editing rhythm depends on shot length and the pace of image changes.",
+          "Fast editing does not always mean greater excitement; context matters.",
+          "Diegetic sound comes from the story world and may be heard by characters.",
+          "Non-diegetic sound, such as a score, may be intended only for the audience.",
+          "Silence can also have narrative and emotional functions.",
+          "Dialogue reveals information, relationships, and conflict among characters.",
+          "Ambient sound helps make the story world believable.",
+          "Narration and point of view determine how much information the audience receives.",
+          "Limited information can create suspense or ambiguity.",
+          "Foreshadowing offers a clue about a later event.",
+          "A recurring symbol or motif can connect a theme across different scenes.",
+          "A theme is a central idea or question explored by a work.",
+          "Genre establishes a set of narrative and stylistic expectations.",
+          "Documentary films also involve selection, framing, and narrative organization.",
+          "Film analysis should move from observing elements to interpreting their function.",
+          "A shot has no fixed meaning in isolation and is understood in relation to other shots.",
+          "Film literacy helps audiences evaluate how meaning is constructed and which choices filmmakers make."
+        ]
+      },
+      "example": {
+        "fa": "در یک صحنه، نمای باز ابتدا جای شخصیت‌ها را در محیط نشان می‌دهد؛ سپس نمای نزدیک واکنش یکی از آن‌ها را برجسته می‌کند و موسیقی و تدوین، برداشت مخاطب از تعارض را شکل می‌دهند.",
+        "en": "In a scene, a wide shot first establishes the characters’ positions in the setting; a close-up then emphasizes one character’s reaction, while music and editing shape the audience’s interpretation of the conflict."
+      },
+      "learningObjectives": {
+        "fa": [
+          "داستان و پیرنگ را از هم متمایز کن.",
+          "عناصر میزانسن و قاب‌بندی را تحلیل کن.",
+          "نقش اندازه نما، زاویه دوربین و تدوین را توضیح بده.",
+          "صدای درون‌داستانی و برون‌داستانی را تشخیص بده.",
+          "برای یک صحنه، تفسیر خود را با شواهد دیداری و شنیداری پشتیبانی کن."
+        ],
+        "en": [
+          "Distinguish story from plot.",
+          "Analyze mise-en-scène and framing.",
+          "Explain the roles of shot scale, camera angle, and editing.",
+          "Identify diegetic and non-diegetic sound.",
+          "Support an interpretation of a scene with visual and audio evidence."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "تفاوت داستان و پیرنگ چیست؟",
+          "میزانسن شامل چه عناصری است؟",
+          "مونتاژ چگونه می‌تواند معنای تازه ایجاد کند؟",
+          "چرا یک نما را نباید جدا از نماهای دیگر تفسیر کرد؟"
+        ],
+        "en": [
+          "How do story and plot differ?",
+          "Which elements are included in mise-en-scène?",
+          "How can montage create new meaning?",
+          "Why should a shot not be interpreted separately from other shots?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی آموزشی: سینما چگونه داستان می‌گوید؟",
+          "en": "Concept map: How Film Tells Stories"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی چهارمرحله‌ای درباره سینما چگونه داستان می‌گوید؟.",
+          "en": "A four-part conceptual diagram about How Film Tells Stories."
+        },
+        "caption": {
+          "fa": "این نمودار برای سازمان‌دهی مفاهیم کلیدی است و همه جزئیات مقاله را نمایش نمی‌دهد.",
+          "en": "This diagram organizes key concepts and does not display every detail discussed in the article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM2MCIgdmlld0JveD0iMCAwIDEwMDAgMzYwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzNjAiIHJ4PSIyOCIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwMCIgeT0iNTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5Ib3cgRmlsbSBUZWxscyBTdG9yaWVzPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjExNiIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjE1MCIgcng9IjE4IiBmaWxsPSIjMTAyNzQ0IiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjEzOS4yIiB5PSIxNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5TdG9yeSBhbmQ8L3RleHQ+PHRleHQgeD0iMTM5LjIiIHk9IjIwOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiNkYmVhZmUiPmNoYXJhY3RlcjwvdGV4dD48dGV4dCB4PSIxMzkuMiIgeT0iMjQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2E4YzJkYyI+U3RhZ2UgMTwvdGV4dD48cGF0aCBkPSJNIDI1NC41IDE5MSBoIDEwIG0gLTcgLTcgbCA3IDcgLTcgNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjI2OC41IiB5PSIxMTYiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxNTAiIHJ4PSIxOCIgZmlsbD0iIzEwMjc0NCIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIzNzkuOCIgeT0iMTc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+TWlzZS1lbi1zY8OobmU8L3RleHQ+PHRleHQgeD0iMzc5LjgiIHk9IjI0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNhOGMyZGMiPlN0YWdlIDI8L3RleHQ+PHBhdGggZD0iTSA0OTUuMCAxOTEgaCAxMCBtIC03IC03IGwgNyA3IC03IDciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI1MDkuMCIgeT0iMTE2IiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTUwIiByeD0iMTgiIGZpbGw9IiMxMDI3NDQiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNjIwLjIiIHk9IjE3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNhbWVyYSBhbmQgZWRpdGluZzwvdGV4dD48dGV4dCB4PSI2MjAuMiIgeT0iMjQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2E4YzJkYyI+U3RhZ2UgMzwvdGV4dD48cGF0aCBkPSJNIDczNS41IDE5MSBoIDEwIG0gLTcgLTcgbCA3IDcgLTcgNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc0OS41IiB5PSIxMTYiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxNTAiIHJ4PSIxOCIgZmlsbD0iIzEwMjc0NCIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI4NjAuOCIgeT0iMTc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+U291bmQgYW5kIHRoZW1lPC90ZXh0Pjx0ZXh0IHg9Ijg2MC44IiB5PSIyNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjYThjMmRjIj5TdGFnZSA0PC90ZXh0Pjx0ZXh0IHg9IjUwMCIgeT0iMzI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNSIgZmlsbD0iI2E4YzJkYyI+QSBzaW1wbGlmaWVkIGxlYXJuaW5nIG1hcCDigKIgQ29uY2VwdHMgbWF5IGludGVyYWN0IHJhdGhlciB0aGFuIG9jY3VyIGluIGEgc3RyaWN0IHNlcXVlbmNlLjwvdGV4dD48L3N2Zz4=",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "bfi-education"
+      ]
+    },
+    {
+      "id": "design-principles",
+      "title": {
+        "fa": "اصول طراحی",
+        "en": "Principles of Design"
+      },
+      "description": {
+        "fa": "اصول سازمان‌دهی عناصر بصری و تجربه کاربر را معرفی می‌کند و ارتباط تعادل، تأکید، تکرار، تراز و دسترس‌پذیری را بررسی می‌کند.",
+        "en": "Introduces principles for organizing visual elements and user experiences, examining balance, emphasis, repetition, alignment, and accessibility."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "اصل طراحی راهنمایی برای تصمیم‌گیری درباره رابطه و سازمان عناصر است.",
+          "تعادل توزیع وزن بصری در یک ترکیب را توصیف می‌کند.",
+          "تأکید بخشی از اثر را از نظر توجه برجسته می‌سازد.",
+          "سلسله‌مراتب ترتیب اهمیت اطلاعات را برای مخاطب روشن می‌کند.",
+          "کنتراست تفاوت میان عناصر را برای تمایز یا جلب توجه به کار می‌گیرد.",
+          "هم‌ترازی رابطه منظم میان لبه‌ها و محورهای عناصر ایجاد می‌کند.",
+          "تکرار استفاده دوباره از رنگ، شکل یا الگو به وحدت کمک می‌کند.",
+          "ریتم از تکرار همراه با تغییر و فاصله‌گذاری به وجود می‌آید.",
+          "مجاورت عناصر مرتبط را به هم نزدیک می‌کند تا گروه‌بندی روشن شود.",
+          "وحدت باعث می‌شود اجزای اثر متعلق به یک کل منسجم به نظر برسند.",
+          "تنوع از یکنواختی جلوگیری می‌کند و باید با وحدت متعادل شود.",
+          "مقیاس و تناسب به رابطه اندازه اجزا و اهمیت آن‌ها کمک می‌کنند.",
+          "فضای خالی می‌تواند بخش‌های مختلف محتوا را از هم جدا کند.",
+          "سادگی زمانی ارزشمند است که فهم و انجام کار را آسان‌تر کند.",
+          "اصل بازخورد به کاربر نشان می‌دهد سامانه چه واکنشی به عمل او داشته است.",
+          "قابلیت مشاهده وضعیت به کاربر کمک می‌کند بداند در چه مرحله‌ای قرار دارد.",
+          "سازگاری در واژگان و الگوهای تعامل، یادگیری رابط را آسان‌تر می‌کند.",
+          "پیشگیری از خطا معمولاً از نمایش پیام خطا پس از وقوع آن بهتر است.",
+          "کنترل و آزادی کاربر امکان بازگشت یا اصلاح عمل را فراهم می‌کند.",
+          "شناخت به‌جای یادآوری، نیاز به حفظ اطلاعات پیچیده را کاهش می‌دهد.",
+          "طراحی باید با هدف و توانایی‌های مخاطب هماهنگ باشد.",
+          "پژوهش کاربر می‌تواند نیازها و دشواری‌های واقعی را آشکار کند.",
+          "نمونه اولیه نسخه‌ای ساده برای آزمودن ایده پیش از ساخت کامل است.",
+          "آزمون کاربردپذیری نشان می‌دهد کاربران در انجام وظایف کجا دچار مشکل می‌شوند.",
+          "مشاهده کاربر باید بر رفتار واقعی تمرکز کند، نه فقط نظر کلی او.",
+          "معیار موفقیت باید پیش از ارزیابی طراحی تعریف شود.",
+          "دسترس‌پذیری یعنی افراد با توانایی‌ها و شرایط گوناگون بتوانند از محتوا استفاده کنند.",
+          "متن جایگزین برای تصویر می‌تواند اطلاعات بصری را برای فناوری‌های کمکی توضیح دهد.",
+          "کنتراست کافی به خوانایی متن و نشانه‌ها کمک می‌کند.",
+          "اندازه و فاصله کنترل‌ها باید استفاده آسان را ممکن کند.",
+          "رنگ تنها راه انتقال وضعیت یا دسته‌بندی اطلاعات نباشد.",
+          "زبان روشن و برچسب‌های قابل پیش‌بینی بار شناختی رابط را کاهش می‌دهند.",
+          "طراحی واکنش‌گرا باید محتوا را در اندازه‌های مختلف صفحه قابل استفاده نگه دارد.",
+          "طراحی موبایل باید به محدودیت صفحه و روش لمس توجه کند.",
+          "حریم خصوصی و امنیت بخشی از تجربه مسئولانه کاربر هستند.",
+          "جمع‌آوری داده باید متناسب با نیاز واقعی و شفاف باشد.",
+          "تکرار آزمون و اصلاح به تدریج کیفیت محصول را بهبود می‌دهد.",
+          "زیبایی بصری بدون کارکرد روشن ممکن است به استفاده‌پذیری آسیب بزند.",
+          "اصول طراحی نسخه‌های ثابت و یکسان برای همه مسائل نیستند.",
+          "طراحی موفق میان هدف، محدودیت، مخاطب و شواهد آزمون تعادل برقرار می‌کند."
+        ],
+        "en": [
+          "A design principle is a guide for decisions about relationships and the organization of elements.",
+          "Balance describes the distribution of visual weight within a composition.",
+          "Emphasis makes one part of a work more noticeable.",
+          "Hierarchy clarifies the order of information importance for an audience.",
+          "Contrast uses differences among elements for distinction or attention.",
+          "Alignment creates orderly relationships among edges and axes of elements.",
+          "Repetition reuses color, shape, or pattern to support unity.",
+          "Rhythm develops through repetition combined with variation and spacing.",
+          "Proximity places related elements near one another to clarify grouping.",
+          "Unity makes the parts of a work appear to belong to a coherent whole.",
+          "Variety prevents monotony and should be balanced with unity.",
+          "Scale and proportion help communicate the size and importance of components.",
+          "Whitespace can separate different areas of content.",
+          "Simplicity is valuable when it makes understanding and action easier.",
+          "Feedback shows users how a system has responded to their actions.",
+          "Visibility of system status helps users understand their current position.",
+          "Consistency in vocabulary and interaction patterns makes an interface easier to learn.",
+          "Preventing errors is often better than displaying an error message after one occurs.",
+          "User control and freedom allow people to undo or revise actions.",
+          "Recognition rather than recall reduces the need to remember complex information.",
+          "Design should fit the goals and abilities of its audience.",
+          "User research can reveal real needs and difficulties.",
+          "A prototype is a simplified version used to test an idea before full development.",
+          "Usability testing shows where people encounter difficulty while completing tasks.",
+          "Observation should focus on actual user behavior, not only general opinions.",
+          "Success criteria should be defined before evaluating a design.",
+          "Accessibility means people with diverse abilities and conditions can use the content.",
+          "Alternative text can describe visual information for assistive technologies.",
+          "Sufficient contrast supports the readability of text and symbols.",
+          "Control size and spacing should allow easy interaction.",
+          "Color should not be the only way to communicate status or categories.",
+          "Clear language and predictable labels reduce interface cognitive load.",
+          "Responsive design keeps content usable across different screen sizes.",
+          "Mobile design should consider limited screen space and touch interaction.",
+          "Privacy and security are part of a responsible user experience.",
+          "Data collection should be transparent and proportionate to real needs.",
+          "Repeated testing and improvement gradually increase product quality.",
+          "Visual beauty without a clear function may harm usability.",
+          "Design principles are not fixed recipes that solve every problem.",
+          "Successful design balances purpose, constraints, audience, and testing evidence."
+        ]
+      },
+      "example": {
+        "fa": "در طراحی یک فرم ثبت‌نام، طراح برچسب‌های واضح، فاصله مناسب فیلدها، پیام بازخورد و امکان اصلاح ورودی را فراهم می‌کند. سپس با مشاهده چند کاربر، بخش‌های مبهم را بازطراحی می‌کند.",
+        "en": "When designing a sign-up form, a designer provides clear labels, appropriate field spacing, feedback messages, and a way to correct input. The designer then observes users and revises confusing parts."
+      },
+      "learningObjectives": {
+        "fa": [
+          "اصول پایه سازمان‌دهی بصری را توضیح بده.",
+          "اصول کاربردپذیری مانند بازخورد و سازگاری را به‌کار ببر.",
+          "نقش نمونه اولیه و آزمون کاربر را شرح بده.",
+          "دسترس‌پذیری و حریم خصوصی را در طراحی لحاظ کن.",
+          "یک راه‌حل طراحی را بر اساس شواهد ارزیابی و اصلاح کن."
+        ],
+        "en": [
+          "Explain basic principles of visual organization.",
+          "Apply usability principles such as feedback and consistency.",
+          "Describe the role of prototypes and user testing.",
+          "Account for accessibility and privacy in design.",
+          "Evaluate and improve a design solution using evidence."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "تفاوت تأکید و سلسله‌مراتب چیست؟",
+          "چرا پیشگیری از خطا مهم است؟",
+          "نمونه اولیه چه فایده‌ای دارد؟",
+          "چرا نباید رنگ تنها ابزار انتقال اطلاعات باشد؟"
+        ],
+        "en": [
+          "How do emphasis and hierarchy differ?",
+          "Why is error prevention important?",
+          "What is the value of a prototype?",
+          "Why should color not be the only channel for information?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی آموزشی: اصول طراحی",
+          "en": "Concept map: Principles of Design"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی چهارمرحله‌ای درباره اصول طراحی.",
+          "en": "A four-part conceptual diagram about Principles of Design."
+        },
+        "caption": {
+          "fa": "این نمودار برای سازمان‌دهی مفاهیم کلیدی است و همه جزئیات مقاله را نمایش نمی‌دهد.",
+          "en": "This diagram organizes key concepts and does not display every detail discussed in the article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM2MCIgdmlld0JveD0iMCAwIDEwMDAgMzYwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzNjAiIHJ4PSIyOCIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwMCIgeT0iNTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5QcmluY2lwbGVzIG9mIERlc2lnbjwvdGV4dD48cmVjdCB4PSIyOC4wIiB5PSIxMTYiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxNTAiIHJ4PSIxOCIgZmlsbD0iIzEwMjc0NCIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxMzkuMiIgeT0iMTc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+UHVycG9zZSBhbmQ8L3RleHQ+PHRleHQgeD0iMTM5LjIiIHk9IjIwOCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIGZpbGw9IiNkYmVhZmUiPmF1ZGllbmNlPC90ZXh0Pjx0ZXh0IHg9IjEzOS4yIiB5PSIyNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjYThjMmRjIj5TdGFnZSAxPC90ZXh0PjxwYXRoIGQ9Ik0gMjU0LjUgMTkxIGggMTAgbSAtNyAtNyBsIDcgNyAtNyA3IiBmaWxsPSJub25lIiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjY4LjUiIHk9IjExNiIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjE1MCIgcng9IjE4IiBmaWxsPSIjMTAyNzQ0IiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjM3OS44IiB5PSIxNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5WaXN1YWwgaGllcmFyY2h5PC90ZXh0Pjx0ZXh0IHg9IjM3OS44IiB5PSIyNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjYThjMmRjIj5TdGFnZSAyPC90ZXh0PjxwYXRoIGQ9Ik0gNDk1LjAgMTkxIGggMTAgbSAtNyAtNyBsIDcgNyAtNyA3IiBmaWxsPSJub25lIiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNTA5LjAiIHk9IjExNiIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjE1MCIgcng9IjE4IiBmaWxsPSIjMTAyNzQ0IiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjYyMC4yIiB5PSIxNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5Vc2FiaWxpdHkgYW5kPC90ZXh0Pjx0ZXh0IHg9IjYyMC4yIiB5PSIyMDgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE3IiBmaWxsPSIjZGJlYWZlIj5mZWVkYmFjazwvdGV4dD48dGV4dCB4PSI2MjAuMiIgeT0iMjQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2E4YzJkYyI+U3RhZ2UgMzwvdGV4dD48cGF0aCBkPSJNIDczNS41IDE5MSBoIDEwIG0gLTcgLTcgbCA3IDcgLTcgNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc0OS41IiB5PSIxMTYiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxNTAiIHJ4PSIxOCIgZmlsbD0iIzEwMjc0NCIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI4NjAuOCIgeT0iMTc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+QWNjZXNzaWJpbGl0eTwvdGV4dD48dGV4dCB4PSI4NjAuOCIgeT0iMjQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2E4YzJkYyI+U3RhZ2UgNDwvdGV4dD48dGV4dCB4PSI1MDAiIHk9IjMyNiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTUiIGZpbGw9IiNhOGMyZGMiPkEgc2ltcGxpZmllZCBsZWFybmluZyBtYXAg4oCiIENvbmNlcHRzIG1heSBpbnRlcmFjdCByYXRoZXIgdGhhbiBvY2N1ciBpbiBhIHN0cmljdCBzZXF1ZW5jZS48L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "nng-heuristics",
+        "wcag",
+        "openstax-psychology"
+      ]
+    },
+    {
+      "id": "active-recall",
+      "title": {
+        "fa": "بازیابی فعال",
+        "en": "Active Recall"
+      },
+      "description": {
+        "fa": "بازیابی فعال را به‌عنوان تمرین بیرون‌آوردن اطلاعات از حافظه بررسی می‌کند و روش‌های اجرا، بازخورد و محدودیت‌های آن را توضیح می‌دهد.",
+        "en": "Examines active recall as the practice of retrieving information from memory and explains its methods, feedback, and limitations."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "بازیابی فعال یعنی تلاش برای به‌یادآوردن اطلاعات بدون نگاه‌کردن مستقیم به پاسخ.",
+          "این راهبرد با بازخوانی منفعلانه متن تفاوت دارد.",
+          "هنگام بازیابی، یادگیرنده باید اطلاعات را از حافظه فراخوانی یا بازسازی کند.",
+          "پرسش‌وپاسخ بسته‌کتاب نمونه‌ای از تمرین بازیابی است.",
+          "فلش‌کارت زمانی مفید است که پاسخ پیش از دیدن پشت کارت بازیابی شود.",
+          "نوشتن آنچه از یک درس به یاد می‌آید می‌تواند شکاف‌های دانشی را آشکار کند.",
+          "توضیح یک مفهوم با زبان خود، نوعی بازیابی همراه با سازمان‌دهی است.",
+          "حل مسئله بدون مشاهده راه‌حل نیز بازیابی دانش و روش را درگیر می‌کند.",
+          "تمرین بازیابی می‌تواند دسترسی آینده به اطلاعات را تقویت کند.",
+          "اثر آن به نوع ماده، فاصله زمانی و کیفیت تمرین وابسته است.",
+          "پرسش‌ها باید با هدف یادگیری و سطح دشواری هماهنگ باشند.",
+          "سؤال‌های صرفاً تشخیصی ممکن است حفظ واژه را بسنجند، نه فهم رابطه‌ها را.",
+          "پرسش‌های توضیحی از یادگیرنده می‌خواهند چرایی یا چگونگی را بیان کند.",
+          "بازیابی آزاد از حافظه، نشانه‌های کمتری نسبت به سؤال چندگزینه‌ای فراهم می‌کند.",
+          "نشانه‌های مناسب می‌توانند بازیابی را ممکن کنند بدون اینکه پاسخ را آشکار کنند.",
+          "دشواری مناسب تمرین باید تلاش مفید ایجاد کند، نه سردرگمی دائمی.",
+          "اشتباه در بازیابی اطلاعاتی درباره نیازهای یادگیری فراهم می‌کند.",
+          "بازخورد پس از تلاش به اصلاح خطا و تکمیل دانش کمک می‌کند.",
+          "دیدن پاسخ پیش از تلاش، فرصت بازیابی را کاهش می‌دهد.",
+          "بازخورد باید با پاسخ یادگیرنده مقایسه شود و دلیل خطا را روشن کند.",
+          "بازیابی با فاصله زمانی می‌تواند اثر ماندگارتری از چند تکرار پیاپی داشته باشد.",
+          "ترکیب بازیابی و مرور فاصله‌دار برای مرور مطالب بلندمدت مناسب است.",
+          "تمرین بازیابی باید به‌صورت کم‌خطر و برای یادگیری استفاده شود.",
+          "آزمون تمرینی نباید تنها ابزار سنجش نهایی عملکرد باشد.",
+          "تمرین‌های متنوع می‌توانند فهم را به موقعیت‌های متفاوت منتقل کنند.",
+          "بازیابی مفهومی با حفظ واژه‌به‌واژه یکسان نیست.",
+          "درک عمیق نیازمند توضیح، کاربرد و ارتباط‌دادن ایده‌هاست.",
+          "پیش از حل مسئله، یادگیرنده می‌تواند فرمول یا راهبرد مرتبط را از حافظه بازیابی کند.",
+          "پس از مطالعه یک متن، ترسیم نقشه مفهومی از حافظه می‌تواند سازمان دانش را آشکار کند.",
+          "پرسش‌های ترکیبی می‌توانند ارتباط میان چند بخش یک درس را بسنجند.",
+          "بازیابی گروهی باید فرصت پاسخ‌گویی مستقل هر فرد را حفظ کند.",
+          "یادگیرنده می‌تواند میزان اطمینان خود را کنار پاسخ ثبت کند.",
+          "مقایسه اطمینان با دقت به کالیبراسیون فراشناختی کمک می‌کند.",
+          "احساس آشنایی هنگام دیدن متن معادل توانایی بازیابی نیست.",
+          "تمرین بازیابی نباید به حدس‌زدن بی‌پشتوانه یا رقابت تنبیهی تبدیل شود.",
+          "برای مطالب پیچیده، سرنخ و مثال حل‌شده ممکن است در آغاز حمایت لازم را فراهم کند.",
+          "به‌تدریج می‌توان کمک‌ها را کاهش داد و بازیابی مستقل را افزایش داد.",
+          "بازیابی باید با فهم اولیه همراه باشد؛ یادآوری بدون درک محدودیت دارد.",
+          "پیشرفت را می‌توان با دقت پاسخ، کیفیت توضیح و انتقال به مسئله تازه سنجید.",
+          "بازیابی فعال ابزاری مؤثر است، اما باید در کنار سایر روش‌های یادگیری به کار رود."
+        ],
+        "en": [
+          "Active recall is the attempt to retrieve information without looking directly at the answer.",
+          "This strategy differs from passive rereading.",
+          "During retrieval, learners must recall or reconstruct information from memory.",
+          "Closed-book question answering is one form of retrieval practice.",
+          "A flashcard is useful when the learner recalls an answer before turning it over.",
+          "Writing everything remembered from a lesson can reveal knowledge gaps.",
+          "Explaining a concept in one’s own words combines retrieval with organization.",
+          "Solving a problem without viewing its solution also retrieves knowledge and procedures.",
+          "Retrieval practice can strengthen future access to information.",
+          "Its effects depend on the material, time interval, and quality of practice.",
+          "Questions should match learning goals and an appropriate level of difficulty.",
+          "Simple identification questions may test word memory rather than relationships among ideas.",
+          "Explanatory questions ask learners to describe why or how something works.",
+          "Free recall provides fewer cues than a multiple-choice question.",
+          "Well-designed cues can support retrieval without revealing the answer.",
+          "Practice difficulty should create useful effort rather than constant confusion.",
+          "Retrieval errors provide information about learning needs.",
+          "Feedback after an attempt helps correct errors and complete knowledge.",
+          "Seeing the answer before trying reduces the retrieval opportunity.",
+          "Feedback should compare the response with the target and explain the error.",
+          "Retrieval spaced over time may be more durable than several repetitions in a row.",
+          "Combining retrieval with spaced review is useful for long-term study.",
+          "Retrieval practice should be low-stakes and used to support learning.",
+          "Practice quizzes should not be the only tool for evaluating final performance.",
+          "Varied practice can help transfer understanding to different situations.",
+          "Conceptual retrieval is not the same as memorizing a sentence word for word.",
+          "Deep understanding requires explanation, application, and connections among ideas.",
+          "Before solving a problem, a learner can retrieve the relevant formula or strategy.",
+          "After reading, drawing a concept map from memory can reveal knowledge organization.",
+          "Integrated questions can assess connections among several parts of a lesson.",
+          "Group retrieval should preserve an independent response opportunity for every learner.",
+          "Learners can record confidence alongside each answer.",
+          "Comparing confidence with accuracy supports metacognitive calibration.",
+          "Feeling familiar with a text is not equivalent to being able to retrieve it.",
+          "Retrieval practice should not become unsupported guessing or punitive competition.",
+          "For complex material, cues and worked examples may provide useful initial support.",
+          "Support can gradually be reduced as independent retrieval improves.",
+          "Retrieval should follow initial understanding; remembering without comprehension is limited.",
+          "Progress can be assessed through accuracy, explanation quality, and transfer to new problems.",
+          "Active recall is useful, but it should be combined with other learning methods."
+        ]
+      },
+      "example": {
+        "fa": "پس از مطالعه یک فصل، دانش‌آموز کتاب را می‌بندد و پنج پرسش را از حافظه پاسخ می‌دهد. سپس پاسخ‌ها را با منبع بررسی می‌کند، خطاها را اصلاح می‌کند و پرسش‌های دشوار را در مرور بعدی دوباره امتحان می‌کند.",
+        "en": "After studying a chapter, a student closes the book and answers five questions from memory. The student then checks the responses, corrects errors, and retries difficult questions during a later review."
+      },
+      "learningObjectives": {
+        "fa": [
+          "بازیابی فعال را تعریف و از بازخوانی منفعلانه متمایز کن.",
+          "چند قالب مناسب برای تمرین بازیابی طراحی کن.",
+          "نقش بازخورد و فاصله زمانی را توضیح بده.",
+          "اطمینان و دقت پاسخ را برای پایش یادگیری مقایسه کن.",
+          "محدودیت‌های بازیابی فعال را در مطالب پیچیده تشخیص بده."
+        ],
+        "en": [
+          "Define active recall and distinguish it from passive rereading.",
+          "Design several formats for retrieval practice.",
+          "Explain the roles of feedback and spacing.",
+          "Compare confidence and answer accuracy to monitor learning.",
+          "Recognize the limitations of retrieval practice with complex material."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا باید پیش از دیدن پاسخ تلاش به بازیابی کرد؟",
+          "بازیابی آزاد چه تفاوتی با سؤال چندگزینه‌ای دارد؟",
+          "بازخورد چگونه به یادگیری کمک می‌کند؟",
+          "چرا بازیابی بدون فهم اولیه کافی نیست؟"
+        ],
+        "en": [
+          "Why should a learner attempt retrieval before seeing the answer?",
+          "How does free recall differ from multiple-choice questioning?",
+          "How does feedback support learning?",
+          "Why is retrieval without initial understanding insufficient?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی آموزشی: بازیابی فعال",
+          "en": "Concept map: Active Recall"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی چهارمرحله‌ای درباره بازیابی فعال.",
+          "en": "A four-part conceptual diagram about Active Recall."
+        },
+        "caption": {
+          "fa": "این نمودار برای سازمان‌دهی مفاهیم کلیدی است و همه جزئیات مقاله را نمایش نمی‌دهد.",
+          "en": "This diagram organizes key concepts and does not display every detail discussed in the article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM2MCIgdmlld0JveD0iMCAwIDEwMDAgMzYwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzNjAiIHJ4PSIyOCIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwMCIgeT0iNTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5BY3RpdmUgUmVjYWxsPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjExNiIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjE1MCIgcng9IjE4IiBmaWxsPSIjMTAyNzQ0IiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjEzOS4yIiB5PSIxNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5TdHVkeSBtYXRlcmlhbDwvdGV4dD48dGV4dCB4PSIxMzkuMiIgeT0iMjQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2E4YzJkYyI+U3RhZ2UgMTwvdGV4dD48cGF0aCBkPSJNIDI1NC41IDE5MSBoIDEwIG0gLTcgLTcgbCA3IDcgLTcgNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjI2OC41IiB5PSIxMTYiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxNTAiIHJ4PSIxOCIgZmlsbD0iIzEwMjc0NCIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIzNzkuOCIgeT0iMTc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+Q2xvc2UgdGhlIHNvdXJjZTwvdGV4dD48dGV4dCB4PSIzNzkuOCIgeT0iMjQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2E4YzJkYyI+U3RhZ2UgMjwvdGV4dD48cGF0aCBkPSJNIDQ5NS4wIDE5MSBoIDEwIG0gLTcgLTcgbCA3IDcgLTcgNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjUwOS4wIiB5PSIxMTYiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxNTAiIHJ4PSIxOCIgZmlsbD0iIzEwMjc0NCIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI2MjAuMiIgeT0iMTc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+UmV0cmlldmUgZnJvbTwvdGV4dD48dGV4dCB4PSI2MjAuMiIgeT0iMjA4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNyIgZmlsbD0iI2RiZWFmZSI+bWVtb3J5PC90ZXh0Pjx0ZXh0IHg9IjYyMC4yIiB5PSIyNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjYThjMmRjIj5TdGFnZSAzPC90ZXh0PjxwYXRoIGQ9Ik0gNzM1LjUgMTkxIGggMTAgbSAtNyAtNyBsIDcgNyAtNyA3IiBmaWxsPSJub25lIiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzQ5LjUiIHk9IjExNiIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjE1MCIgcng9IjE4IiBmaWxsPSIjMTAyNzQ0IiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9Ijg2MC44IiB5PSIxNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5DaGVjayBhbmQgcmVmaW5lPC90ZXh0Pjx0ZXh0IHg9Ijg2MC44IiB5PSIyNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjYThjMmRjIj5TdGFnZSA0PC90ZXh0Pjx0ZXh0IHg9IjUwMCIgeT0iMzI2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNSIgZmlsbD0iI2E4YzJkYyI+QSBzaW1wbGlmaWVkIGxlYXJuaW5nIG1hcCDigKIgQ29uY2VwdHMgbWF5IGludGVyYWN0IHJhdGhlciB0aGFuIG9jY3VyIGluIGEgc3RyaWN0IHNlcXVlbmNlLjwvdGV4dD48L3N2Zz4=",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "roediger-karpicke",
+        "dunlosky-techniques",
+        "national-academies-hpl2"
+      ]
+    },
+    {
+      "id": "spaced-practice",
+      "title": {
+        "fa": "تمرین فاصله‌دار",
+        "en": "Spaced Practice"
+      },
+      "description": {
+        "fa": "تمرین فاصله‌دار را از تمرین فشرده جدا می‌کند و نقش توزیع زمانی، بازیابی، مرور تجمعی و تنظیم فاصله‌ها را توضیح می‌دهد.",
+        "en": "Distinguishes spaced practice from massed study and explains the roles of time distribution, retrieval, cumulative review, and interval adjustment."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "تمرین فاصله‌دار یعنی توزیع تمرین یا مرور در چند نوبت جدا از هم.",
+          "تمرین فشرده مقدار زیادی مطالعه را در یک بازه کوتاه قرار می‌دهد.",
+          "مرور فاصله‌دار معمولاً برای یادداری بلندمدت از فشرده‌سازی بهتر پشتیبانی می‌کند.",
+          "فاصله زمانی مناسب به دشواری مطلب و زمان هدف برای یادآوری وابسته است.",
+          "یک فاصله ثابت و جهانی برای همه درس‌ها وجود ندارد.",
+          "اگر فاصله بیش از اندازه کوتاه باشد، تمرین ممکن است آسان و کم‌چالش شود.",
+          "اگر فاصله بیش از اندازه بلند باشد، بازیابی ممکن است بسیار دشوار شود.",
+          "بازیابی موفق پس از مقداری فراموشی می‌تواند تمرین معناداری ایجاد کند.",
+          "خطا در بازیابی نشانه‌ای برای تنظیم فاصله یا افزودن بازخورد است.",
+          "مرور باید پیش از زمان نیاز نهایی فرصت بازیابی فراهم کند.",
+          "تقویم مرور می‌تواند با توجه به عملکرد واقعی یادگیرنده تغییر کند.",
+          "مطالب دشوار ممکن است به نوبت‌های مرور بیشتری نیاز داشته باشند.",
+          "مطالبی که پایدارتر شده‌اند می‌توانند با فاصله طولانی‌تر مرور شوند.",
+          "مرور تجمعی مطالب قدیمی را در کنار محتوای تازه نگه می‌دارد.",
+          "تمرین تجمعی از محدودشدن مطالعه به آخرین درس جلوگیری می‌کند.",
+          "بازیابی در هر جلسه بهتر است پیش از بازخوانی پاسخ انجام شود.",
+          "پس از تلاش، بررسی پاسخ و توضیح خطا کیفیت مرور را افزایش می‌دهد.",
+          "کارت‌های مرور می‌توانند بر اساس میزان دشواری دسته‌بندی شوند.",
+          "ثبت تاریخ و نتیجه مرور به انتخاب نوبت بعدی کمک می‌کند.",
+          "فاصله‌گذاری فقط برای حفظ واژه‌ها نیست و برای مفاهیم و مهارت‌ها نیز کاربرد دارد.",
+          "حل دوباره مسئله در روزهای مختلف می‌تواند روش حل را در دسترس نگه دارد.",
+          "یادگیری مهارت حرکتی نیز ممکن است از تمرین توزیع‌شده سود ببرد.",
+          "توزیع تمرین با استراحت و فرصت تثبیت همراه می‌شود.",
+          "خواب می‌تواند در فرایندهای حافظه نقش داشته باشد، اما جای تمرین را نمی‌گیرد.",
+          "مرور فاصله‌دار به معنی مطالعه نکردن میان دو نوبت نیست.",
+          "تمرین بین جلسات می‌تواند شامل کاربرد، توضیح یا حل مسئله باشد.",
+          "فاصله مرور باید با زمان امتحان یا کاربرد واقعی هماهنگ شود.",
+          "مرور خیلی نزدیک به آزمون ممکن است فرصت اصلاح عمیق خطاها را کم کند.",
+          "مرور بسیار زودهنگام نیز شاید نیاز به تلاش بازیابی را کاهش دهد.",
+          "ترکیب فاصله‌گذاری با تمرین بازیابی معمولاً طراحی مفیدی ایجاد می‌کند.",
+          "یادگیری چند موضوع مرتبط در جلسات جدا می‌تواند ارتباط مفاهیم را حفظ کند.",
+          "برنامه مرور واقع‌بینانه باید با زمان و بار درسی فرد سازگار باشد.",
+          "جلسه‌های کوتاه منظم ممکن است از جلسه طولانی نامنظم قابل مدیریت‌تر باشند.",
+          "پیگیری پیشرفت باید بر دقت و کاربرد دانش تمرکز کند، نه فقط تعداد جلسات.",
+          "مرور بیش از حد مطالب آسان می‌تواند زمان را از موضوع‌های دشوار بگیرد.",
+          "مرور باید بر اساس نیاز تغییر کند و به برنامه‌ای مکانیکی تبدیل نشود.",
+          "برنامه فاصله‌دار خوب امکان جابه‌جایی و جبران جلسه‌های ازدست‌رفته را دارد.",
+          "آزمون‌های کوتاه کم‌خطر می‌توانند هم مرور باشند و هم سنجش.",
+          "هدف فاصله‌گذاری، تقویت دسترسی پایدار به دانشی است که در آینده لازم خواهد شد.",
+          "تمرین فاصله‌دار وقتی مؤثر است که پیوسته، هدفمند و قابل تنظیم باشد."
+        ],
+        "en": [
+          "Spaced practice distributes study or review across separate sessions.",
+          "Massed practice places a large amount of study into a short period.",
+          "Spaced review generally supports long-term retention better than cramming.",
+          "A useful interval depends on material difficulty and the time when knowledge will be needed.",
+          "There is no single interval that works for every subject.",
+          "If the interval is too short, practice may become easy and less challenging.",
+          "If the interval is too long, retrieval may become extremely difficult.",
+          "Successful retrieval after some forgetting can create meaningful effort.",
+          "Retrieval errors provide a reason to adjust the interval or add feedback.",
+          "Review should provide a retrieval opportunity before knowledge is needed.",
+          "A review calendar can change according to actual learner performance.",
+          "Difficult material may require more review sessions.",
+          "Material that has become stable can be reviewed at longer intervals.",
+          "Cumulative review keeps older material alongside newer content.",
+          "Cumulative practice prevents study from focusing only on the latest lesson.",
+          "Each session should begin with retrieval before the answer is reread.",
+          "Checking the answer and explaining errors after an attempt improves review quality.",
+          "Review cards can be grouped according to difficulty.",
+          "Recording review dates and results helps select the next session.",
+          "Spacing applies to concepts and skills, not only vocabulary memorization.",
+          "Solving a problem again on different days can keep its method accessible.",
+          "Motor skills may also benefit from distributed practice.",
+          "Practice distribution provides breaks and opportunities for consolidation.",
+          "Sleep can contribute to memory processes, but it does not replace practice.",
+          "Spaced review does not mean avoiding study between sessions.",
+          "Between sessions, practice may include application, explanation, or problem solving.",
+          "Review intervals should match the time of an exam or real-world use.",
+          "Reviewing only at the last moment may leave little time for deep error correction.",
+          "Reviewing too soon may reduce the need for retrieval effort.",
+          "Combining spacing with retrieval practice often creates a useful design.",
+          "Studying related topics in separate sessions can maintain conceptual connections.",
+          "A realistic review plan should fit a learner’s time and workload.",
+          "Short regular sessions may be easier to manage than one irregular long session.",
+          "Progress tracking should focus on accuracy and application, not only session counts.",
+          "Over-reviewing easy material can take time away from difficult topics.",
+          "Review should adapt to need rather than become mechanical.",
+          "A good spaced plan allows rescheduling and recovery after missed sessions.",
+          "Low-stakes quizzes can function as both review and assessment.",
+          "The goal of spacing is stable access to knowledge that will be needed later.",
+          "Spaced practice is effective when it is consistent, purposeful, and adjustable."
+        ]
+      },
+      "example": {
+        "fa": "دانش‌آموز برای یک فصل زیست‌شناسی، همان روز مطالعه یک بازیابی کوتاه انجام می‌دهد، چند روز بعد دوباره پرسش‌ها را پاسخ می‌دهد و سپس در مرور هفتگی، فصل را همراه موضوع‌های قبلی تمرین می‌کند. فاصله‌ها را بر اساس دقت پاسخ تنظیم می‌کند.",
+        "en": "A student studying a biology chapter completes a brief retrieval session on the same day, answers questions again several days later, and then reviews the chapter with earlier topics during a weekly session. The intervals are adjusted according to accuracy."
+      },
+      "learningObjectives": {
+        "fa": [
+          "تمرین فاصله‌دار را از تمرین فشرده متمایز کن.",
+          "عوامل مؤثر بر انتخاب فاصله مرور را توضیح بده.",
+          "یک برنامه مرور تجمعی طراحی کن.",
+          "نتایج بازیابی را برای تنظیم فاصله‌ها به کار ببر.",
+          "محدودیت‌های برنامه‌ریزی مکانیکی مرور را تشخیص بده."
+        ],
+        "en": [
+          "Distinguish spaced practice from massed practice.",
+          "Explain factors that influence review intervals.",
+          "Design a cumulative review schedule.",
+          "Use retrieval results to adjust intervals.",
+          "Recognize the limitations of a mechanical review schedule."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا فاصله‌گذاری می‌تواند یادداری بلندمدت را تقویت کند؟",
+          "چه زمانی فاصله مرور ممکن است بیش از حد طولانی باشد؟",
+          "مرور تجمعی چه فایده‌ای دارد؟",
+          "چرا فاصله مرور برای همه افراد و درس‌ها یکسان نیست؟"
+        ],
+        "en": [
+          "Why can spacing improve long-term retention?",
+          "When might a review interval be too long?",
+          "What is the value of cumulative review?",
+          "Why are review intervals not identical for every learner and subject?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی آموزشی: تمرین فاصله‌دار",
+          "en": "Concept map: Spaced Practice"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی چهارمرحله‌ای درباره تمرین فاصله‌دار.",
+          "en": "A four-part conceptual diagram about Spaced Practice."
+        },
+        "caption": {
+          "fa": "این نمودار برای سازمان‌دهی مفاهیم کلیدی است و همه جزئیات مقاله را نمایش نمی‌دهد.",
+          "en": "This diagram organizes key concepts and does not display every detail discussed in the article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM2MCIgdmlld0JveD0iMCAwIDEwMDAgMzYwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzNjAiIHJ4PSIyOCIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwMCIgeT0iNTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5TcGFjZWQgUHJhY3RpY2U8L3RleHQ+PHJlY3QgeD0iMjguMCIgeT0iMTE2IiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTUwIiByeD0iMTgiIGZpbGw9IiMxMDI3NDQiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMTM5LjIiIHk9IjE3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPlN0dWR5IHNlc3Npb248L3RleHQ+PHRleHQgeD0iMTM5LjIiIHk9IjI0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNhOGMyZGMiPlN0YWdlIDE8L3RleHQ+PHBhdGggZD0iTSAyNTQuNSAxOTEgaCAxMCBtIC03IC03IGwgNyA3IC03IDciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSIyNjguNSIgeT0iMTE2IiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTUwIiByeD0iMTgiIGZpbGw9IiMxMDI3NDQiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMzc5LjgiIHk9IjE3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPlRpbWUgaW50ZXJ2YWw8L3RleHQ+PHRleHQgeD0iMzc5LjgiIHk9IjI0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNhOGMyZGMiPlN0YWdlIDI8L3RleHQ+PHBhdGggZD0iTSA0OTUuMCAxOTEgaCAxMCBtIC03IC03IGwgNyA3IC03IDciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI1MDkuMCIgeT0iMTE2IiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTUwIiByeD0iMTgiIGZpbGw9IiMxMDI3NDQiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNjIwLjIiIHk9IjE3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPlJldHJpZXZlIGFnYWluPC90ZXh0Pjx0ZXh0IHg9IjYyMC4yIiB5PSIyNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjYThjMmRjIj5TdGFnZSAzPC90ZXh0PjxwYXRoIGQ9Ik0gNzM1LjUgMTkxIGggMTAgbSAtNyAtNyBsIDcgNyAtNyA3IiBmaWxsPSJub25lIiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzQ5LjUiIHk9IjExNiIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjE1MCIgcng9IjE4IiBmaWxsPSIjMTAyNzQ0IiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9Ijg2MC44IiB5PSIxNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5BZGp1c3QgbmV4dCByZXZpZXc8L3RleHQ+PHRleHQgeD0iODYwLjgiIHk9IjI0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNhOGMyZGMiPlN0YWdlIDQ8L3RleHQ+PHRleHQgeD0iNTAwIiB5PSIzMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE1IiBmaWxsPSIjYThjMmRjIj5BIHNpbXBsaWZpZWQgbGVhcm5pbmcgbWFwIOKAoiBDb25jZXB0cyBtYXkgaW50ZXJhY3QgcmF0aGVyIHRoYW4gb2NjdXIgaW4gYSBzdHJpY3Qgc2VxdWVuY2UuPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "cepeda-spacing",
+        "dunlosky-techniques",
+        "national-academies-hpl2"
+      ]
+    },
+    {
+      "id": "assessment-feedback",
+      "title": {
+        "fa": "ارزشیابی و بازخورد",
+        "en": "Assessment and Feedback"
+      },
+      "description": {
+        "fa": "انواع ارزشیابی، معیارهای سنجش و بازخورد مؤثر را برای تشخیص یادگیری و هدایت بهبود بررسی می‌کند.",
+        "en": "Examines assessment types, evaluation criteria, and effective feedback for identifying learning and guiding improvement."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "ارزشیابی فرایند گردآوری و تفسیر شواهد درباره دانش یا عملکرد یادگیرنده است.",
+          "سنجش می‌تواند برای تشخیص نیاز، هدایت یادگیری یا گزارش نتیجه به کار رود.",
+          "ارزشیابی تشخیصی پیش از آموزش یا در آغاز آن، دانش و نیازهای اولیه را بررسی می‌کند.",
+          "ارزشیابی تکوینی در جریان یادگیری اطلاعاتی برای اصلاح آموزش فراهم می‌آورد.",
+          "ارزشیابی پایانی میزان دستیابی به هدف‌ها را در پایان یک دوره بررسی می‌کند.",
+          "یک آزمون می‌تواند هم‌زمان کارکردهای تکوینی و پایانی داشته باشد، بسته به نحوه استفاده.",
+          "معیار موفقیت باید پیش از انجام تکلیف روشن باشد.",
+          "هدف یادگیری مشخص می‌کند چه چیزی باید سنجیده شود.",
+          "روایی به این مربوط است که ابزار تا چه اندازه همان سازه موردنظر را می‌سنجد.",
+          "پایایی به ثبات نسبی نتایج سنجش در شرایط مشابه اشاره دارد.",
+          "یک آزمون ممکن است پایا باشد اما چیزی غیر از هدف موردنظر را بسنجد.",
+          "هم‌ترازی یعنی فعالیت آموزشی، هدف یادگیری و ارزشیابی با هم سازگار باشند.",
+          "روبریک معیارها و سطح‌های عملکرد را به‌صورت روشن توصیف می‌کند.",
+          "معیارهای خوب باید قابل فهم و مرتبط با کیفیت تکلیف باشند.",
+          "سنجش عملکرد می‌تواند شامل پروژه، ارائه، آزمایش یا حل مسئله باشد.",
+          "پرسش‌های چندگزینه‌ای برای برخی هدف‌ها مفیدند اما همه توانایی‌ها را نمی‌سنجند.",
+          "سنجش بازپاسخ امکان مشاهده استدلال و توضیح یادگیرنده را فراهم می‌کند.",
+          "نمونه کارها می‌توانند پیشرفت فرد را در طول زمان نشان دهند.",
+          "خودارزیابی به یادگیرنده کمک می‌کند عملکرد خود را با معیارها مقایسه کند.",
+          "ارزشیابی همتا زمانی مفید است که معیار و راهنمای بازخورد روشن باشد.",
+          "بازخورد اطلاعاتی درباره فاصله عملکرد فعلی و هدف مطلوب فراهم می‌کند.",
+          "بازخورد مؤثر مشخص می‌کند چه چیزی درست بوده و چه چیزی نیازمند اصلاح است.",
+          "بازخورد مبهم مانند «بیشتر تلاش کن» مسیر اصلاح را نشان نمی‌دهد.",
+          "بازخورد باید به تکلیف، راهبرد یا فرایند مربوط باشد، نه برچسب‌زدن به شخصیت فرد.",
+          "بازخورد به‌موقع زمانی ارائه می‌شود که امکان استفاده از آن هنوز وجود دارد.",
+          "بازخورد بسیار دیرهنگام ممکن است فرصت اصلاح در همان تکلیف را از بین ببرد.",
+          "بازخورد بیش از حد زیاد می‌تواند توجه را پراکنده کند.",
+          "اولویت‌بندی چند نکته مهم معمولاً از فهرست طولانی خطاها مفیدتر است.",
+          "بازخورد باید به یادگیرنده فرصت پاسخ‌دادن و اصلاح بدهد.",
+          "بازخورد توصیفی بر شواهد عملکرد تمرکز می‌کند، نه فقط نمره.",
+          "نمره به‌تنهایی اطلاعات کافی درباره علت موفقیت یا مشکل ارائه نمی‌دهد.",
+          "بازخورد همتا باید محترمانه، مشخص و مبتنی بر معیار باشد.",
+          "معلم می‌تواند از خطاهای مشترک برای تنظیم آموزش بعدی استفاده کند.",
+          "نتایج ارزشیابی باید با توجه به شرایط و محدودیت ابزار تفسیر شوند.",
+          "اضطراب آزمون ممکن است بر عملکرد مشاهده‌شده اثر بگذارد.",
+          "یک نمونه عملکرد برای نتیجه‌گیری درباره همه توانایی‌های فرد کافی نیست.",
+          "سنجش منصفانه باید فرصت‌های متناسب و معیارهای روشن فراهم کند.",
+          "دسترس‌پذیری ارزشیابی برای افراد با نیازهای متفاوت اهمیت دارد.",
+          "داده‌های ارزشیابی باید با حفظ حریم خصوصی و هدف آموزشی استفاده شوند.",
+          "ارزشیابی مؤثر بخشی از چرخه هدف‌گذاری، آموزش، شواهد، بازخورد و اصلاح است."
+        ],
+        "en": [
+          "Assessment is the process of collecting and interpreting evidence about a learner’s knowledge or performance.",
+          "Assessment can diagnose needs, guide learning, or report outcomes.",
+          "Diagnostic assessment examines prior knowledge and initial needs before or early in instruction.",
+          "Formative assessment provides information during learning to improve teaching and learning.",
+          "Summative assessment examines achievement of goals at the end of a period.",
+          "One test may serve formative and summative purposes depending on how its results are used.",
+          "Success criteria should be clear before a task is completed.",
+          "Learning objectives determine what should be assessed.",
+          "Validity concerns whether an instrument measures the intended construct.",
+          "Reliability concerns the relative consistency of assessment results under similar conditions.",
+          "A test may be reliable while measuring something other than its intended target.",
+          "Alignment means instructional activities, learning goals, and assessment fit together.",
+          "A rubric describes criteria and levels of performance clearly.",
+          "Good criteria should be understandable and relevant to task quality.",
+          "Performance assessment may include projects, presentations, experiments, or problem solving.",
+          "Multiple-choice questions are useful for some goals but do not measure every ability.",
+          "Open responses allow learners’ reasoning and explanations to be observed.",
+          "Portfolios can show an individual’s progress over time.",
+          "Self-assessment helps learners compare their performance with criteria.",
+          "Peer assessment is useful when criteria and feedback guidance are clear.",
+          "Feedback provides information about the gap between current performance and a desired goal.",
+          "Effective feedback identifies what is working and what needs improvement.",
+          "Vague feedback such as “try harder” does not show a route to improvement.",
+          "Feedback should address the task, strategy, or process rather than label a person.",
+          "Timely feedback arrives while there is still an opportunity to use it.",
+          "Very late feedback may remove the chance to improve the same task.",
+          "Too much feedback can scatter attention.",
+          "Prioritizing a few important points is often more useful than listing every error.",
+          "Feedback should give learners an opportunity to respond and revise.",
+          "Descriptive feedback focuses on performance evidence rather than only a score.",
+          "A grade alone does not explain why a learner succeeded or struggled.",
+          "Peer feedback should be respectful, specific, and criteria-based.",
+          "Teachers can use common errors to adjust later instruction.",
+          "Assessment results should be interpreted in light of conditions and instrument limitations.",
+          "Test anxiety may influence observed performance.",
+          "One performance sample is not enough to infer every ability of a learner.",
+          "Fair assessment should provide appropriate opportunities and clear criteria.",
+          "Assessment accessibility matters for people with diverse needs.",
+          "Assessment data should be used for educational purposes while protecting privacy.",
+          "Effective assessment is part of a cycle of goals, instruction, evidence, feedback, and revision."
+        ]
+      },
+      "example": {
+        "fa": "در یک پروژه علمی، معلم معیارهای ارزیابی را پیش از شروع اعلام می‌کند. پس از تحویل پیش‌نویس، بازخوردی مشخص درباره کیفیت شواهد و توضیح‌ها می‌دهد و به دانش‌آموز فرصت اصلاح نسخه نهایی می‌دهد.",
+        "en": "In a science project, a teacher shares assessment criteria before work begins. After a draft is submitted, the teacher gives specific feedback on evidence and explanations and allows the student to revise the final version."
+      },
+      "learningObjectives": {
+        "fa": [
+          "ارزشیابی تشخیصی، تکوینی و پایانی را مقایسه کن.",
+          "روایی، پایایی و هم‌ترازی را توضیح بده.",
+          "یک روبریک روشن برای تکلیف طراحی کن.",
+          "ویژگی‌های بازخورد مشخص، به‌موقع و قابل اقدام را تشخیص بده.",
+          "از شواهد ارزشیابی برای اصلاح یادگیری یا آموزش استفاده کن."
+        ],
+        "en": [
+          "Compare diagnostic, formative, and summative assessment.",
+          "Explain validity, reliability, and alignment.",
+          "Design a clear rubric for a task.",
+          "Identify specific, timely, and actionable feedback.",
+          "Use assessment evidence to improve learning or instruction."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "تفاوت ارزشیابی تکوینی و پایانی چیست؟",
+          "چرا روایی و پایایی یکسان نیستند؟",
+          "چه ویژگی‌هایی بازخورد را قابل استفاده می‌کند؟",
+          "چرا نمره به‌تنهایی برای هدایت یادگیری کافی نیست؟"
+        ],
+        "en": [
+          "How do formative and summative assessment differ?",
+          "Why are validity and reliability not the same?",
+          "What makes feedback actionable?",
+          "Why is a score alone insufficient to guide learning?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی آموزشی: ارزشیابی و بازخورد",
+          "en": "Concept map: Assessment and Feedback"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی چهارمرحله‌ای درباره ارزشیابی و بازخورد.",
+          "en": "A four-part conceptual diagram about Assessment and Feedback."
+        },
+        "caption": {
+          "fa": "این نمودار برای سازمان‌دهی مفاهیم کلیدی است و همه جزئیات مقاله را نمایش نمی‌دهد.",
+          "en": "This diagram organizes key concepts and does not display every detail discussed in the article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM2MCIgdmlld0JveD0iMCAwIDEwMDAgMzYwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzNjAiIHJ4PSIyOCIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwMCIgeT0iNTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI1IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5Bc3Nlc3NtZW50IGFuZCBGZWVkYmFjazwvdGV4dD48cmVjdCB4PSIyOC4wIiB5PSIxMTYiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxNTAiIHJ4PSIxOCIgZmlsbD0iIzEwMjc0NCIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxMzkuMiIgeT0iMTc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+TGVhcm5pbmcgZ29hbHM8L3RleHQ+PHRleHQgeD0iMTM5LjIiIHk9IjI0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNhOGMyZGMiPlN0YWdlIDE8L3RleHQ+PHBhdGggZD0iTSAyNTQuNSAxOTEgaCAxMCBtIC03IC03IGwgNyA3IC03IDciIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSIyNjguNSIgeT0iMTE2IiB3aWR0aD0iMjIyLjUiIGhlaWdodD0iMTUwIiByeD0iMTgiIGZpbGw9IiMxMDI3NDQiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMzc5LjgiIHk9IjE3OCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkV2aWRlbmNlPC90ZXh0Pjx0ZXh0IHg9IjM3OS44IiB5PSIyNDQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjYThjMmRjIj5TdGFnZSAyPC90ZXh0PjxwYXRoIGQ9Ik0gNDk1LjAgMTkxIGggMTAgbSAtNyAtNyBsIDcgNyAtNyA3IiBmaWxsPSJub25lIiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNTA5LjAiIHk9IjExNiIgd2lkdGg9IjIyMi41IiBoZWlnaHQ9IjE1MCIgcng9IjE4IiBmaWxsPSIjMTAyNzQ0IiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjYyMC4yIiB5PSIxNzgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5GZWVkYmFjazwvdGV4dD48dGV4dCB4PSI2MjAuMiIgeT0iMjQ0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2E4YzJkYyI+U3RhZ2UgMzwvdGV4dD48cGF0aCBkPSJNIDczNS41IDE5MSBoIDEwIG0gLTcgLTcgbCA3IDcgLTcgNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc0OS41IiB5PSIxMTYiIHdpZHRoPSIyMjIuNSIgaGVpZ2h0PSIxNTAiIHJ4PSIxOCIgZmlsbD0iIzEwMjc0NCIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI4NjAuOCIgeT0iMTc4IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+UmV2aXNpb248L3RleHQ+PHRleHQgeD0iODYwLjgiIHk9IjI0NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiNhOGMyZGMiPlN0YWdlIDQ8L3RleHQ+PHRleHQgeD0iNTAwIiB5PSIzMjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE1IiBmaWxsPSIjYThjMmRjIj5BIHNpbXBsaWZpZWQgbGVhcm5pbmcgbWFwIOKAoiBDb25jZXB0cyBtYXkgaW50ZXJhY3QgcmF0aGVyIHRoYW4gb2NjdXIgaW4gYSBzdHJpY3Qgc2VxdWVuY2UuPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "eef-feedback",
+        "national-academies-hpl2",
+        "dunlosky-techniques"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "openstax-psychology",
+      "authors": "Rose M. Spielman, William J. Jenkins, and Marilyn D. Lovett",
+      "year": 2020,
+      "title": "Psychology 2e",
+      "type": "Open textbook",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/details/books/psychology-2e",
+      "supports": [
+        "perception",
+        "attention",
+        "memory",
+        "learning",
+        "cognition"
+      ]
+    },
+    {
+      "id": "interaction-of-color",
+      "authors": "Josef Albers",
+      "year": 2013,
+      "title": "Interaction of Color",
+      "type": "Art and design textbook",
+      "publisher": "Yale University Press",
+      "url": "https://yalebooks.yale.edu/book/9780300179354/interaction-of-color/",
+      "supports": [
+        "color relationships",
+        "simultaneous contrast",
+        "color perception",
+        "visual experimentation"
+      ]
+    },
+    {
+      "id": "music-theory-21c",
+      "authors": "Robert Hutchinson",
+      "title": "Music Theory for the 21st-Century Classroom",
+      "type": "Open educational textbook",
+      "publisher": "Puget Sound University",
+      "url": "https://musictheory.pugetsound.edu/mt21c/MusicTheory.html",
+      "supports": [
+        "rhythm",
+        "meter",
+        "notation",
+        "pitch",
+        "musical form"
+      ]
+    },
+    {
+      "id": "britannica-music",
+      "authors": "The Editors of Encyclopaedia Britannica",
+      "title": "Music: Elements and Structure",
+      "type": "Reference encyclopedia",
+      "publisher": "Encyclopaedia Britannica",
+      "url": "https://www.britannica.com/art/music",
+      "supports": [
+        "music elements",
+        "rhythm",
+        "melody",
+        "form",
+        "musical traditions"
+      ]
+    },
+    {
+      "id": "bfi-education",
+      "authors": "British Film Institute",
+      "title": "BFI Education and Film Literacy",
+      "type": "Film education resource",
+      "publisher": "British Film Institute",
+      "url": "https://www.bfi.org.uk/education-research",
+      "supports": [
+        "film language",
+        "cinematography",
+        "editing",
+        "film literacy",
+        "storytelling"
+      ]
+    },
+    {
+      "id": "nng-heuristics",
+      "authors": "Jakob Nielsen",
+      "year": 2020,
+      "title": "10 Usability Heuristics for User Interface Design",
+      "type": "Usability research article",
+      "publisher": "Nielsen Norman Group",
+      "url": "https://www.nngroup.com/articles/ten-usability-heuristics/",
+      "supports": [
+        "design principles",
+        "consistency",
+        "feedback",
+        "usability",
+        "error prevention"
+      ]
+    },
+    {
+      "id": "wcag",
+      "authors": "World Wide Web Consortium (W3C)",
+      "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+      "type": "Technical accessibility standard",
+      "publisher": "W3C",
+      "url": "https://www.w3.org/TR/WCAG22/",
+      "supports": [
+        "contrast",
+        "accessibility",
+        "perceivability",
+        "operability",
+        "inclusive design"
+      ]
+    },
+    {
+      "id": "national-academies-hpl2",
+      "authors": "National Academies of Sciences, Engineering, and Medicine",
+      "year": 2018,
+      "title": "How People Learn II: Learners, Contexts, and Cultures",
+      "type": "Research synthesis",
+      "publisher": "The National Academies Press",
+      "url": "https://doi.org/10.17226/24783",
+      "supports": [
+        "learning science",
+        "practice",
+        "feedback",
+        "learner context",
+        "instruction"
+      ]
+    },
+    {
+      "id": "roediger-karpicke",
+      "authors": "Henry L. Roediger III and Jeffrey D. Karpicke",
+      "year": 2006,
+      "title": "Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention",
+      "type": "Peer-reviewed research article",
+      "publisher": "Psychological Science",
+      "url": "https://doi.org/10.1111/j.1467-9280.2006.01693.x",
+      "supports": [
+        "retrieval practice",
+        "memory testing",
+        "long-term retention"
+      ]
+    },
+    {
+      "id": "cepeda-spacing",
+      "authors": "Nicholas J. Cepeda et al.",
+      "year": 2006,
+      "title": "Distributed Practice in Verbal Recall Tasks: A Review and Quantitative Synthesis",
+      "type": "Peer-reviewed meta-analysis",
+      "publisher": "Psychological Bulletin",
+      "url": "https://doi.org/10.1037/0033-2909.132.3.354",
+      "supports": [
+        "spaced practice",
+        "distributed learning",
+        "retention intervals"
+      ]
+    },
+    {
+      "id": "dunlosky-techniques",
+      "authors": "John Dunlosky et al.",
+      "year": 2013,
+      "title": "Improving Students’ Learning With Effective Learning Techniques",
+      "type": "Peer-reviewed research review",
+      "publisher": "Psychological Science in the Public Interest",
+      "url": "https://doi.org/10.1177/1529100612453266",
+      "supports": [
+        "practice testing",
+        "distributed practice",
+        "learning strategies",
+        "study methods"
+      ]
+    },
+    {
+      "id": "eef-feedback",
+      "authors": "Education Endowment Foundation",
+      "title": "Feedback: Teaching and Learning Toolkit",
+      "type": "Evidence synthesis",
+      "publisher": "Education Endowment Foundation",
+      "url": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/feedback",
+      "supports": [
+        "feedback",
+        "formative assessment",
+        "learning progress",
+        "instruction"
+      ]
+    }
+  ],
+  "editorialNotes": [
+    "این بسته شامل هشت مقاله مطابق شناسه‌های رسمی دسته هنر و آموزش است.",
+    "هر مقاله دقیقاً ۴۰ واحد محتوایی فارسی و ۴۰ واحد محتوایی انگلیسی دارد.",
+    "محتوا مفاهیم طراحی و هنر را از راه توضیح مستقل و نمونه‌های آموزشی معرفی می‌کند.",
+    "مقاله‌های روش یادگیری بر پژوهش‌های معتبر بازیابی، فاصله‌گذاری و بازخورد تکیه دارند و نسخه قطعی واحد برای همه افراد ارائه نمی‌کنند.",
+    "تصاویر مفهومی هر مقاله به‌صورت SVG درون فایل JSON جاسازی شده‌اند و فایل تصویری جداگانه لازم نیست."
+  ]
+}
