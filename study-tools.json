@@ -1,0 +1,1403 @@
+{
+  "schemaVersion": "1.1.0",
+  "contentPackId": "study-tools-v1",
+  "domainId": "tools",
+  "domain": {
+    "title": {
+      "fa": "ابزارهای مطالعه",
+      "en": "Study Tools"
+    },
+    "subtitle": {
+      "fa": "انتخاب، سازمان‌دهی و استفاده مسئولانه از ابزارهای یادگیری",
+      "en": "Selecting, organizing, and responsibly using learning tools"
+    },
+    "icon": "tool",
+    "level": "Foundational to Advanced",
+    "languageSupport": [
+      "fa",
+      "en"
+    ]
+  },
+  "editorialStandard": {
+    "languages": [
+      "fa",
+      "en"
+    ],
+    "chapterUnitsPerLanguage": 100,
+    "chapterSectionsPerLanguage": 10,
+    "unitsPerChapterSection": 10,
+    "topicUnitsPerLanguage": 10,
+    "visualPolicy": "One embedded bilingual SVG infographic; descriptive alt text and captions.",
+    "evidencePolicy": "Claims are calibrated to the source type; research findings, standards, and practical examples are distinguished."
+  },
+  "chapter": {
+    "fa": {
+      "title": "ابزارهای مطالعه",
+      "sections": [
+        {
+          "id": "tools-section-1",
+          "title": "انتخاب ابزار و طراحی گردش کار",
+          "content": [
+            "ابزار مطالعه باید یک نیاز واقعی را برطرف کند، نه اینکه صرفاً ظاهر فرایند را پیچیده کند.",
+            "پیش از انتخاب، کار مورد نظر، دستگاه‌های در دسترس و محدودیت‌های خود را مشخص کن.",
+            "سادگی، قابلیت اعتماد، هزینه، دسترس‌پذیری و حریم خصوصی معیارهای مهم انتخاب‌اند.",
+            "یک ابزار واحد ممکن است چند نقش را انجام دهد، اما انباشتن قابلیت‌ها همیشه مفید نیست.",
+            "گردش کار یعنی ترتیب روشن تبدیل ورودی‌ها به یادداشت، تمرین، مرور یا خروجی نهایی.",
+            "ابزار را با یک تکلیف واقعی و کوچک آزمایش کن.",
+            "برای هر ابزار یک نقش اصلی تعریف کن تا اطلاعات پراکنده نشوند.",
+            "راه جایگزین برای زمان قطعی اینترنت یا از دسترس خارج‌شدن سرویس داشته باش.",
+            "پیش از مهاجرت به ابزار جدید، امکان خروجی‌گرفتن از داده‌ها را بررسی کن.",
+            "موفقیت ابزار را با کیفیت یادگیری و کاهش اصطکاک بسنج، نه تعداد امکانات."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "tools-section-2",
+          "title": "تقویم و برنامه‌ریز مطالعه / مدیریت وظایف و چک‌لیست",
+          "content": [
+            "تقویم برای زمان‌های مشخص و موعدها مناسب است؛ فهرست کارها برای اقدام‌های قابل انجام.",
+            "در تقویم، زمان کلاس، آزمون، تعهد و بازه مطالعه را وارد کن.",
+            "برای فعالیت‌های بزرگ، زمان آماده‌سازی و جمع‌بندی نیز در نظر بگیر.",
+            "برنامه را با زمان واقعی و انرژی معمول خود هماهنگ کن.",
+            "وظایف مبهم را به فعالیت‌های قابل مشاهده و محدود تبدیل کن.",
+            "فهرست وظایف باید کارهای قابل اقدام را نشان دهد، نه فقط عنوان‌های کلی را.",
+            "هر وظیفه را با یک فعل روشن آغاز کن.",
+            "کار بزرگ را به گام‌هایی تقسیم کن که بتوان پایان آن‌ها را تشخیص داد.",
+            "برای هر کار موعد، اولویت و زمینه لازم را مشخص کن.",
+            "اولویت را با اهمیت، فوریت و وابستگی کارها تعیین کن."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "tools-section-3",
+          "title": "زمان‌سنج و ثبت جلسه مطالعه / فلش‌کارت و سامانه مرور",
+          "content": [
+            "زمان‌سنج می‌تواند آغاز و پایان یک بازه کار را آشکار کند.",
+            "مدت جلسه را با دشواری تکلیف و توان حفظ توجه تنظیم کن.",
+            "چرخه‌های ثابت مانند ۲۵ دقیقه قانون همگانی یا مناسب همه افراد نیستند.",
+            "پیش از شروع، هدف کوچک و قابل مشاهده جلسه را بنویس.",
+            "هنگام کار، وقفه‌های ناخواسته را کوتاه ثبت کن و به کار برگرد.",
+            "فلش‌کارت برای پرسش‌های روشن و پاسخ‌های نسبتاً کوتاه مناسب است.",
+            "هر کارت را تا حد امکان به یک مفهوم یا رابطه محدود کن.",
+            "به جای رونویسی پاراگراف، سؤال بازیابی‌محور بساز.",
+            "برای مفاهیم پیچیده، کارت‌های چندمرحله‌ای یا مسئله کوتاه طراحی کن.",
+            "پاسخ را پیش از برگرداندن کارت واقعاً بازیابی کن."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "tools-section-4",
+          "title": "دفترچه و یادداشت دیجیتال",
+          "content": [
+            "برای یادداشت دیجیتال، ساختاری انتخاب کن که جست‌وجو و بازیابی آن آسان باشد.",
+            "نام‌گذاری فایل‌ها را یکدست و قابل پیش‌بینی نگه دار.",
+            "یادداشت درس را با عنوان، تاریخ و موضوع مشخص کن.",
+            "نکته‌های خودت، پرسش‌ها و نقل‌قول‌ها را با برچسب جدا کن.",
+            "از قالب ثابت برای خلاصه درس یا جلسه استفاده کن.",
+            "یادداشت خام را پس از کلاس به ساختاری قابل مرور تبدیل کن.",
+            "پیوند به منبع و صفحه اصلی را حفظ کن.",
+            "از همگام‌سازی ابری آگاهانه استفاده کن و مجوز دسترسی را بررسی کن.",
+            "برای اطلاعات مهم خروجی مستقل و نسخه پشتیبان داشته باش.",
+            "هر چند وقت یک بار یادداشت‌های منسوخ و تکراری را آرشیو کن."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "tools-section-5",
+          "title": "ابزارهای مطالعه و حاشیه‌نویسی PDF",
+          "content": [
+            "پیش از انتخاب ابزار PDF، نیاز خود را مشخص کن: خواندن، جست‌وجو، حاشیه‌نویسی یا استخراج متن.",
+            "فایل اصلی را دست‌نخورده نگه دار و روی نسخه‌ای جدا حاشیه‌نویسی کن.",
+            "از برجسته‌کردن بیش از حد متن خودداری کن؛ فقط نکته‌های کلیدی را انتخاب کن.",
+            "یادداشت حاشیه‌ای باید دلیل اهمیت بخش را توضیح دهد.",
+            "برای هر نشانه رنگی یک معنای ثابت تعریف کن.",
+            "شماره صفحه و پیوند به سند را در یادداشت پژوهش ثبت کن.",
+            "متن اسکن‌شده ممکن است قابل جست‌وجو نباشد و به OCR نیاز داشته باشد.",
+            "خروجی حاشیه‌نویسی را روی دستگاه دیگر آزمایش کن.",
+            "پیش از اشتراک‌گذاری، اطلاعات شخصی و یادداشت‌های خصوصی را بررسی کن.",
+            "قابلیت جست‌وجو و خوانایی را بر افکت‌های ظاهری ترجیح بده."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "tools-section-6",
+          "title": "نقشه ذهنی و ابزارهای تفکر بصری",
+          "content": [
+            "نقشه ذهنی معمولاً یک موضوع مرکزی و شاخه‌های وابسته را نمایش می‌دهد.",
+            "نقشه مفهومی رابطه میان مفاهیم را با عبارت‌های پیوندی مشخص می‌کند.",
+            "نمودار جریان برای نمایش ترتیب مراحل یا تصمیم‌ها مناسب است.",
+            "جدول مقایسه‌ای برای معیارهای مشترک و تفاوت‌های چند مورد مفید است.",
+            "نوع نمودار را بر اساس رابطه‌ای انتخاب کن که می‌خواهی توضیح دهی.",
+            "هر شکل باید عنوان و برچسب خوانا داشته باشد.",
+            "از رنگ برای کدگذاری محدود و معنادار استفاده کن.",
+            "از شلوغ‌کردن نمودار با متن‌های طولانی پرهیز کن.",
+            "نقشه را با یک توضیح نوشتاری کوتاه همراه کن.",
+            "پس از ساخت، بررسی کن که نمودار واقعاً به فهم کمک می‌کند یا فقط تزئینی است."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "tools-section-7",
+          "title": "مدیریت منابع و کتابخانه دیجیتال",
+          "content": [
+            "نرم‌افزار مدیریت منابع برای ذخیره اطلاعات کتاب‌شناختی و ساخت ارجاع به کار می‌رود.",
+            "رکورد هر منبع را پس از واردکردن از نظر نویسنده، عنوان و تاریخ بررسی کن.",
+            "PDF را به رکورد صحیح متصل کن و نسخه تکراری را تشخیص بده.",
+            "مجموعه‌ها را بر اساس پروژه یا موضوع بساز.",
+            "برچسب‌ها را برای وضعیت مطالعه یا نوع منبع به کار ببر.",
+            "یادداشت و نقل‌قول را از هم جدا نگه دار.",
+            "سبک ارجاع را متناسب با دستورالعمل تکلیف انتخاب کن.",
+            "ارجاع تولیدشده را قبل از تحویل با سند اصلی تطبیق بده.",
+            "پایگاه منابع را همگام‌سازی و نسخه پشتیبان تهیه کن.",
+            "نرم‌افزار مدیریت منابع، کیفیت منبع یا درستی پژوهش را خودکار تضمین نمی‌کند."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "tools-section-8",
+          "title": "سازمان‌دهی فایل و پشتیبان‌گیری",
+          "content": [
+            "برای پروژه‌ها ساختار پوشه ثابت و قابل فهم بساز.",
+            "نام فایل باید موضوع، نسخه یا تاریخ لازم را روشن کند.",
+            "از نام‌های مبهم مانند final-final استفاده نکن.",
+            "نسخه اصلی، نسخه کاری و نسخه نهایی را از هم جدا نگه دار.",
+            "فایل‌های مهم را دست‌کم در دو محل مستقل نگهداری کن.",
+            "پشتیبان‌گیری را زمان‌بندی و گاهی بازیابی آن را آزمایش کن.",
+            "برای همگام‌سازی، مراقب حذف ناخواسته و تعارض نسخه‌ها باش.",
+            "فایل‌های مشترک را با دسترسی حداقلی مورد نیاز به اشتراک بگذار.",
+            "پیش از حذف فایل، وابستگی‌ها و نسخه پشتیبان را بررسی کن.",
+            "هر چند وقت یک بار فایل‌های قدیمی را آرشیو و پوشه‌ها را پاک‌سازی کن."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "tools-section-9",
+          "title": "ابزارهای همکاری و فضای گروهی",
+          "content": [
+            "فضای همکاری باید نقش‌ها، فایل‌ها و تصمیم‌های گروه را روشن نگه دارد.",
+            "برای هر پروژه یک محل اصلی برای آخرین نسخه فایل تعیین کن.",
+            "نام مسئول و موعد هر وظیفه را مشخص کن.",
+            "از تاریخچه نسخه برای پیگیری تغییرات و بازگردانی استفاده کن.",
+            "نظرها را به بخش مربوط متصل کن تا زمینه آن‌ها از بین نرود.",
+            "سطح دسترسی مشاهده، نظر و ویرایش را جداگانه تنظیم کن.",
+            "اطلاعات حساس را در سند عمومی گروه قرار نده.",
+            "برای جلسه گروهی دستور جلسه و جمع‌بندی اقدام‌ها بنویس.",
+            "قواعد نام‌گذاری و قالب فایل را پیش از شروع توافق کن.",
+            "پس از پایان پروژه، دسترسی‌های اضافی را بازبینی و حذف کن."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "tools-section-10",
+          "title": "دسترس‌پذیری، حریم خصوصی و امنیت دیجیتال",
+          "content": [
+            "ابزار مناسب باید برای شیوه‌های مختلف دسترسی قابل استفاده باشد.",
+            "برای تصویر آموزشی متن جایگزین توصیفی بنویس.",
+            "کنتراست و اندازه متن را برای خوانایی بررسی کن.",
+            "اطلاعات را فقط در سرویس‌هایی بارگذاری کن که برای نوع داده مناسب‌اند.",
+            "گذرواژه یکتا و احراز هویت چندمرحله‌ای را هرجا در دسترس است فعال کن.",
+            "پیوندهای اشتراک‌گذاری را از نظر عمومی یا محدود بودن بررسی کن.",
+            "مجوز برنامه‌ها و افزونه‌ها را پیش از اعطا بخوان.",
+            "از انتشار اطلاعات شخصی، شناسه‌ها و اسناد خصوصی خودداری کن.",
+            "نسخه پشتیبان و راه خروج از سرویس را در نظر بگیر.",
+            "استاندارد دسترس‌پذیری و سیاست حریم خصوصی سرویس را بررسی کن."
+          ],
+          "sourceIds": []
+        }
+      ]
+    },
+    "en": {
+      "title": "Study Tools",
+      "sections": [
+        {
+          "id": "tools-section-1",
+          "title": "Choosing Tools and Designing a Workflow",
+          "content": [
+            "A study tool should solve a real need, not merely make the process look complicated.",
+            "Before choosing, identify the task, available devices, and personal constraints.",
+            "Simplicity, reliability, cost, accessibility, and privacy are important selection criteria.",
+            "One tool may serve several roles, but accumulating features is not always useful.",
+            "A workflow is a clear sequence that turns inputs into notes, practice, review, or a finished output.",
+            "Test a tool with one small, real task.",
+            "Give each tool a primary role so information does not become scattered.",
+            "Keep an alternative for internet outages or service unavailability.",
+            "Check data-export options before moving to a new tool.",
+            "Judge a tool by learning quality and reduced friction, not by its number of features."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "tools-section-2",
+          "title": "Calendars and Study Planners / Task Managers and Checklists",
+          "content": [
+            "A calendar suits fixed times and deadlines; a task list suits actionable steps.",
+            "Enter classes, exams, commitments, and study blocks in the calendar.",
+            "Allow preparation and wrap-up time for larger activities.",
+            "Match the schedule to realistic time and usual energy levels.",
+            "Turn vague tasks into observable, bounded activities.",
+            "A task list should show actionable work, not only broad titles.",
+            "Start each task with a clear verb.",
+            "Break large work into steps with recognizable completion points.",
+            "Give each task a deadline, priority, and required context.",
+            "Set priorities using importance, urgency, and task dependencies."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "tools-section-3",
+          "title": "Timers and Study-Session Logs / Flashcards and Review Systems",
+          "content": [
+            "A timer can make the start and end of a work period visible.",
+            "Adjust session length to task difficulty and ability to sustain attention.",
+            "Fixed cycles such as 25 minutes are not a universal rule for everyone.",
+            "Write a small, observable session goal before starting.",
+            "Briefly record unexpected interruptions and return to the task.",
+            "Flashcards suit clear questions with relatively short answers.",
+            "Limit each card to one concept or relationship when possible.",
+            "Create retrieval questions instead of copying whole paragraphs.",
+            "For complex concepts, design multi-step cards or short problems.",
+            "Actually retrieve the answer before turning the card over."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "tools-section-4",
+          "title": "Digital Notebooks and Note Systems",
+          "content": [
+            "Choose a digital note structure that makes searching and retrieval easy.",
+            "Keep file naming consistent and predictable.",
+            "Label a lesson note with a title, date, and topic.",
+            "Separate personal ideas, questions, and quotations with clear labels.",
+            "Use a stable template for lesson or meeting summaries.",
+            "Turn raw notes into a reviewable structure after class.",
+            "Preserve links to original sources and page numbers.",
+            "Use cloud synchronization deliberately and check sharing permissions.",
+            "Keep independent exports and backups of important information.",
+            "Archive outdated and duplicate notes periodically."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "tools-section-5",
+          "title": "PDF Reading and Annotation Tools",
+          "content": [
+            "Before choosing a PDF tool, identify the need: reading, searching, annotation, or text extraction.",
+            "Keep the original file unchanged and annotate a separate copy.",
+            "Avoid highlighting too much; select only key passages.",
+            "An annotation should explain why a passage matters.",
+            "Give each highlight color one consistent meaning.",
+            "Record page numbers and document links in research notes.",
+            "Scanned text may not be searchable and may require OCR.",
+            "Test annotated exports on another device.",
+            "Before sharing, check for personal information and private notes.",
+            "Prefer searchability and readability over visual effects."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "tools-section-6",
+          "title": "Mind Maps and Visual Thinking Tools",
+          "content": [
+            "A mind map often displays a central topic and its related branches.",
+            "A concept map shows relationships among concepts with linking phrases.",
+            "A flowchart suits ordered steps or decisions.",
+            "A comparison table helps evaluate several items against shared criteria.",
+            "Choose a diagram based on the relationship you want to explain.",
+            "Give each figure a clear title and readable labels.",
+            "Use color for limited, meaningful coding.",
+            "Avoid overcrowding a diagram with long text.",
+            "Pair a map with a short written explanation.",
+            "After creating it, check whether it improves understanding or is merely decorative."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "tools-section-7",
+          "title": "Reference Managers and Digital Libraries",
+          "content": [
+            "Reference software stores bibliographic information and helps create citations.",
+            "After importing a record, verify author, title, and date.",
+            "Attach the PDF to the correct record and identify duplicates.",
+            "Create collections by project or topic.",
+            "Use tags for reading status or source type.",
+            "Keep notes and quotations clearly separated.",
+            "Choose a citation style that matches the assignment requirements.",
+            "Check generated citations against the original document before submission.",
+            "Synchronize and back up the reference library.",
+            "Reference software does not automatically guarantee source quality or research accuracy."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "tools-section-8",
+          "title": "File Organization and Backups",
+          "content": [
+            "Create a stable, understandable folder structure for projects.",
+            "A file name should clarify its topic, version, or relevant date.",
+            "Avoid vague names such as final-final.",
+            "Keep original, working, and final versions distinct.",
+            "Store important files in at least two independent locations.",
+            "Schedule backups and occasionally test restoration.",
+            "Watch for accidental deletion and version conflicts during synchronization.",
+            "Share collaborative files with only the access level needed.",
+            "Before deleting a file, check dependencies and backups.",
+            "Archive old files and clean folders periodically."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "tools-section-9",
+          "title": "Collaboration Tools and Shared Workspaces",
+          "content": [
+            "A shared workspace should clarify roles, files, and team decisions.",
+            "Choose one primary location for the latest project file.",
+            "Assign an owner and deadline to each task.",
+            "Use version history to track changes and restore earlier work.",
+            "Attach comments to the relevant section so their context remains clear.",
+            "Set view, comment, and edit permissions separately.",
+            "Do not place sensitive information in a public team document.",
+            "Use an agenda and action summary for group meetings.",
+            "Agree on file naming and formats before work begins.",
+            "Review and remove unnecessary access after the project ends."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "tools-section-10",
+          "title": "Accessibility, Privacy, and Digital Safety",
+          "content": [
+            "A suitable tool should be usable through different access needs.",
+            "Write descriptive alternative text for educational images.",
+            "Check text contrast and size for readability.",
+            "Upload information only to services appropriate for that data type.",
+            "Use unique passwords and multi-factor authentication where available.",
+            "Check whether shared links are public or restricted.",
+            "Read app and extension permissions before granting them.",
+            "Avoid publishing personal information, identifiers, and private documents.",
+            "Consider backup and exit options for the service.",
+            "Review a service’s accessibility standard and privacy policy."
+          ],
+          "sourceIds": []
+        }
+      ]
+    }
+  },
+  "branches": [
+    {
+      "id": "tool-choice",
+      "title": {
+        "fa": "انتخاب ابزار",
+        "en": "Tool Selection"
+      },
+      "description": {
+        "fa": "انتخاب ابزار متناسب با نیاز، هزینه، دسترس‌پذیری و حریم خصوصی.",
+        "en": "Choose tools according to need, cost, accessibility, and privacy."
+      },
+      "topicIds": [
+        "tool-selection"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "calendar-planning",
+      "title": {
+        "fa": "تقویم و برنامه‌ریز",
+        "en": "Calendars and Planners"
+      },
+      "description": {
+        "fa": "زمان‌بندی تعهدها، موعدها و بازه‌های مطالعه.",
+        "en": "Schedule commitments, deadlines, and study blocks."
+      },
+      "topicIds": [
+        "calendar-planning"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "task-management",
+      "title": {
+        "fa": "مدیریت وظایف",
+        "en": "Task Management"
+      },
+      "description": {
+        "fa": "تبدیل هدف‌های بزرگ به اقدام‌های مشخص و قابل پیگیری.",
+        "en": "Turn large goals into clear, trackable actions."
+      },
+      "topicIds": [
+        "task-management"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "time-tracking",
+      "title": {
+        "fa": "زمان‌سنج و ثبت مطالعه",
+        "en": "Timers and Session Logs"
+      },
+      "description": {
+        "fa": "تنظیم بازه‌های کاری و بازبینی تجربه جلسه‌ها.",
+        "en": "Structure work periods and review study sessions."
+      },
+      "topicIds": [
+        "study-timers"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "flashcard-systems",
+      "title": {
+        "fa": "فلش‌کارت و مرور",
+        "en": "Flashcards and Review"
+      },
+      "description": {
+        "fa": "طراحی کارت و استفاده از سامانه مرور فاصله‌دار.",
+        "en": "Design cards and use spaced-review systems."
+      },
+      "topicIds": [
+        "flashcard-systems"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "digital-notes",
+      "title": {
+        "fa": "یادداشت دیجیتال",
+        "en": "Digital Note Systems"
+      },
+      "description": {
+        "fa": "ساخت دفترچه دیجیتال منظم و قابل جست‌وجو.",
+        "en": "Build an organized, searchable digital notebook."
+      },
+      "topicIds": [
+        "digital-notes"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "pdf-tools",
+      "title": {
+        "fa": "خواندن و حاشیه‌نویسی",
+        "en": "PDF Reading and Annotation"
+      },
+      "description": {
+        "fa": "خواندن، جست‌وجو و حاشیه‌نویسی مسئولانه اسناد.",
+        "en": "Read, search, and annotate documents responsibly."
+      },
+      "topicIds": [
+        "pdf-annotation"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "visual-tools",
+      "title": {
+        "fa": "ابزارهای بصری",
+        "en": "Visual Thinking Tools"
+      },
+      "description": {
+        "fa": "استفاده از نقشه‌ها، نمودارها و جدول‌ها برای فکرکردن.",
+        "en": "Use maps, diagrams, and tables to support thinking."
+      },
+      "topicIds": [
+        "mindmaps"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "reference-tools",
+      "title": {
+        "fa": "مدیریت منابع",
+        "en": "Reference Management"
+      },
+      "description": {
+        "fa": "سازمان‌دهی منابع و ساخت ارجاع‌های دقیق.",
+        "en": "Organize sources and create accurate citations."
+      },
+      "topicIds": [
+        "reference-manager"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "file-backup",
+      "title": {
+        "fa": "فایل و پشتیبان‌گیری",
+        "en": "Files and Backups"
+      },
+      "description": {
+        "fa": "ساختاردهی فایل‌ها، نسخه‌بندی و بازیابی اطلاعات.",
+        "en": "Organize files, version work, and recover information."
+      },
+      "topicIds": [
+        "file-organization"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "collaboration-tools",
+      "title": {
+        "fa": "همکاری دیجیتال",
+        "en": "Digital Collaboration"
+      },
+      "description": {
+        "fa": "هماهنگی گروه، سطح دسترسی و تاریخچه تغییرات.",
+        "en": "Coordinate teams, permissions, and version history."
+      },
+      "topicIds": [
+        "collaboration-tools"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "accessibility-safety",
+      "title": {
+        "fa": "دسترس‌پذیری و امنیت",
+        "en": "Accessibility and Safety"
+      },
+      "description": {
+        "fa": "خوانایی، حریم خصوصی و امنیت ابزارهای یادگیری.",
+        "en": "Address readability, privacy, and digital safety."
+      },
+      "topicIds": [
+        "accessibility-privacy"
+      ],
+      "status": "published"
+    }
+  ],
+  "topics": [
+    {
+      "id": "tool-selection",
+      "branchId": "tool-choice",
+      "title": {
+        "fa": "انتخاب آگاهانه ابزار مطالعه",
+        "en": "Choosing Study Tools"
+      },
+      "description": {
+        "fa": "ابزار را بر اساس کار واقعی و محدودیت‌های خود انتخاب کن.",
+        "en": "Choose a tool based on the real task and your constraints."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "ابزار خوب فرایند را ساده‌تر می‌کند و اطلاعات را در دسترس نگه می‌دارد.",
+        "en": "A good tool simplifies a process and keeps information accessible."
+      },
+      "content": {
+        "fa": [
+          "نیاز خود را پیش از جست‌وجوی ابزار در یک جمله تعریف کن.",
+          "مشخص کن ابزار باید چه خروجی مشخصی تولید یا نگهداری کند.",
+          "دسترسی به اینترنت، دستگاه، زبان و بودجه را در نظر بگیر.",
+          "قابلیت خروجی‌گرفتن و انتقال داده را بررسی کن.",
+          "سیاست حریم خصوصی و مجوزهای برنامه را بخوان.",
+          "با یک کار کوچک و واقعی ابزار را آزمایش کن.",
+          "ویژگی‌های ضروری را از قابلیت‌های تزئینی جدا کن.",
+          "برای قطع اینترنت یا از دسترس خارج‌شدن سرویس جایگزین داشته باش.",
+          "از چند ابزار با کارکرد تکراری پرهیز کن.",
+          "پس از چند هفته بررسی کن ابزار واقعاً کیفیت کار را بهتر کرده است یا نه."
+        ],
+        "en": [
+          "Define your need in one sentence before searching for a tool.",
+          "Specify the output the tool should create or maintain.",
+          "Consider internet access, device, language, and budget.",
+          "Check data export and portability.",
+          "Read the privacy policy and app permissions.",
+          "Test the tool with a small, real task.",
+          "Separate essential features from decorative extras.",
+          "Keep an alternative for outages or service unavailability.",
+          "Avoid several tools that duplicate the same function.",
+          "After a few weeks, check whether the tool has actually improved your work."
+        ]
+      },
+      "example": {
+        "fa": "برای مدیریت تکالیف، ابتدا یک برنامه ساده با یادآور و خروجی قابل انتقال را امتحان کن؛ لازم نیست از ابتدا چند اپ نصب کنی.",
+        "en": "For homework management, first test a simple planner with reminders and export options; you do not need several apps at the start."
+      },
+      "tips": {
+        "fa": [
+          "یک پرسش یا خروجی مشخص برای تمرین انتخاب کن.",
+          "منبع و شواهد مورد استفاده را ثبت کن.",
+          "در پایان، کیفیت و محدودیت کار را بازبینی کن."
+        ],
+        "en": [
+          "Choose a clear question or outcome for practice.",
+          "Record the sources and evidence you use.",
+          "Review the quality and limitations of the work."
+        ]
+      },
+      "sourceIds": [
+        "ies-study-guide",
+        "wcag-22"
+      ]
+    },
+    {
+      "id": "calendar-planning",
+      "branchId": "calendar-planning",
+      "title": {
+        "fa": "تقویم و برنامه‌ریز مطالعه",
+        "en": "Calendar-Based Study Planning"
+      },
+      "description": {
+        "fa": "تقویم را برای زمان‌ها و موعدهای ثابت و برنامه‌ریز را برای گام‌های اجرایی به کار ببر.",
+        "en": "Use a calendar for fixed times and deadlines, and a planner for actionable steps."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "تقویم دید کلی زمان را می‌دهد و برنامه‌ریز کمک می‌کند کار بعدی روشن باشد.",
+        "en": "A calendar provides a time overview; a planner clarifies the next action."
+      },
+      "content": {
+        "fa": [
+          "موعدهای آزمون، تکلیف و رویداد را در تقویم اصلی ثبت کن.",
+          "زمان کلاس و تعهدهای ثابت را ابتدا وارد کن.",
+          "برای مطالعه بازه‌هایی واقع‌بینانه و مشخص قرار بده.",
+          "برای تکلیف بزرگ، موعدهای میانی تعریف کن.",
+          "برای جابه‌جایی، استراحت و کار پیش‌بینی‌نشده زمان آزاد بگذار.",
+          "از برنامه‌ریزی بیش از ظرفیت روزانه خودداری کن.",
+          "هر کار را با فعل روشن و خروجی قابل مشاهده ثبت کن.",
+          "برنامه روز بعد را در پایان روز مرور کن.",
+          "در بازبینی هفتگی، کارهای عقب‌مانده را دوباره اولویت‌بندی کن.",
+          "برنامه را بر اساس واقعیت اصلاح کن، نه اینکه صرفاً خود را بابت تغییر سرزنش کنی."
+        ],
+        "en": [
+          "Enter exam, assignment, and event deadlines in one main calendar.",
+          "Add classes and fixed commitments first.",
+          "Schedule realistic, specific study blocks.",
+          "Create intermediate deadlines for large assignments.",
+          "Leave room for transitions, breaks, and unexpected tasks.",
+          "Avoid planning beyond the day’s actual capacity.",
+          "Write each task with a clear verb and visible output.",
+          "Review the next day’s plan at the end of the day.",
+          "During a weekly review, reprioritize unfinished work.",
+          "Adjust the plan to reality instead of blaming yourself for every change."
+        ]
+      },
+      "example": {
+        "fa": "برای پروژه تحقیق، ابتدا روز تحویل را ثبت کن و سپس جست‌وجو، خواندن، نوشتن و بازبینی را به موعدهای کوچک‌تر تقسیم کن.",
+        "en": "For a research project, enter the due date first, then divide searching, reading, drafting, and editing into smaller milestones."
+      },
+      "tips": {
+        "fa": [
+          "یک پرسش یا خروجی مشخص برای تمرین انتخاب کن.",
+          "منبع و شواهد مورد استفاده را ثبت کن.",
+          "در پایان، کیفیت و محدودیت کار را بازبینی کن."
+        ],
+        "en": [
+          "Choose a clear question or outcome for practice.",
+          "Record the sources and evidence you use.",
+          "Review the quality and limitations of the work."
+        ]
+      },
+      "sourceIds": [
+        "ies-study-guide"
+      ]
+    },
+    {
+      "id": "task-management",
+      "branchId": "task-management",
+      "title": {
+        "fa": "مدیریت وظایف و چک‌لیست",
+        "en": "Task Managers and Checklists"
+      },
+      "description": {
+        "fa": "کارهای مبهم را به اقدام‌های مشخص، اولویت‌دار و قابل تکمیل تبدیل کن.",
+        "en": "Turn vague work into specific, prioritized, completable actions."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "مدیریت وظایف حافظه کاری را از نگهداری فهرست بلند کارها آزاد می‌کند.",
+        "en": "Task management reduces the need to hold a long list of work in working memory."
+      },
+      "content": {
+        "fa": [
+          "یک محل اصلی برای ثبت وظایف انتخاب کن.",
+          "هر وظیفه را با فعل عملی مانند «حل کن» یا «مرور کن» شروع کن.",
+          "کارهای بزرگ را به گام‌های قابل انجام تقسیم کن.",
+          "برای هر کار موعد و معیار پایان مشخص کن.",
+          "کارهای وابسته را به ترتیب منطقی مرتب کن.",
+          "از اولویت‌های محدود و روشن استفاده کن.",
+          "چک‌لیست را برای مراحل تکرارشونده به کار ببر.",
+          "کار متوقف‌شده را با مانع و اقدام بعدی ثبت کن.",
+          "روزانه فهرست را بازبینی و موارد غیرضروری را حذف کن.",
+          "کار انجام‌شده را فقط پس از تکمیل معیار پایان علامت بزن."
+        ],
+        "en": [
+          "Choose one primary place to record tasks.",
+          "Start each task with an action verb such as “solve” or “review.”",
+          "Break large tasks into manageable steps.",
+          "Give every task a deadline and completion criterion.",
+          "Arrange dependent tasks in a logical order.",
+          "Use a small, clear set of priorities.",
+          "Use checklists for repeatable procedures.",
+          "Record the blocker and next action for a stuck task.",
+          "Review the list daily and remove unnecessary items.",
+          "Mark a task complete only when its completion criterion is met."
+        ]
+      },
+      "example": {
+        "fa": "«زیست بخوان» را به «صفحات ۲۰ تا ۲۵ را بخوان و پنج پرسش بازیابی بساز» تبدیل کن.",
+        "en": "Turn “study biology” into “read pages 20–25 and create five retrieval questions.”"
+      },
+      "tips": {
+        "fa": [
+          "یک پرسش یا خروجی مشخص برای تمرین انتخاب کن.",
+          "منبع و شواهد مورد استفاده را ثبت کن.",
+          "در پایان، کیفیت و محدودیت کار را بازبینی کن."
+        ],
+        "en": [
+          "Choose a clear question or outcome for practice.",
+          "Record the sources and evidence you use.",
+          "Review the quality and limitations of the work."
+        ]
+      },
+      "sourceIds": [
+        "ies-study-guide"
+      ]
+    },
+    {
+      "id": "study-timers",
+      "branchId": "time-tracking",
+      "title": {
+        "fa": "زمان‌سنج و گزارش جلسه مطالعه",
+        "en": "Timers and Study Session Logs"
+      },
+      "description": {
+        "fa": "از زمان‌سنج برای آغاز کار و ثبت بازه‌ها استفاده کن، نه برای رقابت با ساعت.",
+        "en": "Use timers to start work and log sessions, not to compete with the clock."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "زمان‌سنج ساختار می‌دهد؛ کیفیت خروجی و خستگی نیز باید سنجیده شوند.",
+        "en": "A timer provides structure, but output quality and fatigue must also be considered."
+      },
+      "content": {
+        "fa": [
+          "پیش از شروع یک هدف کوچک و مشخص بنویس.",
+          "مدت بازه را متناسب با نوع تکلیف تعیین کن.",
+          "روش پومودورو را یک گزینه بدان، نه قانون ثابت برای همه.",
+          "اعلان‌ها و عوامل وقفه‌زا را در صورت امکان خاموش کن.",
+          "اگر وقفه‌ای رخ داد، علت آن را کوتاه ثبت کن.",
+          "در پایان بنویس چه چیزی واقعاً تکمیل شد.",
+          "برای استراحت از صفحه‌نمایش فاصله بگیر یا وضعیت بدن را تغییر بده.",
+          "اگر توجه افت کرد، مدت جلسه یا نوع تکلیف را بازتنظیم کن.",
+          "زمان را با فشار برای بیشتر کارکردن اشتباه نگیر.",
+          "از گزارش‌ها برای یافتن الگوی مناسب خود استفاده کن."
+        ],
+        "en": [
+          "Write one small, specific goal before starting.",
+          "Set the interval according to the type of task.",
+          "Treat the Pomodoro method as one option, not a fixed rule for everyone.",
+          "Silence notifications and distractions when possible.",
+          "Briefly record the cause of an interruption.",
+          "At the end, note what was actually completed.",
+          "Step away from the screen or change posture during breaks.",
+          "If attention drops, adjust session length or task type.",
+          "Do not confuse time tracking with pressure to work more.",
+          "Use logs to identify a pattern that suits you."
+        ]
+      },
+      "example": {
+        "fa": "برای حل تمرین فیزیک، یک بازه متناسب با چند مسئله انتخاب کن و در پایان تعداد مسئله‌های حل‌شده و خطاها را ثبت کن.",
+        "en": "For physics practice, choose a block suited to a few problems and log the number solved and errors at the end."
+      },
+      "tips": {
+        "fa": [
+          "یک پرسش یا خروجی مشخص برای تمرین انتخاب کن.",
+          "منبع و شواهد مورد استفاده را ثبت کن.",
+          "در پایان، کیفیت و محدودیت کار را بازبینی کن."
+        ],
+        "en": [
+          "Choose a clear question or outcome for practice.",
+          "Record the sources and evidence you use.",
+          "Review the quality and limitations of the work."
+        ]
+      },
+      "sourceIds": [
+        "ies-study-guide"
+      ]
+    },
+    {
+      "id": "flashcard-systems",
+      "branchId": "flashcard-systems",
+      "title": {
+        "fa": "طراحی فلش‌کارت و مرور دیجیتال",
+        "en": "Flashcard Design and Digital Review"
+      },
+      "description": {
+        "fa": "کارت‌هایی بساز که بازیابی واقعی را فعال کنند و مرور را قابل پیگیری سازند.",
+        "en": "Create cards that trigger genuine retrieval and make review trackable."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "فلش‌کارت زمانی مفید است که سؤال روشن، پاسخ دقیق و بازخورد داشته باشد.",
+        "en": "Flashcards work best with clear questions, precise answers, and feedback."
+      },
+      "content": {
+        "fa": [
+          "هر کارت را حول یک سؤال یا رابطه مشخص بساز.",
+          "پاسخ را کوتاه اما به اندازه کافی دقیق نگه دار.",
+          "برای فرایندها از کارت مرحله‌ای یا تصویری استفاده کن.",
+          "پاسخ را قبل از دیدن پشت کارت بازیابی کن.",
+          "پس از پاسخ، خطا را با توضیح درست اصلاح کن.",
+          "کارت‌های بسیار آسان یا بسیار دشوار را بازبینی و تنظیم کن.",
+          "سامانه مرور فاصله‌دار را برای زمان‌بندی یادآوری به کار ببر.",
+          "الگوریتم مرور تضمین نمی‌کند که مفهوم عمیق فهمیده شده باشد.",
+          "کارت‌های تکراری، مبهم و طولانی را حذف یا بازنویسی کن.",
+          "تمرین مسئله و توضیح مفهومی را در کنار فلش‌کارت نگه دار."
+        ],
+        "en": [
+          "Build each card around one clear question or relationship.",
+          "Keep the answer concise but sufficiently precise.",
+          "Use stepwise or image-based cards for processes.",
+          "Retrieve the answer before viewing the back.",
+          "After responding, correct errors with an accurate explanation.",
+          "Review and adjust cards that are consistently too easy or too difficult.",
+          "Use spaced-repetition software to schedule recall.",
+          "A review algorithm does not guarantee deep conceptual understanding.",
+          "Delete or rewrite duplicate, ambiguous, and overly long cards.",
+          "Keep problem practice and conceptual explanation alongside flashcards."
+        ]
+      },
+      "example": {
+        "fa": "برای زیست‌شناسی، به جای کارت «فصل گردش خون»، کارت «دریچه‌های قلب چه نقشی در جهت جریان خون دارند؟» بساز.",
+        "en": "For biology, instead of a “circulatory system chapter” card, ask “What role do heart valves play in blood-flow direction?”"
+      },
+      "tips": {
+        "fa": [
+          "یک پرسش یا خروجی مشخص برای تمرین انتخاب کن.",
+          "منبع و شواهد مورد استفاده را ثبت کن.",
+          "در پایان، کیفیت و محدودیت کار را بازبینی کن."
+        ],
+        "en": [
+          "Choose a clear question or outcome for practice.",
+          "Record the sources and evidence you use.",
+          "Review the quality and limitations of the work."
+        ]
+      },
+      "sourceIds": [
+        "anki-spaced-repetition",
+        "ies-study-guide"
+      ]
+    },
+    {
+      "id": "digital-notes",
+      "branchId": "digital-notes",
+      "title": {
+        "fa": "ساخت سیستم یادداشت دیجیتال",
+        "en": "Building a Digital Note System"
+      },
+      "description": {
+        "fa": "یادداشت‌ها را با عنوان، تاریخ، منبع و ساختار ثابت قابل جست‌وجو کن.",
+        "en": "Make notes searchable with titles, dates, sources, and a consistent structure."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "سیستم یادداشت خوب اطلاعات را به یادگیری و اقدام بعدی وصل می‌کند.",
+        "en": "A good note system connects information to learning and the next action."
+      },
+      "content": {
+        "fa": [
+          "برای هر درس یا پروژه یک الگوی ساده و ثابت بساز.",
+          "عنوان دقیق و تاریخ یادداشت را ثبت کن.",
+          "نکته اصلی، پرسش و مثال را از هم جدا کن.",
+          "نقل‌قول مستقیم را با علامت و منبع مشخص کن.",
+          "یادداشت‌های خام را پس از کلاس بازآرایی کن.",
+          "از برچسب‌های محدود و معنادار استفاده کن.",
+          "پیوند به فایل یا منبع اصلی را حفظ کن.",
+          "از همگام‌سازی خودکار و مجوزهای اشتراک آگاه باش.",
+          "برای یادداشت‌های مهم نسخه پشتیبان مستقل بگیر.",
+          "هر چند وقت یک‌بار یادداشت را خلاصه یا به پرسش تمرینی تبدیل کن."
+        ],
+        "en": [
+          "Create a simple, consistent template for each course or project.",
+          "Record an accurate title and date.",
+          "Separate key points, questions, and examples.",
+          "Mark direct quotations and identify their sources.",
+          "Reorganize raw notes after class.",
+          "Use a limited set of meaningful tags.",
+          "Preserve links to original files or sources.",
+          "Understand automatic synchronization and sharing permissions.",
+          "Keep an independent backup of important notes.",
+          "Periodically summarize a note or turn it into a practice question."
+        ]
+      },
+      "example": {
+        "fa": "در یادداشت شیمی، مفهوم، فرمول، مثال حل‌شده و پرسش‌های باقی‌مانده را در بخش‌های جدا قرار بده.",
+        "en": "In a chemistry note, separate the concept, formula, worked example, and unresolved questions."
+      },
+      "tips": {
+        "fa": [
+          "یک پرسش یا خروجی مشخص برای تمرین انتخاب کن.",
+          "منبع و شواهد مورد استفاده را ثبت کن.",
+          "در پایان، کیفیت و محدودیت کار را بازبینی کن."
+        ],
+        "en": [
+          "Choose a clear question or outcome for practice.",
+          "Record the sources and evidence you use.",
+          "Review the quality and limitations of the work."
+        ]
+      },
+      "sourceIds": [
+        "ies-study-guide",
+        "wcag-22"
+      ]
+    },
+    {
+      "id": "pdf-annotation",
+      "branchId": "pdf-tools",
+      "title": {
+        "fa": "خواندن و حاشیه‌نویسی PDF",
+        "en": "PDF Reading and Annotation"
+      },
+      "description": {
+        "fa": "ابزار PDF را بر اساس خوانایی، جست‌وجو، یادداشت و حفظ نسخه اصلی انتخاب کن.",
+        "en": "Choose PDF tools based on readability, search, notes, and preservation of the original."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "حاشیه‌نویسی هدفمند، دلیل اهمیت متن را روشن می‌کند و از رنگ‌آمیزی بی‌هدف جلوگیری می‌کند.",
+        "en": "Purposeful annotation explains why a passage matters and avoids indiscriminate highlighting."
+      },
+      "content": {
+        "fa": [
+          "نسخه اصلی PDF را جداگانه نگه دار.",
+          "ابتدا عنوان‌ها و ساختار سند را مرور کن.",
+          "برای هر رنگ معنی ثابتی تعریف کن.",
+          "فقط تعریف‌ها، ادعاها و نکته‌های لازم را برجسته کن.",
+          "در حاشیه، پرسش یا توضیح کوتاه بنویس.",
+          "شماره صفحه را در یادداشت پژوهش حفظ کن.",
+          "اگر متن قابل انتخاب نیست، بررسی کن سند اسکن‌شده است یا نه.",
+          "تبدیل OCR را از نظر اشتباه‌های تشخیص متن بازبینی کن.",
+          "فایل حاشیه‌نویسی‌شده را روی دستگاه دیگر آزمایش کن.",
+          "پیش از اشتراک‌گذاری، یادداشت‌های خصوصی و اطلاعات شخصی را حذف کن."
+        ],
+        "en": [
+          "Keep the original PDF separately.",
+          "Review the document headings and structure first.",
+          "Assign one consistent meaning to each highlight color.",
+          "Highlight only definitions, claims, and necessary details.",
+          "Write a short question or explanation in the margin.",
+          "Preserve page numbers in research notes.",
+          "If text cannot be selected, check whether the document is scanned.",
+          "Review OCR output for recognition errors.",
+          "Test the annotated file on another device.",
+          "Remove private notes and personal information before sharing."
+        ]
+      },
+      "example": {
+        "fa": "در یک فصل PDF، رنگ زرد را برای تعریف و رنگ آبی را برای سؤال‌های نیازمند بررسی اختصاص بده.",
+        "en": "In a PDF chapter, use yellow for definitions and blue for questions that need further checking."
+      },
+      "tips": {
+        "fa": [
+          "یک پرسش یا خروجی مشخص برای تمرین انتخاب کن.",
+          "منبع و شواهد مورد استفاده را ثبت کن.",
+          "در پایان، کیفیت و محدودیت کار را بازبینی کن."
+        ],
+        "en": [
+          "Choose a clear question or outcome for practice.",
+          "Record the sources and evidence you use.",
+          "Review the quality and limitations of the work."
+        ]
+      },
+      "sourceIds": [
+        "wcag-22"
+      ]
+    },
+    {
+      "id": "mindmaps",
+      "branchId": "visual-tools",
+      "title": {
+        "fa": "نقشه ذهنی، نقشه مفهومی و نمودار",
+        "en": "Mind Maps, Concept Maps, and Diagrams"
+      },
+      "description": {
+        "fa": "ابزار بصری را متناسب با نوع رابطه میان ایده‌ها انتخاب کن.",
+        "en": "Choose a visual tool that matches the relationship among ideas."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "نمودار مناسب ساختار دانش را آشکار می‌کند؛ صرفاً زیباتر کردن یادداشت هدف نیست.",
+        "en": "A suitable diagram reveals knowledge structure; decoration is not the goal."
+      },
+      "content": {
+        "fa": [
+          "نقشه ذهنی را برای شاخه‌بندی یک موضوع مرکزی به کار ببر.",
+          "نقشه مفهومی را برای نمایش رابطه دقیق میان دو مفهوم انتخاب کن.",
+          "نمودار جریان را برای مراحل و تصمیم‌ها به کار ببر.",
+          "جدول مقایسه‌ای را برای معیارهای مشترک انتخاب کن.",
+          "هر نمودار را با پرسش یا هدف مشخص آغاز کن.",
+          "برچسب‌ها را کوتاه و دقیق بنویس.",
+          "رنگ را برای دسته‌بندی معنادار و محدود استفاده کن.",
+          "از خطوط متقاطع و شاخه‌های بیش از حد جلوگیری کن.",
+          "نمودار را با توضیح متنی یا مثال تکمیل کن.",
+          "بررسی کن که آیا نمودار روابط را درست نشان می‌دهد یا نه."
+        ],
+        "en": [
+          "Use a mind map to branch from one central topic.",
+          "Use a concept map to show explicit relationships between concepts.",
+          "Use a flowchart for steps and decisions.",
+          "Use a comparison table for shared criteria.",
+          "Start each diagram with a clear question or purpose.",
+          "Write short, precise labels.",
+          "Use color for limited, meaningful grouping.",
+          "Avoid excessive crossing lines and branches.",
+          "Add a short explanation or example to the diagram.",
+          "Check whether the diagram represents the relationships accurately."
+        ]
+      },
+      "example": {
+        "fa": "برای زیست، نقشه مفهومی «سلول، غشا، انتقال مواد و انرژی» می‌تواند پیوند مفاهیم را نشان دهد.",
+        "en": "For biology, a concept map linking “cell, membrane, transport, and energy” can show relationships among concepts."
+      },
+      "tips": {
+        "fa": [
+          "یک پرسش یا خروجی مشخص برای تمرین انتخاب کن.",
+          "منبع و شواهد مورد استفاده را ثبت کن.",
+          "در پایان، کیفیت و محدودیت کار را بازبینی کن."
+        ],
+        "en": [
+          "Choose a clear question or outcome for practice.",
+          "Record the sources and evidence you use.",
+          "Review the quality and limitations of the work."
+        ]
+      },
+      "sourceIds": [
+        "ies-study-guide",
+        "wcag-22"
+      ]
+    },
+    {
+      "id": "reference-manager",
+      "branchId": "reference-tools",
+      "title": {
+        "fa": "مدیریت کتابخانه و ارجاع منابع",
+        "en": "Reference Library and Citation Management"
+      },
+      "description": {
+        "fa": "اطلاعات منابع را ذخیره کن و ارجاع‌های تولیدشده را کنترل کن.",
+        "en": "Store source details and verify generated citations."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "نرم‌افزار ارجاع‌ساز روند کار را آسان می‌کند اما صحت رکورد را تضمین نمی‌کند.",
+        "en": "Citation software streamlines work but does not guarantee record accuracy."
+      },
+      "content": {
+        "fa": [
+          "منبع را با شناسه پایدار یا نشانی معتبر وارد کن.",
+          "نویسنده، عنوان، سال و نوع سند را بازبینی کن.",
+          "فایل PDF را به رکورد مناسب متصل کن.",
+          "مجموعه‌ها را بر اساس درس یا پروژه بساز.",
+          "برچسب را برای موضوع و وضعیت خواندن به کار ببر.",
+          "یادداشت را از نقل‌قول مستقیم جدا کن.",
+          "سبک ارجاع مورد نیاز تکلیف را انتخاب کن.",
+          "ارجاع خودکار را با نسخه اصلی منبع تطبیق بده.",
+          "تکراری‌ها را ادغام و اطلاعات ناقص را اصلاح کن.",
+          "از کتابخانه منابع خروجی و نسخه پشتیبان تهیه کن."
+        ],
+        "en": [
+          "Import a source using a persistent identifier or reliable address.",
+          "Review author, title, year, and document type.",
+          "Attach the PDF to the correct record.",
+          "Create collections by course or project.",
+          "Use tags for topic and reading status.",
+          "Separate notes from direct quotations.",
+          "Choose the citation style required by the assignment.",
+          "Compare generated citations with the original source.",
+          "Merge duplicates and correct incomplete details.",
+          "Export and back up the reference library."
+        ]
+      },
+      "example": {
+        "fa": "پس از واردکردن مقاله، نام نویسنده و سال انتشار را از صفحه اول PDF با رکورد نرم‌افزار تطبیق بده.",
+        "en": "After importing an article, compare the author and publication year on the PDF title page with the software record."
+      },
+      "tips": {
+        "fa": [
+          "یک پرسش یا خروجی مشخص برای تمرین انتخاب کن.",
+          "منبع و شواهد مورد استفاده را ثبت کن.",
+          "در پایان، کیفیت و محدودیت کار را بازبینی کن."
+        ],
+        "en": [
+          "Choose a clear question or outcome for practice.",
+          "Record the sources and evidence you use.",
+          "Review the quality and limitations of the work."
+        ]
+      },
+      "sourceIds": [
+        "zotero-quickstart",
+        "zotero-citations",
+        "zotero-collections"
+      ]
+    },
+    {
+      "id": "file-organization",
+      "branchId": "file-backup",
+      "title": {
+        "fa": "سازمان‌دهی فایل و پشتیبان‌گیری",
+        "en": "File Organization and Backups"
+      },
+      "description": {
+        "fa": "فایل‌ها را با نام‌گذاری روشن، نسخه‌بندی و پشتیبان قابل بازیابی نگهداری کن.",
+        "en": "Maintain files with clear naming, versioning, and recoverable backups."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "سازمان‌دهی فایل ریسک گم‌شدن کار و اشتباه در تحویل نسخه را کاهش می‌دهد.",
+        "en": "File organization reduces the risk of lost work and submitting the wrong version."
+      },
+      "content": {
+        "fa": [
+          "برای هر پروژه یک پوشه اصلی بساز.",
+          "زیرپوشه‌ها را بر اساس نوع کار یا مرحله پروژه مرتب کن.",
+          "از الگوی نام‌گذاری شامل موضوع و تاریخ استفاده کن.",
+          "نسخه اصلی را از نسخه ویرایش‌شده جدا نگه دار.",
+          "تغییرهای مهم را با شماره نسخه یا تاریخ ثبت کن.",
+          "از فایل مهم در دو محل مستقل نسخه پشتیبان بگیر.",
+          "گاهی بازیابی نسخه پشتیبان را آزمایش کن.",
+          "هنگام همگام‌سازی، تعارض نسخه و حذف ناخواسته را بررسی کن.",
+          "پیش از پاک‌سازی پوشه، وابستگی فایل‌ها را بسنج.",
+          "نسخه نهایی تحویل را باز کن و از سالم‌بودن آن مطمئن شو."
+        ],
+        "en": [
+          "Create one main folder for each project.",
+          "Organize subfolders by work type or project stage.",
+          "Use a naming pattern that includes topic and date.",
+          "Keep the original separate from edited versions.",
+          "Record major changes with a version number or date.",
+          "Back up important files in two independent locations.",
+          "Occasionally test restoring a backup.",
+          "Check for version conflicts and accidental deletion during sync.",
+          "Review file dependencies before cleaning folders.",
+          "Open the final submission copy and verify that it works."
+        ]
+      },
+      "example": {
+        "fa": "برای گزارش آزمایش، فایل داده خام، فایل تحلیل و PDF نهایی را در پوشه‌های جدا با تاریخ نگهداری کن.",
+        "en": "For a lab report, keep raw data, analysis files, and the final PDF in separate dated folders."
+      },
+      "tips": {
+        "fa": [
+          "یک پرسش یا خروجی مشخص برای تمرین انتخاب کن.",
+          "منبع و شواهد مورد استفاده را ثبت کن.",
+          "در پایان، کیفیت و محدودیت کار را بازبینی کن."
+        ],
+        "en": [
+          "Choose a clear question or outcome for practice.",
+          "Record the sources and evidence you use.",
+          "Review the quality and limitations of the work."
+        ]
+      },
+      "sourceIds": [
+        "wcag-22"
+      ]
+    },
+    {
+      "id": "collaboration-tools",
+      "branchId": "collaboration-tools",
+      "title": {
+        "fa": "ابزارهای همکاری و فضای گروهی",
+        "en": "Collaboration Tools and Shared Workspaces"
+      },
+      "description": {
+        "fa": "فضای گروهی را با نقش، مجوز، نسخه و تصمیم‌های روشن مدیریت کن.",
+        "en": "Manage shared workspaces with clear roles, permissions, versions, and decisions."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "همکاری دیجیتال زمانی کارآمد است که مسئولیت و محل نسخه معتبر مشخص باشد.",
+        "en": "Digital collaboration works best when ownership and the authoritative file location are clear."
+      },
+      "content": {
+        "fa": [
+          "برای هر پروژه یک سند یا پوشه اصلی تعیین کن.",
+          "مسئول هر کار و موعد آن را مشخص کن.",
+          "مجوز مشاهده، نظر و ویرایش را جدا تنظیم کن.",
+          "نظرها را در محل مرتبط با متن ثبت کن.",
+          "از تاریخچه نسخه برای پیگیری تغییر استفاده کن.",
+          "جلسه را با دستور جلسه و فهرست اقدام تمام کن.",
+          "قواعد نام‌گذاری فایل را با اعضا هماهنگ کن.",
+          "اطلاعات شخصی را در سند عمومی قرار نده.",
+          "پیوندهای اشتراک‌گذاری را پیش از ارسال آزمایش کن.",
+          "پس از پایان پروژه، دسترسی‌های غیرضروری را لغو کن."
+        ],
+        "en": [
+          "Choose one main document or folder for each project.",
+          "Assign an owner and deadline to every task.",
+          "Set view, comment, and edit permissions separately.",
+          "Place comments next to the relevant text.",
+          "Use version history to track changes.",
+          "End meetings with an agenda review and action list.",
+          "Agree on file naming rules with team members.",
+          "Do not put personal information in public documents.",
+          "Test sharing links before sending them.",
+          "Revoke unnecessary access after the project ends."
+        ]
+      },
+      "example": {
+        "fa": "برای پروژه گروهی، اعضا را به مسئول تحقیق، نویسنده، ویراستار و ارائه‌دهنده تقسیم کن و سطح دسترسی را مطابق نقش بده.",
+        "en": "For a group project, assign research, writing, editing, and presenting roles, then grant permissions accordingly."
+      },
+      "tips": {
+        "fa": [
+          "یک پرسش یا خروجی مشخص برای تمرین انتخاب کن.",
+          "منبع و شواهد مورد استفاده را ثبت کن.",
+          "در پایان، کیفیت و محدودیت کار را بازبینی کن."
+        ],
+        "en": [
+          "Choose a clear question or outcome for practice.",
+          "Record the sources and evidence you use.",
+          "Review the quality and limitations of the work."
+        ]
+      },
+      "sourceIds": [
+        "wcag-22"
+      ]
+    },
+    {
+      "id": "accessibility-privacy",
+      "branchId": "accessibility-safety",
+      "title": {
+        "fa": "دسترس‌پذیری و امنیت ابزارهای مطالعه",
+        "en": "Accessibility and Privacy in Study Tools"
+      },
+      "description": {
+        "fa": "ابزار را از نظر خوانایی، دسترسی، مجوزها و حفاظت اطلاعات ارزیابی کن.",
+        "en": "Evaluate tools for readability, access, permissions, and data protection."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "امنیت و دسترس‌پذیری بخشی از کیفیت ابزار هستند، نه ویژگی‌های فرعی.",
+        "en": "Security and accessibility are part of tool quality, not optional extras."
+      },
+      "content": {
+        "fa": [
+          "اندازه متن و کنتراست را برای خوانایی بررسی کن.",
+          "برای تصاویر آموزشی متن جایگزین بنویس.",
+          "اطمینان پیدا کن که عملکردهای اصلی با صفحه‌کلید قابل دسترسی‌اند.",
+          "مجوزهای برنامه را پیش از نصب یا استفاده بخوان.",
+          "اطلاعات حساس را در سرویس ناشناس وارد نکن.",
+          "گذرواژه یکتا و احراز هویت چندمرحله‌ای را در صورت پشتیبانی فعال کن.",
+          "پیوند عمومی را از پیوند محدود تشخیص بده.",
+          "فایل‌های خصوصی را فقط با افراد لازم به اشتراک بگذار.",
+          "سیاست نگهداری و حذف داده سرویس را بررسی کن.",
+          "برای خروج از سرویس و انتقال داده‌ها راهی مشخص داشته باش."
+        ],
+        "en": [
+          "Check text size and contrast for readability.",
+          "Write alternative text for educational images.",
+          "Ensure key functions can be reached by keyboard.",
+          "Read app permissions before installing or using it.",
+          "Do not enter sensitive information into an unknown service.",
+          "Use unique passwords and multi-factor authentication when supported.",
+          "Distinguish public links from restricted links.",
+          "Share private files only with people who need access.",
+          "Review the service’s data retention and deletion policy.",
+          "Keep a clear way to leave the service and export your data."
+        ]
+      },
+      "example": {
+        "fa": "برای اشتراک جزوه، دسترسی مشاهده را فعال کن و فقط در صورت نیاز واقعی اجازه ویرایش بده.",
+        "en": "When sharing notes, grant view access and allow editing only when it is genuinely needed."
+      },
+      "tips": {
+        "fa": [
+          "یک پرسش یا خروجی مشخص برای تمرین انتخاب کن.",
+          "منبع و شواهد مورد استفاده را ثبت کن.",
+          "در پایان، کیفیت و محدودیت کار را بازبینی کن."
+        ],
+        "en": [
+          "Choose a clear question or outcome for practice.",
+          "Record the sources and evidence you use.",
+          "Review the quality and limitations of the work."
+        ]
+      },
+      "sourceIds": [
+        "wcag-22",
+        "acrl-il-framework-2026"
+      ]
+    }
+  ],
+  "visuals": [
+    {
+      "id": "study-tools-workflow-visual",
+      "title": {
+        "fa": "گردش کار ابزارهای مطالعه",
+        "en": "Study Tools Workflow"
+      },
+      "alt": {
+        "fa": "اینفوگرافیک چهار مرحله‌ای از برنامه‌ریزی تا بازیابی و پشتیبان‌گیری.",
+        "en": "Four-stage infographic from planning to retrieval and backup."
+      },
+      "caption": {
+        "fa": "انتخاب ابزار، سازمان‌دهی کار، تمرین و مرور، حفاظت از داده‌ها.",
+        "en": "Choose tools, organize work, practice and review, and protect data."
+      },
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjcyMCIgdmlld0JveD0iMCAwIDEyMDAgNzIwIj48cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI3MjAiIHJ4PSIzNCIgZmlsbD0iIzBiMTQyNCIvPjx0ZXh0IHg9IjcwIiB5PSI3OCIgZmlsbD0iI2ZmZiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzkiIGZvbnQtd2VpZ2h0PSI3MDAiPlN0dWR5IFRvb2xzIFdvcmtmbG93PC90ZXh0Pjx0ZXh0IHg9IjcwIiB5PSIxMzIiIGZpbGw9IiNiOWM5ZTAiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI4Ij7ar9ix2K/YtCDaqdin2LEg2KfYqNiy2KfYsdmH2KfbjCDZhdi32KfZhNi52Yc8L3RleHQ+PHRleHQgeD0iNzAiIHk9IjE3NCIgZmlsbD0iIzhmYThjNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiPlBsYW4g4oCiIE9yZ2FuaXplIOKAoiBQcmFjdGljZSDigKIgUHJvdGVjdDwvdGV4dD48dGV4dCB4PSI2MzAiIHk9IjE3NCIgZmlsbD0iIzhmYThjNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiPtio2LHZhtin2YXZh+KAjNix24zYstuMIOKAoiDYs9in2LLZhdin2YbigIzYr9mH24wg4oCiINiq2YXYsduM2YYg4oCiINit2YHYp9i42Ko8L3RleHQ+PHJlY3QgeD0iNzAiIHk9IjIzMCIgd2lkdGg9IjUwMCIgaGVpZ2h0PSIxODUiIHJ4PSIyNCIgZmlsbD0iIzE3MjYzZSIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIxMTIiIGN5PSIyNzgiIHI9IjE0IiBmaWxsPSIjNmM4Y2ZmIi8+PHRleHQgeD0iMTQ4IiB5PSIyOTEiIGZpbGw9IiNmM2Y3ZmYiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI3IiBmb250LXdlaWdodD0iNzAwIj5QbGFuIHRoZSB0YXNrPC90ZXh0Pjx0ZXh0IHg9IjExMiIgeT0iMzU1IiBmaWxsPSIjYzlkNWU4IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCI+2KjYsdmG2KfZhdmH4oCM2LHbjNiy24wg2qnYp9ixPC90ZXh0PjxyZWN0IHg9IjYzMCIgeT0iMjMwIiB3aWR0aD0iNTAwIiBoZWlnaHQ9IjE4NSIgcng9IjI0IiBmaWxsPSIjMTcyNjNlIiBzdHJva2U9IiNhNDc3ZmYiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjY3MiIgY3k9IjI3OCIgcj0iMTQiIGZpbGw9IiNhNDc3ZmYiLz48dGV4dCB4PSI3MDgiIHk9IjI5MSIgZmlsbD0iI2YzZjdmZiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjciIGZvbnQtd2VpZ2h0PSI3MDAiPk9yZ2FuaXplIG1hdGVyaWFsPC90ZXh0Pjx0ZXh0IHg9IjY3MiIgeT0iMzU1IiBmaWxsPSIjYzlkNWU4IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCI+2LPYp9iy2YXYp9mG4oCM2K/Zh9uMINmF2YbYp9io2Lk8L3RleHQ+PHJlY3QgeD0iNzAiIHk9IjQ3MCIgd2lkdGg9IjUwMCIgaGVpZ2h0PSIxODUiIHJ4PSIyNCIgZmlsbD0iIzE3MjYzZSIgc3Ryb2tlPSIjNWVlNGU5IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIxMTIiIGN5PSI1MTgiIHI9IjE0IiBmaWxsPSIjNWVlNGU5Ii8+PHRleHQgeD0iMTQ4IiB5PSI1MzEiIGZpbGw9IiNmM2Y3ZmYiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI3IiBmb250LXdlaWdodD0iNzAwIj5QcmFjdGljZSBhbmQgcmV2aWV3PC90ZXh0Pjx0ZXh0IHg9IjExMiIgeT0iNTk1IiBmaWxsPSIjYzlkNWU4IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCI+2KrZhdix24zZhiDZiCDZhdix2YjYsTwvdGV4dD48cmVjdCB4PSI2MzAiIHk9IjQ3MCIgd2lkdGg9IjUwMCIgaGVpZ2h0PSIxODUiIHJ4PSIyNCIgZmlsbD0iIzE3MjYzZSIgc3Ryb2tlPSIjNjZkNmI0IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI2NzIiIGN5PSI1MTgiIHI9IjE0IiBmaWxsPSIjNjZkNmI0Ii8+PHRleHQgeD0iNzA4IiB5PSI1MzEiIGZpbGw9IiNmM2Y3ZmYiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI3IiBmb250LXdlaWdodD0iNzAwIj5Qcm90ZWN0IGFuZCBiYWNrIHVwPC90ZXh0Pjx0ZXh0IHg9IjY3MiIgeT0iNTk1IiBmaWxsPSIjYzlkNWU4IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCI+2K3Zgdin2LjYqiDZiCDZvti02KrbjNio2KfZhjwvdGV4dD48dGV4dCB4PSI3MCIgeT0iNjkwIiBmaWxsPSIjOGZhOGM2IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNiI+U3R1ZHlNYXRlIDIuMCDigKIgQmlsaW5ndWFsIGxlYXJuaW5nIGluZm9ncmFwaGljPC90ZXh0Pjwvc3ZnPg=="
+    }
+  ],
+  "references": [
+    {
+      "id": "ies-study-guide",
+      "authors": "Pashler, H., Bain, P., Bottge, B., Graesser, A., Koedinger, K., McDaniel, M., & Metcalfe, J.",
+      "year": "2007",
+      "title": "Organizing Instruction and Study to Improve Student Learning",
+      "publication": "Institute of Education Sciences, What Works Clearinghouse",
+      "url": "https://ies.ed.gov/ncee/wwc/PracticeGuide/1",
+      "type": "Evidence-based study practice guide"
+    },
+    {
+      "id": "anki-spaced-repetition",
+      "authors": "Anki Manual and FAQ",
+      "year": "2026",
+      "title": "What Spaced Repetition Algorithm Does Anki Use?",
+      "publication": "Anki Documentation",
+      "url": "https://faqs.ankiweb.net/what-spaced-repetition-algorithm",
+      "type": "Spaced-repetition software documentation"
+    },
+    {
+      "id": "zotero-quickstart",
+      "authors": "Zotero",
+      "year": "2026",
+      "title": "The Basics: Zotero Quick Start Guide",
+      "publication": "Zotero Documentation",
+      "url": "https://www.zotero.org/support/quick_start_guide",
+      "type": "Reference-management documentation"
+    },
+    {
+      "id": "zotero-collections",
+      "authors": "Zotero",
+      "year": "2026",
+      "title": "Collections and Tags",
+      "publication": "Zotero Documentation",
+      "url": "https://www.zotero.org/support/collections_and_tags",
+      "type": "Digital library organization documentation"
+    },
+    {
+      "id": "zotero-citations",
+      "authors": "Zotero",
+      "year": "2026",
+      "title": "Creating Bibliographies",
+      "publication": "Zotero Documentation",
+      "url": "https://www.zotero.org/support/creating_bibliographies",
+      "type": "Citation and bibliography documentation"
+    },
+    {
+      "id": "wcag-22",
+      "authors": "World Wide Web Consortium (W3C)",
+      "year": "2023",
+      "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+      "publication": "W3C Recommendation",
+      "url": "https://www.w3.org/TR/wcag/",
+      "type": "Web accessibility standard"
+    },
+    {
+      "id": "acrl-il-framework-2026",
+      "authors": "Association of College and Research Libraries (ACRL)",
+      "year": "2016; revised 2026",
+      "title": "Framework for Information Literacy for Higher Education",
+      "publication": "American Library Association",
+      "url": "https://www.ala.org/acrl/standards/ilframework",
+      "type": "Information literacy framework"
+    }
+  ]
+}

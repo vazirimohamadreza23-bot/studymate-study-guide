@@ -1,0 +1,1426 @@
+{
+  "schemaVersion": "1.1.0",
+  "contentPackId": "knowledge-library-research-v1",
+  "domainId": "library",
+  "domain": {
+    "title": {
+      "fa": "دانشنامه و پژوهش",
+      "en": "Knowledge Library and Research"
+    },
+    "subtitle": {
+      "fa": "سواد اطلاعاتی، پژوهش، ارزیابی شواهد و مدیریت دانش",
+      "en": "Information literacy, research, evidence evaluation, and knowledge management"
+    },
+    "icon": "library",
+    "level": "Foundational to Advanced",
+    "languageSupport": [
+      "fa",
+      "en"
+    ]
+  },
+  "editorialStandard": {
+    "languages": [
+      "fa",
+      "en"
+    ],
+    "chapterUnitsPerLanguage": 100,
+    "chapterSectionsPerLanguage": 10,
+    "unitsPerChapterSection": 10,
+    "topicUnitsPerLanguage": 10,
+    "visualPolicy": "One embedded bilingual SVG infographic; descriptive alt text and captions.",
+    "evidencePolicy": "Claims are calibrated to the source type; research findings, standards, and practical examples are distinguished."
+  },
+  "chapter": {
+    "fa": {
+      "title": "دانشنامه و پژوهش",
+      "sections": [
+        {
+          "id": "library-section-1",
+          "title": "دانش، کتابخانه و فرایند پژوهش",
+          "content": [
+            "دانش زمانی قابل اتکا می‌شود که بتوان منشأ ادعاها و مسیر رسیدن به آن‌ها را بررسی کرد.",
+            "پژوهش فرایندی نظام‌مند برای پاسخ‌دادن به پرسش‌های روشن و قابل بررسی است.",
+            "کتابخانه فقط محل نگهداری کتاب نیست؛ سازمانی برای دسترسی، توصیف و حفظ اطلاعات است.",
+            "سواد اطلاعاتی یعنی تشخیص نیاز اطلاعاتی، یافتن، ارزیابی و استفاده مسئولانه از اطلاعات.",
+            "هر منبع برای پاسخ‌دادن به هر پرسشی مناسب نیست؛ تناسب منبع با پرسش اهمیت دارد.",
+            "اطلاعات اولیه، ثانویه و ثالثیه نقش‌های متفاوتی در چرخه دانش دارند.",
+            "پژوهش می‌تواند اکتشافی، توصیفی، تبیینی، ارزیابانه یا طراحی‌محور باشد.",
+            "فرایند پژوهش معمولاً رفت‌وبرگشتی است؛ یافته‌های اولیه پرسش و راهبرد جست‌وجو را اصلاح می‌کنند.",
+            "ثبت تصمیم‌ها و روش کار، امکان بازبینی و تکرار مسیر پژوهش را افزایش می‌دهد.",
+            "هدف پژوهش صرفاً گردآوری مطالب نیست؛ باید شواهد را به پاسخی استدلال‌شده پیوند دهد."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "library-section-2",
+          "title": "طراحی پرسش پژوهشی و تعیین دامنه",
+          "content": [
+            "پرسش پژوهشی باید روشن، محدود، معنادار و با شواهد قابل بررسی باشد.",
+            "موضوع کلی نقطه شروع است، نه پرسش نهایی پژوهش.",
+            "محدودکردن زمان، مکان، گروه یا متغیرها دامنه کار را مدیریت‌پذیر می‌کند.",
+            "پرسش‌های توصیفی می‌پرسند چه چیزی یا چه الگویی وجود دارد.",
+            "پرسش‌های تبیینی به چرایی یا سازوکار احتمالی پدیده می‌پردازند.",
+            "پرسش‌های مقایسه‌ای دو یا چند وضعیت را بر اساس معیار مشخص می‌سنجند.",
+            "پرسش‌های ارزیابانه کیفیت یا پیامد یک برنامه، محصول یا سیاست را بررسی می‌کنند.",
+            "پیش از شروع باید مشخص شود چه نوع شواهدی می‌تواند به پرسش پاسخ دهد.",
+            "پرسش خوب از پیش پاسخ مطلوب را تحمیل نمی‌کند و امکان نتیجه غیرمنتظره را باز می‌گذارد.",
+            "بازنویسی پرسش پس از جست‌وجوی مقدماتی بخش طبیعی طراحی پژوهش است."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "library-section-3",
+          "title": "جست‌وجوی راهبردی اطلاعات",
+          "content": [
+            "جست‌وجوی مؤثر با تبدیل پرسش به مفاهیم و واژه‌های کلیدی آغاز می‌شود.",
+            "برای هر مفهوم، مترادف‌ها، اصطلاحات تخصصی و صورت‌های املایی جایگزین را فهرست کن.",
+            "عبارت دقیق در گیومه معمولاً برای یافتن ترکیب واژگانی مشخص مفید است.",
+            "عملگر AND نتایج را با الزام حضور هر دو مفهوم محدود می‌کند.",
+            "عملگر OR واژه‌های هم‌معنا یا جایگزین را در یک جست‌وجو ترکیب می‌کند.",
+            "عملگر NOT ممکن است نتایج مرتبط را هم حذف کند؛ با احتیاط از آن استفاده کن.",
+            "فیلتر تاریخ، نوع منبع، زبان و موضوع به محدودسازی نتایج کمک می‌کند.",
+            "جست‌وجو در پایگاه تخصصی با جست‌وجوی عمومی وب یکسان نیست.",
+            "از یک منبع مناسب، فهرست منابع و آثار استنادکننده را دنبال کن.",
+            "عبارت‌های جست‌وجو، تاریخ و پایگاه‌های استفاده‌شده را ثبت کن تا مسیر قابل بازبینی باشد."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "library-section-4",
+          "title": "انواع منابع و چرخه اطلاعات",
+          "content": [
+            "منابع اولیه داده یا شواهد دست‌اول مانند داده خام، سند تاریخی یا گزارش پژوهش اصلی را عرضه می‌کنند.",
+            "منابع ثانویه منابع اولیه را تحلیل، تفسیر یا با یکدیگر مقایسه می‌کنند.",
+            "منابع ثالثیه اطلاعات را گردآوری و سازمان‌دهی می‌کنند؛ مانند دانشنامه‌ها و واژه‌نامه‌ها.",
+            "مقاله پژوهشی اصلی معمولاً پرسش، روش، یافته و تفسیر مطالعه را گزارش می‌کند.",
+            "مرور روایتی دانش موجود را توضیح می‌دهد، اما روش انتخاب مطالعات ممکن است محدودیت داشته باشد.",
+            "مرور نظام‌مند با روش از پیش تعریف‌شده برای جست‌وجو و انتخاب مطالعات انجام می‌شود.",
+            "کتاب درسی برای آشنایی ساختاریافته مناسب است، اما ممکن است تازه‌ترین شواهد را پوشش ندهد.",
+            "گزارش سازمانی می‌تواند داده مفید ارائه کند؛ مأموریت و روش تولید آن باید بررسی شود.",
+            "پیش‌چاپ نسخه‌ای از پژوهش پیش از داوری رسمی است و باید با احتیاط تفسیر شود.",
+            "نوع منبع به‌تنهایی کیفیت آن را تضمین نمی‌کند؛ روش و تناسب آن نیز مهم است."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "library-section-5",
+          "title": "ارزیابی اعتبار و کیفیت منابع",
+          "content": [
+            "اعتبار منبع را با بررسی نویسنده، تخصص، وابستگی سازمانی و سابقه انتشار ارزیابی کن.",
+            "تاریخ انتشار را با سرعت تغییر موضوع هماهنگ بسنج.",
+            "هدف منبع را تشخیص بده: آموزش، گزارش، تبلیغ، اقناع یا ارائه نتیجه پژوهشی.",
+            "ادعاهای مهم را با منابع مستقل و معتبر مقایسه کن.",
+            "وجود ارجاع، داده و روش روشن امکان بررسی ادعا را افزایش می‌دهد.",
+            "عنوان علمی یا ظاهر حرفه‌ای به‌تنهایی نشانه درستی محتوا نیست.",
+            "سوگیری احتمالی را بررسی کن، اما صرف داشتن دیدگاه یا حمایت مالی را دلیل قطعی رد منبع ندان.",
+            "نمونه، روش اندازه‌گیری و محدودیت‌ها را بخوان؛ نتیجه را جدا از طراحی مطالعه قضاوت نکن.",
+            "برای محتوای وب، نشانی پایدار، مالک صفحه و پیوند به سند اصلی را بررسی کن.",
+            "در یادداشت پژوهش، دلیل استفاده یا کنارگذاشتن هر منبع مهم را ثبت کن."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "library-section-6",
+          "title": "خواندن و تحلیل مقاله پژوهشی",
+          "content": [
+            "چکیده نمای کلی می‌دهد، اما برای داوری درباره روش و شواهد کافی نیست.",
+            "ابتدا پرسش، هدف و ادعای اصلی مقاله را مشخص کن.",
+            "در بخش روش، طرح مطالعه، نمونه، ابزار و مراحل اجرا را بررسی کن.",
+            "بخش نتایج را از تفسیر نویسندگان در بحث جدا نگه دار.",
+            "عنوان جدول‌ها و شکل‌ها را بخوان و واحدها و اندازه نمونه را بررسی کن.",
+            "تفاوت همبستگی و رابطه علّی را در تفسیر یافته‌ها حفظ کن.",
+            "اندازه اثر و عدم‌قطعیت می‌توانند اطلاعات بیشتری از یک مقدار معناداری آماری بدهند.",
+            "محدودیت‌های اعلام‌شده و محدودیت‌های قابل مشاهده را یادداشت کن.",
+            "نتیجه‌گیری را با داده‌های گزارش‌شده مقایسه کن تا از تعمیم بیش از حد جلوگیری شود.",
+            "پس از خواندن، مقاله را در چند جمله با پرسش، روش، یافته و محدودیت خلاصه کن."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "library-section-7",
+          "title": "مرور ادبیات و ترکیب شواهد",
+          "content": [
+            "مرور ادبیات نقشه‌ای از دانش موجود و اختلاف‌نظرهای مرتبط با یک پرسش می‌سازد.",
+            "مرور خوب فقط چکیده چند مقاله را پشت سر هم قرار نمی‌دهد.",
+            "مطالعات را بر اساس موضوع، روش، جمعیت یا نتیجه دسته‌بندی کن.",
+            "شباهت و تفاوت یافته‌ها را با توجه به طراحی مطالعه توضیح بده.",
+            "شواهد مخالف را حذف نکن؛ نقش آن‌ها را در ارزیابی ادعا روشن کن.",
+            "جدول استخراج داده می‌تواند نویسنده، سال، نمونه، روش و نتیجه را ثبت کند.",
+            "معیارهای ورود و خروج منابع باید متناسب با پرسش و شفاف باشند.",
+            "در مرور نظام‌مند، جست‌وجو و غربالگری باید مستند و قابل گزارش باشد.",
+            "ناهمگونی مطالعات ممکن است مانع ترکیب ساده نتایج شود.",
+            "شکاف پژوهشی را از نبود مقاله صرفاً به دلیل جست‌وجوی ناکافی نتیجه نگیر."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "library-section-8",
+          "title": "مبانی روش‌شناسی پژوهش",
+          "content": [
+            "روش پژوهش باید با پرسش و نوع شواهد مورد نیاز هماهنگ باشد.",
+            "پژوهش کمی معمولاً متغیرها را اندازه‌گیری و الگوها را با داده عددی بررسی می‌کند.",
+            "پژوهش کیفی تجربه، معنا و زمینه را با داده‌هایی مانند مصاحبه یا مشاهده تحلیل می‌کند.",
+            "روش ترکیبی از عناصر کمی و کیفی برای پاسخ‌گویی به جنبه‌های متفاوت پرسش بهره می‌گیرد.",
+            "نمونه‌گیری تصادفی با نمونه‌گیری در دسترس هدف و محدودیت متفاوتی دارد.",
+            "تعریف عملیاتی مشخص می‌کند یک مفهوم چگونه اندازه‌گیری یا مشاهده می‌شود.",
+            "پایایی به ثبات اندازه‌گیری و روایی به مناسب‌بودن تفسیر آن مربوط است.",
+            "وجود گروه مقایسه به‌تنهایی همه عوامل مخدوش‌کننده را حذف نمی‌کند.",
+            "پروتکل پژوهش تصمیم‌های مهم را پیش از تحلیل ثبت می‌کند.",
+            "روش را آن‌قدر دقیق شرح بده که خواننده بتواند کیفیت شواهد را ارزیابی کند."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "library-section-9",
+          "title": "سواد داده و تفسیر نمودار",
+          "content": [
+            "پیش از تفسیر داده، منبع، زمان گردآوری، تعریف متغیر و واحد اندازه‌گیری را بررسی کن.",
+            "میانگین ممکن است تحت تأثیر مقادیر بسیار بزرگ یا کوچک قرار گیرد.",
+            "میانه در توزیع‌های نامتقارن می‌تواند مرکز را بهتر نشان دهد.",
+            "دامنه، چارک‌ها و انحراف معیار جنبه‌های متفاوتی از پراکندگی را توصیف می‌کنند.",
+            "محور بریده‌شده می‌تواند تفاوت ظاهری را بزرگ‌تر نشان دهد.",
+            "نمودار میله‌ای برای مقایسه دسته‌ها و نمودار خطی برای تغییرات مرتب در زمان مناسب است.",
+            "نمودار پراکندگی الگوی رابطه دو متغیر عددی را نشان می‌دهد، نه لزوماً رابطه علّی.",
+            "همبستگی تحت تأثیر متغیر سوم یا جهت معکوس رابطه می‌تواند گمراه‌کننده باشد.",
+            "داده گمشده، روش نمونه‌گیری و اندازه نمونه بر نتیجه اثر می‌گذارند.",
+            "یک تفسیر مسئولانه هم الگوی دیده‌شده و هم محدودیت داده را بیان می‌کند."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "library-section-10",
+          "title": "استناد، اخلاق پژوهش و انتشار دانش",
+          "content": [
+            "استناد به خواننده امکان می‌دهد منشأ ایده، داده یا نقل‌قول را پیدا کند.",
+            "هر نظام ارجاع سبک و قواعد خاص خود را دارد؛ یک سبک را در سراسر کار یکدست اجرا کن.",
+            "نقل‌قول مستقیم باید دقیق و همراه با نشانی منبع باشد.",
+            "بازنویسی باید ساختار و بیان خودت را داشته باشد و همچنان به منبع ایده ارجاع دهد.",
+            "فهرست منابع باید با ارجاع‌های درون متن هماهنگ باشد.",
+            "ساختن داده یا منبع، دست‌کاری شواهد و سرقت ادبی رفتارهای نادرست پژوهشی‌اند.",
+            "مشارکت نویسندگان و کمک ابزارها باید مطابق سیاست محل تحصیل یا انتشار شفاف شود.",
+            "حریم خصوصی و رضایت افراد در گردآوری داده انسانی اهمیت دارند.",
+            "نتیجه منفی یا نامطمئن نیز می‌تواند دانشی ارزشمند باشد و نباید پنهان شود.",
+            "گزارش محدودیت‌ها و تعارض منافع، اعتمادپذیری ارتباط علمی را تقویت می‌کند."
+          ],
+          "sourceIds": []
+        }
+      ]
+    },
+    "en": {
+      "title": "Knowledge Library and Research",
+      "sections": [
+        {
+          "id": "library-section-1",
+          "title": "Knowledge, Libraries, and the Research Process",
+          "content": [
+            "Knowledge becomes more trustworthy when the origin of claims and the path to them can be examined.",
+            "Research is a systematic process for answering clear questions with evidence.",
+            "A library does more than store books; it organizes, describes, preserves, and enables access to information.",
+            "Information literacy involves recognizing an information need, finding information, evaluating it, and using it responsibly.",
+            "No source is suitable for every question; fit between source and question matters.",
+            "Primary, secondary, and tertiary sources play different roles in the knowledge cycle.",
+            "Research can be exploratory, descriptive, explanatory, evaluative, or design-oriented.",
+            "Research is often iterative: early findings refine the question and search strategy.",
+            "Recording decisions and methods makes a research path easier to review and reproduce.",
+            "The aim is not merely to collect material, but to connect evidence to a reasoned answer."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "library-section-2",
+          "title": "Designing a Research Question and Scope",
+          "content": [
+            "A research question should be clear, focused, meaningful, and answerable with evidence.",
+            "A broad topic is a starting point, not yet a research question.",
+            "Limiting time, place, population, or variables makes a project manageable.",
+            "Descriptive questions ask what exists or what pattern can be observed.",
+            "Explanatory questions explore why a pattern occurs or what mechanisms may contribute.",
+            "Comparative questions assess two or more conditions using explicit criteria.",
+            "Evaluative questions examine the quality or consequences of a program, product, or policy.",
+            "Before beginning, identify what kinds of evidence could answer the question.",
+            "A strong question does not force a preferred answer and allows unexpected findings.",
+            "Revising a question after preliminary searching is a normal part of research design."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "library-section-3",
+          "title": "Strategic Information Searching",
+          "content": [
+            "Effective searching begins by translating a question into concepts and keywords.",
+            "List synonyms, technical terms, spelling variants, and related expressions for each concept.",
+            "Quotation marks can help locate an exact phrase.",
+            "The AND operator narrows results by requiring both concepts.",
+            "The OR operator combines synonyms or alternative terms in one search.",
+            "The NOT operator can also remove relevant results, so use it cautiously.",
+            "Date, source-type, language, and subject filters help refine results.",
+            "Searching a specialist database differs from searching the open web.",
+            "Follow reference lists and citing works from a relevant source.",
+            "Record search strings, dates, and databases so that the process can be reviewed."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "library-section-4",
+          "title": "Source Types and the Information Cycle",
+          "content": [
+            "Primary sources provide first-hand data or evidence, such as raw data, historical documents, or original research reports.",
+            "Secondary sources analyze, interpret, or compare primary sources.",
+            "Tertiary sources collect and organize information, as encyclopedias and dictionaries do.",
+            "An original research article commonly reports a question, method, findings, and interpretation.",
+            "A narrative review discusses existing knowledge, but its selection method may be less explicit.",
+            "A systematic review uses predefined methods to search for and select studies.",
+            "A textbook offers structured orientation but may not cover the newest evidence.",
+            "An organizational report may provide useful data; examine its mission and production method.",
+            "A preprint is shared before formal peer review and should be interpreted cautiously.",
+            "Source type alone does not guarantee quality; method and relevance matter too."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "library-section-5",
+          "title": "Evaluating Source Credibility and Quality",
+          "content": [
+            "Assess credibility by examining authorship, expertise, institutional affiliation, and publication history.",
+            "Check publication date against how quickly the topic changes.",
+            "Identify the source purpose: teaching, reporting, advertising, persuasion, or presenting research.",
+            "Compare important claims with independent, credible sources.",
+            "Clear references, data, and methods make claims easier to examine.",
+            "An academic title or polished appearance does not by itself prove accuracy.",
+            "Consider possible bias, but do not reject a source solely because it has a viewpoint or funding.",
+            "Read the sample, measurement method, and limitations; judge conclusions in light of study design.",
+            "For web content, check the stable address, page owner, and links to original documents.",
+            "Record why an important source was included or excluded from the project."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "library-section-6",
+          "title": "Reading and Analysing a Research Article",
+          "content": [
+            "An abstract gives an overview but is not enough to judge methods and evidence.",
+            "First identify the research question, purpose, and central claim.",
+            "In the methods section, examine design, sample, instruments, and procedures.",
+            "Keep reported results separate from the authors’ interpretation in the discussion.",
+            "Read table and figure titles, and check units and sample sizes.",
+            "Preserve the distinction between correlation and causation when interpreting findings.",
+            "Effect sizes and uncertainty can communicate more than a statistical significance value alone.",
+            "Note both stated limitations and limitations you can identify.",
+            "Compare the conclusion with the reported data to avoid overgeneralization.",
+            "After reading, summarize the question, method, finding, and limitation in a few sentences."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "library-section-7",
+          "title": "Literature Review and Evidence Synthesis",
+          "content": [
+            "A literature review maps existing knowledge and disagreements around a question.",
+            "A strong review does not simply place several article summaries one after another.",
+            "Group studies by theme, method, population, or finding.",
+            "Explain similarities and differences in light of study design.",
+            "Do not remove conflicting evidence; explain its role in assessing the claim.",
+            "An extraction table can record author, year, sample, method, and result.",
+            "Inclusion and exclusion criteria should fit the question and be transparent.",
+            "In a systematic review, searching and screening should be documented and reportable.",
+            "Differences among studies may make simple pooling inappropriate.",
+            "Do not infer a research gap merely from a lack of papers after an incomplete search."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "library-section-8",
+          "title": "Research Methods Fundamentals",
+          "content": [
+            "Research methods should match the question and the evidence required.",
+            "Quantitative research often measures variables and examines patterns in numerical data.",
+            "Qualitative research analyzes experience, meaning, and context using interviews, observations, or other textual data.",
+            "Mixed methods combine quantitative and qualitative elements to address different aspects of a question.",
+            "Random sampling and convenience sampling have different purposes and limitations.",
+            "An operational definition states how a concept will be measured or observed.",
+            "Reliability concerns consistency of measurement; validity concerns whether an interpretation is appropriate.",
+            "A comparison group alone does not remove every confounding factor.",
+            "A research protocol records important decisions before analysis.",
+            "Describe methods clearly enough for readers to assess the quality of the evidence."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "library-section-9",
+          "title": "Data Literacy and Chart Interpretation",
+          "content": [
+            "Before interpreting data, check its source, collection date, variable definitions, and measurement units.",
+            "A mean can be influenced by very large or very small values.",
+            "The median can better represent the center of a skewed distribution.",
+            "Range, quartiles, and standard deviation describe different aspects of variation.",
+            "A truncated axis can make a visual difference appear larger.",
+            "Bar charts suit category comparisons; line charts suit ordered changes over time.",
+            "A scatterplot shows a pattern between two numerical variables, not necessarily causation.",
+            "Correlation may be misleading because of a third variable or reverse direction.",
+            "Missing data, sampling method, and sample size affect interpretation.",
+            "A responsible interpretation reports both the observed pattern and data limitations."
+          ],
+          "sourceIds": []
+        },
+        {
+          "id": "library-section-10",
+          "title": "Citation, Research Ethics, and Sharing Knowledge",
+          "content": [
+            "Citation lets readers locate the origin of an idea, dataset, or quotation.",
+            "Each referencing style has its own rules; apply one style consistently throughout a project.",
+            "A direct quotation must be exact and accompanied by a source locator.",
+            "Paraphrasing uses your own structure and wording but still credits the original idea.",
+            "The reference list should match the citations in the text.",
+            "Fabricating data or sources, manipulating evidence, and plagiarism are forms of research misconduct.",
+            "Authorship contributions and tool assistance should be disclosed according to institutional or publication policies.",
+            "Privacy and informed consent matter when collecting data from people.",
+            "Negative or uncertain results can be valuable and should not be hidden.",
+            "Reporting limitations and conflicts of interest supports trustworthy scholarly communication."
+          ],
+          "sourceIds": []
+        }
+      ]
+    }
+  },
+  "branches": [
+    {
+      "id": "research-foundations",
+      "title": {
+        "fa": "مبانی پژوهش",
+        "en": "Research Foundations"
+      },
+      "description": {
+        "fa": "شناخت فرایند پژوهش، نقش پرسش و تفاوت میان ادعا و شاهد.",
+        "en": "Understand the research process and distinguish claims from evidence."
+      },
+      "topicIds": [
+        "research-question-design"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "strategic-searching",
+      "title": {
+        "fa": "جست‌وجوی راهبردی",
+        "en": "Strategic Searching"
+      },
+      "description": {
+        "fa": "تبدیل پرسش به عبارت‌های جست‌وجو و یافتن منابع مناسب.",
+        "en": "Translate questions into search strategies and locate relevant sources."
+      },
+      "topicIds": [
+        "strategic-searching"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "source-literacy",
+      "title": {
+        "fa": "شناخت انواع منابع",
+        "en": "Source Literacy"
+      },
+      "description": {
+        "fa": "تشخیص منابع اولیه، ثانویه و ثالثیه و کاربرد هرکدام.",
+        "en": "Identify primary, secondary, and tertiary sources and their uses."
+      },
+      "topicIds": [
+        "source-types"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "source-evaluation",
+      "title": {
+        "fa": "ارزیابی منابع",
+        "en": "Source Evaluation"
+      },
+      "description": {
+        "fa": "سنجش اعتبار، تناسب، روزآمدی و محدودیت‌های اطلاعات.",
+        "en": "Evaluate credibility, relevance, currency, and information limits."
+      },
+      "topicIds": [
+        "source-evaluation"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "scholarly-reading",
+      "title": {
+        "fa": "خواندن علمی",
+        "en": "Scholarly Reading"
+      },
+      "description": {
+        "fa": "خواندن انتقادی مقاله‌ها و استخراج روش، یافته و محدودیت.",
+        "en": "Read scholarly work critically and extract methods, findings, and limits."
+      },
+      "topicIds": [
+        "reading-research-articles"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "evidence-synthesis",
+      "title": {
+        "fa": "ترکیب شواهد",
+        "en": "Evidence Synthesis"
+      },
+      "description": {
+        "fa": "سازمان‌دهی مطالعات و ساختن مرور ادبیات منسجم.",
+        "en": "Organize studies and build a coherent literature review."
+      },
+      "topicIds": [
+        "literature-review"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "research-methods",
+      "title": {
+        "fa": "روش‌شناسی",
+        "en": "Research Methods"
+      },
+      "description": {
+        "fa": "آشنایی با طرح‌های کمی، کیفی و ترکیبی و کیفیت اندازه‌گیری.",
+        "en": "Understand quantitative, qualitative, and mixed designs and measurement quality."
+      },
+      "topicIds": [
+        "research-methods"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "data-literacy",
+      "title": {
+        "fa": "سواد داده",
+        "en": "Data Literacy"
+      },
+      "description": {
+        "fa": "خواندن داده‌ها، نمودارها و تشخیص محدودیت تفسیر.",
+        "en": "Read data and charts while recognizing interpretive limits."
+      },
+      "topicIds": [
+        "data-literacy"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "citation-practice",
+      "title": {
+        "fa": "استناد و مدیریت منابع",
+        "en": "Citation Practice"
+      },
+      "description": {
+        "fa": "ثبت منابع، ساخت ارجاع و مدیریت کتابخانه پژوهشی.",
+        "en": "Record sources, create citations, and manage a research library."
+      },
+      "topicIds": [
+        "citation-management"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "research-integrity",
+      "title": {
+        "fa": "درستکاری پژوهش",
+        "en": "Research Integrity"
+      },
+      "description": {
+        "fa": "رعایت امانت علمی، شفافیت و مسئولیت در استفاده از شواهد.",
+        "en": "Practice academic integrity, transparency, and responsible evidence use."
+      },
+      "topicIds": [
+        "academic-integrity"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "research-communication",
+      "title": {
+        "fa": "ارتباط علمی",
+        "en": "Research Communication"
+      },
+      "description": {
+        "fa": "نوشتن و ارائه یافته‌ها برای مخاطب و هدف مشخص.",
+        "en": "Write and present findings for a defined audience and purpose."
+      },
+      "topicIds": [
+        "research-communication"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "knowledge-management",
+      "title": {
+        "fa": "مدیریت دانش شخصی",
+        "en": "Personal Knowledge Management"
+      },
+      "description": {
+        "fa": "سازمان‌دهی یادداشت‌ها و منابع برای بازیابی و استفاده دوباره.",
+        "en": "Organize notes and sources for retrieval and reuse."
+      },
+      "topicIds": [
+        "knowledge-management"
+      ],
+      "status": "published"
+    }
+  ],
+  "topics": [
+    {
+      "id": "research-question-design",
+      "branchId": "research-foundations",
+      "title": {
+        "fa": "طراحی پرسش پژوهشی",
+        "en": "Designing a Research Question"
+      },
+      "description": {
+        "fa": "موضوع گسترده را به پرسشی روشن و قابل پاسخ تبدیل کن.",
+        "en": "Turn a broad topic into a clear, answerable question."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "پرسش پژوهشی قطب‌نمای جست‌وجو، انتخاب روش و ارزیابی نتیجه است.",
+        "en": "A research question guides searching, method selection, and interpretation."
+      },
+      "content": {
+        "fa": [
+          "ابتدا موضوع را در یک جمله بنویس و مشخص کن دقیقاً چه چیزی را نمی‌دانی.",
+          "مفهوم‌های اصلی پرسش را جدا کن و رابطه احتمالی میان آن‌ها را مشخص کن.",
+          "پرسش را از نظر وضوح، دامنه و امکان دسترسی به شواهد بررسی کن.",
+          "زمان، مکان، گروه یا بازه تاریخی را در صورت نیاز محدود کن.",
+          "مشخص کن پاسخ به داده عددی، متن، سند یا مقایسه نیاز دارد.",
+          "پرسش توصیفی، مقایسه‌ای و تبیینی را با هم اشتباه نگیر.",
+          "از واژه‌های مبهم مانند «بهترین» بدون معیار روشن استفاده نکن.",
+          "پرسش را طوری بنویس که نتیجه از قبل در آن فرض نشده باشد.",
+          "پس از جست‌وجوی مقدماتی، دامنه یا واژه‌های پرسش را اصلاح کن.",
+          "نسخه نهایی پرسش و دلیل محدودسازی آن را در دفتر پژوهش ثبت کن."
+        ],
+        "en": [
+          "Write the topic in one sentence and identify what you do not yet know.",
+          "Separate the key concepts and state any proposed relationship between them.",
+          "Check the question for clarity, scope, and access to evidence.",
+          "Narrow time, place, population, or historical period when needed.",
+          "Decide whether an answer requires numerical data, text, documents, or comparison.",
+          "Do not confuse descriptive, comparative, and explanatory questions.",
+          "Avoid vague words such as “best” unless you define a criterion.",
+          "Write the question without assuming the result in advance.",
+          "Refine its scope or terms after preliminary searching.",
+          "Record the final question and the reason for narrowing it in a research log."
+        ]
+      },
+      "example": {
+        "fa": "برای موضوع «مطالعه با تلفن همراه»، پرسش را به «چه ارتباطی میان اعلان‌های هنگام مطالعه و تعداد وقفه‌های دانش‌آموزان پایه دهم وجود دارد؟» محدود کن.",
+        "en": "For “studying with a phone,” narrow the question to “What is the relationship between notifications during study and the number of interruptions among tenth-grade students?”"
+      },
+      "tips": {
+        "fa": [
+          "یک پرسش یا خروجی مشخص برای تمرین انتخاب کن.",
+          "منبع و شواهد مورد استفاده را ثبت کن.",
+          "در پایان، کیفیت و محدودیت کار را بازبینی کن."
+        ],
+        "en": [
+          "Choose a clear question or outcome for practice.",
+          "Record the sources and evidence you use.",
+          "Review the quality and limitations of the work."
+        ]
+      },
+      "sourceIds": [
+        "craft-of-research",
+        "acrl-il-framework-2026"
+      ]
+    },
+    {
+      "id": "strategic-searching",
+      "branchId": "strategic-searching",
+      "title": {
+        "fa": "جست‌وجوی راهبردی منابع",
+        "en": "Strategic Source Searching"
+      },
+      "description": {
+        "fa": "جست‌وجو را با مفاهیم، مترادف‌ها و انتخاب پایگاه مناسب طراحی کن.",
+        "en": "Build searches from concepts, synonyms, and suitable databases."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "جست‌وجوی راهبردی به جای انباشت نتیجه، منابع مرتبط و قابل ارزیابی پیدا می‌کند.",
+        "en": "Strategic searching finds relevant, assessable sources rather than simply accumulating results."
+      },
+      "content": {
+        "fa": [
+          "پرسش را به دو تا چهار مفهوم اصلی تقسیم کن.",
+          "برای هر مفهوم، مترادف، اصطلاح علمی و شکل‌های نوشتاری جایگزین بنویس.",
+          "با OR مترادف‌ها و با AND مفهوم‌های متفاوت را ترکیب کن.",
+          "برای عبارت ثابت از جست‌وجوی عبارتی استفاده کن.",
+          "پایگاه اطلاعاتی را متناسب با رشته و نوع سند انتخاب کن.",
+          "فیلتر تاریخ را فقط زمانی اعمال کن که تازگی موضوع مهم است.",
+          "نتایج را بر اساس عنوان و چکیده غربال کن و سپس متن کامل را بخوان.",
+          "از فهرست منابع مقاله‌های کلیدی برای یافتن آثار مرتبط استفاده کن.",
+          "عبارت جست‌وجو، تاریخ و تعداد نتایج غربال‌شده را ثبت کن.",
+          "اگر نتایج کم یا نامرتبط‌اند، یک مفهوم را بازنویسی و دوباره جست‌وجو کن."
+        ],
+        "en": [
+          "Break the question into two to four main concepts.",
+          "List synonyms, technical terms, and spelling variants for each concept.",
+          "Combine synonyms with OR and different concepts with AND.",
+          "Use phrase searching for fixed expressions.",
+          "Choose databases according to the discipline and document type.",
+          "Apply date filters only when currency matters to the topic.",
+          "Screen titles and abstracts before reading full texts.",
+          "Use the reference lists of key papers to find related work.",
+          "Record the query, date, and number of screened results.",
+          "If results are sparse or irrelevant, revise one concept and search again."
+        ]
+      },
+      "example": {
+        "fa": "برای «خواب و یادگیری نوجوانان»، «sleep OR sleep duration» را با «adolescent OR teenager» و learning ترکیب کن.",
+        "en": "For “sleep and adolescent learning,” combine “sleep OR sleep duration” with “adolescent OR teenager” and learning."
+      },
+      "tips": {
+        "fa": [
+          "یک پرسش یا خروجی مشخص برای تمرین انتخاب کن.",
+          "منبع و شواهد مورد استفاده را ثبت کن.",
+          "در پایان، کیفیت و محدودیت کار را بازبینی کن."
+        ],
+        "en": [
+          "Choose a clear question or outcome for practice.",
+          "Record the sources and evidence you use.",
+          "Review the quality and limitations of the work."
+        ]
+      },
+      "sourceIds": [
+        "acrl-il-framework-2026",
+        "acrl-science-tech-literacy"
+      ]
+    },
+    {
+      "id": "source-types",
+      "branchId": "source-literacy",
+      "title": {
+        "fa": "شناخت انواع منابع اطلاعاتی",
+        "en": "Understanding Source Types"
+      },
+      "description": {
+        "fa": "نوع منبع را با توجه به منشأ اطلاعات و هدف استفاده تشخیص بده.",
+        "en": "Identify source types by their origin and intended use."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "شناخت نوع منبع کمک می‌کند بدانی هر سند برای چه نوع ادعایی مناسب است.",
+        "en": "Knowing source types helps determine which claims a document can support."
+      },
+      "content": {
+        "fa": [
+          "منبع اولیه شواهد یا داده دست‌اول را در اختیار می‌گذارد.",
+          "منبع ثانویه شواهد موجود را تحلیل یا تفسیر می‌کند.",
+          "منبع ثالثیه اطلاعات را گردآوری و برای مراجعه سریع سازمان‌دهی می‌کند.",
+          "گزارش پژوهش اصلی معمولاً روش و یافته‌های مطالعه را بیان می‌کند.",
+          "مرور نظام‌مند با روش جست‌وجو و گزینش شفاف، مطالعات را ترکیب می‌کند.",
+          "کتاب درسی برای ساختن تصویر کلی مفید است، اما ممکن است دیرتر به‌روز شود.",
+          "سند تاریخی، نامه یا داده خام می‌تواند در یک پرسش منبع اولیه باشد.",
+          "یک سند ممکن است برای یک پرسش اولیه و برای پرسش دیگر ثانویه باشد.",
+          "نوع سند را از عنوان آن حدس نزن؛ محتوا و روش تولید را بررسی کن.",
+          "در یادداشت خود نوع منبع و دلیل تناسب آن با پرسش را ثبت کن."
+        ],
+        "en": [
+          "A primary source provides first-hand evidence or data.",
+          "A secondary source analyzes or interprets existing evidence.",
+          "A tertiary source collects and organizes information for quick reference.",
+          "An original research report usually describes a study’s methods and findings.",
+          "A systematic review combines studies using transparent search and selection methods.",
+          "A textbook is useful for an overview but may be updated less frequently.",
+          "A historical document, letter, or raw dataset can be primary for a given question.",
+          "The same document may be primary for one question and secondary for another.",
+          "Do not infer document type from its title; examine its content and production.",
+          "Record the source type and why it fits your question."
+        ]
+      },
+      "example": {
+        "fa": "برای پژوهش درباره یک رویداد تاریخی، نامه هم‌زمان با رویداد می‌تواند منبع اولیه و کتابی که آن را تحلیل می‌کند منبع ثانویه باشد.",
+        "en": "For a study of a historical event, a contemporary letter may be primary, while a book analyzing it is secondary."
+      },
+      "tips": {
+        "fa": [
+          "یک پرسش یا خروجی مشخص برای تمرین انتخاب کن.",
+          "منبع و شواهد مورد استفاده را ثبت کن.",
+          "در پایان، کیفیت و محدودیت کار را بازبینی کن."
+        ],
+        "en": [
+          "Choose a clear question or outcome for practice.",
+          "Record the sources and evidence you use.",
+          "Review the quality and limitations of the work."
+        ]
+      },
+      "sourceIds": [
+        "acrl-primary-source-literacy",
+        "acrl-il-framework-2026"
+      ]
+    },
+    {
+      "id": "source-evaluation",
+      "branchId": "source-evaluation",
+      "title": {
+        "fa": "ارزیابی اعتبار منابع",
+        "en": "Evaluating Source Credibility"
+      },
+      "description": {
+        "fa": "اعتبار و تناسب منبع را با معیارهای روشن بسنج.",
+        "en": "Assess source credibility and relevance with explicit criteria."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "ارزیابی منبع فرآیندی انتقادی است و به یک نشانه مانند ظاهر یا عنوان محدود نمی‌شود.",
+        "en": "Source evaluation is a critical process, not a judgment based on appearance or title alone."
+      },
+      "content": {
+        "fa": [
+          "نویسنده و صلاحیت او برای موضوع مورد نظر را بررسی کن.",
+          "ناشر، سازمان پشتیبان و فرایند انتشار را شناسایی کن.",
+          "تاریخ انتشار را با سرعت تغییر دانش در آن حوزه مقایسه کن.",
+          "هدف متن و مخاطب اصلی آن را تشخیص بده.",
+          "روش گردآوری داده و مسیر رسیدن به نتیجه را جست‌وجو کن.",
+          "ادعاهای کلیدی را با منبع مستقل دیگری مقایسه کن.",
+          "محدودیت‌ها و تعارض منافع اعلام‌شده را یادداشت کن.",
+          "ببین منبع دقیقاً به پرسش تو پاسخ می‌دهد یا فقط موضوعی نزدیک را پوشش می‌دهد.",
+          "برای صفحات وب، مالک صفحه و پیوند به سند اصلی را بررسی کن.",
+          "در پایان بنویس چرا این منبع را استفاده می‌کنی و چه چیزی را ثابت نمی‌کند."
+        ],
+        "en": [
+          "Check the author’s expertise for the specific topic.",
+          "Identify the publisher, supporting organization, and publication process.",
+          "Compare the publication date with the pace of change in the field.",
+          "Identify the text’s purpose and intended audience.",
+          "Examine how data were collected and how conclusions were reached.",
+          "Compare key claims with at least one independent source.",
+          "Record stated limitations and disclosed conflicts of interest.",
+          "Check whether the source answers your question or merely discusses a nearby topic.",
+          "For web pages, identify the page owner and links to original documents.",
+          "State why you use the source and what it does not establish."
+        ]
+      },
+      "example": {
+        "fa": "یک وب‌سایت سلامت را فقط به دلیل طراحی حرفه‌ای معتبر ندان؛ نویسنده، تاریخ، شواهد و ارجاع‌ها را بررسی کن.",
+        "en": "Do not trust a health website merely because it looks professional; check its author, date, evidence, and references."
+      },
+      "tips": {
+        "fa": [
+          "یک پرسش یا خروجی مشخص برای تمرین انتخاب کن.",
+          "منبع و شواهد مورد استفاده را ثبت کن.",
+          "در پایان، کیفیت و محدودیت کار را بازبینی کن."
+        ],
+        "en": [
+          "Choose a clear question or outcome for practice.",
+          "Record the sources and evidence you use.",
+          "Review the quality and limitations of the work."
+        ]
+      },
+      "sourceIds": [
+        "acrl-il-framework-2026",
+        "acrl-science-tech-literacy"
+      ]
+    },
+    {
+      "id": "reading-research-articles",
+      "branchId": "scholarly-reading",
+      "title": {
+        "fa": "خواندن مقاله پژوهشی",
+        "en": "Reading a Research Article"
+      },
+      "description": {
+        "fa": "ساختار مقاله را دنبال کن و ادعا را از داده و تفسیر جدا ساز.",
+        "en": "Follow an article’s structure and separate claims, data, and interpretation."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "خواندن فعال مقاله به جای توقف در چکیده، روش و محدودیت شواهد را هم بررسی می‌کند.",
+        "en": "Active article reading goes beyond the abstract to examine methods and evidence limits."
+      },
+      "content": {
+        "fa": [
+          "عنوان و چکیده را بخوان و پرسش اصلی را حدس بزن.",
+          "مقدمه را برای هدف مطالعه و زمینه مسئله بررسی کن.",
+          "در روش، نمونه، ابزار، متغیرها و مراحل اجرا را مشخص کن.",
+          "نتایج را پیش از خواندن تفسیر نویسندگان ببین.",
+          "جدول و شکل را با متن مقایسه کن و واحدها را بررسی کن.",
+          "در بحث، ادعاها را به داده‌های گزارش‌شده وصل کن.",
+          "محدودیت‌های نمونه و روش را جداگانه یادداشت کن.",
+          "همبستگی را به‌عنوان علت معرفی نکن.",
+          "ببین نتایج به جمعیت یا شرایط دیگری قابل تعمیم هستند یا نه.",
+          "یک خلاصه چهار بخشی از پرسش، روش، یافته و محدودیت بساز."
+        ],
+        "en": [
+          "Read the title and abstract, then predict the central question.",
+          "Use the introduction to identify the study purpose and context.",
+          "In the methods, identify the sample, instruments, variables, and procedures.",
+          "Inspect the results before reading the authors’ interpretation.",
+          "Compare tables and figures with the text and check their units.",
+          "In the discussion, connect claims to reported data.",
+          "Record sample and method limitations separately.",
+          "Do not describe correlation as causation.",
+          "Ask whether findings can be generalized to other populations or settings.",
+          "Create a four-part summary: question, method, finding, and limitation."
+        ]
+      },
+      "example": {
+        "fa": "در مقاله‌ای درباره تمرین، اندازه نمونه و گروه مقایسه را پیش از پذیرفتن ادعای «بهبود عملکرد» بررسی کن.",
+        "en": "In an exercise study, inspect sample size and the comparison group before accepting a claim of “improved performance.”"
+      },
+      "tips": {
+        "fa": [
+          "یک پرسش یا خروجی مشخص برای تمرین انتخاب کن.",
+          "منبع و شواهد مورد استفاده را ثبت کن.",
+          "در پایان، کیفیت و محدودیت کار را بازبینی کن."
+        ],
+        "en": [
+          "Choose a clear question or outcome for practice.",
+          "Record the sources and evidence you use.",
+          "Review the quality and limitations of the work."
+        ]
+      },
+      "sourceIds": [
+        "acrl-science-tech-literacy",
+        "national-academies-reproducibility"
+      ]
+    },
+    {
+      "id": "literature-review",
+      "branchId": "evidence-synthesis",
+      "title": {
+        "fa": "مرور ادبیات و ترکیب شواهد",
+        "en": "Literature Review and Evidence Synthesis"
+      },
+      "description": {
+        "fa": "مطالعات را مقایسه و دسته‌بندی کن تا الگوها و اختلاف‌ها آشکار شوند.",
+        "en": "Compare and organize studies to reveal patterns and disagreements."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "مرور ادبیات نقشه‌ای استدلالی از دانش موجود می‌سازد و شکاف‌های واقعی را مشخص می‌کند.",
+        "en": "A literature review builds an analytical map of current knowledge and identifies genuine gaps."
+      },
+      "content": {
+        "fa": [
+          "پرسش مرور و دامنه زمانی و موضوعی را روشن کن.",
+          "معیارهای ورود و خروج منابع را پیش از غربالگری بنویس.",
+          "برای هر مطالعه نویسنده، سال، نمونه، روش و نتیجه را ثبت کن.",
+          "مطالعات را بر اساس مضمون یا روش گروه‌بندی کن.",
+          "یافته‌های همسو و متناقض را کنار هم تحلیل کن.",
+          "تفاوت نمونه‌ها و روش‌ها را برای توضیح نتایج در نظر بگیر.",
+          "از تبدیل مرور به فهرستی از خلاصه‌های جداگانه پرهیز کن.",
+          "در صورت نیاز، نمودار جریان انتخاب منابع تهیه کن.",
+          "محدودیت جست‌وجو و احتمال جاافتادن منابع را گزارش کن.",
+          "نتیجه مرور را به پرسش اصلی بازگردان و شواهد را متناسب وزن بده."
+        ],
+        "en": [
+          "Define the review question and its time and topic scope.",
+          "Write inclusion and exclusion criteria before screening.",
+          "Record author, year, sample, method, and finding for each study.",
+          "Group studies by theme or method.",
+          "Analyze consistent and conflicting findings together.",
+          "Consider sample and method differences when explaining results.",
+          "Avoid turning the review into a list of isolated summaries.",
+          "Create a flow diagram of source selection when appropriate.",
+          "Report search limitations and the possibility of missed studies.",
+          "Return to the review question and weigh evidence proportionately."
+        ]
+      },
+      "example": {
+        "fa": "در مرور اثر خواب بر یادگیری، مطالعات دانش‌آموزان را از مطالعات بزرگسالان جدا و تفاوت روش اندازه‌گیری را گزارش کن.",
+        "en": "In a review of sleep and learning, separate student studies from adult studies and report differences in measurement methods."
+      },
+      "tips": {
+        "fa": [
+          "یک پرسش یا خروجی مشخص برای تمرین انتخاب کن.",
+          "منبع و شواهد مورد استفاده را ثبت کن.",
+          "در پایان، کیفیت و محدودیت کار را بازبینی کن."
+        ],
+        "en": [
+          "Choose a clear question or outcome for practice.",
+          "Record the sources and evidence you use.",
+          "Review the quality and limitations of the work."
+        ]
+      },
+      "sourceIds": [
+        "prisma-2020",
+        "craft-of-research"
+      ]
+    },
+    {
+      "id": "research-methods",
+      "branchId": "research-methods",
+      "title": {
+        "fa": "انتخاب روش پژوهش",
+        "en": "Choosing Research Methods"
+      },
+      "description": {
+        "fa": "روش را بر اساس سؤال، داده مورد نیاز و محدودیت‌های اجرا انتخاب کن.",
+        "en": "Choose a method based on the question, required evidence, and practical constraints."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "روش پژوهش باید راهی معتبر برای پاسخ‌گویی به پرسش فراهم کند.",
+        "en": "A research method should provide a defensible way to answer the question."
+      },
+      "content": {
+        "fa": [
+          "برای پرسش درباره فراوانی یا رابطه، روش کمی ممکن است مناسب باشد.",
+          "برای فهم تجربه و معنا، روش کیفی می‌تواند داده عمیق‌تری ارائه کند.",
+          "روش ترکیبی زمانی مفید است که هر دو نوع شواهد لازم باشند.",
+          "نمونه‌گیری تصادفی و هدفمند به پرسش‌های متفاوت پاسخ می‌دهند.",
+          "متغیرها و مفاهیم را پیش از گردآوری داده تعریف کن.",
+          "ابزار اندازه‌گیری را از نظر روایی و پایایی بررسی کن.",
+          "عوامل مخدوش‌کننده را در طرح و تفسیر در نظر بگیر.",
+          "روش اجرا را پیش از آغاز ثبت و در صورت لزوم آزمایشی امتحان کن.",
+          "رضایت، محرمانگی و خطرهای مشارکت‌کننده را در نظر بگیر.",
+          "روش و محدودیت‌های آن را طوری گزارش کن که خواننده بتواند داوری کند."
+        ],
+        "en": [
+          "A quantitative method may fit questions about frequency or relationships.",
+          "A qualitative method can provide deeper evidence about experience and meaning.",
+          "Mixed methods help when both forms of evidence are needed.",
+          "Random and purposive sampling address different research needs.",
+          "Define variables and concepts before collecting data.",
+          "Examine measurement tools for reliability and validity.",
+          "Consider confounding factors in design and interpretation.",
+          "Record the procedure before starting and pilot it when appropriate.",
+          "Consider consent, confidentiality, and participant risks.",
+          "Report the method and its limitations so readers can assess it."
+        ]
+      },
+      "example": {
+        "fa": "برای بررسی تجربه دانش‌آموزان از یادگیری آنلاین، مصاحبه نیمه‌ساختاریافته می‌تواند مناسب‌تر از یک آزمون چندگزینه‌ای باشد.",
+        "en": "To explore students’ experiences of online learning, semi-structured interviews may fit better than a multiple-choice test."
+      },
+      "tips": {
+        "fa": [
+          "یک پرسش یا خروجی مشخص برای تمرین انتخاب کن.",
+          "منبع و شواهد مورد استفاده را ثبت کن.",
+          "در پایان، کیفیت و محدودیت کار را بازبینی کن."
+        ],
+        "en": [
+          "Choose a clear question or outcome for practice.",
+          "Record the sources and evidence you use.",
+          "Review the quality and limitations of the work."
+        ]
+      },
+      "sourceIds": [
+        "national-academies-reproducibility",
+        "craft-of-research"
+      ]
+    },
+    {
+      "id": "data-literacy",
+      "branchId": "data-literacy",
+      "title": {
+        "fa": "سواد داده و نمودارخوانی",
+        "en": "Data Literacy and Chart Reading"
+      },
+      "description": {
+        "fa": "داده را با توجه به منشأ، مقیاس، نمونه و عدم‌قطعیت تفسیر کن.",
+        "en": "Interpret data in light of origin, scale, sample, and uncertainty."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "نمودار خلاصه‌ای از داده است؛ طراحی آن می‌تواند برداشت را تسهیل یا منحرف کند.",
+        "en": "A chart summarizes data; its design can clarify or distort interpretation."
+      },
+      "content": {
+        "fa": [
+          "منبع داده و زمان گردآوری آن را بررسی کن.",
+          "تعریف متغیر و واحد اندازه‌گیری را پیدا کن.",
+          "اندازه نمونه و روش انتخاب آن را بررسی کن.",
+          "میانگین و میانه را با توجه به شکل توزیع مقایسه کن.",
+          "محور نمودار و نقطه شروع آن را کنترل کن.",
+          "در نمودار خطی ترتیب زمانی و فاصله نقاط را درست تفسیر کن.",
+          "در نمودار پراکندگی، رابطه را با علیت اشتباه نگیر.",
+          "مقادیر گمشده و داده‌های پرت را نادیده نگیر.",
+          "درصد را همراه با مقدار پایه یا اندازه گروه گزارش کن.",
+          "نتیجه را با ذکر عدم‌قطعیت و محدودیت داده بنویس."
+        ],
+        "en": [
+          "Check the data source and collection date.",
+          "Find the variable definition and measurement unit.",
+          "Inspect sample size and sampling method.",
+          "Compare mean and median in light of distribution shape.",
+          "Check the chart axis and its starting point.",
+          "Interpret time order and spacing correctly in line charts.",
+          "Do not confuse association in a scatterplot with causation.",
+          "Do not ignore missing values or outliers.",
+          "Report percentages with their base number or group size.",
+          "State the result together with uncertainty and data limitations."
+        ]
+      },
+      "example": {
+        "fa": "اگر نمودار نمره‌ها میانگین را نشان می‌دهد، تعداد دانش‌آموزان و پراکندگی نمره‌ها را نیز بررسی کن.",
+        "en": "If a chart shows average scores, also inspect the number of students and the score distribution."
+      },
+      "tips": {
+        "fa": [
+          "یک پرسش یا خروجی مشخص برای تمرین انتخاب کن.",
+          "منبع و شواهد مورد استفاده را ثبت کن.",
+          "در پایان، کیفیت و محدودیت کار را بازبینی کن."
+        ],
+        "en": [
+          "Choose a clear question or outcome for practice.",
+          "Record the sources and evidence you use.",
+          "Review the quality and limitations of the work."
+        ]
+      },
+      "sourceIds": [
+        "national-academies-reproducibility",
+        "acrl-science-tech-literacy"
+      ]
+    },
+    {
+      "id": "citation-management",
+      "branchId": "citation-practice",
+      "title": {
+        "fa": "مدیریت منابع و شیوه‌های ارجاع",
+        "en": "Reference Management and Citation Styles"
+      },
+      "description": {
+        "fa": "منابع را هنگام مطالعه ثبت کن و ارجاع‌ها را منظم نگه دار.",
+        "en": "Capture sources while reading and keep citations organized."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "مدیریت منبع از گم‌شدن اطلاعات کتاب‌شناختی و خطاهای ارجاع جلوگیری می‌کند.",
+        "en": "Reference management reduces lost bibliographic details and citation errors."
+      },
+      "content": {
+        "fa": [
+          "اطلاعات کتاب‌شناختی را هنگام ذخیره منبع ثبت کن.",
+          "عنوان، نویسنده، سال، ناشر و شناسه یا نشانی پایدار را کنترل کن.",
+          "فایل PDF را به رکورد درست در نرم‌افزار مدیریت منابع پیوند بده.",
+          "از مجموعه‌ها برای گروه‌بندی منابع بر اساس پروژه استفاده کن.",
+          "برچسب‌ها را برای روش، موضوع یا وضعیت مطالعه به کار ببر.",
+          "یادداشت خود را از متن نقل‌شده جدا مشخص کن.",
+          "سبک ارجاع مورد درخواست معلم یا نشریه را از ابتدا انتخاب کن.",
+          "ارجاع خودکار را با اطلاعات سند اصلی مقایسه و اصلاح کن.",
+          "فهرست منابع را از نظر کامل‌بودن و هماهنگی بررسی کن.",
+          "از کتابخانه منابع نسخه پشتیبان بگیر و آن را همگام نگه دار."
+        ],
+        "en": [
+          "Capture bibliographic details when saving a source.",
+          "Check title, author, year, publisher, and persistent identifier or address.",
+          "Attach a PDF to the correct record in reference software.",
+          "Use collections to group sources by project.",
+          "Use tags for method, topic, or reading status.",
+          "Clearly separate your notes from quoted text.",
+          "Choose the citation style required by your teacher or publication early.",
+          "Compare automatically generated citations with the source record and correct them.",
+          "Check the reference list for completeness and consistency.",
+          "Back up and synchronize your reference library."
+        ]
+      },
+      "example": {
+        "fa": "در Zotero برای پروژه زیست‌شناسی یک مجموعه بساز و منابع خواب، حافظه و یادگیری را با برچسب جدا کن.",
+        "en": "In Zotero, create a biology project collection and tag sources about sleep, memory, and learning separately."
+      },
+      "tips": {
+        "fa": [
+          "یک پرسش یا خروجی مشخص برای تمرین انتخاب کن.",
+          "منبع و شواهد مورد استفاده را ثبت کن.",
+          "در پایان، کیفیت و محدودیت کار را بازبینی کن."
+        ],
+        "en": [
+          "Choose a clear question or outcome for practice.",
+          "Record the sources and evidence you use.",
+          "Review the quality and limitations of the work."
+        ]
+      },
+      "sourceIds": [
+        "zotero-quickstart",
+        "zotero-collections"
+      ]
+    },
+    {
+      "id": "academic-integrity",
+      "branchId": "research-integrity",
+      "title": {
+        "fa": "درستکاری علمی و پرهیز از سرقت ادبی",
+        "en": "Academic Integrity and Avoiding Plagiarism"
+      },
+      "description": {
+        "fa": "ایده‌ها، داده‌ها و سهم دیگران را دقیق و شفاف بازنمایی کن.",
+        "en": "Represent others’ ideas, data, and contributions accurately and transparently."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "درستکاری علمی بر امانت‌داری، دقت، شفافیت و مسئولیت‌پذیری استوار است.",
+        "en": "Academic integrity rests on honesty, accuracy, transparency, and responsibility."
+      },
+      "content": {
+        "fa": [
+          "پیش از نوشتن، تفاوت نقل‌قول، بازنویسی و خلاصه‌سازی را یاد بگیر.",
+          "برای هر ایده یا داده گرفته‌شده از منبع، ارجاع مناسب بده.",
+          "نقل‌قول مستقیم را داخل نشانه نقل‌قول قرار بده و محل آن را مشخص کن.",
+          "در بازنویسی، ساختار جمله را واقعاً از نو بساز و معنای منبع را تحریف نکن.",
+          "داده، تصویر یا نتیجه را جعل یا دست‌کاری نکن.",
+          "منبع یا DOI ساختگی تولید نکن و هر ارجاع را بررسی کن.",
+          "استفاده از ابزارهای هوش مصنوعی را طبق دستورالعمل مدرسه یا مؤسسه اعلام کن.",
+          "مشارکت همکاران را متناسب با نقش واقعی آن‌ها بازتاب بده.",
+          "از داده‌های شخصی و محرمانه بدون مجوز مناسب استفاده نکن.",
+          "اگر خطا پیدا شد، آن را شفاف اصلاح کن و نسخه درست را نگه دار."
+        ],
+        "en": [
+          "Before writing, learn the difference between quotation, paraphrase, and summary.",
+          "Cite every idea or dataset taken from a source.",
+          "Place direct quotations in quotation marks and identify their location.",
+          "Rebuild sentence structure when paraphrasing without changing the source meaning.",
+          "Do not fabricate or manipulate data, images, or results.",
+          "Never invent a source or DOI; verify each reference.",
+          "Disclose AI tool use according to school or institutional rules.",
+          "Represent collaborators’ contributions according to their actual roles.",
+          "Do not use personal or confidential data without appropriate permission.",
+          "Correct discovered errors transparently and retain the corrected version."
+        ]
+      },
+      "example": {
+        "fa": "اگر یک تعریف را از مقاله‌ای می‌آوری، آن را با بیان خودت توضیح بده و همچنان به مقاله ارجاع بده.",
+        "en": "When using a definition from an article, explain it in your own words and still cite the article."
+      },
+      "tips": {
+        "fa": [
+          "یک پرسش یا خروجی مشخص برای تمرین انتخاب کن.",
+          "منبع و شواهد مورد استفاده را ثبت کن.",
+          "در پایان، کیفیت و محدودیت کار را بازبینی کن."
+        ],
+        "en": [
+          "Choose a clear question or outcome for practice.",
+          "Record the sources and evidence you use.",
+          "Review the quality and limitations of the work."
+        ]
+      },
+      "sourceIds": [
+        "ori-misconduct",
+        "acrl-il-framework-2026"
+      ]
+    },
+    {
+      "id": "research-communication",
+      "branchId": "research-communication",
+      "title": {
+        "fa": "نوشتن و ارائه پژوهش",
+        "en": "Writing and Communicating Research"
+      },
+      "description": {
+        "fa": "نتیجه را متناسب با مخاطب، هدف و شواهد سازمان‌دهی کن.",
+        "en": "Organize findings for the audience, purpose, and evidence."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "ارتباط علمی، روش و یافته را به شکلی قابل فهم و قابل ارزیابی ارائه می‌کند.",
+        "en": "Research communication presents methods and findings in an understandable, assessable form."
+      },
+      "content": {
+        "fa": [
+          "مخاطب و هدف متن را پیش از نوشتن مشخص کن.",
+          "ساختار گزارش را با پرسش و نوع پروژه هماهنگ کن.",
+          "مقدمه باید مسئله، اهمیت و هدف را روشن کند.",
+          "روش را با جزئیات کافی و بدون ابهام توضیح بده.",
+          "نتایج را از تفسیر و پیشنهاد جدا نگه دار.",
+          "نمودارها باید عنوان، واحد و توضیح قابل فهم داشته باشند.",
+          "هر ادعای مهم را به شواهد یا منبع مرتبط وصل کن.",
+          "محدودیت‌ها را به‌صورت روشن و متناسب بیان کن.",
+          "از زبان دقیق، جمله‌های روشن و اصطلاح‌های تعریف‌شده استفاده کن.",
+          "پیش از ارائه، متن را از نظر منطق، ارجاع و دسترس‌پذیری بازبینی کن."
+        ],
+        "en": [
+          "Define the audience and purpose before writing.",
+          "Match the report structure to the question and project type.",
+          "The introduction should clarify the problem, significance, and aim.",
+          "Explain methods with sufficient detail and precision.",
+          "Keep results separate from interpretation and recommendations.",
+          "Charts need meaningful titles, units, and explanations.",
+          "Connect every important claim to relevant evidence or a source.",
+          "State limitations clearly and proportionately.",
+          "Use precise language, clear sentences, and defined terms.",
+          "Review logic, citations, and accessibility before presenting."
+        ]
+      },
+      "example": {
+        "fa": "در ارائه کلاسی، یک نمودار را با پرسش پژوهش مرتبط کن و سپس روش و محدودیت آن را توضیح بده.",
+        "en": "In a class presentation, connect one chart to the research question, then explain its method and limitation."
+      },
+      "tips": {
+        "fa": [
+          "یک پرسش یا خروجی مشخص برای تمرین انتخاب کن.",
+          "منبع و شواهد مورد استفاده را ثبت کن.",
+          "در پایان، کیفیت و محدودیت کار را بازبینی کن."
+        ],
+        "en": [
+          "Choose a clear question or outcome for practice.",
+          "Record the sources and evidence you use.",
+          "Review the quality and limitations of the work."
+        ]
+      },
+      "sourceIds": [
+        "craft-of-research",
+        "prisma-2020"
+      ]
+    },
+    {
+      "id": "knowledge-management",
+      "branchId": "knowledge-management",
+      "title": {
+        "fa": "ساخت کتابخانه دانش شخصی",
+        "en": "Building a Personal Knowledge Library"
+      },
+      "description": {
+        "fa": "یادداشت‌ها و منابع را طوری سازمان بده که بعداً بازیابی و ترکیب شوند.",
+        "en": "Organize notes and sources so they can be retrieved and combined later."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "کتابخانه دانش مفید، آرشیو انباشته فایل‌ها نیست؛ سامانه‌ای قابل جست‌وجو و قابل بازبینی است.",
+        "en": "A useful knowledge library is not a pile of files; it is a searchable, reviewable system."
+      },
+      "content": {
+        "fa": [
+          "برای هر یادداشت یک عنوان روشن و موضوع مشخص انتخاب کن.",
+          "منبع، تاریخ و زمینه یادداشت را همراه آن نگه دار.",
+          "یادداشت شخصی را از نقل‌قول و خلاصه منبع جدا کن.",
+          "از تعداد محدودی برچسب پایدار استفاده کن.",
+          "ساختار پوشه‌ها را ساده و متناسب با پروژه نگه دار.",
+          "یادداشت‌ها را با پیوندهای معنادار به هم متصل کن.",
+          "برای هر یادداشت یک کاربرد یا پرسش بعدی ثبت کن.",
+          "هر چند وقت یک‌بار موارد تکراری و منسوخ را بازبینی کن.",
+          "از فایل‌ها و پایگاه یادداشت نسخه پشتیبان تهیه کن.",
+          "هنگام نوشتن پروژه، یادداشت‌ها را دوباره با منبع اصلی تطبیق بده."
+        ],
+        "en": [
+          "Give each note a clear title and a defined topic.",
+          "Keep source, date, and context with the note.",
+          "Separate personal notes from quotations and source summaries.",
+          "Use a small, stable set of tags.",
+          "Keep folders simple and aligned with projects.",
+          "Connect notes using meaningful links.",
+          "Record a possible use or next question for each note.",
+          "Review duplicates and outdated items periodically.",
+          "Back up files and the note database.",
+          "When writing a project, verify notes against the original source again."
+        ]
+      },
+      "example": {
+        "fa": "برای هر مقاله یک یادداشت شامل پرسش، سه نکته اصلی، محدودیت و پیوند به منبع اصلی بساز.",
+        "en": "For each article, create a note with its question, three key points, limitation, and link to the original source."
+      },
+      "tips": {
+        "fa": [
+          "یک پرسش یا خروجی مشخص برای تمرین انتخاب کن.",
+          "منبع و شواهد مورد استفاده را ثبت کن.",
+          "در پایان، کیفیت و محدودیت کار را بازبینی کن."
+        ],
+        "en": [
+          "Choose a clear question or outcome for practice.",
+          "Record the sources and evidence you use.",
+          "Review the quality and limitations of the work."
+        ]
+      },
+      "sourceIds": [
+        "zotero-collections",
+        "acrl-il-framework-2026"
+      ]
+    }
+  ],
+  "visuals": [
+    {
+      "id": "knowledge-research-visual",
+      "title": {
+        "fa": "نقشه مسیر دانش و پژوهش",
+        "en": "Knowledge and Research Pathway"
+      },
+      "alt": {
+        "fa": "اینفوگرافیک چهار مرحله‌ای از پرسش پژوهشی تا ترکیب و انتشار شواهد.",
+        "en": "Four-stage infographic from a research question to evidence synthesis and communication."
+      },
+      "caption": {
+        "fa": "پرسش روشن، جست‌وجوی راهبردی، ارزیابی شواهد و ارتباط مسئولانه دانش.",
+        "en": "A clear question, strategic search, evidence evaluation, and responsible knowledge communication."
+      },
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAwIiBoZWlnaHQ9IjcyMCIgdmlld0JveD0iMCAwIDEyMDAgNzIwIj48cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI3MjAiIHJ4PSIzNCIgZmlsbD0iIzBiMTQyNCIvPjx0ZXh0IHg9IjcwIiB5PSI3OCIgZmlsbD0iI2ZmZiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzkiIGZvbnQtd2VpZ2h0PSI3MDAiPktub3dsZWRnZSBhbmQgUmVzZWFyY2ggUGF0aHdheTwvdGV4dD48dGV4dCB4PSI3MCIgeT0iMTMyIiBmaWxsPSIjYjljOWUwIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyOCI+2YXYs9uM2LEg2K/Yp9mG2LQg2Ygg2b7amNmI2YfYtDwvdGV4dD48dGV4dCB4PSI3MCIgeT0iMTc0IiBmaWxsPSIjOGZhOGM2IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCI+UXVlc3Rpb24g4oCiIFNlYXJjaCDigKIgRXZhbHVhdGUg4oCiIENvbW11bmljYXRlPC90ZXh0Pjx0ZXh0IHg9IjYzMCIgeT0iMTc0IiBmaWxsPSIjOGZhOGM2IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCI+2b7Ysdiz2LQg4oCiINis2LPYquKAjNmI2KzZiCDigKIg2KfYsdiy24zYp9io24wg4oCiINin2LHYqtio2KfYtzwvdGV4dD48cmVjdCB4PSI3MCIgeT0iMjMwIiB3aWR0aD0iNTAwIiBoZWlnaHQ9IjE4NSIgcng9IjI0IiBmaWxsPSIjMTcyNjNlIiBzdHJva2U9IiM2YzhjZmYiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjExMiIgY3k9IjI3OCIgcj0iMTQiIGZpbGw9IiM2YzhjZmYiLz48dGV4dCB4PSIxNDgiIHk9IjI5MSIgZmlsbD0iI2YzZjdmZiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjciIGZvbnQtd2VpZ2h0PSI3MDAiPlJlc2VhcmNoIHF1ZXN0aW9uPC90ZXh0Pjx0ZXh0IHg9IjExMiIgeT0iMzU1IiBmaWxsPSIjYzlkNWU4IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCI+2b7Ysdiz2LQg2b7amNmI2YfYtNuMPC90ZXh0PjxyZWN0IHg9IjYzMCIgeT0iMjMwIiB3aWR0aD0iNTAwIiBoZWlnaHQ9IjE4NSIgcng9IjI0IiBmaWxsPSIjMTcyNjNlIiBzdHJva2U9IiNhNDc3ZmYiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjY3MiIgY3k9IjI3OCIgcj0iMTQiIGZpbGw9IiNhNDc3ZmYiLz48dGV4dCB4PSI3MDgiIHk9IjI5MSIgZmlsbD0iI2YzZjdmZiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjciIGZvbnQtd2VpZ2h0PSI3MDAiPlNlYXJjaCBzdHJhdGVneTwvdGV4dD48dGV4dCB4PSI2NzIiIHk9IjM1NSIgZmlsbD0iI2M5ZDVlOCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiPtix2KfZh9io2LHYryDYrNiz2KrigIzZiNis2Yg8L3RleHQ+PHJlY3QgeD0iNzAiIHk9IjQ3MCIgd2lkdGg9IjUwMCIgaGVpZ2h0PSIxODUiIHJ4PSIyNCIgZmlsbD0iIzE3MjYzZSIgc3Ryb2tlPSIjNWVlNGU5IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIxMTIiIGN5PSI1MTgiIHI9IjE0IiBmaWxsPSIjNWVlNGU5Ii8+PHRleHQgeD0iMTQ4IiB5PSI1MzEiIGZpbGw9IiNmM2Y3ZmYiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI3IiBmb250LXdlaWdodD0iNzAwIj5FdmlkZW5jZSBxdWFsaXR5PC90ZXh0Pjx0ZXh0IHg9IjExMiIgeT0iNTk1IiBmaWxsPSIjYzlkNWU4IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCI+2qnbjNmB24zYqiDYtNmI2KfZh9ivPC90ZXh0PjxyZWN0IHg9IjYzMCIgeT0iNDcwIiB3aWR0aD0iNTAwIiBoZWlnaHQ9IjE4NSIgcng9IjI0IiBmaWxsPSIjMTcyNjNlIiBzdHJva2U9IiM2NmQ2YjQiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjY3MiIgY3k9IjUxOCIgcj0iMTQiIGZpbGw9IiM2NmQ2YjQiLz48dGV4dCB4PSI3MDgiIHk9IjUzMSIgZmlsbD0iI2YzZjdmZiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjciIGZvbnQtd2VpZ2h0PSI3MDAiPlN5bnRoZXNpcyBhbmQgc2hhcmU8L3RleHQ+PHRleHQgeD0iNjcyIiB5PSI1OTUiIGZpbGw9IiNjOWQ1ZTgiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI0Ij7Yqtix2qnbjNioINmIINin2YbYqti02KfYsTwvdGV4dD48dGV4dCB4PSI3MCIgeT0iNjkwIiBmaWxsPSIjOGZhOGM2IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNiI+U3R1ZHlNYXRlIDIuMCDigKIgQmlsaW5ndWFsIGxlYXJuaW5nIGluZm9ncmFwaGljPC90ZXh0Pjwvc3ZnPg=="
+    }
+  ],
+  "references": [
+    {
+      "id": "acrl-il-framework-2026",
+      "authors": "Association of College and Research Libraries (ACRL)",
+      "year": "2016; revised 2026",
+      "title": "Framework for Information Literacy for Higher Education",
+      "publication": "American Library Association",
+      "url": "https://www.ala.org/acrl/standards/ilframework",
+      "type": "Information literacy framework"
+    },
+    {
+      "id": "acrl-primary-source-literacy",
+      "authors": "ACRL RBMS–Society of American Archivists Joint Task Force",
+      "year": "2018",
+      "title": "Guidelines for Primary Source Literacy",
+      "publication": "Association of College and Research Libraries",
+      "url": "https://www.ala.org/sites/default/files/acrl/content/standards/Primary_Source_Literacy2018.pdf",
+      "type": "Primary-source literacy guidance"
+    },
+    {
+      "id": "acrl-science-tech-literacy",
+      "authors": "Association of College and Research Libraries",
+      "year": "2006",
+      "title": "Information Literacy Standards for Science and Engineering/Technology",
+      "publication": "American Library Association",
+      "url": "https://www.ala.org/acrl/standards/infolitscitech",
+      "type": "Discipline-specific information literacy standards"
+    },
+    {
+      "id": "prisma-2020",
+      "authors": "Page, M. J., et al.",
+      "year": "2021",
+      "title": "The PRISMA 2020 Statement: An Updated Guideline for Reporting Systematic Reviews",
+      "publication": "BMJ, 372, n71",
+      "url": "https://www.bmj.com/content/372/bmj.n71",
+      "type": "Systematic review reporting guideline"
+    },
+    {
+      "id": "ori-misconduct",
+      "authors": "U.S. Office of Research Integrity",
+      "year": "2026",
+      "title": "Definition of Research Misconduct",
+      "publication": "Office of Research Integrity",
+      "url": "https://ori.hhs.gov/definition-research-misconduct",
+      "type": "Research integrity guidance"
+    },
+    {
+      "id": "craft-of-research",
+      "authors": "Booth, W. C., Colomb, G. G., Williams, J. M., Bizup, J., & FitzGerald, W. T.",
+      "year": "2016",
+      "title": "The Craft of Research (4th ed.)",
+      "publication": "University of Chicago Press",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/C/bo23521678.html",
+      "type": "Research design and communication reference"
+    },
+    {
+      "id": "national-academies-reproducibility",
+      "authors": "National Academies of Sciences, Engineering, and Medicine",
+      "year": "2019",
+      "title": "Reproducibility and Replicability in Science",
+      "publication": "The National Academies Press",
+      "url": "https://nap.nationalacademies.org/catalog/25303/reproducibility-and-replicability-in-science",
+      "type": "Research methods and evidence report"
+    },
+    {
+      "id": "zotero-quickstart",
+      "authors": "Zotero",
+      "year": "2026",
+      "title": "The Basics: Zotero Quick Start Guide",
+      "publication": "Zotero Documentation",
+      "url": "https://www.zotero.org/support/quick_start_guide",
+      "type": "Reference management documentation"
+    },
+    {
+      "id": "zotero-collections",
+      "authors": "Zotero",
+      "year": "2026",
+      "title": "Collections and Tags",
+      "publication": "Zotero Documentation",
+      "url": "https://www.zotero.org/support/collections_and_tags",
+      "type": "Knowledge organization documentation"
+    }
+  ]
+}

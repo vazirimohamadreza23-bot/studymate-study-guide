@@ -1,0 +1,1465 @@
+{
+  "schemaVersion": "1.1.0",
+  "contentPackId": "ai-modern-learning-v1",
+  "domainId": "ai",
+  "domain": {
+    "title": {
+      "fa": "هوش مصنوعی و یادگیری",
+      "en": "AI & Modern Learning"
+    },
+    "subtitle": {
+      "fa": "سواد هوش مصنوعی، یادگیری مسئولانه، راستی‌آزمایی و استفاده انسانی‌محور از ابزارهای نوین.",
+      "en": "AI literacy, responsible learning, verification, and human-centred use of modern tools."
+    },
+    "icon": "🤖",
+    "level": "Foundational to Advanced",
+    "languageSupport": [
+      "fa",
+      "en"
+    ]
+  },
+  "editorialStandard": {
+    "languages": [
+      "fa",
+      "en"
+    ],
+    "chapterUnitsPerLanguage": 100,
+    "chapterSectionsPerLanguage": 10,
+    "unitsPerChapterSection": 10,
+    "topicUnitsPerLanguage": 10,
+    "visualPolicy": "Embedded bilingual SVG infographic; descriptive alt text and captions.",
+    "evidencePolicy": "Claims are calibrated to the cited source type; public guidance is not presented as individual medical advice."
+  },
+  "chapter": {
+    "fa": {
+      "title": "هوش مصنوعی و یادگیری",
+      "sections": [
+        {
+          "id": "ai-literacy-foundations",
+          "title": "۱. مبانی سواد هوش مصنوعی",
+          "content": [
+            "هوش مصنوعی به سامانه‌هایی گفته می‌شود که برای انجام وظایفی مانند پیش‌بینی، تشخیص الگو یا تولید محتوا طراحی شده‌اند.",
+            "همه سامانه‌های دیجیتال هوش مصنوعی نیستند؛ باید نوع فناوری و کارکرد آن را شناخت.",
+            "مدل‌های هوش مصنوعی از داده و روش‌های محاسباتی برای تولید خروجی استفاده می‌کنند.",
+            "خروجی روان و مطمئن‌نما لزوماً درست، کامل یا بی‌طرف نیست.",
+            "سواد هوش مصنوعی شامل فهم، ارزیابی، استفاده مسئولانه و توانایی طراحی یا خلق با این فناوری است.",
+            "کاربر باید بداند سامانه برای چه کاری مناسب است و چه محدودیت‌هایی دارد.",
+            "هوش مصنوعی می‌تواند به کار انسانی کمک کند، اما مسئولیت تصمیم‌های مهم را خودکار از انسان نمی‌گیرد.",
+            "شناخت خطر، حریم خصوصی و اثر اجتماعی بخشی از سواد هوش مصنوعی است.",
+            "توانایی طرح پرسش خوب مهم است، اما بررسی خروجی و قضاوت مستقل نیز ضروری است.",
+            "هدف این قلمرو استفاده آگاهانه از هوش مصنوعی در خدمت یادگیری انسانی است."
+          ],
+          "sourceIds": [
+            "unesco-ai-students-2024",
+            "oecd-ai-literacy-2026"
+          ]
+        },
+        {
+          "id": "how-generative-ai-works",
+          "title": "۲. آشنایی با هوش مصنوعی مولد",
+          "content": [
+            "هوش مصنوعی مولد می‌تواند بر اساس الگوهای آموخته‌شده متن، تصویر، صدا یا انواع دیگری از محتوا تولید کند.",
+            "مدل زبانی بزرگ با الگوهای آماری زبان کار می‌کند و پاسخ را مانند یک پایگاه دانش قطعی بازیابی نمی‌کند.",
+            "مدل ممکن است جمله‌ای محتمل تولید کند که از نظر واقعیت نادرست باشد.",
+            "تولیدکننده تصویر نیز ممکن است جزئیات تصویری را بسازد که در جهان واقعی وجود ندارند.",
+            "پاسخ به دستور، زمینه گفتگو و طراحی سامانه وابسته است.",
+            "مدل‌ها دانش و توانایی یکسان ندارند؛ نسخه و تنظیمات آن‌ها تفاوت ایجاد می‌کند.",
+            "به‌روزبودن اطلاعات در همه ابزارها تضمین نشده است.",
+            "ابزار ممکن است به منابع یا جست‌وجوی بیرونی متصل باشد یا نباشد؛ این تفاوت را بررسی کن.",
+            "نمایش منبع در پاسخ به معنای معتبر بودن آن نیست؛ منبع باید باز و بررسی شود.",
+            "هوش مصنوعی مولد ابزار کمکی است و جایگزین مشاهده، تجربه و شواهد مستقیم نمی‌شود."
+          ],
+          "sourceIds": [
+            "unesco-guidance-genai-2026",
+            "nist-genai-profile-2024"
+          ]
+        },
+        {
+          "id": "prompt-design",
+          "title": "۳. طراحی دستور و پرسش مؤثر",
+          "content": [
+            "دستور یا prompt توضیح می‌دهد که از سامانه چه خروجی‌ای می‌خواهی.",
+            "هدف، زمینه، مخاطب و قالب پاسخ را روشن بیان کن.",
+            "درخواست مبهم معمولاً خروجی کلی و کم‌تناسب ایجاد می‌کند.",
+            "نمونه کوتاه از پاسخ مطلوب می‌تواند انتظار را روشن‌تر کند.",
+            "برای کار بزرگ، درخواست را به چند مرحله کوچک تقسیم کن.",
+            "از سامانه بخواه فرض‌های خود را آشکار کند، اما آن فرض‌ها را نیز بررسی کن.",
+            "محدودیت‌هایی مانند سطح درسی، طول و زبان را دقیق مشخص کن.",
+            "اطلاعات محرمانه یا شخصی را برای بهترشدن prompt وارد نکن.",
+            "با بازخورد مشخص، دستور را اصلاح کن؛ تغییرهای کوچک را جداگانه آزمایش کن.",
+            "prompt بهتر کیفیت همکاری را افزایش می‌دهد، اما درستی نتیجه را تضمین نمی‌کند."
+          ],
+          "sourceIds": [
+            "unesco-ai-students-2024",
+            "oecd-ai-literacy-2026"
+          ]
+        },
+        {
+          "id": "verification-and-evidence",
+          "title": "۴. راستی‌آزمایی و شواهد",
+          "content": [
+            "هر خروجی مهم هوش مصنوعی باید متناسب با اهمیت آن بررسی شود.",
+            "ادعاهای عددی، تاریخی، علمی و حقوقی به منبع معتبر و به‌روز نیاز دارند.",
+            "نام مقاله یا نشانی وب ممکن است اشتباه یا ساختگی باشد؛ لینک را باز کن.",
+            "برای یک ادعای مهم، فقط به یک پاسخ ماشینی اکتفا نکن.",
+            "منبع اولیه مانند مقاله پژوهشی یا سند رسمی را بر خلاصه‌های بی‌منبع ترجیح بده.",
+            "تاریخ انتشار، نویسنده، روش و زمینه منبع را بررسی کن.",
+            "بین داده، تفسیر و نظر تفاوت بگذار.",
+            "اگر دو منبع معتبر اختلاف دارند، اختلاف و دلیل احتمالی آن را توضیح بده.",
+            "در صورت نبود شواهد کافی، پاسخ درست می‌تواند «نمی‌دانیم» باشد.",
+            "مسئولیت استفاده از پاسخ نادرست بر عهده کاربر و فرایند بررسی انسانی باقی می‌ماند."
+          ],
+          "sourceIds": [
+            "nist-genai-profile-2024",
+            "unesco-guidance-genai-2026"
+          ]
+        },
+        {
+          "id": "ai-tutoring-and-explanations",
+          "title": "۵. هوش مصنوعی به‌عنوان همراه آموزشی",
+          "content": [
+            "هوش مصنوعی می‌تواند مفهوم دشوار را با چند بیان یا مثال متفاوت توضیح دهد.",
+            "به‌جای درخواست پاسخ نهایی، از ابزار بخواه پرسش راهنما یا سرنخ مرحله‌ای ارائه کند.",
+            "برای فهم بهتر، از سامانه بخواه مثال ساده و سپس مثال پیچیده‌تر بسازد.",
+            "توضیح تولیدشده را با کتاب درسی و گفته معلم تطبیق بده.",
+            "اگر دو توضیح متفاوت دریافت کردی، تفاوت فرض‌ها و تعریف‌ها را بررسی کن.",
+            "سامانه می‌تواند برای تمرین سؤال بسازد، اما کیفیت و سطح آن‌ها باید بررسی شود.",
+            "بازخورد AI درباره نوشته می‌تواند ایده بدهد، ولی معیار معلم یا روبریک رسمی را جایگزین نمی‌کند.",
+            "در حل ریاضی یا علوم، مراحل و واحدها را خودت بررسی کن.",
+            "از ابزار بخواه اشتباه احتمالی پاسخ را نیز توضیح دهد؛ سپس مستقلاً آزمایش کن.",
+            "یادگیری زمانی رخ می‌دهد که خودت مفهوم را بازیابی، توضیح و به مسئله تازه منتقل کنی."
+          ],
+          "sourceIds": [
+            "us-ed-ai-report-2023",
+            "ies-ai-education-2024"
+          ]
+        },
+        {
+          "id": "ai-for-active-learning",
+          "title": "۶. استفاده از AI برای یادگیری فعال",
+          "content": [
+            "یادگیری فعال یعنی فرد در تولید پاسخ، حل مسئله و بررسی فهم مشارکت کند.",
+            "از ابزار بخواه پیش از ارائه پاسخ، یک سؤال تشخیصی از تو بپرسد.",
+            "می‌توانی از AI بخواهی پاسخ تو را با معیارهای مشخص ارزیابی کند.",
+            "برای تمرین بازیابی، پاسخ خودت را ابتدا بدون کمک بنویس و سپس بازخورد بگیر.",
+            "از ابزار بخواه چند مسئله هم‌سطح با تغییر داده‌ها بسازد.",
+            "پس از دریافت توضیح، صفحه را ببند و مفهوم را با زبان خودت بازگو کن.",
+            "از سامانه بخواه یک سوءبرداشت رایج را شرح دهد و راه تشخیص آن را نشان دهد.",
+            "مقایسه پاسخ خودت با پاسخ پیشنهادی باید به یافتن دلیل اختلاف منجر شود.",
+            "از AI برای ساخت برنامه تمرین کمک بگیر، اما حجم آن را با زمان و توان واقعی هماهنگ کن.",
+            "معیار موفقیت، توانایی مستقل تو پس از کنارگذاشتن ابزار است."
+          ],
+          "sourceIds": [
+            "ies-ai-education-2024",
+            "us-ed-ai-report-2023"
+          ]
+        },
+        {
+          "id": "bias-and-fairness",
+          "title": "۷. سوگیری، انصاف و اثر اجتماعی",
+          "content": [
+            "مدل‌های AI از داده‌هایی می‌آموزند که ممکن است بازتاب نابرابری‌ها و کمبودهای موجود باشند.",
+            "خروجی ممکن است درباره زبان‌ها، فرهنگ‌ها یا گروه‌های مختلف کیفیت یکسانی نداشته باشد.",
+            "سوگیری همیشه آشکار نیست؛ گاهی در مثال‌ها، دسته‌بندی‌ها یا حذف دیدگاه‌ها دیده می‌شود.",
+            "یک پاسخ بی‌طرف‌نما را با شواهد و دیدگاه‌های متنوع مقایسه کن.",
+            "سامانه ممکن است درباره موضوعی با داده کم، پاسخ ضعیف‌تری تولید کند.",
+            "برای تصمیم‌های حساس، از یک مدل به‌تنهایی استفاده نکن.",
+            "طراحی منصفانه به مشارکت افراد متنوع و آزمون در زمینه‌های گوناگون نیاز دارد.",
+            "توضیح محدودیت مدل بخشی از استفاده مسئولانه است.",
+            "دسترسی نابرابر به ابزار و اینترنت نیز می‌تواند شکاف آموزشی ایجاد کند.",
+            "فناوری باید برای تقویت فرصت یادگیری به کار رود، نه برچسب‌زدن یا محروم‌کردن افراد."
+          ],
+          "sourceIds": [
+            "unesco-ai-students-2024",
+            "oecd-ai-literacy-2026",
+            "nist-genai-profile-2024"
+          ]
+        },
+        {
+          "id": "privacy-and-security",
+          "title": "۸. حریم خصوصی و امنیت",
+          "content": [
+            "هر متنی که وارد یک ابزار آنلاین می‌کنی ممکن است طبق سیاست همان سرویس پردازش یا ذخیره شود.",
+            "پیش از استفاده، سیاست حریم خصوصی و تنظیمات داده ابزار را بررسی کن.",
+            "رمز عبور، نشانی خانه، شماره تماس، اطلاعات مالی و داده‌های حساس را وارد نکن.",
+            "اطلاعات شخصی همکلاسی، معلم یا اعضای خانواده را بدون رضایت و مجوز بارگذاری نکن.",
+            "برای نمونه‌های آموزشی از داده ساختگی یا ناشناس‌شده استفاده کن.",
+            "تصویر یا صدای افراد نیز می‌تواند اطلاعات شخصی محسوب شود.",
+            "مجوز دسترسی برنامه به فایل، دوربین و میکروفن را فقط در صورت نیاز فعال کن.",
+            "از حساب و ابزار مورد تأیید مدرسه یا خانواده پیروی کن.",
+            "پیام‌های فریبنده یا درخواست اطلاعات حساس را با بزرگسال قابل اعتماد بررسی کن.",
+            "در صورت افشای ناخواسته اطلاعات، موضوع را سریع به بزرگسال مسئول و سرویس مربوط گزارش بده."
+          ],
+          "sourceIds": [
+            "unesco-guidance-genai-2026",
+            "nist-genai-profile-2024"
+          ]
+        },
+        {
+          "id": "academic-integrity",
+          "title": "۹. صداقت علمی و مالکیت فکری",
+          "content": [
+            "قواعد استفاده از AI در تکلیف‌ها ممکن است میان مدرسه‌ها و معلم‌ها متفاوت باشد.",
+            "پیش از استفاده، دستور تکلیف و سیاست رسمی کلاس را بخوان.",
+            "ارائه متن تولیدشده به‌عنوان کار مستقل خود، در صورت ممنوعیت یا پنهان‌کردن نقش ابزار، می‌تواند نقض صداقت علمی باشد.",
+            "کمک گرفتن برای ایده‌پردازی با سپردن کامل کار و ادعای نویسندگی یکسان نیست.",
+            "نقش ابزار را مطابق دستور مدرسه شفاف اعلام کن.",
+            "منبعی را که خودت باز نکرده‌ای و بررسی نکرده‌ای به‌عنوان منبع مطالعه‌شده معرفی نکن.",
+            "ارجاع ساختگی را هرگز در فهرست منابع قرار نده.",
+            "متن و تصویر تولیدشده ممکن است به آثار یا داده‌های دارای حقوق دیگران وابسته باشد.",
+            "برای نقل‌قول، داده و ایده دیگران قواعد ارجاع را رعایت کن.",
+            "مسئولیت نهایی صحت، اصالت و انطباق تکلیف با مقررات بر عهده دانش‌آموز است."
+          ],
+          "sourceIds": [
+            "unesco-guidance-genai-2026",
+            "us-ed-ai-report-2023"
+          ]
+        },
+        {
+          "id": "multimodal-ai-and-accessibility",
+          "title": "۱۰. کاربردهای چندرسانه‌ای و دسترس‌پذیری",
+          "content": [
+            "برخی سامانه‌ها می‌توانند متن، تصویر، صدا یا فایل را در یک فرایند بررسی کنند.",
+            "تحلیل تصویر ممکن است جزئیات را اشتباه تشخیص دهد؛ نتیجه را با تصویر اصلی مقایسه کن.",
+            "تبدیل گفتار به متن می‌تواند برای تهیه پیش‌نویس مفید باشد، اما خطای تشخیص رخ می‌دهد.",
+            "تبدیل متن به گفتار می‌تواند دسترسی به محتوا را برای برخی کاربران آسان‌تر کند.",
+            "زیرنویس خودکار ممکن است نام‌ها، اصطلاحات علمی و زبان‌های مختلف را نادرست بنویسد.",
+            "ابزارهای دسترس‌پذیری زمانی مفیدند که نیاز واقعی فرد و امکان انتخاب او را در نظر بگیرند.",
+            "فایل‌های شخصی یا محرمانه را بدون بررسی مجوز و سیاست سرویس بارگذاری نکن.",
+            "خروجی چندرسانه‌ای را از نظر دقت، منبع، زمینه و سوگیری بررسی کن.",
+            "محتوای مصنوعی را به‌عنوان عکس یا مدرک واقعی معرفی نکن.",
+            "فناوری کمکی باید استقلال فرد را تقویت کند و امکان اصلاح و کنترل انسانی داشته باشد."
+          ],
+          "sourceIds": [
+            "unesco-ai-students-2024",
+            "unesco-guidance-genai-2026"
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "AI & Modern Learning",
+      "sections": [
+        {
+          "id": "ai-literacy-foundations",
+          "title": "1. Foundations of AI Literacy",
+          "content": [
+            "Artificial intelligence refers to systems designed to perform tasks such as prediction, pattern recognition, or content generation.",
+            "Not every digital system is AI; it is important to understand the technology and its function.",
+            "AI models use data and computational methods to produce outputs.",
+            "A fluent and confident-sounding output is not necessarily correct, complete, or unbiased.",
+            "AI literacy includes understanding, evaluating, using responsibly, and creating with the technology.",
+            "Users should know what a system is suited for and where its limits lie.",
+            "AI can support human work, but it does not automatically take human responsibility for important decisions.",
+            "Understanding risks, privacy, and social effects is part of AI literacy.",
+            "Asking a good question matters, but checking outputs and using independent judgement are essential too.",
+            "The goal is to use AI thoughtfully in support of human learning."
+          ],
+          "sourceIds": [
+            "unesco-ai-students-2024",
+            "oecd-ai-literacy-2026"
+          ]
+        },
+        {
+          "id": "how-generative-ai-works",
+          "title": "2. Understanding Generative AI",
+          "content": [
+            "Generative AI can create text, images, audio, or other content based on learned patterns.",
+            "A large language model works with statistical language patterns; it does not simply retrieve answers from a definitive knowledge database.",
+            "A model may generate a plausible sentence that is factually wrong.",
+            "An image generator may create visual details that do not exist in the real world.",
+            "Responses depend on the prompt, conversation context, and system design.",
+            "Models do not have identical knowledge or capabilities; versions and settings matter.",
+            "Up-to-date information is not guaranteed in every tool.",
+            "A tool may or may not be connected to external search or sources; check this difference.",
+            "A source displayed in an answer is not automatically reliable; open and inspect it.",
+            "Generative AI is an assistive tool, not a replacement for observation, experience, or direct evidence."
+          ],
+          "sourceIds": [
+            "unesco-guidance-genai-2026",
+            "nist-genai-profile-2024"
+          ]
+        },
+        {
+          "id": "prompt-design",
+          "title": "3. Designing Effective Prompts",
+          "content": [
+            "A prompt describes the output you want from a system.",
+            "State the goal, context, audience, and desired response format clearly.",
+            "An unclear request often produces a generic output that fits poorly.",
+            "A short example of a desired response can clarify expectations.",
+            "For a large task, divide the request into smaller steps.",
+            "Ask the system to reveal its assumptions, but check those assumptions too.",
+            "Specify constraints such as school level, length, and language precisely.",
+            "Do not include confidential or personal information to improve a prompt.",
+            "Revise the prompt with specific feedback; test small changes separately.",
+            "A better prompt can improve collaboration, but it cannot guarantee correctness."
+          ],
+          "sourceIds": [
+            "unesco-ai-students-2024",
+            "oecd-ai-literacy-2026"
+          ]
+        },
+        {
+          "id": "verification-and-evidence",
+          "title": "4. Verification and Evidence",
+          "content": [
+            "Important AI outputs should be checked in proportion to their importance.",
+            "Numerical, historical, scientific, and legal claims need reliable and current sources.",
+            "An article title or web address may be wrong or invented; open the link.",
+            "Do not rely on a single machine-generated answer for an important claim.",
+            "Prefer primary sources, such as research papers or official documents, over unsupported summaries.",
+            "Check the publication date, author, method, and context of a source.",
+            "Distinguish data, interpretation, and opinion.",
+            "When reliable sources disagree, explain the disagreement and possible reasons.",
+            "When evidence is insufficient, “we do not know” may be the correct answer.",
+            "Responsibility for using an incorrect answer remains with the user and the human checking process."
+          ],
+          "sourceIds": [
+            "nist-genai-profile-2024",
+            "unesco-guidance-genai-2026"
+          ]
+        },
+        {
+          "id": "ai-tutoring-and-explanations",
+          "title": "5. AI as a Learning Assistant",
+          "content": [
+            "AI can explain a difficult concept in several different ways or with alternative examples.",
+            "Instead of asking for the final answer, ask for a guiding question or a stepwise hint.",
+            "For better understanding, request a simple example followed by a more complex one.",
+            "Compare generated explanations with the textbook and teacher’s guidance.",
+            "If two explanations differ, examine their assumptions and definitions.",
+            "A system can generate practice questions, but their quality and level should be checked.",
+            "AI feedback on writing may offer ideas, but it does not replace a teacher’s criteria or official rubric.",
+            "In mathematics or science, check the steps and units yourself.",
+            "Ask the tool to identify possible weaknesses in its answer, then test them independently.",
+            "Learning occurs when you retrieve, explain, and transfer the idea to a new problem yourself."
+          ],
+          "sourceIds": [
+            "us-ed-ai-report-2023",
+            "ies-ai-education-2024"
+          ]
+        },
+        {
+          "id": "ai-for-active-learning",
+          "title": "6. Using AI for Active Learning",
+          "content": [
+            "Active learning involves the learner in producing answers, solving problems, and checking understanding.",
+            "Ask the tool to give you a diagnostic question before showing an explanation.",
+            "You can ask AI to evaluate your response against explicit criteria.",
+            "For retrieval practice, write your own answer without assistance before requesting feedback.",
+            "Ask the tool to create similar problems with changed values.",
+            "After receiving an explanation, close the page and restate the concept in your own words.",
+            "Ask the system to explain a common misconception and how to recognise it.",
+            "Comparing your answer with a suggested answer should help identify the reason for differences.",
+            "Use AI to draft a practice plan, but fit its workload to your real time and capacity.",
+            "The success criterion is your independent ability after the tool is put aside."
+          ],
+          "sourceIds": [
+            "ies-ai-education-2024",
+            "us-ed-ai-report-2023"
+          ]
+        },
+        {
+          "id": "bias-and-fairness",
+          "title": "7. Bias, Fairness, and Social Impact",
+          "content": [
+            "AI models learn from data that may reflect existing inequalities and gaps.",
+            "Outputs may not have equal quality across languages, cultures, or groups.",
+            "Bias is not always obvious; it can appear in examples, classifications, or omitted perspectives.",
+            "Compare a seemingly neutral answer with evidence and diverse viewpoints.",
+            "A system may produce weaker outputs on topics with limited training data.",
+            "Do not rely on one model alone for sensitive decisions.",
+            "Fair design requires diverse participation and testing across different contexts.",
+            "Explaining model limitations is part of responsible use.",
+            "Unequal access to tools and the internet can also widen educational gaps.",
+            "Technology should expand learning opportunities, not label or exclude people."
+          ],
+          "sourceIds": [
+            "unesco-ai-students-2024",
+            "oecd-ai-literacy-2026",
+            "nist-genai-profile-2024"
+          ]
+        },
+        {
+          "id": "privacy-and-security",
+          "title": "8. Privacy and Security",
+          "content": [
+            "Text entered into an online tool may be processed or stored under that service’s policies.",
+            "Review the privacy policy and data controls before using a tool.",
+            "Do not enter passwords, home addresses, phone numbers, financial details, or sensitive data.",
+            "Do not upload personal information about classmates, teachers, or family members without consent and permission.",
+            "Use fictional or de-identified data for educational examples.",
+            "Images and voices of people can also be personal information.",
+            "Grant file, camera, and microphone permissions only when they are needed.",
+            "Follow tools and accounts approved by your school or family.",
+            "Check suspicious messages or requests for sensitive information with a trusted adult.",
+            "If information is shared accidentally, promptly report it to a responsible adult and the relevant service."
+          ],
+          "sourceIds": [
+            "unesco-guidance-genai-2026",
+            "nist-genai-profile-2024"
+          ]
+        },
+        {
+          "id": "academic-integrity",
+          "title": "9. Academic Integrity and Intellectual Property",
+          "content": [
+            "Rules for AI use in assignments can differ between schools and teachers.",
+            "Read the task instructions and the class policy before using a tool.",
+            "Presenting generated text as independent work, when prohibited or when tool use is concealed, can violate academic integrity.",
+            "Using assistance for brainstorming is not the same as outsourcing the entire task and claiming authorship.",
+            "Disclose the tool’s role as required by school instructions.",
+            "Do not claim to have read a source that you have not opened and checked.",
+            "Never include fabricated references in a bibliography.",
+            "Generated text and images may depend on works or data protected by others’ rights.",
+            "Follow citation rules for quotations, data, and other people’s ideas.",
+            "The student remains responsible for accuracy, originality, and compliance with assignment rules."
+          ],
+          "sourceIds": [
+            "unesco-guidance-genai-2026",
+            "us-ed-ai-report-2023"
+          ]
+        },
+        {
+          "id": "multimodal-ai-and-accessibility",
+          "title": "10. Multimodal Uses and Accessibility",
+          "content": [
+            "Some systems can process text, images, audio, or files in one workflow.",
+            "Image analysis may misidentify details; compare its result with the original image.",
+            "Speech-to-text can help create a draft, but transcription errors occur.",
+            "Text-to-speech can improve access to content for some users.",
+            "Automatic captions may misspell names, scientific terms, and words from different languages.",
+            "Accessibility tools are useful when they fit a person’s actual needs and preserve choice.",
+            "Do not upload personal or confidential files without checking permissions and service policies.",
+            "Review multimodal outputs for accuracy, source, context, and bias.",
+            "Do not present synthetic content as a real photograph or evidence.",
+            "Assistive technology should strengthen user independence and allow human correction and control."
+          ],
+          "sourceIds": [
+            "unesco-ai-students-2024",
+            "unesco-guidance-genai-2026"
+          ]
+        }
+      ]
+    }
+  },
+  "branches": [
+    {
+      "id": "ai-literacy",
+      "title": {
+        "fa": "سواد هوش مصنوعی",
+        "en": "AI Literacy"
+      },
+      "description": {
+        "fa": "شناخت کارکرد، محدودیت، کاربرد و مسئولیت در استفاده از سامانه‌های هوش مصنوعی.",
+        "en": "Understanding the functions, limits, uses, and responsibilities involved in AI systems."
+      },
+      "topicIds": [
+        "ai-literacy-basics"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "generative-systems",
+      "title": {
+        "fa": "سامانه‌های مولد",
+        "en": "Generative Systems"
+      },
+      "description": {
+        "fa": "درک مقدماتی از مدل‌های زبانی و سامانه‌هایی که متن، تصویر و رسانه تولید می‌کنند.",
+        "en": "An introductory understanding of language models and systems that generate text, images, and media."
+      },
+      "topicIds": [
+        "ai-generative-models"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "prompting",
+      "title": {
+        "fa": "طراحی دستور",
+        "en": "Prompt Design"
+      },
+      "description": {
+        "fa": "نوشتن درخواست‌های روشن، مرحله‌ای و متناسب با هدف آموزشی.",
+        "en": "Writing clear, staged prompts that fit an educational goal."
+      },
+      "topicIds": [
+        "ai-prompt-design"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "verification",
+      "title": {
+        "fa": "راستی‌آزمایی خروجی",
+        "en": "Output Verification"
+      },
+      "description": {
+        "fa": "بررسی ادعاها، منابع، استدلال و ابهام‌های پاسخ‌های تولیدشده.",
+        "en": "Checking claims, sources, reasoning, and uncertainty in generated answers."
+      },
+      "topicIds": [
+        "ai-verification"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "learning-support",
+      "title": {
+        "fa": "همراهی آموزشی",
+        "en": "Learning Support"
+      },
+      "description": {
+        "fa": "درخواست توضیح چندسطحی، سرنخ، مثال و بازخورد بدون واگذاری کامل یادگیری.",
+        "en": "Requesting layered explanations, hints, examples, and feedback without outsourcing learning."
+      },
+      "topicIds": [
+        "ai-tutor"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "active-learning",
+      "title": {
+        "fa": "یادگیری فعال با AI",
+        "en": "Active Learning with AI"
+      },
+      "description": {
+        "fa": "استفاده از AI برای طراحی پرسش و بازخورد، در حالی که تلاش اصلی با یادگیرنده است.",
+        "en": "Using AI to create questions and feedback while the learner performs the central work."
+      },
+      "topicIds": [
+        "ai-active-learning"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "ethics-fairness",
+      "title": {
+        "fa": "اخلاق و انصاف",
+        "en": "Ethics and Fairness"
+      },
+      "description": {
+        "fa": "شناخت سوگیری داده و محدودیت‌های فرهنگی، زبانی و اجتماعی در خروجی AI.",
+        "en": "Recognising data bias and cultural, linguistic, and social limitations in AI outputs."
+      },
+      "topicIds": [
+        "ai-bias-fairness"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "privacy-security",
+      "title": {
+        "fa": "حریم خصوصی و امنیت",
+        "en": "Privacy and Security"
+      },
+      "description": {
+        "fa": "کاهش افشای اطلاعات و شناخت سیاست داده در ابزارهای هوش مصنوعی.",
+        "en": "Reducing information exposure and understanding data policies in AI tools."
+      },
+      "topicIds": [
+        "ai-privacy"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "academic-integrity",
+      "title": {
+        "fa": "صداقت علمی",
+        "en": "Academic Integrity"
+      },
+      "description": {
+        "fa": "رعایت مقررات آموزشی، شفافیت استفاده از AI و مسئولیت نویسنده.",
+        "en": "Following educational rules, disclosing AI assistance, and retaining author responsibility."
+      },
+      "topicIds": [
+        "ai-academic-integrity"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "multimodal-accessibility",
+      "title": {
+        "fa": "کاربردهای چندرسانه‌ای",
+        "en": "Multimodal Applications"
+      },
+      "description": {
+        "fa": "کار با متن، تصویر، صدا و ابزارهای کمکی همراه با بررسی خطاها و مجوزها.",
+        "en": "Working with text, images, audio, and assistive tools while checking errors and permissions."
+      },
+      "topicIds": [
+        "ai-multimodal"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "limitations",
+      "title": {
+        "fa": "محدودیت و ارزیابی",
+        "en": "Limitations and Evaluation"
+      },
+      "description": {
+        "fa": "شناخت توهم، ناپایداری، خطای استدلال و معیارهای سنجش سود آموزشی.",
+        "en": "Understanding hallucinations, instability, reasoning errors, and measures of educational value."
+      },
+      "topicIds": [
+        "ai-limitations"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "responsible-practice",
+      "title": {
+        "fa": "استفاده مسئولانه",
+        "en": "Responsible Practice"
+      },
+      "description": {
+        "fa": "مراحل هدف‌گذاری، انتخاب ابزار، حفاظت از داده، بررسی و افشای نقش AI.",
+        "en": "Steps for goal-setting, tool choice, data protection, verification, and disclosure."
+      },
+      "topicIds": [
+        "ai-responsible-workflow"
+      ],
+      "status": "published"
+    }
+  ],
+  "topics": [
+    {
+      "id": "ai-literacy-basics",
+      "branchId": "ai-literacy",
+      "title": {
+        "fa": "سواد هوش مصنوعی برای یادگیرندگان",
+        "en": "AI Literacy for Learners"
+      },
+      "description": {
+        "fa": "شناخت کارکرد، محدودیت، کاربرد و مسئولیت در استفاده از سامانه‌های هوش مصنوعی.",
+        "en": "Understanding the functions, limits, uses, and responsibilities involved in AI systems."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "سواد AI فقط مهارت کار با ابزار نیست؛ شامل فهم، ارزیابی، استفاده مسئولانه و نگاه انتقادی است.",
+        "en": "AI literacy is more than operating a tool; it includes understanding, evaluation, responsible use, and critical judgement."
+      },
+      "content": {
+        "fa": [
+          "ابتدا مشخص کن سامانه چه کاری انجام می‌دهد: پیش‌بینی، دسته‌بندی، پیشنهاد یا تولید محتوا.",
+          "تفاوت میان یک ابزار جست‌وجو، موتور توصیه‌گر و مدل مولد را بشناس.",
+          "بدان که پاسخ سامانه بر اساس طراحی و داده‌های آن شکل می‌گیرد.",
+          "روانی زبان یا ظاهر حرفه‌ای، تضمین‌کننده صحت نیست.",
+          "برای هر کاربرد، فایده احتمالی و خطر احتمالی را جداگانه بررسی کن.",
+          "توانایی توضیح محدودیت ابزار بخشی از سواد AI است.",
+          "به اثر فناوری بر افراد، جامعه، محیط و فرصت‌های آموزشی توجه کن.",
+          "پرسش کن چه کسی سامانه را ساخته و چه منافع یا محدودیت‌هایی دارد.",
+          "یاد بگیر چه زمانی استفاده از AI مناسب نیست و باید سراغ منبع انسانی یا اولیه رفت.",
+          "هدف نهایی، تصمیم‌گیری آگاهانه است؛ نه استفاده از AI در همه کارها."
+        ],
+        "en": [
+          "First identify what a system does: prediction, classification, recommendation, or content generation.",
+          "Understand the difference between a search tool, a recommender, and a generative model.",
+          "Recognise that a system’s response is shaped by its design and data.",
+          "Fluent language or professional appearance does not guarantee accuracy.",
+          "Consider the possible benefit and possible risk of each use separately.",
+          "Being able to explain a tool’s limitations is part of AI literacy.",
+          "Consider the effects of technology on people, society, the environment, and educational opportunity.",
+          "Ask who built the system and what interests or limitations may be involved.",
+          "Learn when AI use is unsuitable and a human or primary source is needed.",
+          "The ultimate goal is informed judgement, not using AI for every task."
+        ]
+      },
+      "example": {
+        "fa": "برای خلاصه‌کردن یک متن، نخست مشخص کن ابزار متن را خلاصه می‌کند یا اطلاعات بیرونی نیز به پاسخ می‌افزاید؛ سپس هر ادعای تازه را بررسی کن.",
+        "en": "When summarising a text, determine whether the tool only condenses the text or also adds external information; then check every new claim."
+      },
+      "tips": {
+        "fa": [
+          "یک تغییر کوچک و قابل سنجش انتخاب کن.",
+          "اثر آن را در چند نوبت مشاهده و ثبت کن.",
+          "در صورت نیاز روش را متناسب با شرایط خود اصلاح کن."
+        ],
+        "en": [
+          "Choose one small, observable change.",
+          "Observe and record its effect across several occasions.",
+          "Adjust the approach to fit your circumstances."
+        ]
+      },
+      "sourceIds": [
+        "unesco-ai-students-2024",
+        "oecd-ai-literacy-2026"
+      ]
+    },
+    {
+      "id": "ai-generative-models",
+      "branchId": "generative-systems",
+      "title": {
+        "fa": "مدل‌های مولد و نحوه کار آن‌ها",
+        "en": "Generative Models and How They Work"
+      },
+      "description": {
+        "fa": "درک مقدماتی از مدل‌های زبانی و سامانه‌هایی که متن، تصویر و رسانه تولید می‌کنند.",
+        "en": "An introductory understanding of language models and systems that generate text, images, and media."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "مدل مولد بر اساس الگوهای داده، خروجی تازه می‌سازد؛ تولید خروجی به معنای فهم یا راستی آن نیست.",
+        "en": "A generative model creates new output based on data patterns; generating an output does not prove understanding or truth."
+      },
+      "content": {
+        "fa": [
+          "مدل زبانی بزرگ با توالی‌های زبانی و الگوهای آماری آموزش می‌بیند.",
+          "مدل معمولاً محتمل‌ترین ادامه را بر اساس زمینه و تنظیمات تولید می‌کند.",
+          "مدل تولید متن ممکن است نام، تاریخ یا منبع نادرست بسازد.",
+          "مدل تصویری از توصیف متنی به الگوهای بصری نگاشت انجام می‌دهد.",
+          "برخی ابزارها چندوجهی‌اند و ورودی متن، تصویر یا صدا را ترکیب می‌کنند.",
+          "محدودیت دانش و تاریخ داده‌های آموزشی ممکن است پاسخ را قدیمی کند.",
+          "اتصال به جست‌وجوی وب یا پایگاه بیرونی قابلیت جداگانه‌ای است و باید بررسی شود.",
+          "مدل ممکن است در وظایف ساده خوب و در وظیفه‌ای مشابه اما دقیق‌تر ضعیف عمل کند.",
+          "تغییر prompt یا نسخه مدل می‌تواند نتیجه را تغییر دهد.",
+          "برای اطلاعات حساس یا تصمیم مهم، خروجی مدل به تنهایی کافی نیست."
+        ],
+        "en": [
+          "Large language models are trained on sequences of language and statistical patterns.",
+          "A model typically generates a likely continuation based on context and settings.",
+          "A text model may invent an incorrect name, date, or source.",
+          "An image model maps a text description to visual patterns.",
+          "Some tools are multimodal and combine text, image, or audio inputs.",
+          "Limits in knowledge and training-data dates can make a response outdated.",
+          "Connection to web search or an external database is a separate capability and should be checked.",
+          "A model may perform well on a simple task and poorly on a similar but more precise one.",
+          "Changing a prompt or model version can change the result.",
+          "For sensitive information or important decisions, a model output alone is insufficient."
+        ]
+      },
+      "example": {
+        "fa": "اگر سامانه درباره کتابی منبع و شماره صفحه پیشنهاد کرد، مشخصات کتاب و صفحه را در فهرست کتابخانه یا نسخه اصلی بررسی کن.",
+        "en": "If a system suggests a book source and page number, verify the book details and page in a library catalogue or original edition."
+      },
+      "tips": {
+        "fa": [
+          "یک تغییر کوچک و قابل سنجش انتخاب کن.",
+          "اثر آن را در چند نوبت مشاهده و ثبت کن.",
+          "در صورت نیاز روش را متناسب با شرایط خود اصلاح کن."
+        ],
+        "en": [
+          "Choose one small, observable change.",
+          "Observe and record its effect across several occasions.",
+          "Adjust the approach to fit your circumstances."
+        ]
+      },
+      "sourceIds": [
+        "nist-genai-profile-2024",
+        "unesco-guidance-genai-2026"
+      ]
+    },
+    {
+      "id": "ai-prompt-design",
+      "branchId": "prompting",
+      "title": {
+        "fa": "مهندسی دستور و طراحی پرسش",
+        "en": "Prompt Engineering and Question Design"
+      },
+      "description": {
+        "fa": "نوشتن درخواست‌های روشن، مرحله‌ای و متناسب با هدف آموزشی.",
+        "en": "Writing clear, staged prompts that fit an educational goal."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "دستور خوب زمینه و انتظار را روشن می‌کند، اما کیفیت پرسش جای بررسی ویرایش خروجی را نمی‌گیرد.",
+        "en": "A good prompt clarifies context and expectations, but prompt quality does not replace output review."
+      },
+      "content": {
+        "fa": [
+          "هدف درخواست را با یک فعل روشن مانند توضیح، مقایسه، تمرین یا نقد بیان کن.",
+          "سطح مخاطب و پیش‌دانسته‌های فرض‌شده را مشخص کن.",
+          "زمینه لازم را بدون افزودن اطلاعات شخصی یا محرمانه ارائه بده.",
+          "نوع خروجی را مشخص کن: فهرست، جدول، مثال، پرسش یا توضیح مرحله‌ای.",
+          "قیدهای مهم مانند زبان، طول، سطح دشواری و محدوده منبع را بنویس.",
+          "برای کار چندمرحله‌ای ابتدا طرح کلی بخواه و سپس هر بخش را جداگانه بررسی کن.",
+          "اگر پاسخ کلی بود، بگو کدام بخش نیازمند مثال، دلیل یا منبع است.",
+          "درخواست کن فرض‌ها و نقاط نامطمئن را جداگانه نشان دهد.",
+          "از سامانه بخواه سؤال روشن‌کننده بپرسد اگر اطلاعات کافی نیست.",
+          "پاسخ نهایی را با نیاز واقعی تکلیف مقایسه کن و در صورت لزوم اصلاح کن."
+        ],
+        "en": [
+          "State the goal with a clear verb such as explain, compare, practise, or critique.",
+          "Specify the audience level and assumed prior knowledge.",
+          "Provide necessary context without adding personal or confidential information.",
+          "Choose an output format: list, table, example, question, or step-by-step explanation.",
+          "State important constraints such as language, length, difficulty, and source scope.",
+          "For a multi-step task, first request an outline and then review each part separately.",
+          "If the answer is generic, specify which part needs an example, reason, or source.",
+          "Ask the system to identify assumptions and uncertain points separately.",
+          "Ask the system to pose a clarifying question when information is insufficient.",
+          "Compare the final response with the real task requirements and revise when necessary."
+        ]
+      },
+      "example": {
+        "fa": "درخواست «انتقال فعال را برای دانش‌آموز پایه دهم با دو مثال و یک سؤال تمرینی توضیح بده» از «انتقال فعال را توضیح بده» دقیق‌تر است.",
+        "en": "“Explain active transport for a tenth-grade student with two examples and one practice question” is more precise than “Explain active transport.”"
+      },
+      "tips": {
+        "fa": [
+          "یک تغییر کوچک و قابل سنجش انتخاب کن.",
+          "اثر آن را در چند نوبت مشاهده و ثبت کن.",
+          "در صورت نیاز روش را متناسب با شرایط خود اصلاح کن."
+        ],
+        "en": [
+          "Choose one small, observable change.",
+          "Observe and record its effect across several occasions.",
+          "Adjust the approach to fit your circumstances."
+        ]
+      },
+      "sourceIds": [
+        "oecd-ai-literacy-2026",
+        "unesco-ai-students-2024"
+      ]
+    },
+    {
+      "id": "ai-verification",
+      "branchId": "verification",
+      "title": {
+        "fa": "راستی‌آزمایی و تشخیص خطای AI",
+        "en": "Verifying AI Outputs and Detecting Errors"
+      },
+      "description": {
+        "fa": "بررسی ادعاها، منابع، استدلال و ابهام‌های پاسخ‌های تولیدشده.",
+        "en": "Checking claims, sources, reasoning, and uncertainty in generated answers."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "راستی‌آزمایی باید با اهمیت موضوع متناسب باشد و به منابع مستقل تکیه کند.",
+        "en": "Verification should be proportional to the importance of a claim and rely on independent sources."
+      },
+      "content": {
+        "fa": [
+          "ادعاهای مهم را به گزاره‌های جداگانه و قابل بررسی تبدیل کن.",
+          "برای هر ادعا دنبال سند اولیه یا مرجع معتبر مرتبط بگرد.",
+          "لینک‌ها را باز کن و مطمئن شو همان عنوان و نویسنده را نشان می‌دهند.",
+          "تاریخ منبع را با تاریخ موضوع مقایسه کن تا اطلاعات قدیمی به‌جای خبر تازه ننشیند.",
+          "اعداد و محاسبات را مستقلاً دوباره انجام بده.",
+          "تعریف‌ها را با کتاب درسی یا فرهنگ تخصصی معتبر مقایسه کن.",
+          "از چند منبع مستقل استفاده کن، نه چند صفحه‌ای که همگی یک منبع را تکرار می‌کنند.",
+          "به نشانه‌های قطعیت بی‌پشتوانه و پاسخ‌های بیش از حد مطمئن توجه کن.",
+          "وقتی منبع معتبر پیدا نمی‌شود، ادعا را قطعی بازگو نکن.",
+          "در کار علمی، بنویس چه چیزی تأیید شده و چه چیزی همچنان نامطمئن است."
+        ],
+        "en": [
+          "Break important claims into separate statements that can be checked.",
+          "Look for a relevant primary document or authoritative reference for each claim.",
+          "Open links and confirm that they show the stated title and author.",
+          "Compare the source date with the event or subject date so old information is not presented as new.",
+          "Recalculate numbers and computations independently.",
+          "Compare definitions with a textbook or a reliable specialist dictionary.",
+          "Use independent sources, not several pages that all repeat one source.",
+          "Notice unsupported certainty and answers that sound excessively confident.",
+          "When a reliable source cannot be found, do not repeat a claim as certain.",
+          "In academic work, state what has been verified and what remains uncertain."
+        ]
+      },
+      "example": {
+        "fa": "اگر AI عددی برای میانگین گزارش کرد، داده‌های اولیه و روش محاسبه را بررسی کن و عدد را خودت دوباره به دست آور.",
+        "en": "If AI reports an average, inspect the original data and method, then calculate the value independently."
+      },
+      "tips": {
+        "fa": [
+          "یک تغییر کوچک و قابل سنجش انتخاب کن.",
+          "اثر آن را در چند نوبت مشاهده و ثبت کن.",
+          "در صورت نیاز روش را متناسب با شرایط خود اصلاح کن."
+        ],
+        "en": [
+          "Choose one small, observable change.",
+          "Observe and record its effect across several occasions.",
+          "Adjust the approach to fit your circumstances."
+        ]
+      },
+      "sourceIds": [
+        "nist-genai-profile-2024",
+        "ies-ai-education-2024"
+      ]
+    },
+    {
+      "id": "ai-tutor",
+      "branchId": "learning-support",
+      "title": {
+        "fa": "استفاده از AI به‌عنوان معلم کمکی",
+        "en": "Using AI as a Learning Assistant"
+      },
+      "description": {
+        "fa": "درخواست توضیح چندسطحی، سرنخ، مثال و بازخورد بدون واگذاری کامل یادگیری.",
+        "en": "Requesting layered explanations, hints, examples, and feedback without outsourcing learning."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "AI می‌تواند بازخورد و توضیح فراهم کند، اما یادگیرنده باید در بازیابی و ساخت پاسخ مشارکت کند.",
+        "en": "AI can provide feedback and explanations, but the learner must participate in retrieval and constructing answers."
+      },
+      "content": {
+        "fa": [
+          "از ابزار بخواه ابتدا سطح دانسته‌های تو را با چند سؤال کوتاه بررسی کند.",
+          "برای مفهوم دشوار توضیح ساده، سپس دقیق‌تر و سپس یک مثال بخواه.",
+          "اگر پاسخ را نمی‌دانی، ابتدا سرنخ بخواه نه راه‌حل کامل.",
+          "پس از گرفتن توضیح، آن را بدون نگاه‌کردن با زبان خودت بازگو کن.",
+          "از AI بخواه اشتباه رایج را توضیح دهد و تفاوت آن را با پاسخ درست نشان دهد.",
+          "بازخورد را با معیار معلم، کتاب یا روبریک تکلیف مقایسه کن.",
+          "برای متن خود، پیشنهادهای ویرایشی را بررسی کن و دلیل پذیرش یا ردشان را بدان.",
+          "برای حل مسئله، از ابزار بخواه مرحله‌ای را که در آن گیر کرده‌ای روشن کند.",
+          "اگر توضیح ابزار با منبع رسمی تضاد دارد، موضوع را از معلم یا منبع معتبر پیگیری کن.",
+          "در پایان، یک تمرین مستقل انجام بده تا معلوم شود یادگیری به خودت منتقل شده است."
+        ],
+        "en": [
+          "Ask the tool to check your current knowledge with a few short questions.",
+          "For a difficult concept, request a simple explanation, a more precise one, and an example.",
+          "When you are stuck, request a hint rather than the complete solution first.",
+          "After receiving an explanation, restate it in your own words without looking.",
+          "Ask AI to explain a common mistake and contrast it with the correct response.",
+          "Compare feedback with the teacher’s criteria, textbook, or assignment rubric.",
+          "Review editing suggestions for your writing and understand why you accept or reject them.",
+          "For a problem, ask the tool to clarify the step where you became stuck.",
+          "If the tool conflicts with an official source, follow up with a teacher or reliable reference.",
+          "Finish with an independent practice task to check whether learning transferred to you."
+        ]
+      },
+      "example": {
+        "fa": "برای مسئله فیزیک، به‌جای «جواب را بده»، بپرس «راهنمایی کن بفهمم کدام قانون مرتبط است و چرا».",
+        "en": "For a physics problem, instead of “give me the answer,” ask “guide me to identify the relevant law and explain why.”"
+      },
+      "tips": {
+        "fa": [
+          "یک تغییر کوچک و قابل سنجش انتخاب کن.",
+          "اثر آن را در چند نوبت مشاهده و ثبت کن.",
+          "در صورت نیاز روش را متناسب با شرایط خود اصلاح کن."
+        ],
+        "en": [
+          "Choose one small, observable change.",
+          "Observe and record its effect across several occasions.",
+          "Adjust the approach to fit your circumstances."
+        ]
+      },
+      "sourceIds": [
+        "us-ed-ai-report-2023",
+        "ies-ai-education-2024"
+      ]
+    },
+    {
+      "id": "ai-active-learning",
+      "branchId": "active-learning",
+      "title": {
+        "fa": "تمرین بازیابی و یادگیری فعال با AI",
+        "en": "Retrieval Practice and Active Learning with AI"
+      },
+      "description": {
+        "fa": "استفاده از AI برای طراحی پرسش و بازخورد، در حالی که تلاش اصلی با یادگیرنده است.",
+        "en": "Using AI to create questions and feedback while the learner performs the central work."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "ابزار زمانی آموزشی‌تر است که پاسخ را از یادگیرنده بیرون بکشد، نه اینکه همیشه پاسخ را آماده تحویل دهد.",
+        "en": "A tool is more educational when it elicits the learner’s response rather than always providing a ready-made answer."
+      },
+      "content": {
+        "fa": [
+          "از سامانه بخواه پرسش‌ها را یکی‌یکی ارائه کند و تا پاسخ تو را نگیرد جواب را نشان ندهد.",
+          "برای هر پاسخ، بازخوردی بخواه که دلیل درست یا نادرست بودن را توضیح دهد.",
+          "سؤال‌ها را از ساده به پیچیده مرتب کن.",
+          "برای مرور، از فصل‌های قبلی نیز سؤال ترکیبی بخواه.",
+          "اگر پاسخ اشتباه بود، ابتدا خودت علت خطا را توضیح بده.",
+          "از AI بخواه یک سؤال مشابه با زمینه تازه بسازد تا انتقال یادگیری سنجیده شود.",
+          "پس از تمرین با ابزار، همان موضوع را بدون کمک دوباره امتحان کن.",
+          "پاسخ‌های پیشنهادی را پیش از استفاده از نظر علمی و سطح دشواری بررسی کن.",
+          "تعداد سؤال‌ها را با زمان و هدف یادگیری هماهنگ کن.",
+          "بهبود واقعی را در عملکرد مستقل و فهم توضیحی بسنج، نه در تعداد پاسخ‌های تولیدشده."
+        ],
+        "en": [
+          "Ask the system to present questions one at a time and withhold the answer until you respond.",
+          "Request feedback that explains why an answer is correct or incorrect.",
+          "Order questions from simple to complex.",
+          "For review, request mixed questions from earlier chapters too.",
+          "When an answer is wrong, first explain the reason for the error yourself.",
+          "Ask AI to create a similar question in a new context to test transfer.",
+          "After practice with the tool, try the same topic again without assistance.",
+          "Check suggested questions for accuracy and appropriate difficulty before use.",
+          "Fit the number of questions to available time and the learning goal.",
+          "Measure genuine progress through independent performance and explanatory understanding, not the number of generated answers."
+        ]
+      },
+      "example": {
+        "fa": "از AI بخواه ۵ پرسش از فصل زیست بسازد؛ پاسخ‌ها را ابتدا در دفتر بنویس و سپس بازخورد را بررسی کن.",
+        "en": "Ask AI to create five questions from a biology chapter; write your answers in a notebook first, then review the feedback."
+      },
+      "tips": {
+        "fa": [
+          "یک تغییر کوچک و قابل سنجش انتخاب کن.",
+          "اثر آن را در چند نوبت مشاهده و ثبت کن.",
+          "در صورت نیاز روش را متناسب با شرایط خود اصلاح کن."
+        ],
+        "en": [
+          "Choose one small, observable change.",
+          "Observe and record its effect across several occasions.",
+          "Adjust the approach to fit your circumstances."
+        ]
+      },
+      "sourceIds": [
+        "ies-ai-education-2024",
+        "us-ed-ai-report-2023"
+      ]
+    },
+    {
+      "id": "ai-bias-fairness",
+      "branchId": "ethics-fairness",
+      "title": {
+        "fa": "سوگیری الگوریتمی و انصاف",
+        "en": "Algorithmic Bias and Fairness"
+      },
+      "description": {
+        "fa": "شناخت سوگیری داده و محدودیت‌های فرهنگی، زبانی و اجتماعی در خروجی AI.",
+        "en": "Recognising data bias and cultural, linguistic, and social limitations in AI outputs."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "سامانه‌ها ممکن است سوگیری داده‌های آموزشی و طراحی را بازتاب دهند؛ ارزیابی زمینه‌ای ضروری است.",
+        "en": "Systems may reflect biases in training data and design; contextual evaluation is essential."
+      },
+      "content": {
+        "fa": [
+          "داده آموزشی ممکن است بعضی گروه‌ها یا زبان‌ها را کمتر نمایندگی کند.",
+          "کیفیت خروجی برای زبان‌های مختلف الزاماً برابر نیست.",
+          "مثال‌های تولیدشده می‌توانند کلیشه‌های فرهنگی یا جنسیتی را تکرار کنند.",
+          "حذف یک دیدگاه نیز می‌تواند بر پاسخ اثر بگذارد، حتی اگر جمله‌ها بی‌طرف به نظر برسند.",
+          "پاسخ را از نظر فرض‌های پنهان و گروه‌هایی که در آن دیده نمی‌شوند بررسی کن.",
+          "برای موضوع اجتماعی، منابع و دیدگاه‌های معتبر و متنوع را مقایسه کن.",
+          "به‌جای پذیرش دسته‌بندی خودکار افراد، معیار و زمینه آن را بررسی کن.",
+          "در تصمیم‌های مهم درباره اشخاص، از AI به‌عنوان داور مستقل استفاده نکن.",
+          "طراحی منصفانه نیازمند آزمون در گروه‌ها و زبان‌های گوناگون است.",
+          "اگر خروجی آسیب‌زا یا تبعیض‌آمیز است، آن را بازتولید نکن و گزارش بده."
+        ],
+        "en": [
+          "Training data may underrepresent some groups or languages.",
+          "Output quality is not necessarily equal across languages.",
+          "Generated examples may repeat cultural or gender stereotypes.",
+          "Omitting a perspective can affect an answer even when its wording sounds neutral.",
+          "Inspect an answer for hidden assumptions and groups that are not represented.",
+          "For social topics, compare credible and diverse sources and viewpoints.",
+          "Rather than accepting an automated classification of people, examine its criteria and context.",
+          "Do not use AI as an independent judge in important decisions about people.",
+          "Fair design requires testing across diverse groups and languages.",
+          "If an output is harmful or discriminatory, do not reproduce it; report it."
+        ]
+      },
+      "example": {
+        "fa": "اگر ابزار درباره یک فرهنگ مثال می‌زند، بررسی کن آیا مثال کلیشه‌ای است یا تنوع تجربه‌های واقعی را نشان می‌دهد.",
+        "en": "When a tool gives an example about a culture, check whether it is stereotypical or reflects the diversity of real experiences."
+      },
+      "tips": {
+        "fa": [
+          "یک تغییر کوچک و قابل سنجش انتخاب کن.",
+          "اثر آن را در چند نوبت مشاهده و ثبت کن.",
+          "در صورت نیاز روش را متناسب با شرایط خود اصلاح کن."
+        ],
+        "en": [
+          "Choose one small, observable change.",
+          "Observe and record its effect across several occasions.",
+          "Adjust the approach to fit your circumstances."
+        ]
+      },
+      "sourceIds": [
+        "unesco-ai-students-2024",
+        "oecd-ai-literacy-2026",
+        "nist-genai-profile-2024"
+      ]
+    },
+    {
+      "id": "ai-privacy",
+      "branchId": "privacy-security",
+      "title": {
+        "fa": "حریم خصوصی و داده‌های شخصی در AI",
+        "en": "Privacy and Personal Data in AI"
+      },
+      "description": {
+        "fa": "کاهش افشای اطلاعات و شناخت سیاست داده در ابزارهای هوش مصنوعی.",
+        "en": "Reducing information exposure and understanding data policies in AI tools."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "اطلاعات واردشده به ابزار آنلاین ممکن است پردازش یا ذخیره شود؛ اصل کمینه‌سازی داده را رعایت کن.",
+        "en": "Information entered into an online tool may be processed or stored; follow the principle of data minimisation."
+      },
+      "content": {
+        "fa": [
+          "پیش از استفاده، سیاست حریم خصوصی و گزینه‌های کنترل داده را بخوان.",
+          "هیچ‌گاه رمز، کد ورود یا اطلاعات حساب را به چت‌بات نده.",
+          "نشانی خانه، شماره تلفن، شماره شناسایی و اطلاعات مالی را وارد نکن.",
+          "اطلاعات دیگران را بدون رضایت و مجوز بارگذاری نکن.",
+          "برای مثال آموزشی از نام‌ها و داده‌های ساختگی استفاده کن.",
+          "فایل مدرسه یا سند شخصی را فقط با مجوز روشن و ابزار مورد تأیید بارگذاری کن.",
+          "بررسی کن آیا گفتگوها برای آموزش مدل استفاده می‌شوند و امکان کنترل آن چیست.",
+          "مجوز دوربین، میکروفن و فایل را فقط هنگام نیاز فعال کن.",
+          "از ابزار در دستگاه مشترک خارج شو و اطلاعات ورود را ذخیره نکن.",
+          "اگر داده حساس به‌اشتباه ارسال شد، سریع به بزرگسال مسئول اطلاع بده و راهنمای رسمی سرویس را دنبال کن."
+        ],
+        "en": [
+          "Read the privacy policy and data-control options before using a service.",
+          "Never give a chatbot passwords, login codes, or account credentials.",
+          "Do not enter home addresses, phone numbers, identification numbers, or financial details.",
+          "Do not upload other people’s information without consent and permission.",
+          "Use fictional names and data for educational examples.",
+          "Upload school files or personal documents only with clear permission and an approved tool.",
+          "Check whether conversations may be used to train models and what controls are available.",
+          "Grant camera, microphone, and file permissions only when needed.",
+          "Sign out on shared devices and avoid saving login details.",
+          "If sensitive data is sent accidentally, promptly tell a responsible adult and follow the service’s official guidance."
+        ]
+      },
+      "example": {
+        "fa": "برای پرسیدن درباره یک تکلیف، نام دانش‌آموز، نام مدرسه و اطلاعات شناسایی را حذف کن و فقط متن عمومی سؤال را نگه دار.",
+        "en": "When asking about an assignment, remove the student’s name, school name, and identifying details; keep only the general question."
+      },
+      "tips": {
+        "fa": [
+          "یک تغییر کوچک و قابل سنجش انتخاب کن.",
+          "اثر آن را در چند نوبت مشاهده و ثبت کن.",
+          "در صورت نیاز روش را متناسب با شرایط خود اصلاح کن."
+        ],
+        "en": [
+          "Choose one small, observable change.",
+          "Observe and record its effect across several occasions.",
+          "Adjust the approach to fit your circumstances."
+        ]
+      },
+      "sourceIds": [
+        "unesco-guidance-genai-2026",
+        "nist-genai-profile-2024"
+      ]
+    },
+    {
+      "id": "ai-academic-integrity",
+      "branchId": "academic-integrity",
+      "title": {
+        "fa": "صداقت علمی، ارجاع و نقش نویسنده",
+        "en": "Academic Integrity, Citation, and Authorship"
+      },
+      "description": {
+        "fa": "رعایت مقررات آموزشی، شفافیت استفاده از AI و مسئولیت نویسنده.",
+        "en": "Following educational rules, disclosing AI assistance, and retaining author responsibility."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "شفافیت درباره نقش AI و پایبندی به مقررات تکلیف، بخش مهمی از صداقت علمی است.",
+        "en": "Transparency about AI assistance and compliance with assignment rules are essential to academic integrity."
+      },
+      "content": {
+        "fa": [
+          "قبل از استفاده، دستور معلم و سیاست مدرسه درباره AI را بررسی کن.",
+          "در صورت ممنوعیت ابزار، از آن برای تولید بخش تکلیف استفاده نکن.",
+          "ایده‌پردازی، بازخورد و ویرایش ممکن است مجاز باشند، اما باید مطابق دستور کلاس باشند.",
+          "متن تولیدشده را بدون بررسی و بازنویسی به‌عنوان دانش خود ارائه نکن.",
+          "نقش ابزار را همان‌طور که مدرسه خواسته اعلام کن.",
+          "از AI منبع نخواه که فقط ظاهر علمی داشته باشد؛ مشخصات واقعی منبع را بررسی کن.",
+          "ارجاع باید به منبعی باشد که واقعاً آن را دیده و استفاده کرده‌ای.",
+          "برای نقل‌قول مستقیم و داده‌های دیگران، قواعد ارجاع را رعایت کن.",
+          "مسئولیت خطاهای متن نهایی با نویسنده باقی می‌ماند.",
+          "اگر درباره مجازبودن یک کاربرد شک داری، قبل از تحویل از معلم سؤال کن."
+        ],
+        "en": [
+          "Check the teacher’s instructions and school policy on AI before using it.",
+          "If the tool is prohibited, do not use it to generate assignment content.",
+          "Brainstorming, feedback, and editing may be allowed, but they must follow class instructions.",
+          "Do not submit generated text as your own knowledge without checking and revising it.",
+          "Disclose the tool’s role as the school requires.",
+          "Do not ask AI for sources that merely look academic; verify real source details.",
+          "Cite sources that you have actually seen and used.",
+          "Follow citation rules for direct quotations and other people’s data.",
+          "The author remains responsible for errors in the final text.",
+          "When unsure whether a use is allowed, ask the teacher before submission."
+        ]
+      },
+      "example": {
+        "fa": "اگر معلم اجازه استفاده از AI برای بازخورد نوشتاری را داده است، متن اولیه و اصلاحات خودت را نگه دار و نقش ابزار را طبق دستور توضیح بده.",
+        "en": "If the teacher allows AI feedback on writing, keep your original text and your revisions, and disclose the tool’s role as instructed."
+      },
+      "tips": {
+        "fa": [
+          "یک تغییر کوچک و قابل سنجش انتخاب کن.",
+          "اثر آن را در چند نوبت مشاهده و ثبت کن.",
+          "در صورت نیاز روش را متناسب با شرایط خود اصلاح کن."
+        ],
+        "en": [
+          "Choose one small, observable change.",
+          "Observe and record its effect across several occasions.",
+          "Adjust the approach to fit your circumstances."
+        ]
+      },
+      "sourceIds": [
+        "unesco-guidance-genai-2026",
+        "us-ed-ai-report-2023"
+      ]
+    },
+    {
+      "id": "ai-multimodal",
+      "branchId": "multimodal-accessibility",
+      "title": {
+        "fa": "هوش مصنوعی چندوجهی و دسترس‌پذیری",
+        "en": "Multimodal AI and Accessibility"
+      },
+      "description": {
+        "fa": "کار با متن، تصویر، صدا و ابزارهای کمکی همراه با بررسی خطاها و مجوزها.",
+        "en": "Working with text, images, audio, and assistive tools while checking errors and permissions."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "ابزارهای چندوجهی می‌توانند شیوه دسترسی به محتوا را گسترش دهند، اما خروجی آن‌ها نیازمند بررسی است.",
+        "en": "Multimodal tools can expand ways to access content, but their outputs still require checking."
+      },
+      "content": {
+        "fa": [
+          "ابزار چندوجهی ممکن است متن، تصویر و صدا را در یک گفتگو دریافت کند.",
+          "تشخیص تصویر می‌تواند نمودار یا نوشته ریز را اشتباه بخواند.",
+          "پاسخ درباره یک عکس را با خود تصویر و برچسب‌های آن مقایسه کن.",
+          "تبدیل گفتار به متن برای یادداشت‌برداری مفید است، اما نام‌ها و اصطلاحات را بررسی کن.",
+          "متن‌به‌گفتار می‌تواند برای شنیدن محتوا یا دسترسی جایگزین مفید باشد.",
+          "زیرنویس خودکار ممکن است کلمات تخصصی یا لهجه‌ها را اشتباه ثبت کند.",
+          "از بارگذاری تصویر افراد بدون رضایت و مجوز خودداری کن.",
+          "سند محرمانه یا تکلیف دارای اطلاعات شخصی را وارد ابزار عمومی نکن.",
+          "محتوای مصنوعی را به‌عنوان عکس واقعی یا مدرک رویداد معرفی نکن.",
+          "فناوری دسترس‌پذیری باید امکان کنترل، اصلاح و انتخاب انسانی را حفظ کند."
+        ],
+        "en": [
+          "A multimodal tool may accept text, images, and audio in one interaction.",
+          "Image recognition can misread a chart or small text.",
+          "Compare a response about a picture with the picture and its labels.",
+          "Speech-to-text can support note-taking, but check names and specialist terms.",
+          "Text-to-speech can provide an alternative way to hear or access content.",
+          "Automatic captions may misrecognise technical words or accents.",
+          "Do not upload images of people without consent and permission.",
+          "Do not enter confidential documents or assignments containing personal information into a public tool.",
+          "Do not present synthetic content as a real photograph or evidence of an event.",
+          "Accessibility technology should preserve human control, correction, and choice."
+        ]
+      },
+      "example": {
+        "fa": "اگر از AI برای خواندن نمودار استفاده می‌کنی، عنوان، محور‌ها، واحدها و مقادیر را با نمودار اصلی تطبیق بده.",
+        "en": "When using AI to interpret a chart, compare its title, axes, units, and values with the original chart."
+      },
+      "tips": {
+        "fa": [
+          "یک تغییر کوچک و قابل سنجش انتخاب کن.",
+          "اثر آن را در چند نوبت مشاهده و ثبت کن.",
+          "در صورت نیاز روش را متناسب با شرایط خود اصلاح کن."
+        ],
+        "en": [
+          "Choose one small, observable change.",
+          "Observe and record its effect across several occasions.",
+          "Adjust the approach to fit your circumstances."
+        ]
+      },
+      "sourceIds": [
+        "unesco-ai-students-2024",
+        "unesco-guidance-genai-2026"
+      ]
+    },
+    {
+      "id": "ai-limitations",
+      "branchId": "limitations",
+      "title": {
+        "fa": "محدودیت‌ها، خطاها و ارزیابی AI",
+        "en": "AI Limitations, Errors, and Evaluation"
+      },
+      "description": {
+        "fa": "شناخت توهم، ناپایداری، خطای استدلال و معیارهای سنجش سود آموزشی.",
+        "en": "Understanding hallucinations, instability, reasoning errors, and measures of educational value."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "مدل ممکن است پاسخ نادرست را با اعتمادبه‌نفس بیان کند؛ ارزیابی مستقل باید بخشی از گردش کار باشد.",
+        "en": "A model may state an incorrect answer confidently; independent evaluation must be part of the workflow."
+      },
+      "content": {
+        "fa": [
+          "توهم یا ساختگی‌سازی زمانی رخ می‌دهد که مدل اطلاعات نادرست را به‌شکل قانع‌کننده تولید می‌کند.",
+          "مدل ممکن است نقل‌قول، منبع یا عددی بسازد که وجود ندارد.",
+          "پاسخ به تغییر کوچک در prompt حساس است و ممکن است ناپایدار باشد.",
+          "توانایی مدل در محاسبه یا استدلال مرحله‌ای همیشه قابل اتکا نیست.",
+          "اطلاعات قدیمی یا زمینه ناقص می‌تواند پاسخ را گمراه‌کننده کند.",
+          "باید سود آموزشی را با عملکرد واقعی یادگیرنده بسنجی، نه صرفاً سرعت تولید متن.",
+          "پس از استفاده از AI، تکلیف مشابه را مستقل حل کن.",
+          "مقایسه پاسخ قبل و بعد از کمک می‌تواند نشان دهد کدام مهارت بهتر شده است.",
+          "برای تصمیم‌های مهم، تأیید معلم یا متخصص را جایگزین مدل کن.",
+          "وقتی عدم قطعیت زیاد است، محدودیت را آشکار کن و از نتیجه قطعی پرهیز کن."
+        ],
+        "en": [
+          "A hallucination occurs when a model produces false information in a convincing form.",
+          "A model may invent a quotation, source, or number that does not exist.",
+          "A small prompt change can affect the answer, making it unstable.",
+          "A model’s calculation or multi-step reasoning is not always reliable.",
+          "Outdated information or incomplete context can make an answer misleading.",
+          "Evaluate educational benefit through actual learner performance, not only text-generation speed.",
+          "After using AI, solve a similar task independently.",
+          "Comparing performance before and after assistance can show which skills improved.",
+          "For important decisions, use teacher or expert confirmation instead of relying on the model.",
+          "When uncertainty is high, state the limitation and avoid a definitive conclusion."
+        ]
+      },
+      "example": {
+        "fa": "پس از دریافت پاسخ AI، یک سؤال مشابه را بدون ابزار حل کن؛ اگر نتوانستی، احتمالاً فقط پاسخ را دیده‌ای و هنوز مهارت مستقل شکل نگرفته است.",
+        "en": "After receiving an AI answer, solve a similar question without the tool; if you cannot, you may have seen the answer without developing independent skill."
+      },
+      "tips": {
+        "fa": [
+          "یک تغییر کوچک و قابل سنجش انتخاب کن.",
+          "اثر آن را در چند نوبت مشاهده و ثبت کن.",
+          "در صورت نیاز روش را متناسب با شرایط خود اصلاح کن."
+        ],
+        "en": [
+          "Choose one small, observable change.",
+          "Observe and record its effect across several occasions.",
+          "Adjust the approach to fit your circumstances."
+        ]
+      },
+      "sourceIds": [
+        "nist-genai-profile-2024",
+        "ies-ai-education-2024"
+      ]
+    },
+    {
+      "id": "ai-responsible-workflow",
+      "branchId": "responsible-practice",
+      "title": {
+        "fa": "گردش‌کار مسئولانه برای استفاده از AI",
+        "en": "A Responsible Workflow for Using AI"
+      },
+      "description": {
+        "fa": "مراحل هدف‌گذاری، انتخاب ابزار، حفاظت از داده، بررسی و افشای نقش AI.",
+        "en": "Steps for goal-setting, tool choice, data protection, verification, and disclosure."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "فرایند مسئولانه، AI را در جایگاه ابزار نگه می‌دارد و یادگیرنده را مسئول فهم و تصمیم می‌کند.",
+        "en": "A responsible process keeps AI in the role of a tool and the learner responsible for understanding and decisions."
+      },
+      "content": {
+        "fa": [
+          "ابتدا هدف یادگیری را تعیین کن و مشخص کن چه نوع کمک لازم داری.",
+          "قوانین مدرسه یا سازمان را درباره استفاده از هوش مصنوعی بررسی کن.",
+          "ابزاری انتخاب کن که با سن، نیاز، دسترس‌پذیری و سیاست داده سازگار باشد.",
+          "داده‌های واردشده را به حداقل لازم محدود کن و اطلاعات شناسایی را حذف کن.",
+          "درخواست روشن و محدود بنویس و قالب خروجی را مشخص کن.",
+          "خروجی را از نظر صحت، منبع، استدلال، سوگیری و تناسب بررسی کن.",
+          "نکات نامطمئن را با منابع مستقل یا معلم تطبیق بده.",
+          "پاسخ را با فهم خود اصلاح کن و قسمت‌های نادرست را کنار بگذار.",
+          "نقش ابزار را مطابق مقررات شفاف کن و منابع واقعی را ارجاع بده.",
+          "در پایان، توانایی توضیح و اجرای مستقل را ارزیابی کن."
+        ],
+        "en": [
+          "First define the learning goal and identify the kind of help you need.",
+          "Check school or organisational rules about AI use.",
+          "Choose a tool that fits age, need, accessibility, and data policy.",
+          "Minimise the data entered and remove identifying information.",
+          "Write a clear, bounded request and specify the output format.",
+          "Review the output for accuracy, sources, reasoning, bias, and relevance.",
+          "Check uncertain points with independent sources or a teacher.",
+          "Revise the response using your own understanding and remove incorrect parts.",
+          "Disclose the tool’s role as required and cite genuine sources.",
+          "Finally, evaluate your ability to explain and perform the task independently."
+        ]
+      },
+      "example": {
+        "fa": "برای تهیه گزارش، AI را فقط برای پیشنهاد ساختار به‌کار ببر؛ سپس داده‌ها را از منبع اصلی جمع کن و متن را خودت بنویس.",
+        "en": "For a report, use AI only to suggest an outline; then gather data from original sources and write the report yourself."
+      },
+      "tips": {
+        "fa": [
+          "یک تغییر کوچک و قابل سنجش انتخاب کن.",
+          "اثر آن را در چند نوبت مشاهده و ثبت کن.",
+          "در صورت نیاز روش را متناسب با شرایط خود اصلاح کن."
+        ],
+        "en": [
+          "Choose one small, observable change.",
+          "Observe and record its effect across several occasions.",
+          "Adjust the approach to fit your circumstances."
+        ]
+      },
+      "sourceIds": [
+        "unesco-guidance-genai-2026",
+        "oecd-ai-literacy-2026",
+        "us-ed-ai-report-2023"
+      ]
+    }
+  ],
+  "visuals": [
+    {
+      "id": "responsible-ai-learning-visual",
+      "title": {
+        "fa": "چرخه یادگیری مسئولانه با هوش مصنوعی",
+        "en": "Responsible AI Learning Cycle"
+      },
+      "alt": {
+        "fa": "اینفوگرافیک چهار مرحله هدف‌گذاری، انتخاب ابزار و حفاظت داده، بررسی خروجی، و یادگیری مستقل را نشان می‌دهد.",
+        "en": "Infographic showing four steps: define the goal, choose a tool and protect data, verify the output, and learn independently."
+      },
+      "caption": {
+        "fa": "هوش مصنوعی باید یادگیری را پشتیبانی کند؛ قضاوت، بررسی و مسئولیت با انسان باقی می‌ماند.",
+        "en": "AI should support learning; judgement, verification, and responsibility remain human."
+      },
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAwIiBoZWlnaHQ9Ijc2MCIgdmlld0JveD0iMCAwIDEyMDAgNzYwIj48cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI3NjAiIHJ4PSIzNCIgZmlsbD0iIzBCMTQyNCIvPjx0ZXh0IHg9IjcwIiB5PSI4NiIgZmlsbD0iI0ZGRkZGRiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiPkFJICYgTW9kZXJuIExlYXJuaW5nPC90ZXh0Pjx0ZXh0IHg9IjcwIiB5PSIxNDAiIGZpbGw9IiNCOUM5RTAiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI4Ij7Zh9mI2LQg2YXYtdmG2YjYuduMINmIINuM2KfYr9qv24zYsduMPC90ZXh0Pjx0ZXh0IHg9IjcwIiB5PSIxODUiIGZpbGw9IiM4RkE4QzYiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE5Ij5Gcm9tIHByZWNpc2UgcXVlc3Rpb25zIHRvIHZlcmlmaWNhdGlvbiBhbmQgaW5kZXBlbmRlbnQgdW5kZXJzdGFuZGluZzwvdGV4dD48cmVjdCB4PSI3MCIgeT0iMjM1IiB3aWR0aD0iNTAwIiBoZWlnaHQ9IjE5MCIgcng9IjI0IiBmaWxsPSIjMTcyNjNFIiBzdHJva2U9IiM3M0M3RjIiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjExMiIgY3k9IjI4MyIgcj0iMTUiIGZpbGw9IiM3M0M3RjIiLz48dGV4dCB4PSIxNDUiIHk9IjI5NSIgZmlsbD0iI0YzRjdGRiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjciIGZvbnQtd2VpZ2h0PSI3MDAiPkNsZWFyIGdvYWw8L3RleHQ+PHRleHQgeD0iMTEyIiB5PSIzNTUiIGZpbGw9IiNDOUQ1RTgiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI0Ij7Zh9iv2YEg2LHZiNi02YY8L3RleHQ+PHJlY3QgeD0iNjMwIiB5PSIyMzUiIHdpZHRoPSI1MDAiIGhlaWdodD0iMTkwIiByeD0iMjQiIGZpbGw9IiMxNzI2M0UiIHN0cm9rZT0iIzlEOTFGNSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNjcyIiBjeT0iMjgzIiByPSIxNSIgZmlsbD0iIzlEOTFGNSIvPjx0ZXh0IHg9IjcwNSIgeT0iMjk1IiBmaWxsPSIjRjNGN0ZGIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNyIgZm9udC13ZWlnaHQ9IjcwMCI+UHJvdGVjdCBkYXRhPC90ZXh0Pjx0ZXh0IHg9IjY3MiIgeT0iMzU1IiBmaWxsPSIjQzlENUU4IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCI+2K3Zgdin2LjYqiDYp9iyINiv2KfYr9mHPC90ZXh0PjxyZWN0IHg9IjcwIiB5PSI0ODUiIHdpZHRoPSI1MDAiIGhlaWdodD0iMTkwIiByeD0iMjQiIGZpbGw9IiMxNzI2M0UiIHN0cm9rZT0iIzY2RDZCNCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iMTEyIiBjeT0iNTMzIiByPSIxNSIgZmlsbD0iIzY2RDZCNCIvPjx0ZXh0IHg9IjE0NSIgeT0iNTQ1IiBmaWxsPSIjRjNGN0ZGIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNyIgZm9udC13ZWlnaHQ9IjcwMCI+VmVyaWZ5IG91dHB1dDwvdGV4dD48dGV4dCB4PSIxMTIiIHk9IjYwNSIgZmlsbD0iI0M5RDVFOCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiPtix2KfYs9iq24zigIzYotiy2YXYp9uM24w8L3RleHQ+PHJlY3QgeD0iNjMwIiB5PSI0ODUiIHdpZHRoPSI1MDAiIGhlaWdodD0iMTkwIiByeD0iMjQiIGZpbGw9IiMxNzI2M0UiIHN0cm9rZT0iI0Y0QkQ3MCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNjcyIiBjeT0iNTMzIiByPSIxNSIgZmlsbD0iI0Y0QkQ3MCIvPjx0ZXh0IHg9IjcwNSIgeT0iNTQ1IiBmaWxsPSIjRjNGN0ZGIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNyIgZm9udC13ZWlnaHQ9IjcwMCI+TGVhcm4gaW5kZXBlbmRlbnRseTwvdGV4dD48dGV4dCB4PSI2NzIiIHk9IjYwNSIgZmlsbD0iI0M5RDVFOCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiPtmB2YfZhSDZhdiz2KrZgtmEPC90ZXh0Pjx0ZXh0IHg9IjcwIiB5PSI3MTUiIGZpbGw9IiM4RkE4QzYiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE3Ij5TdHVkeU1hdGUgMi4wIOKAoiBCaWxpbmd1YWwgbGVhcm5pbmcgaW5mb2dyYXBoaWM8L3RleHQ+PC9zdmc+"
+    }
+  ],
+  "references": [
+    {
+      "id": "unesco-guidance-genai-2026",
+      "authors": "UNESCO",
+      "year": "2023; updated 2026",
+      "title": "Guidance for Generative AI in Education and Research",
+      "publication": "UNESCO",
+      "url": "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research",
+      "type": "International guidance"
+    },
+    {
+      "id": "unesco-ai-students-2024",
+      "authors": "UNESCO",
+      "year": "2024; updated 2026",
+      "title": "AI Competency Framework for Students",
+      "publication": "UNESCO",
+      "url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
+      "type": "Competency framework"
+    },
+    {
+      "id": "oecd-ai-literacy-2026",
+      "authors": "OECD & European Commission",
+      "year": "2026",
+      "title": "AI Literacy Framework for Primary and Secondary Education",
+      "publication": "OECD Publishing",
+      "doi": "10.1787/65cd27d4-en",
+      "url": "https://doi.org/10.1787/65cd27d4-en",
+      "type": "Education framework"
+    },
+    {
+      "id": "nist-genai-profile-2024",
+      "authors": "Autio, C., et al.",
+      "year": "2024",
+      "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
+      "publication": "NIST AI 600-1",
+      "doi": "10.6028/NIST.AI.600-1",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "type": "Technical risk-management profile"
+    },
+    {
+      "id": "us-ed-ai-report-2023",
+      "authors": "U.S. Department of Education, Office of Educational Technology",
+      "year": "2023",
+      "title": "Artificial Intelligence and the Future of Teaching and Learning: Insights and Recommendations",
+      "publication": "U.S. Department of Education",
+      "url": "https://www.ed.gov/sites/ed/files/documents/ai-report/ai-report.pdf",
+      "type": "Education policy report"
+    },
+    {
+      "id": "ies-ai-education-2024",
+      "authors": "Institute of Education Sciences",
+      "year": "2024",
+      "title": "How Has Artificial Intelligence Been Used in Education?",
+      "publication": "IES Use Work Resource Library",
+      "url": "https://ies.ed.gov/use-work/resource-library/resource/other-resource/how-has-artificial-intelligence-been-used-education",
+      "type": "Education research summary"
+    }
+  ]
+}

@@ -1,0 +1,1485 @@
+{
+  "schemaVersion": "1.1.0",
+  "contentPackId": "exam-mastery-v1",
+  "domainId": "exams",
+  "domain": {
+    "title": {
+      "fa": "امتحانات و ارزیابی",
+      "en": "Exam Mastery"
+    },
+    "subtitle": {
+      "fa": "طراحی آمادگی سنجیده، درک انواع ارزیابی، تمرین هدفمند و استفاده سازنده از بازخورد",
+      "en": "Planning effective preparation, understanding assessment formats, practising purposefully, and using feedback constructively"
+    },
+    "icon": "📝",
+    "level": "Foundational to Advanced",
+    "languageSupport": [
+      "fa",
+      "en"
+    ]
+  },
+  "editorialStandard": {
+    "chapterUnitsPerLanguage": 100,
+    "topicUnitsPerLanguage": {
+      "minimum": 10,
+      "maximum": 15
+    },
+    "note": {
+      "fa": "این فصل امتحان را فقط رویداد پایانی نمی‌بیند؛ بلکه ارزیابی را بخشی از چرخه یادگیری، تشخیص و اصلاح می‌داند. هر بخش ۱۰ واحد محتوایی دارد.",
+      "en": "This chapter treats assessment not only as a final event but as part of a learning cycle involving diagnosis, feedback, and improvement. Each section contains 10 content units."
+    }
+  },
+  "chapter": {
+    "fa": {
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "۱. فهم امتحان و هدف ارزیابی",
+          "content": [
+            "امتحان و ارزیابی برای گردآوری شواهدی درباره دانش، مهارت یا توانایی کاربرد آموخته‌ها طراحی می‌شوند.",
+            "ارزیابی تکوینی برای هدایت یادگیری در طول مسیر به کار می‌رود؛ ارزیابی پایانی معمولاً دستاورد انتهای دوره را گزارش می‌کند.",
+            "یک نمره به‌تنهایی همه ابعاد یادگیری را نشان نمی‌دهد و باید با نوع سؤال و معیار سنجش تفسیر شود.",
+            "پیش از آمادگی مشخص کن آزمون چه چیزی را می‌سنجد: یادآوری، توضیح، تحلیل، حل مسئله یا اجرای مهارت.",
+            "شناخت قالب آزمون کمک می‌کند تمرین‌ها به شکل پاسخ مورد انتظار نزدیک شوند.",
+            "محدوده مطالعه را از هدف‌های آموزشی، کتاب و راهنمای رسمی استخراج کن، نه از حدس درباره پرسش‌های محرمانه.",
+            "ارزیابی منصفانه به معیارهای روشن و فرصت مناسب برای نشان‌دادن یادگیری نیاز دارد.",
+            "آزمون علاوه بر سنجش، در صورت ارائه بازخورد قابل استفاده می‌تواند به یادگیری کمک کند.",
+            "آمادگی امتحان نباید فقط حفظ کوتاه‌مدت باشد؛ بازیابی و کاربرد دانش نیز باید تقویت شود.",
+            "برنامه مؤثر میان محتوا، زمان موجود، تمرین، بازخورد و سلامت روزمره تعادل برقرار می‌کند."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "۲. تحلیل سرفصل، هدف‌ها و نقشه آزمون",
+          "content": [
+            "سرفصل و هدف‌های آموزشی محدوده اصلی آمادگی را مشخص می‌کنند و از مطالعه پراکنده جلوگیری می‌کنند.",
+            "هر هدف را به عملکردی قابل مشاهده تبدیل کن؛ مانند تعریف، مقایسه، توضیح علت یا حل مسئله.",
+            "افعال دستور سؤال مانند «تعریف کن»، «مقایسه کن» و «تحلیل کن» نوع پاسخ مورد انتظار را نشان می‌دهند.",
+            "جدول مشخصات آزمون می‌تواند موضوع‌ها را در کنار نوع مهارت مورد سنجش مرتب کند.",
+            "وزن یا زمان اختصاص‌یافته به هر بخش را فقط از اطلاعات رسمی و معتبر برداشت کن.",
+            "پیش‌نیازها را شناسایی کن؛ ضعف در یک مفهوم پایه ممکن است چند مبحث بعدی را دشوار کند.",
+            "برای هر موضوع نمونه سؤالی بساز که با هدف یادگیری آن هماهنگ باشد.",
+            "آشنایی هنگام خواندن با توانایی پاسخ مستقل یکسان نیست؛ تسلط را با خروجی بسنج.",
+            "نقشه آزمون را با دریافت بازخورد یا روشن‌شدن محدوده جدید به‌روزرسانی کن.",
+            "نقشه خوب هم پوشش محتوا و هم نوع شواهد لازم برای نشان‌دادن تسلط را مشخص می‌کند."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "۳. آمادگی مرحله‌ای و مرور هدفمند",
+          "content": [
+            "آمادگی امتحان بهتر است زودتر آغاز شود تا فرصت شناسایی ضعف و اصلاح آن وجود داشته باشد.",
+            "مطالب را به بخش‌های کوچک تقسیم کن و برای هر بخش خروجی یادگیری تعیین کن.",
+            "مطالعه اولیه را با بازیابی از حافظه، حل سؤال و توضیح بدون کتاب تکمیل کن.",
+            "مرور فاصله‌دار تلاش را در چند نوبت توزیع می‌کند و وابستگی به مطالعه فشرده را کم می‌کند.",
+            "برای هر مبحث، پرسش‌های پایه و پرسش‌های ترکیبی برای کاربرد دانش قرار بده.",
+            "موضوعات ضعیف را اولویت بده، اما مرور مباحث قبلی را کاملاً متوقف نکن.",
+            "حجم برنامه را با زمان واقعی و تعهدهای دیگر هماهنگ کن؛ برنامه غیرقابل اجرا نیاز به اصلاح دارد.",
+            "زمان بررسی پاسخ و رفع خطا را از ابتدا در برنامه بگنجان.",
+            "مطالعه طولانی بدون سنجش فهم ممکن است حس پیشرفت ایجاد کند، درحالی‌که ضعف‌ها پنهان می‌مانند.",
+            "در روزهای پایانی بر رفع ابهام و بازیابی آموخته‌ها تمرکز کن، نه افزودن بی‌پایان مطالب جدید."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "۴. آزمون تمرینی و شبیه‌سازی سنجش",
+          "content": [
+            "آزمون تمرینی باید با هدف یادگیری و قالب ارزیابی هماهنگ باشد، نه مجموعه‌ای تصادفی از سؤال‌ها.",
+            "پیش از شروع، دستورالعمل، زمان، ابزار مجاز و معیار پاسخ‌دهی را روشن کن.",
+            "تمرین بدون کتاب نشان می‌دهد چه اطلاعاتی واقعاً از حافظه قابل بازیابی‌اند.",
+            "بازخورد پاسخ صحیح و دلیل آن مهم است؛ نمره به‌تنهایی مسیر اصلاح را مشخص نمی‌کند.",
+            "آزمون تمرینی را برای تشخیص نیازهای آموزشی به کار ببر، نه پیش‌بینی قطعی نمره نهایی.",
+            "پس از آزمون، پاسخ‌های درست، ناقص و نادرست را جداگانه تحلیل کن.",
+            "اگر خطا ناشی از بدفهمی است به آموزش و مثال بازگرد؛ اگر ناشی از بی‌دقتی است مرحله کنترل را اصلاح کن.",
+            "چند آزمون تمرینی با فاصله می‌تواند روند پیشرفت را بهتر از یک آزمون منفرد نشان دهد.",
+            "سؤال تمرینی را پس از بازخورد دوباره حل کن تا اصلاح به عملکرد مستقل تبدیل شود.",
+            "شبیه‌سازی نباید فشار غیرضروری بسازد و باید برای بازبینی و استراحت نیز زمان باقی بگذارد."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "۵. سؤال‌های چندگزینه‌ای و پاسخ کوتاه",
+          "content": [
+            "در سؤال چندگزینه‌ای ابتدا صورت پرسش را کامل بخوان و مشخص کن دقیقاً چه چیزی خواسته شده است.",
+            "به واژه‌های محدودکننده مانند «همیشه»، «بهترین»، «به‌جز» یا «نادرست» توجه کن.",
+            "پیش از بررسی گزینه‌ها، اگر ممکن است اصل علمی یا پاسخ مفهومی را در ذهن صورت‌بندی کن.",
+            "هر گزینه را با شواهد و مفهوم درس بسنج؛ آشنا بودن یک واژه دلیل درستی آن نیست.",
+            "گزینه‌های نادرست را با دلیل کنار بگذار تا انتخاب نهایی آگاهانه باشد.",
+            "در سؤال کوتاه، پاسخ مستقیم و کافی بنویس و از توضیح نامرتبط دوری کن.",
+            "اگر پرسش چند بخش دارد، برای هر بخش پاسخ جداگانه ارائه بده.",
+            "زمان را متناسب با ارزش و دشواری سؤال توزیع کن و بیش از حد روی یک مورد متوقف نشو.",
+            "پس از پاسخ، یکا، علامت، نام‌گذاری و تطابق با خواسته سؤال را بررسی کن.",
+            "تحلیل خطا باید به شناخت بدفهمی منجر شود، نه حفظ‌کردن حرف گزینه."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "۶. پاسخ تشریحی، مقاله و استدلال",
+          "content": [
+            "پاسخ تشریحی باید به فعل دستور سؤال پاسخ دهد؛ تعریف، توضیح، مقایسه و ارزیابی ساختار یکسانی ندارند.",
+            "پیش از نوشتن، نکات اصلی را به ترتیب منطقی و متناسب با پرسش مرتب کن.",
+            "در پاسخ توضیحی، رابطه علت و معلول را آشکار کن و فقط واقعیت‌های جداگانه فهرست نکن.",
+            "در مقایسه، معیار مشترک تعیین کن و هر دو مورد را بر اساس همان معیار بررسی کن.",
+            "در پاسخ استدلالی، ادعا، شاهد و توضیح ارتباط میان آن‌ها باید مشخص باشد.",
+            "اصطلاحات علمی را دقیق و در جای مناسب به کار ببر.",
+            "نمودار زمانی مفید است که برچسب‌گذاری شود و در متن به آن ارجاع داده شود.",
+            "پاسخ باید کامل باشد، اما اطلاعات اضافی نباید تمرکز را از پرسش بگیرد.",
+            "در پایان، صورت سؤال را دوباره بخوان و مطمئن شو همه بخش‌های آن پاسخ گرفته‌اند.",
+            "تمرین با معیار مشخص به بهبود دقت، سازمان‌دهی و توضیح علمی کمک می‌کند."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "۷. آزمون‌های محاسباتی، شفاهی و عملی",
+          "content": [
+            "در آزمون محاسباتی، خواندن داده، انتخاب رابطه، نمایش مراحل و کنترل نتیجه اهمیت دارند.",
+            "یکاها و نمادها را در مسیر حل حفظ کن تا خطای تبدیل یا برداشت کاهش یابد.",
+            "در پرسش شفاهی، سؤال را کامل بشنو و در صورت ابهام محترمانه درخواست روشن‌سازی کن.",
+            "پاسخ شفاهی را با یک ایده اصلی آغاز کن و سپس دلیل یا مثال مرتبط ارائه بده.",
+            "در آزمون عملی، ترتیب اجرا، دقت ثبت و رعایت دستورالعمل‌ها اهمیت دارند.",
+            "پیش از آزمون عملی، معیارهای ارزیابی را از راهنمای رسمی یا مدرس بشناس.",
+            "مهارت عملی را در محیط آموزشی ایمن و با نظارت مناسب تمرین کن.",
+            "اگر بخشی از اجرا اشتباه شد، طبق دستورالعمل و بدون پنهان‌کردن خطا ادامه بده.",
+            "در مسئله چندمرحله‌ای، مراحل معتبر را حتی اگر نتیجه نهایی نامطمئن است روشن بنویس.",
+            "پس از ارزیابی، بازخورد دقت، ارتباط، روش و ایمنی را جداگانه مرور کن."
+          ]
+        },
+        {
+          "id": "section-8",
+          "title": "۸. مدیریت زمان و ترتیب پاسخ‌دهی",
+          "content": [
+            "پیش از شروع، دستور کلی، تعداد بخش‌ها و محدودیت زمانی را بشناس.",
+            "زمان تقریبی هر بخش را با توجه به امتیاز، دشواری و نوع پاسخ تنظیم کن.",
+            "اگر روی سؤالی متوقف شدی، آن را علامت بزن و در صورت مجازبودن بعداً بازگرد.",
+            "پاسخ‌های روشن را با دقت انجام بده و از شتابی که خطا می‌سازد پرهیز کن.",
+            "برای پاسخ تشریحی زمان طرح نکات، نوشتن و کنترل نهایی در نظر بگیر.",
+            "قوانین آزمون درباره ماشین‌حساب، برگه کمکی و جابه‌جایی میان صفحات را رعایت کن.",
+            "اگر زمان باقی است، سؤال‌های ناقص و مواردی مانند یکا، شماره و علامت را بررسی کن.",
+            "زمان‌بندی را در تمرین مشابه تجربه کن، اما هر جلسه را به مسابقه سرعت تبدیل نکن.",
+            "سرعت مناسب یعنی انجام درست کار در زمان موجود، نه پاسخ عجولانه به همه پرسش‌ها.",
+            "پس از آزمون، کمبود زمان را از دشواری محتوا یا تخصیص نامناسب زمان تفکیک کن."
+          ]
+        },
+        {
+          "id": "section-9",
+          "title": "۹. آمادگی روز آزمون و تعادل روانی",
+          "content": [
+            "آمادگی روز آزمون از شناخت محل، زمان، وسایل مجاز و دستورالعمل رسمی آغاز می‌شود.",
+            "وسایل مورد نیاز را از قبل آماده کن تا تصمیم‌های عجولانه کمتر شوند.",
+            "برنامه روزهای پیش از آزمون باید خواب کافی، تغذیه معمول و وقفه‌های منطقی را حفظ کند.",
+            "مطالعه طولانی شبانه و حذف استراحت راهبرد مطمئنی برای بهبود عملکرد نیست.",
+            "نگرانی پیش از ارزیابی برای بسیاری از افراد رخ می‌دهد و به‌تنهایی نشان‌دهنده ناتوانی نیست.",
+            "چند نفس آرام و توجه به دستور فعلی می‌تواند شروع آزمون را منظم‌تر کند.",
+            "به‌جای پیش‌بینی نتیجه، بر کاری که اکنون می‌توانی انجام دهی تمرکز کن.",
+            "برای نیازهای دسترس‌پذیری یا تسهیلات آموزشی، فرایند رسمی را از پیش پیگیری کن.",
+            "اگر فشار امتحان مداوم زندگی روزمره را مختل می‌کند، با بزرگسال قابل اعتماد یا متخصص مناسب صحبت کن.",
+            "یک ارزیابی تنها بخشی از مسیر یادگیری را می‌سنجد و ارزش یا توانایی کلی فرد را تعریف نمی‌کند."
+          ]
+        },
+        {
+          "id": "section-10",
+          "title": "۱۰. بازخورد، تحلیل نتیجه و بهبود بعدی",
+          "content": [
+            "پس از دریافت نتیجه، معیار تصحیح و شواهد مورد انتظار برای هر پاسخ را بررسی کن.",
+            "خطاها را بر اساس مفهوم، یادآوری، برداشت از پرسش، روش، محاسبه یا زمان دسته‌بندی کن.",
+            "پاسخ درست را فقط رونویسی نکن؛ توضیح بده چرا درست است و پاسخ قبلی چرا کافی نبود.",
+            "بازخورد مؤثر باید به اقدام بعدی مشخصی مانند تمرین پیش‌نیاز یا بازنویسی پاسخ منجر شود.",
+            "از نمره برای شناسایی الگوها استفاده کن، نه برای نتیجه‌گیری قطعی درباره توانایی ثابت خود.",
+            "پرسش‌هایی را که درست پاسخ داده‌ای نیز مرور کن و مطمئن شو پاسخ بر فهم استوار بوده است.",
+            "اگر معیار تصحیح یا پاسخ رسمی در دسترس است، آن را با پاسخ خود مقایسه کن.",
+            "برای آزمون بعدی رفتار اصلاحی و نشانه موفقیت را به‌صورت مشخص تعریف کن.",
+            "بازبینی پس از آزمون زمانی مفید است که به برنامه یادگیری آینده متصل شود.",
+            "چرخه سنجش، بازخورد و اصلاح، امتحان را علاوه بر ابزار اندازه‌گیری به بخشی از یادگیری تبدیل می‌کند."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "1. Understanding Exams and Assessment Purposes",
+          "content": [
+            "Exams and assessments collect evidence about knowledge, skills, or the ability to apply learning.",
+            "Formative assessment guides learning during a course; summative assessment usually reports achievement at the end.",
+            "A score alone does not describe every dimension of learning and should be interpreted alongside task criteria.",
+            "Before preparing, identify whether the assessment measures recall, explanation, analysis, problem solving, or performance.",
+            "Knowing the format helps align practice with the response students are expected to produce.",
+            "Use learning objectives, instruction, textbooks, and official guidance to define scope rather than guessing confidential questions.",
+            "Fair assessment requires clear criteria and a suitable opportunity to demonstrate learning.",
+            "Assessment can support learning as well as measure it when it provides usable feedback.",
+            "Exam preparation should build retrieval and application, not only short-term memorisation.",
+            "An effective plan balances content, available time, practice, feedback, and everyday well-being."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "2. Analysing Syllabi, Objectives, and Assessment Blueprints",
+          "content": [
+            "Syllabi and learning objectives define the scope of preparation and reduce unfocused study.",
+            "Turn each objective into an observable performance, such as defining, comparing, explaining a cause, or solving a problem.",
+            "Instruction verbs such as “define,” “compare,” and “analyse” signal the expected response.",
+            "An assessment blueprint can organise topics alongside the skills being assessed.",
+            "Use official and reliable information when interpreting the weighting or time assigned to sections.",
+            "Identify prerequisites; a gap in a foundational concept may affect several later topics.",
+            "Create a practice prompt for each topic that matches its learning objective.",
+            "Familiarity while reading is not the same as the ability to respond independently; measure mastery through output.",
+            "Update the assessment map when feedback or official information clarifies the scope.",
+            "A useful map shows both content coverage and the evidence needed to demonstrate mastery."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "3. Staged Preparation and Targeted Review",
+          "content": [
+            "Exam preparation is easier to manage when it begins early enough to identify and correct gaps.",
+            "Divide content into smaller units and define a learning outcome for each unit.",
+            "Complement initial study with retrieval, problem solving, and explanations without the source.",
+            "Spaced review distributes effort across sessions and reduces dependence on cramming.",
+            "Use basic questions to check foundations and integrated questions to practise application.",
+            "Prioritise weaker topics without stopping all review of previously studied material.",
+            "Match workload to actual available time and other commitments; revise unrealistic plans.",
+            "Include answer checking and error correction from the beginning.",
+            "Long sessions without checks of understanding can create a sense of progress while gaps remain hidden.",
+            "In the final days, focus on clarifying difficult points and retrieving learning rather than endlessly adding material."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "4. Practice Tests and Assessment Simulation",
+          "content": [
+            "A practice test should match learning objectives and assessment format rather than being a random collection of questions.",
+            "Before starting, clarify instructions, time limits, permitted tools, and response criteria.",
+            "Closed-book practice can reveal which information is genuinely retrievable.",
+            "Feedback on correct answers and explanations matters; a score alone does not show what to improve.",
+            "Use practice tests to diagnose learning needs, not to predict a final grade with certainty.",
+            "After a practice test, analyse correct, incomplete, and incorrect responses separately.",
+            "If an error reflects a misconception, return to instruction; if it reflects careless checking, improve that step.",
+            "Several practice tests spaced over time can show progress better than one isolated attempt.",
+            "Revisit questions after feedback so that correction develops into independent performance.",
+            "Simulation should not create unnecessary pressure and should leave time for review and rest."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "5. Multiple-Choice and Short-Answer Questions",
+          "content": [
+            "For a multiple-choice item, read the complete stem and identify exactly what is being asked.",
+            "Notice limiting words such as “always,” “best,” “except,” or “incorrect.”",
+            "Before evaluating options, formulate the relevant concept or likely answer when possible.",
+            "Check each option against evidence and subject knowledge; a familiar term is not automatically correct.",
+            "Eliminate incorrect choices for a reason so that the final selection is deliberate.",
+            "For a short answer, respond directly and sufficiently without unrelated explanation.",
+            "When an item has several parts, answer each part separately.",
+            "Allocate time according to question value and difficulty rather than getting stuck on one item.",
+            "Check units, signs, labels, and whether the response matches the task.",
+            "Analyse errors to identify misconceptions instead of memorising option letters."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "6. Constructed Responses, Essays, and Argumentation",
+          "content": [
+            "A constructed response should match the instruction verb; defining, explaining, comparing, and evaluating require different structures.",
+            "Before writing, organise main points in a logical order that fits the prompt.",
+            "In an explanatory answer, make causal relationships clear instead of listing disconnected facts.",
+            "For comparison, select shared criteria and examine both items using those criteria.",
+            "An argument should make its claim, evidence, and the link between them visible.",
+            "Use scientific and disciplinary terms accurately and in context.",
+            "A diagram is useful when labelled and clearly referenced in the response.",
+            "An answer should be complete without letting irrelevant information distract from the question.",
+            "Reread the prompt and verify that every part has been addressed.",
+            "Practising with explicit criteria can improve accuracy, organisation, and explanation."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "7. Calculation, Oral, and Practical Assessments",
+          "content": [
+            "In calculation-based exams, interpreting data, selecting relationships, showing steps, and checking results all matter.",
+            "Keep units and symbols visible throughout a calculation to reduce conversion and interpretation errors.",
+            "In an oral assessment, listen to the full question and politely ask for clarification when needed.",
+            "Begin an oral response with a central idea and add a relevant reason or example.",
+            "Practical assessments may evaluate procedure, accuracy, recording, and following instructions.",
+            "Learn the assessment criteria from official guidance or the instructor before the practical task.",
+            "Practise practical skills in an appropriate instructional setting and with suitable supervision.",
+            "If one step goes wrong, follow instructions and do not hide the error.",
+            "In multi-step problems, show valid reasoning even when the final result is uncertain.",
+            "After assessment, review feedback on accuracy, communication, method, and safety separately."
+          ]
+        },
+        {
+          "id": "section-8",
+          "title": "8. Time Allocation and Response Order",
+          "content": [
+            "At the start, read the instructions and identify the sections and time limits.",
+            "Allocate approximate time according to marks, difficulty, and response type.",
+            "If you are stuck, mark the item and return later when the rules permit.",
+            "Complete straightforward items carefully and avoid rushing in ways that create errors.",
+            "For written responses, reserve time to plan, write, and review.",
+            "Follow rules for calculators, reference sheets, and moving between pages.",
+            "If time remains, review incomplete items and details such as units, numbering, and signs.",
+            "Practise pacing with similar tasks without turning every session into a speed contest.",
+            "A suitable pace means accurate completion within the available time, not answering hastily.",
+            "After the assessment, distinguish lack of time from content difficulty and poor allocation."
+          ]
+        },
+        {
+          "id": "section-9",
+          "title": "9. Exam-Day Readiness and Emotional Balance",
+          "content": [
+            "Exam-day readiness begins with knowing the location, schedule, permitted materials, and official instructions.",
+            "Prepare required materials in advance to reduce hurried decisions.",
+            "A pre-exam routine should preserve adequate sleep, ordinary meals, and reasonable breaks.",
+            "Long overnight study and removing rest are not reliable strategies for improving performance.",
+            "Some nervousness before an assessment is common and does not by itself indicate inability.",
+            "Slow breathing and attention to the current instruction may help make the start more orderly.",
+            "Focus on the task you can perform now rather than trying to predict the final result.",
+            "When accessibility support is needed, follow the school or assessment centre’s official process in advance.",
+            "If exam pressure persistently disrupts everyday life, speak with a trusted adult or appropriate professional.",
+            "One assessment measures only part of a learning journey and does not define a person’s overall worth or ability."
+          ]
+        },
+        {
+          "id": "section-10",
+          "title": "10. Feedback, Result Analysis, and Next Steps",
+          "content": [
+            "After receiving a result, review the marking criteria and evidence expected for each response.",
+            "Classify errors by cause: concept, retrieval, prompt interpretation, method, calculation, or time.",
+            "Do not merely copy the correct answer; explain why it is correct and why the earlier response was insufficient.",
+            "Useful feedback should lead to a specific next action, such as practising a prerequisite or revising an explanation.",
+            "Use scores to identify patterns, not to make fixed conclusions about your ability.",
+            "Review correct answers too and check that they were based on understanding rather than luck.",
+            "When a rubric or official answer is available, compare it with your own response.",
+            "For the next assessment, define a concrete improvement behaviour and evidence of progress.",
+            "Post-assessment review is most useful when it informs the next learning plan.",
+            "A cycle of assessment, feedback, and adjustment makes exams part of learning as well as measurement."
+          ]
+        }
+      ]
+    }
+  },
+  "branches": [
+    {
+      "id": "assessment-literacy",
+      "title": {
+        "fa": "سواد ارزیابی",
+        "en": "Assessment Literacy"
+      },
+      "description": {
+        "fa": "شناخت هدف، قالب، معیار و محدودیت‌های سنجش.",
+        "en": "Understanding assessment purposes, formats, criteria, and limitations."
+      },
+      "topicIds": [
+        "exam-assessment-literacy"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "blueprint-objectives",
+      "title": {
+        "fa": "هدف‌ها و نقشه آزمون",
+        "en": "Objectives and Assessment Blueprints"
+      },
+      "description": {
+        "fa": "تبدیل سرفصل‌ها به مهارت‌ها و عملکردهای قابل سنجش.",
+        "en": "Translating syllabi into assessable skills and performances."
+      },
+      "topicIds": [
+        "exam-blueprint-analysis"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "preparation-cycles",
+      "title": {
+        "fa": "چرخه آمادگی",
+        "en": "Preparation Cycles"
+      },
+      "description": {
+        "fa": "برنامه‌ریزی مرحله‌ای، بازیابی و مرور ویژه آزمون.",
+        "en": "Staged preparation, retrieval, and exam-focused review."
+      },
+      "topicIds": [
+        "exam-preparation-cycle"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "practice-assessment",
+      "title": {
+        "fa": "آزمون تمرینی",
+        "en": "Practice Assessment"
+      },
+      "description": {
+        "fa": "استفاده تشخیصی از آزمون تمرینی، بازخورد و تحلیل خطا.",
+        "en": "Using practice tests, feedback, and error analysis diagnostically."
+      },
+      "topicIds": [
+        "exam-practice-tests",
+        "exam-error-analysis"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "selected-response",
+      "title": {
+        "fa": "پرسش‌های چندگزینه‌ای",
+        "en": "Selected-Response Questions"
+      },
+      "description": {
+        "fa": "خواندن دقیق صورت پرسش و ارزیابی گزینه‌ها.",
+        "en": "Careful prompt reading and evaluation of answer options."
+      },
+      "topicIds": [
+        "exam-multiple-choice"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "constructed-response",
+      "title": {
+        "fa": "پاسخ تشریحی و نوشتاری",
+        "en": "Constructed Responses"
+      },
+      "description": {
+        "fa": "سازمان‌دهی پاسخ، استدلال، شواهد و وضوح نوشتار.",
+        "en": "Organising responses, reasoning, evidence, and clear writing."
+      },
+      "topicIds": [
+        "exam-constructed-responses"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "subject-assessment",
+      "title": {
+        "fa": "امتحان‌های درس‌محور",
+        "en": "Subject-Based Assessment"
+      },
+      "description": {
+        "fa": "راهبرد پاسخ در آزمون‌های محاسباتی و مفهومی.",
+        "en": "Response strategies for quantitative and conceptual assessments."
+      },
+      "topicIds": [
+        "exam-quantitative-problems"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "oral-practical",
+      "title": {
+        "fa": "آزمون شفاهی و عملی",
+        "en": "Oral and Practical Assessment"
+      },
+      "description": {
+        "fa": "آمادگی برای نمایش مهارت، گفتار و اجرای مراحل.",
+        "en": "Preparing to demonstrate communication and practical skills."
+      },
+      "topicIds": [
+        "exam-oral-practical"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "time-management",
+      "title": {
+        "fa": "زمان‌بندی آزمون",
+        "en": "Assessment Time Management"
+      },
+      "description": {
+        "fa": "توزیع زمان و کنترل پیشرفت هنگام آزمون.",
+        "en": "Allocating time and monitoring progress during an assessment."
+      },
+      "topicIds": [
+        "exam-time-allocation"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "exam-wellbeing",
+      "title": {
+        "fa": "آمادگی روز آزمون",
+        "en": "Exam-Day Well-being"
+      },
+      "description": {
+        "fa": "آمادگی واقع‌بینانه، وسایل و تعادل روانی.",
+        "en": "Realistic readiness, materials, and emotional balance."
+      },
+      "topicIds": [
+        "exam-day-readiness"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "feedback-improvement",
+      "title": {
+        "fa": "بازخورد و اصلاح",
+        "en": "Feedback and Improvement"
+      },
+      "description": {
+        "fa": "تحلیل معیارها، خطاها و طراحی گام بعدی.",
+        "en": "Analysing criteria, errors, and next steps."
+      },
+      "topicIds": [
+        "exam-feedback-literacy"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "accessibility-fairness",
+      "title": {
+        "fa": "دسترس‌پذیری و عدالت",
+        "en": "Accessibility and Fairness"
+      },
+      "description": {
+        "fa": "شناخت معیارهای منصفانه و فرایند رسمی حمایت آموزشی.",
+        "en": "Understanding fair criteria and formal educational support processes."
+      },
+      "topicIds": [
+        "exam-accessibility-fairness"
+      ],
+      "status": "published"
+    }
+  ],
+  "topics": [
+    {
+      "id": "exam-assessment-literacy",
+      "branchId": "assessment-literacy",
+      "title": {
+        "fa": "سواد ارزیابی و انواع امتحان",
+        "en": "Assessment Literacy and Exam Types"
+      },
+      "description": {
+        "fa": "شناخت هدف و قالب‌های مختلف سنجش و آنچه هرکدام اندازه می‌گیرند.",
+        "en": "Understanding assessment purposes, formats, and what each measures."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "آمادگی درست از فهم نوع شواهدی آغاز می‌شود که آزمون می‌خواهد بسنجد.",
+        "en": "Good preparation begins by understanding the evidence an assessment is designed to measure."
+      },
+      "content": {
+        "fa": [
+          "ارزیابی می‌تواند برای تشخیص نیاز آموزشی، هدایت یادگیری یا گزارش نتیجه پایانی طراحی شود.",
+          "آزمون کتبی، شفاهی، عملی و پروژه‌ای فرصت‌های متفاوتی برای نشان‌دادن دانش فراهم می‌کنند.",
+          "قالب سؤال به‌تنهایی سطح دشواری شناختی را تعیین نمی‌کند؛ سؤال کوتاه نیز ممکن است استدلال بخواهد.",
+          "روایی به هماهنگی تفسیر نمره با هدف سنجش مربوط است.",
+          "پایایی به ثبات نتایج در شرایط مرتبط اشاره دارد و با روایی یکسان نیست.",
+          "معیار تصحیح باید با هدف آموزشی و عملکرد مورد انتظار سازگار باشد.",
+          "نمره تنها بخشی از اطلاعات است؛ بازخورد و الگوی خطا نیز اهمیت دارند.",
+          "برای شناخت قوانین و ابزارهای مجاز از راهنمای رسمی استفاده کن.",
+          "ارزیابی تشخیصی، تکوینی و پایانی هدف‌های متفاوت دارند.",
+          "شناخت محدودیت آزمون کمک می‌کند نتیجه را بیش از اندازه تعمیم ندهی."
+        ],
+        "en": [
+          "Assessment may diagnose learning needs, guide learning, or report final achievement.",
+          "Written, oral, practical, and project assessments offer different ways to demonstrate knowledge.",
+          "Question format alone does not determine cognitive difficulty; a short item may still require reasoning.",
+          "Validity concerns how well a score interpretation matches the intended assessment purpose.",
+          "Reliability concerns consistency under relevant conditions and is not the same as validity.",
+          "Marking criteria should fit the learning objective and expected performance.",
+          "A score is only part of the information; feedback and error patterns also matter.",
+          "Use official guidance to understand rules and permitted tools.",
+          "Diagnostic, formative, and summative assessment have different purposes.",
+          "Knowing assessment limits prevents overgeneralising from one result."
+        ]
+      },
+      "example": {
+        "fa": "یک پروژه آزمایشگاهی ممکن است دانش مفهومی، ثبت داده و رعایت روش را بسنجد؛ بنابراین حفظ تعریف‌ها به‌تنهایی کافی نیست.",
+        "en": "A laboratory project may assess conceptual knowledge, data recording, and procedure, so memorising definitions alone is insufficient."
+      },
+      "tips": {
+        "fa": [
+          "هدف تمرین را روشن کن.",
+          "از یک مثال معتبر و متناسب با درس استفاده کن.",
+          "در پایان، فهم خود را با خروجی قابل بررسی بسنج."
+        ],
+        "en": [
+          "Define the purpose of the task.",
+          "Use a reliable example suited to the subject.",
+          "Check understanding through an observable output."
+        ]
+      },
+      "sourceIds": [
+        "nrc-how-students-learn-2005",
+        "oecd-formative-feedback-2025"
+      ]
+    },
+    {
+      "id": "exam-blueprint-analysis",
+      "branchId": "blueprint-objectives",
+      "title": {
+        "fa": "تحلیل سرفصل و نقشه آزمون",
+        "en": "Analysing Syllabi and Assessment Blueprints"
+      },
+      "description": {
+        "fa": "تبدیل محدوده محتوا به هدف‌های روشن و شواهد قابل سنجش.",
+        "en": "Turning content coverage into clear objectives and assessable evidence."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "نقشه آزمون به اولویت‌بندی محتوا و تشخیص نوع پاسخ مورد انتظار کمک می‌کند.",
+        "en": "An assessment blueprint helps prioritise content and identify the expected response type."
+      },
+      "content": {
+        "fa": [
+          "سرفصل رسمی، هدف‌های درس و محدوده اعلام‌شده آزمون را کنار هم قرار بده.",
+          "هر عنوان را به عملکردی مانند توضیح، مقایسه، تحلیل نمودار یا حل مسئله تبدیل کن.",
+          "افعال تعریف، استدلال، محاسبه و ارزیابی را از هم متمایز کن.",
+          "برای هر هدف، نمونه‌ای از پاسخ قابل قبول تصور کن تا معنای تسلط روشن شود.",
+          "پیش‌نیاز هر مبحث را ثبت کن و موضوع‌های وابسته را علامت بزن.",
+          "اگر جدول مشخصات آزمون موجود است، از آن برای توزیع تمرین استفاده کن.",
+          "وزن‌دهی آزمون را از شایعه یا حدس استخراج نکن؛ فقط به اطلاعات معتبر تکیه کن.",
+          "نقشه را به چک‌لیستی تبدیل کن که برای هر هدف شواهد یادگیری ثبت شود.",
+          "با دریافت راهنمای تازه یا بازخورد معلم، نقشه را اصلاح کن.",
+          "نقشه خوب به‌جای پیش‌گویی سؤال‌ها، پوشش و آمادگی متوازن را پشتیبانی می‌کند."
+        ],
+        "en": [
+          "Place the official syllabus, course objectives, and announced exam scope side by side.",
+          "Turn each heading into a performance such as explaining, comparing, interpreting a graph, or solving a problem.",
+          "Distinguish instruction verbs such as define, justify, calculate, and evaluate.",
+          "For each objective, imagine an acceptable response so that mastery becomes concrete.",
+          "Record prerequisites and mark topics on which later units depend.",
+          "If an assessment blueprint is available, use it to distribute practice.",
+          "Do not infer exam weighting from rumours or guesses; rely on credible information.",
+          "Turn the map into a checklist where evidence of learning can be recorded.",
+          "Revise the map when new guidance or teacher feedback becomes available.",
+          "A good blueprint supports balanced preparation rather than predicting exact questions."
+        ]
+      },
+      "example": {
+        "fa": "برای هدف مقایسه دو نوع انتقال غشایی، شواهد تسلط می‌تواند بیان جهت حرکت، نقش انرژی و یک مثال دقیق باشد.",
+        "en": "For an objective comparing two membrane transport types, evidence may include direction of movement, the role of energy, and an accurate example."
+      },
+      "tips": {
+        "fa": [
+          "هدف تمرین را روشن کن.",
+          "از یک مثال معتبر و متناسب با درس استفاده کن.",
+          "در پایان، فهم خود را با خروجی قابل بررسی بسنج."
+        ],
+        "en": [
+          "Define the purpose of the task.",
+          "Use a reliable example suited to the subject.",
+          "Check understanding through an observable output."
+        ]
+      },
+      "sourceIds": [
+        "nrc-how-students-learn-2005",
+        "ies-organizing-instruction-2007"
+      ]
+    },
+    {
+      "id": "exam-preparation-cycle",
+      "branchId": "preparation-cycles",
+      "title": {
+        "fa": "چرخه آمادگی مرحله‌ای برای امتحان",
+        "en": "A Staged Exam Preparation Cycle"
+      },
+      "description": {
+        "fa": "طراحی دوره‌های مطالعه، بازیابی، تمرین و بازبینی بر اساس زمان واقعی.",
+        "en": "Designing study, retrieval, practice, and review cycles around available time."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "برنامه آمادگی باید قابل اجرا، قابل بازبینی و متصل به هدف آزمون باشد.",
+        "en": "A preparation plan should be feasible, revisable, and linked to assessment objectives."
+      },
+      "content": {
+        "fa": [
+          "زمان باقی‌مانده و حجم واقعی محتوا را پیش از تقسیم کار ثبت کن.",
+          "مطالب را به واحدهای کوچک تقسیم کن و برای هر واحد خروجی مشخص تعریف کن.",
+          "مرور اولیه‌ای انجام بده تا موضوعات آشنا و مبهم مشخص شوند.",
+          "مطالعه مفهومی را با پرسش و بازیابی بدون منبع ترکیب کن.",
+          "جلسه‌های مرور را در چند روز پخش کن تا بازگشت به مطلب در برنامه باشد.",
+          "پس از یادگیری پایه، نمونه سؤال حل و پاسخ را با معیار معتبر بررسی کن.",
+          "برای رفع خطا و بازگشت به پیش‌نیازها زمان مشخص اختصاص بده.",
+          "موضوع‌های قوی را با مرور کوتاه حفظ کن و به شکاف‌های مهم زمان بیشتری بده.",
+          "برای تغییر شرایط، زمان حاشیه‌ای و امکان جابه‌جایی فعالیت‌ها در برنامه بگذار.",
+          "در پایان روز پیشرفت را با خروجی واقعی بسنج و برنامه روز بعد را تنظیم کن."
+        ],
+        "en": [
+          "Record the time available and the actual volume of content before dividing the work.",
+          "Break material into smaller units and define an outcome for each unit.",
+          "Use an initial review to identify familiar and unclear topics.",
+          "Combine conceptual study with questions and retrieval without the source.",
+          "Spread review sessions across several days so revisiting material is planned.",
+          "After learning the basics, solve practice questions and check responses against sound criteria.",
+          "Allocate time to correcting errors and revisiting prerequisites.",
+          "Maintain stronger topics with brief review and give more time to important gaps.",
+          "Leave a buffer and flexibility for changes in circumstances.",
+          "At the end of each day, compare actual outputs with goals and adjust the next day."
+        ]
+      },
+      "example": {
+        "fa": "اگر چند روز تا امتحان باقی است، محدوده را بخش‌بندی کن، هر روز بازیابی و تمرین داشته باش و زمانی برای اصلاح خطا کنار بگذار.",
+        "en": "When only a few days remain, divide the scope, include retrieval and practice each day, and reserve time for error correction."
+      },
+      "tips": {
+        "fa": [
+          "هدف تمرین را روشن کن.",
+          "از یک مثال معتبر و متناسب با درس استفاده کن.",
+          "در پایان، فهم خود را با خروجی قابل بررسی بسنج."
+        ],
+        "en": [
+          "Define the purpose of the task.",
+          "Use a reliable example suited to the subject.",
+          "Check understanding through an observable output."
+        ]
+      },
+      "sourceIds": [
+        "ies-organizing-instruction-2007",
+        "dunlosky-effective-learning-2013"
+      ]
+    },
+    {
+      "id": "exam-practice-tests",
+      "branchId": "practice-assessment",
+      "title": {
+        "fa": "آزمون تمرینی و بازیابی برای آمادگی",
+        "en": "Practice Tests and Retrieval for Preparation"
+      },
+      "description": {
+        "fa": "استفاده از پرسش تمرینی برای سنجش یادگیری و هدایت مرور.",
+        "en": "Using practice questions to assess learning and guide review."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "آزمون تمرینی زمانی آموزشی است که پاسخ‌ها بررسی و برای اصلاح استفاده شوند.",
+        "en": "A practice test becomes instructional when responses are reviewed and used for improvement."
+      },
+      "content": {
+        "fa": [
+          "سؤال تمرینی باید با هدف درس و سطح پاسخ مورد انتظار هماهنگ باشد.",
+          "پاسخ‌دادن بدون نگاه به منبع، بازیابی مستقل را آشکار می‌کند.",
+          "در کنار پاسخ درست، دلیل درستی آن را نیز توضیح بده.",
+          "برای پاسخ نادرست، منشأ خطا را پیدا کن و سپس مفهوم یا روش را اصلاح کن.",
+          "بازخورد باید اطلاعات کافی برای اصلاح فهم یا فرایند حل فراهم کند.",
+          "پس از بررسی، سؤال را در فاصله‌ای بعد دوباره حل کن.",
+          "از سؤال چندمرحله‌ای برای سنجش ارتباط چند مفهوم استفاده کن.",
+          "تمرین متنوع از حفظ شکل ظاهری پرسش جلوگیری می‌کند.",
+          "نتیجه یک آزمون تمرینی را پیش‌بینی قطعی نمره واقعی ندان.",
+          "دفتر خطا را به برنامه بعدی وصل کن تا هر خطا به اقدام مشخص تبدیل شود."
+        ],
+        "en": [
+          "Practice questions should align with course objectives and the expected response level.",
+          "Answering without looking at the source reveals independent retrieval.",
+          "Along with a correct answer, explain why it is correct.",
+          "For an incorrect response, identify the cause before correcting the concept or method.",
+          "Feedback should provide enough information to improve understanding or the solution process.",
+          "After review, answer the question again later.",
+          "Use multi-step questions to examine connections among concepts.",
+          "Varied practice reduces dependence on memorised question appearance.",
+          "Do not treat one practice score as a certain prediction of the actual result.",
+          "Connect an error log to the next study plan so each important error leads to action."
+        ]
+      },
+      "example": {
+        "fa": "پس از آزمون تمرینی شیمی، پاسخ‌هایی را که در آن‌ها فرمول اشتباه انتخاب شده جدا کن و علت انتخاب فرمول درست را توضیح بده.",
+        "en": "After a chemistry practice test, isolate questions where the wrong formula was selected and explain why the correct formula applies."
+      },
+      "tips": {
+        "fa": [
+          "هدف تمرین را روشن کن.",
+          "از یک مثال معتبر و متناسب با درس استفاده کن.",
+          "در پایان، فهم خود را با خروجی قابل بررسی بسنج."
+        ],
+        "en": [
+          "Define the purpose of the task.",
+          "Use a reliable example suited to the subject.",
+          "Check understanding through an observable output."
+        ]
+      },
+      "sourceIds": [
+        "roediger-karpicke-2006",
+        "ies-organizing-instruction-2007",
+        "dunlosky-effective-learning-2013"
+      ]
+    },
+    {
+      "id": "exam-multiple-choice",
+      "branchId": "selected-response",
+      "title": {
+        "fa": "راهبرد پاسخ به سؤال چندگزینه‌ای",
+        "en": "Multiple-Choice Response Strategies"
+      },
+      "description": {
+        "fa": "خواندن دقیق صورت سؤال، تحلیل گزینه‌ها و کنترل انتخاب نهایی.",
+        "en": "Reading stems carefully, analysing options, and checking the final choice."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "پاسخ دقیق به فهم مفهوم و توجه به صورت پرسش وابسته است.",
+        "en": "Accurate responses depend on conceptual understanding and careful reading of the stem."
+      },
+      "content": {
+        "fa": [
+          "صورت سؤال را کامل بخوان و خواسته اصلی را با زبان خود بیان کن.",
+          "واژه‌هایی مانند «نیست»، «به‌جز» و «نادرست» را مشخص کن.",
+          "اگر سؤال به نمودار ارجاع می‌دهد، محور، یکا و عنوان را بررسی کن.",
+          "پیش از دیدن گزینه‌ها، پاسخ مفهومی احتمالی را مشخص کن.",
+          "گزینه‌ها را با تعریف و شواهد درس بسنج، نه آشنایی ظاهری واژه‌ها.",
+          "گزینه نادرست را با دلیل کنار بگذار و تفاوت گزینه‌های نزدیک را بررسی کن.",
+          "در گزینه عددی، یکا، مرتبه بزرگی و علامت را کنترل کن.",
+          "اگر مردد هستی، به بخش دقیق صورت سؤال و شواهد کتاب بازگرد.",
+          "پاسخ را فقط به دلیل نگرانی بی‌دلیل تغییر نده؛ برای تغییر باید دلیل تازه داشته باشی.",
+          "پس از آزمون، خطاها را از نظر بدفهمی، خواندن عجولانه و ضعف محتوا جدا کن."
+        ],
+        "en": [
+          "Read the full stem and restate the main task before choosing.",
+          "Mark words such as “not,” “except,” and “incorrect.”",
+          "If the question refers to a graph, inspect its axes, units, and title.",
+          "Formulate a likely conceptual answer before viewing options when possible.",
+          "Compare options with definitions and course evidence rather than surface familiarity.",
+          "Eliminate choices for a reason and examine distinctions between similar options.",
+          "For numerical choices, check units, order of magnitude, and sign.",
+          "When uncertain, return to the precise wording and relevant evidence.",
+          "Do not change an answer merely because of worry; change it only for a new reason.",
+          "After the test, separate misconceptions, rushed reading, and content gaps."
+        ]
+      },
+      "example": {
+        "fa": "در پرسش «کدام مورد نادرست است؟» واژه نادرست را مشخص کن و هر گزینه را با تعریف علمی مقایسه کن.",
+        "en": "For “Which statement is incorrect?”, mark the word “incorrect” and compare each option with the scientific definition."
+      },
+      "tips": {
+        "fa": [
+          "هدف تمرین را روشن کن.",
+          "از یک مثال معتبر و متناسب با درس استفاده کن.",
+          "در پایان، فهم خود را با خروجی قابل بررسی بسنج."
+        ],
+        "en": [
+          "Define the purpose of the task.",
+          "Use a reliable example suited to the subject.",
+          "Check understanding through an observable output."
+        ]
+      },
+      "sourceIds": [
+        "ies-organizing-instruction-2007"
+      ]
+    },
+    {
+      "id": "exam-constructed-responses",
+      "branchId": "constructed-response",
+      "title": {
+        "fa": "ساخت پاسخ تشریحی و استدلالی",
+        "en": "Constructed and Evidence-Based Responses"
+      },
+      "description": {
+        "fa": "نوشتن پاسخ‌هایی که به همه بخش‌های سؤال و معیار تصحیح پاسخ دهند.",
+        "en": "Writing responses that address every part of a prompt and its marking criteria."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "پاسخ خوب ایده اصلی را روشن می‌کند و با دلیل و شواهد پشتیبانی می‌کند.",
+        "en": "A strong response states its main idea clearly and supports it with reasoning and evidence."
+      },
+      "content": {
+        "fa": [
+          "فعل اصلی سؤال را تشخیص بده و نوع پاسخ مورد انتظار را تعیین کن.",
+          "برای پرسش چندبخشی، هر بخش را به نکته‌ای جدا تبدیل کن.",
+          "با یک جمله مستقیم پاسخ اصلی را بنویس و سپس توضیح لازم را اضافه کن.",
+          "در پرسش «چرا»، رابطه علت و معلول را شرح بده؛ نام‌بردن کافی نیست.",
+          "در پرسش مقایسه، معیار مشترک و شباهت و تفاوت‌ها را مشخص کن.",
+          "در تحلیل، اجزا یا رابطه‌ها را بررسی کن و از توصیف صرف فراتر برو.",
+          "شواهد یا داده را دقیق انتخاب کن و ارتباط آن با ادعا را توضیح بده.",
+          "اصطلاحات علمی و یکاهای لازم را درست بنویس.",
+          "پاسخ را از نظر کامل‌بودن، ارتباط با سؤال و ترتیب منطقی بازبینی کن.",
+          "با معیار تصحیح تمرین کن تا بدانی هر پاسخ چه شواهدی از فهم لازم دارد."
+        ],
+        "en": [
+          "Identify the main instruction verb and determine the expected response.",
+          "For a multi-part prompt, turn each part into a separate point.",
+          "Begin with a direct statement of the main answer, then add the required explanation.",
+          "For a “why” question, explain cause and effect; naming a fact is not enough.",
+          "For comparison, identify shared criteria and state similarities and differences.",
+          "For analysis, examine components or relationships and go beyond description.",
+          "Choose evidence or data carefully and explain how it supports the claim.",
+          "Use scientific terms and required units accurately.",
+          "Review the response for completeness, relevance, and logical order.",
+          "Practise with a rubric to understand what evidence each response requires."
+        ]
+      },
+      "example": {
+        "fa": "برای پرسش «چرا فشار افزایش می‌یابد؟» فقط فرمول را ننویس؛ کمیت‌های مؤثر و رابطه آن‌ها را توضیح بده.",
+        "en": "For “Why does pressure increase?”, do not write only a formula; explain the relevant quantities and their relationship."
+      },
+      "tips": {
+        "fa": [
+          "هدف تمرین را روشن کن.",
+          "از یک مثال معتبر و متناسب با درس استفاده کن.",
+          "در پایان، فهم خود را با خروجی قابل بررسی بسنج."
+        ],
+        "en": [
+          "Define the purpose of the task.",
+          "Use a reliable example suited to the subject.",
+          "Check understanding through an observable output."
+        ]
+      },
+      "sourceIds": [
+        "oecd-formative-feedback-2025",
+        "eef-feedback-2021"
+      ]
+    },
+    {
+      "id": "exam-quantitative-problems",
+      "branchId": "subject-assessment",
+      "title": {
+        "fa": "حل مسائل محاسباتی در آزمون",
+        "en": "Solving Quantitative Exam Problems"
+      },
+      "description": {
+        "fa": "نمایش داده‌ها، انتخاب رابطه، اجرای محاسبه و تفسیر پاسخ.",
+        "en": "Representing data, selecting relationships, calculating, and interpreting results."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "در مسئله محاسباتی، فرایند معتبر حل به اندازه نتیجه اهمیت دارد.",
+        "en": "In a quantitative problem, a valid solution process matters alongside the result."
+      },
+      "content": {
+        "fa": [
+          "صورت مسئله را بخوان و داده‌های مرتبط را از اطلاعات اضافی جدا کن.",
+          "مجهول را تعریف کن و برای هر داده نماد و یکا بنویس.",
+          "پیش از جای‌گذاری عددها، رابطه متناسب با شرایط را انتخاب کن.",
+          "محاسبه چندمرحله‌ای را در خط‌های جدا انجام بده تا محل خطا پیدا شود.",
+          "تبدیل یکا را آشکار بنویس و سازگاری یکاها را بررسی کن.",
+          "علامت و جهت کمیت‌های برداری را در طول حل حفظ کن.",
+          "در صورت امکان، نتیجه را با تخمین یا روش جایگزین کنترل کن.",
+          "از گردکردن زودهنگام پرهیز کن و دقت پاسخ را با داده هماهنگ ساز.",
+          "پاسخ نهایی را همراه با یکا و معنای آن بنویس.",
+          "پس از آزمون، خطای مفهومی را از اشتباه حسابی یا تبدیل یکا جدا کن."
+        ],
+        "en": [
+          "Read the problem and separate relevant data from unnecessary information.",
+          "Define the unknown and write a symbol and unit for each datum.",
+          "Before substituting numbers, select a relationship that fits the conditions.",
+          "Show multi-step calculations on separate lines so errors can be located.",
+          "Write unit conversions explicitly and check unit consistency.",
+          "Maintain signs and directions for vector quantities.",
+          "Where possible, check the result with an estimate or alternative method.",
+          "Avoid premature rounding and match precision to the given data.",
+          "Record the final answer with its unit and meaning.",
+          "After the assessment, distinguish conceptual errors from arithmetic or conversion mistakes."
+        ]
+      },
+      "example": {
+        "fa": "در سؤال چگالی، جرم و حجم را با یکاهای سازگار بنویس، رابطه را انتخاب کن و معقول‌بودن پاسخ را بررسی کن.",
+        "en": "In a density question, write mass and volume in consistent units, select the relationship, and check whether the result is reasonable."
+      },
+      "tips": {
+        "fa": [
+          "هدف تمرین را روشن کن.",
+          "از یک مثال معتبر و متناسب با درس استفاده کن.",
+          "در پایان، فهم خود را با خروجی قابل بررسی بسنج."
+        ],
+        "en": [
+          "Define the purpose of the task.",
+          "Use a reliable example suited to the subject.",
+          "Check understanding through an observable output."
+        ]
+      },
+      "sourceIds": [
+        "nrc-adding-it-up-2001",
+        "nrc-how-students-learn-2005"
+      ]
+    },
+    {
+      "id": "exam-oral-practical",
+      "branchId": "oral-practical",
+      "title": {
+        "fa": "آمادگی برای آزمون شفاهی و عملی",
+        "en": "Preparing for Oral and Practical Assessments"
+      },
+      "description": {
+        "fa": "نمایش روشن دانش، مهارت و روش اجرا در موقعیت شفاهی یا عملی.",
+        "en": "Clearly demonstrating knowledge, skill, and procedure in oral or practical settings."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "آزمون شفاهی و عملی به تمرین اجرا و شناخت معیارهای عملکرد نیاز دارد.",
+        "en": "Oral and practical assessments require performance practice and clear criteria."
+      },
+      "content": {
+        "fa": [
+          "قالب و معیار ارزیابی را از مدرس یا راهنمای رسمی بشناس.",
+          "برای پاسخ شفاهی ساختار ایده اصلی، دلیل و مثال را تمرین کن.",
+          "پاسخ را روشن و منظم بیان کن و از حاشیه‌روی پرهیز کن.",
+          "اگر سؤال را کامل نشنیدی، درخواست تکرار یا روشن‌سازی محترمانه داشته باش.",
+          "برای نمایش مهارت، ترتیب مراحل و معیار کیفیت را جداگانه تمرین کن.",
+          "از چک‌لیست آموزشی برای اطمینان از کامل‌بودن مراحل استفاده کن.",
+          "دستورالعمل ایمنی و محدودیت ابزار را رعایت کن.",
+          "پس از تمرین، از بازخورد مشخص درباره دقت، روش و ارتباط استفاده کن.",
+          "در اجرای واقعی، خطا را پنهان نکن و مطابق دستورالعمل عمل کن.",
+          "توانایی توضیح دلیل هر مرحله نشان می‌دهد مهارت فقط تقلیدی نیست."
+        ],
+        "en": [
+          "Learn the format and criteria from the instructor or official guidance.",
+          "Practise a simple oral structure: central idea, reason, and example.",
+          "Speak clearly and organise sentences without unnecessary detours.",
+          "Politely ask for repetition or clarification if you did not hear the full prompt.",
+          "For a practical demonstration, practise the sequence and quality criteria separately.",
+          "Use an instructional checklist to confirm that all steps are covered.",
+          "Follow safety instructions and tool limitations.",
+          "After practice, use specific feedback about accuracy, method, and communication.",
+          "During the actual task, do not hide an error; follow the given procedure.",
+          "Explaining why each step is used shows that the skill is not merely imitation."
+        ]
+      },
+      "example": {
+        "fa": "در آزمون شفاهی زبان، نظر اصلی را بیان کن، یک دلیل و مثال بیاور و پاسخ را به پرسش بازگردان.",
+        "en": "In an oral language assessment, state your main view, provide a reason and example, and connect the response to the prompt."
+      },
+      "tips": {
+        "fa": [
+          "هدف تمرین را روشن کن.",
+          "از یک مثال معتبر و متناسب با درس استفاده کن.",
+          "در پایان، فهم خود را با خروجی قابل بررسی بسنج."
+        ],
+        "en": [
+          "Define the purpose of the task.",
+          "Use a reliable example suited to the subject.",
+          "Check understanding through an observable output."
+        ]
+      },
+      "sourceIds": [
+        "national-academies-hpl2-2018",
+        "oecd-formative-feedback-2025"
+      ]
+    },
+    {
+      "id": "exam-time-allocation",
+      "branchId": "time-management",
+      "title": {
+        "fa": "مدیریت زمان هنگام آزمون",
+        "en": "Managing Time During an Exam"
+      },
+      "description": {
+        "fa": "توزیع سنجیده زمان و پایش پیشرفت بدون عجله غیرضروری.",
+        "en": "Allocating time thoughtfully and monitoring progress without unnecessary rushing."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "زمان‌بندی مناسب باید با قالب آزمون سازگار باشد و به دقت پاسخ کمک کند.",
+        "en": "Appropriate pacing should fit the assessment format and support accurate responses."
+      },
+      "content": {
+        "fa": [
+          "دستورالعمل و محدودیت زمانی را پیش از پاسخ‌گویی بررسی کن.",
+          "تعداد پرسش‌ها و بخش‌ها را بشمار و زمان تقریبی هر بخش را تخمین بزن.",
+          "امتیاز یکی از عوامل تخصیص زمان است، اما دشواری و طول پاسخ نیز اهمیت دارند.",
+          "برای پاسخ تشریحی زمان طرح نکات، نوشتن و بازبینی را در نظر بگیر.",
+          "مراحل محاسبه را روشن ثبت کن تا کنترل آن آسان‌تر شود.",
+          "اگر پرسشی زمان زیادی گرفت، طبق قوانین آن را علامت بزن و بعداً برگرد.",
+          "از زمان باقی‌مانده برای تکمیل بخش‌های خالی و کنترل خطاهای ساده استفاده کن.",
+          "زمان‌بندی را در تمرین مشابه تجربه کن، اما جلسه مطالعه را مسابقه سرعت نکن.",
+          "پس از آزمون بررسی کن مشکل از محاسبه، ابهام مفهومی یا تخصیص زمان بوده است.",
+          "هدف مدیریت زمان، پاسخ دقیق در محدوده مجاز است، نه زودتر تمام‌کردن از دیگران."
+        ],
+        "en": [
+          "Check instructions and the time limit before beginning.",
+          "Count the questions and sections and estimate time for each.",
+          "Marks can inform time allocation, but difficulty and response length also matter.",
+          "For an extended response, reserve time to plan, write, and review.",
+          "Show calculation steps clearly so they can be checked.",
+          "If an item takes too long, mark it and return later when the rules allow.",
+          "Use remaining time to complete blank sections and check simple errors.",
+          "Practise pacing without turning every study session into a speed contest.",
+          "After the exam, identify whether the issue was calculation, conceptual uncertainty, or time allocation.",
+          "The goal is an accurate response within the permitted time, not finishing before others."
+        ]
+      },
+      "example": {
+        "fa": "اگر آزمون ۶۰ دقیقه‌ای چند بخش دارد، پیش از شروع برای هر بخش زمان تقریبی تعیین و در میانه آزمون پیشرفت را بررسی کن.",
+        "en": "If a 60-minute test has several sections, set approximate time blocks before starting and check progress during the exam."
+      },
+      "tips": {
+        "fa": [
+          "هدف تمرین را روشن کن.",
+          "از یک مثال معتبر و متناسب با درس استفاده کن.",
+          "در پایان، فهم خود را با خروجی قابل بررسی بسنج."
+        ],
+        "en": [
+          "Define the purpose of the task.",
+          "Use a reliable example suited to the subject.",
+          "Check understanding through an observable output."
+        ]
+      },
+      "sourceIds": [
+        "ies-organizing-instruction-2007"
+      ]
+    },
+    {
+      "id": "exam-day-readiness",
+      "branchId": "exam-wellbeing",
+      "title": {
+        "fa": "آمادگی روز آزمون و مدیریت نگرانی",
+        "en": "Exam-Day Readiness and Managing Worry"
+      },
+      "description": {
+        "fa": "آماده‌سازی وسایل و شرایط روز آزمون با رفتارهای متعادل و واقع‌بینانه.",
+        "en": "Preparing exam-day materials and conditions with balanced, realistic routines."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "آمادگی روز آزمون بخشی از برنامه کلی است و نباید به حذف استراحت منجر شود.",
+        "en": "Exam-day readiness is part of the wider plan and should not require sacrificing rest."
+      },
+      "content": {
+        "fa": [
+          "زمان و محل آزمون و روش ورود را از اطلاعیه رسمی بررسی کن.",
+          "وسایل مجاز را از قبل آماده و قوانین ابزارها را مرور کن.",
+          "روزهای پیش از آزمون، برنامه معمول خواب و وعده‌های غذایی را تا حد امکان حفظ کن.",
+          "مطالعه بسیار طولانی در آخرین شب جایگزین آمادگی مرحله‌ای نیست.",
+          "در شروع آزمون، دستورالعمل را آرام بخوان و از بخش روشن آغاز کن.",
+          "اگر نگرانی احساس می‌شود، توجه را به گام مشخصی مانند خواندن سؤال اول برگردان.",
+          "خود را با سرعت دیگران مقایسه نکن؛ بر دستور آزمون و برنامه خود تمرکز کن.",
+          "برای نیازهای دسترس‌پذیری، فرایند رسمی را پیش از موعد پیگیری کن.",
+          "اگر فشار امتحان به‌طور مداوم زندگی روزمره را مختل می‌کند، با بزرگسال قابل اعتماد یا متخصص مناسب صحبت کن.",
+          "ارزش فرد با یک آزمون یا نمره تعریف نمی‌شود؛ نتیجه فقط اطلاعاتی برای ادامه مسیر است."
+        ],
+        "en": [
+          "Check the exam time, location, and entry arrangements through official information.",
+          "Prepare permitted materials in advance and review the rules about tools.",
+          "In the days before the exam, maintain ordinary sleep and meal routines as much as possible.",
+          "An extremely long final-night study session is not a substitute for staged preparation.",
+          "At the start, read the instructions calmly and begin with a clear task.",
+          "If worry appears, return attention to one concrete step, such as reading the first question.",
+          "Avoid comparing your pace with others; follow the assessment instructions and your own plan.",
+          "When accessibility support is needed, follow the formal process in advance.",
+          "If exam pressure persistently disrupts daily life, speak with a trusted adult or appropriate professional.",
+          "A person's worth is not defined by one exam or score; the result informs the next step."
+        ]
+      },
+      "example": {
+        "fa": "شب پیش از آزمون، وسایل مجاز و مسیر را بررسی کن و مرور کوتاه و استراحت معمول را حفظ کن.",
+        "en": "On the evening before an exam, check permitted materials and travel arrangements; keep review brief and preserve your usual rest."
+      },
+      "tips": {
+        "fa": [
+          "هدف تمرین را روشن کن.",
+          "از یک مثال معتبر و متناسب با درس استفاده کن.",
+          "در پایان، فهم خود را با خروجی قابل بررسی بسنج."
+        ],
+        "en": [
+          "Define the purpose of the task.",
+          "Use a reliable example suited to the subject.",
+          "Check understanding through an observable output."
+        ]
+      },
+      "sourceIds": [
+        "oecd-formative-feedback-2025"
+      ]
+    },
+    {
+      "id": "exam-feedback-literacy",
+      "branchId": "feedback-improvement",
+      "title": {
+        "fa": "فهم و استفاده از بازخورد",
+        "en": "Understanding and Using Feedback"
+      },
+      "description": {
+        "fa": "تبدیل نظر معلم و معیار تصحیح به گام اصلاحی مشخص.",
+        "en": "Turning teacher comments and marking criteria into specific improvements."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "بازخورد زمانی مفید است که اطلاعات روشن درباره کار و گام بعدی بدهد.",
+        "en": "Feedback is useful when it provides clear information about the work and the next step."
+      },
+      "content": {
+        "fa": [
+          "بازخورد را با هدف آموزشی مقایسه کن تا بخش نیازمند اصلاح روشن شود.",
+          "نظر درباره تکلیف و روش را از قضاوت کلی درباره شخصیت فرد جدا کن.",
+          "بازخورد مشخص باید به رفتار قابل اجرا اشاره کند، نه فقط «بیشتر تلاش کن».",
+          "مطمئن شو معیار تصحیح و انتظار پاسخ را فهمیده‌ای.",
+          "اگر بازخورد مبهم است، درباره نمونه پاسخ یا مرحله مورد انتظار سؤال کن.",
+          "بازخورد پاسخ درست را نیز بررسی کن تا بدانی کدام روش را ادامه بدهی.",
+          "یک یا دو اقدام اولویت‌دار انتخاب کن تا اصلاح قابل اجرا بماند.",
+          "پس از اصلاح، همان مهارت را در سؤال تازه امتحان کن.",
+          "بازخورد همتا می‌تواند مفید باشد، اما باید با معیار و دانش معتبر هماهنگ شود.",
+          "ثبت بازخورد و اقدام انجام‌شده پیشرفت را در آزمون بعدی قابل پیگیری می‌کند."
+        ],
+        "en": [
+          "Compare feedback with the learning objective to identify what needs adjustment.",
+          "Distinguish comments about the task and process from broad judgements about a person.",
+          "Actionable feedback identifies a behaviour, not merely “try harder.”",
+          "Make sure you understand the marking criteria and expected response.",
+          "When feedback is unclear, ask about an example or the expected step.",
+          "Review positive feedback too so you know which approach to continue.",
+          "Choose one or two priority actions to keep improvement manageable.",
+          "After revising, test the same skill on a new question.",
+          "Peer feedback can help when aligned with clear criteria and accurate subject knowledge.",
+          "Recording feedback and action makes progress easier to monitor in the next assessment."
+        ]
+      },
+      "example": {
+        "fa": "اگر معلم نوشته «استدلال کامل نیست»، پیوند جاافتاده میان ادعا و شاهد را پیدا کن و در پاسخ بعدی صریح بنویس.",
+        "en": "If a teacher writes “the reasoning is incomplete,” identify the missing link between claim and evidence and make it explicit next time."
+      },
+      "tips": {
+        "fa": [
+          "هدف تمرین را روشن کن.",
+          "از یک مثال معتبر و متناسب با درس استفاده کن.",
+          "در پایان، فهم خود را با خروجی قابل بررسی بسنج."
+        ],
+        "en": [
+          "Define the purpose of the task.",
+          "Use a reliable example suited to the subject.",
+          "Check understanding through an observable output."
+        ]
+      },
+      "sourceIds": [
+        "eef-feedback-2021",
+        "oecd-formative-feedback-2025",
+        "morris-feedback-review-2021"
+      ]
+    },
+    {
+      "id": "exam-error-analysis",
+      "branchId": "practice-assessment",
+      "title": {
+        "fa": "تحلیل خطا و دفترچه اشتباهات",
+        "en": "Error Analysis and an Exam Learning Log"
+      },
+      "description": {
+        "fa": "دسته‌بندی خطاها و طراحی تمرین اصلاحی بر اساس علت واقعی آن‌ها.",
+        "en": "Classifying errors and designing corrective practice based on their actual causes."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "دفتر خطا باید الگو و اقدام اصلاحی را ثبت کند، نه فقط پاسخ صحیح را.",
+        "en": "An error log should capture patterns and corrective actions, not merely the right answer."
+      },
+      "content": {
+        "fa": [
+          "پس از تصحیح، پرسش‌های نادرست و ناقص را در یک فهرست جمع کن.",
+          "برای هر خطا مشخص کن مشکل از دانش، مفهوم، برداشت از سؤال، انتخاب روش یا اجرا بوده است.",
+          "اگر خطا مفهومی است، به توضیح پایه و مثال‌های مقایسه‌ای بازگرد.",
+          "اگر مسئله محاسباتی است، نخستین مرحله ناسازگار را پیدا کن.",
+          "اگر متن سؤال بد خوانده شده، واژه‌های کلیدی را در تمرین بعدی مشخص کن.",
+          "پاسخ صحیح را با زبان خود توضیح بده تا معلوم شود اصلاح را فهمیده‌ای.",
+          "پرسش تازه‌ای از همان مفهوم حل کن تا خطا با حفظ پاسخ قبلی پنهان نماند.",
+          "خطاهای تکراری را بر اساس الگو دسته‌بندی و برای هرکدام راهکار تعیین کن.",
+          "دفتر خطا را به مرور بعدی متصل کن و نتیجه اصلاح را دوباره بررسی کن.",
+          "خطا را اطلاعاتی درباره مرحله یادگیری بدان، نه برچسبی درباره توانایی ثابت."
+        ],
+        "en": [
+          "After marking, collect incorrect and incomplete responses in one list.",
+          "For each error, identify whether the issue involved knowledge, a concept, prompt interpretation, method, or execution.",
+          "If the error is conceptual, return to foundational explanations and contrasting examples.",
+          "For a calculation error, locate the first step where reasoning becomes inconsistent.",
+          "If the prompt was misread, mark key words and instructions in the next practice task.",
+          "Explain the correct answer in your own words to show the correction is understood.",
+          "Solve a new question on the same concept so memorising the old answer does not hide the gap.",
+          "Group recurring errors into patterns and assign a specific strategy to each.",
+          "Connect the error log to the next review plan and later check whether correction worked.",
+          "Treat an error as information about learning, not as a label of fixed ability."
+        ]
+      },
+      "example": {
+        "fa": "اگر در مسائل فیزیک بارها یکای نهایی را فراموش می‌کنی، مرحله کنترل یکا را به چک‌لیست حل اضافه کن و در سؤال‌های تازه اجرا کن.",
+        "en": "If you repeatedly omit the final unit in physics, add a unit-check step to your solution checklist and use it on new questions."
+      },
+      "tips": {
+        "fa": [
+          "هدف تمرین را روشن کن.",
+          "از یک مثال معتبر و متناسب با درس استفاده کن.",
+          "در پایان، فهم خود را با خروجی قابل بررسی بسنج."
+        ],
+        "en": [
+          "Define the purpose of the task.",
+          "Use a reliable example suited to the subject.",
+          "Check understanding through an observable output."
+        ]
+      },
+      "sourceIds": [
+        "ies-organizing-instruction-2007",
+        "eef-feedback-2021"
+      ]
+    },
+    {
+      "id": "exam-accessibility-fairness",
+      "branchId": "accessibility-fairness",
+      "title": {
+        "fa": "دسترس‌پذیری و عدالت در ارزیابی",
+        "en": "Accessibility and Fairness in Assessment"
+      },
+      "description": {
+        "fa": "شناخت نقش دستور روشن، معیار منصفانه و حمایت رسمی آموزشی.",
+        "en": "Understanding clear instructions, fair criteria, and formal educational supports."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "ارزیابی منصفانه باید مهارت هدف را بسنجد و موانع نامرتبط را کاهش دهد.",
+        "en": "Fair assessment should measure the intended skill and reduce irrelevant barriers."
+      },
+      "content": {
+        "fa": [
+          "معیارهای ارزیابی باید با هدف آموزشی مرتبط و برای یادگیرندگان روشن باشند.",
+          "دستور مبهم می‌تواند عملکرد را تحت تأثیر قرار دهد، حتی اگر دانش محتوا مناسب باشد.",
+          "دسترس‌پذیری یعنی طراحی اطلاعات و محیط به شکلی که افراد بتوانند مشارکت کنند.",
+          "تسهیلات رسمی باید از مسیر مدرسه یا مرکز آزمون پیگیری شوند.",
+          "تسهیل آزمون باید مانع نامرتبط را کاهش دهد، نه اینکه هدف سنجش را ناموجه تغییر دهد.",
+          "معیار تصحیح یکسان به شفافیت کمک می‌کند، اما باید مناسب نوع پاسخ و هدف آزمون باشد.",
+          "بازخورد باید بر شواهد عملکرد متمرکز باشد و از برچسب‌زنی تحقیرآمیز دوری کند.",
+          "در ارزیابی گروهی، نقش فردی و سهم هر عضو باید روشن باشد.",
+          "اگر مشکل دسترسی یا خطای اجرایی رخ داد، از فرایند رسمی اعلام یا بازبینی استفاده کن.",
+          "شناخت حقوق و مسئولیت‌ها کمک می‌کند ارزیابی را آگاهانه دنبال کنی."
+        ],
+        "en": [
+          "Assessment criteria should be relevant to the objective and clear to learners.",
+          "Ambiguous instructions can affect performance even when content knowledge is adequate.",
+          "Accessibility means designing information and environments so people can participate appropriately.",
+          "Formal accommodations should be requested through the school or assessment centre.",
+          "An accommodation should reduce an irrelevant barrier without improperly changing the intended construct.",
+          "Consistent marking criteria support transparency but must fit the response type and assessment purpose.",
+          "Feedback should focus on performance evidence and avoid humiliating labels.",
+          "In group assessment, individual roles and contributions should be clear.",
+          "When an access issue or administrative error occurs, use the official reporting or review process.",
+          "Understanding rights and responsibilities helps students approach assessment with informed confidence."
+        ]
+      },
+      "example": {
+        "fa": "اگر به قالب دسترس‌پذیر یا زمان اضافه نیاز داری، موضوع را پیش از آزمون از طریق فرایند رسمی مدرسه پیگیری کن.",
+        "en": "If you need an accessible format or additional time, raise the issue through the school's formal process before the assessment."
+      },
+      "tips": {
+        "fa": [
+          "هدف تمرین را روشن کن.",
+          "از یک مثال معتبر و متناسب با درس استفاده کن.",
+          "در پایان، فهم خود را با خروجی قابل بررسی بسنج."
+        ],
+        "en": [
+          "Define the purpose of the task.",
+          "Use a reliable example suited to the subject.",
+          "Check understanding through an observable output."
+        ]
+      },
+      "sourceIds": [
+        "oecd-formative-feedback-2025",
+        "morris-feedback-review-2021"
+      ]
+    }
+  ],
+  "visuals": [
+    {
+      "id": "exam-preparation-cycle-visual",
+      "title": {
+        "fa": "چرخه آمادگی و بازخورد امتحان",
+        "en": "The Exam Preparation and Feedback Cycle"
+      },
+      "alt": {
+        "fa": "اینفوگرافیک چهارمرحله‌ای تعیین هدف، مطالعه و بازیابی، تمرین و دریافت بازخورد، اصلاح و مرور",
+        "en": "A four-step infographic showing objectives, study and retrieval, practice and feedback, and correction and review."
+      },
+      "caption": {
+        "fa": "آمادگی مؤثر یک چرخه است: برنامه‌ریزی، بازیابی، بازخورد و اصلاح.",
+        "en": "Effective preparation is a cycle of planning, retrieval, feedback, and correction."
+      },
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAwIiBoZWlnaHQ9Ijc2MCIgdmlld0JveD0iMCAwIDEyMDAgNzYwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMDkxMzI2Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMTkyYjRiIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iNzYwIiByeD0iMzgiIGZpbGw9InVybCgjYmcpIi8+PHRleHQgeD0iNjAwIiB5PSI3MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZmZiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXdlaWdodD0iNzAwIj5FWEFNIFBSRVBBUkFUSU9OIENZQ0xFPC90ZXh0Pjx0ZXh0IHg9IjYwMCIgeT0iMTE2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjYmRjOWUyIiBmb250LXNpemU9IjI3IiBmb250LWZhbWlseT0iQXJpYWwiPtqG2LHYrtmHINii2YXYp9iv2q/bjCDYp9mF2KrYrdin2YY8L3RleHQ+PHJlY3QgeD0iNzAiIHk9IjE3MCIgd2lkdGg9IjUwMCIgaGVpZ2h0PSIxOTAiIHJ4PSIyNSIgZmlsbD0iIzE0MjMzZCIgc3Ryb2tlPSIjNmM4Y2ZmIiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIxMjUiIGN5PSIyMjUiIHI9IjI5IiBmaWxsPSIjNmM4Y2ZmIi8+PHRleHQgeD0iMTI1IiB5PSIyMzUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzEwMWUiPjE8L3RleHQ+PHRleHQgeD0iMTc1IiB5PSIyMjciIGZpbGw9IiNmZmYiIGZvbnQtc2l6ZT0iMjYiIGZvbnQtd2VpZ2h0PSI3MDAiPk1hcCBvYmplY3RpdmVzPC90ZXh0Pjx0ZXh0IHg9IjE3NSIgeT0iMjgyIiBmaWxsPSIjY2JkN2VmIiBmb250LXNpemU9IjIyIj7Zh9iv2YHigIzZh9inINix2Kcg2YXYtNiu2LUg2qnZhjwvdGV4dD48cmVjdCB4PSI2MjUiIHk9IjE3MCIgd2lkdGg9IjUwMCIgaGVpZ2h0PSIxOTAiIHJ4PSIyNSIgZmlsbD0iIzE0MjMzZCIgc3Ryb2tlPSIjYTQ3N2ZmIiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI2ODAiIGN5PSIyMjUiIHI9IjI5IiBmaWxsPSIjYTQ3N2ZmIi8+PHRleHQgeD0iNjgwIiB5PSIyMzUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzEwMWUiPjI8L3RleHQ+PHRleHQgeD0iNzMwIiB5PSIyMjciIGZpbGw9IiNmZmYiIGZvbnQtc2l6ZT0iMjYiIGZvbnQtd2VpZ2h0PSI3MDAiPlN0dWR5IGFuZCByZXRyaWV2ZTwvdGV4dD48dGV4dCB4PSI3MzAiIHk9IjI4MiIgZmlsbD0iI2NiZDdlZiIgZm9udC1zaXplPSIyMiI+2YXYt9in2YTYudmHINmIINio2KfYstuM2KfYqNuMINqp2YY8L3RleHQ+PHJlY3QgeD0iNzAiIHk9IjQxNSIgd2lkdGg9IjUwMCIgaGVpZ2h0PSIxOTAiIHJ4PSIyNSIgZmlsbD0iIzE0MjMzZCIgc3Ryb2tlPSIjMzVjNmM5IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIxMjUiIGN5PSI0NzAiIHI9IjI5IiBmaWxsPSIjMzVjNmM5Ii8+PHRleHQgeD0iMTI1IiB5PSI0ODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzEwMWUiPjM8L3RleHQ+PHRleHQgeD0iMTc1IiB5PSI0NzIiIGZpbGw9IiNmZmYiIGZvbnQtc2l6ZT0iMjYiIGZvbnQtd2VpZ2h0PSI3MDAiPlByYWN0aXNlIGFuZCBnZXQgZmVlZGJhY2s8L3RleHQ+PHRleHQgeD0iMTc1IiB5PSI1MjciIGZpbGw9IiNjYmQ3ZWYiIGZvbnQtc2l6ZT0iMjIiPtiq2YXYsduM2YYg2Ygg2KjYp9iy2K7ZiNix2K8g2Kjar9uM2LE8L3RleHQ+PHJlY3QgeD0iNjI1IiB5PSI0MTUiIHdpZHRoPSI1MDAiIGhlaWdodD0iMTkwIiByeD0iMjUiIGZpbGw9IiMxNDIzM2QiIHN0cm9rZT0iI2U4YWQ1NSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNjgwIiBjeT0iNDcwIiByPSIyOSIgZmlsbD0iI2U4YWQ1NSIvPjx0ZXh0IHg9IjY4MCIgeT0iNDgwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjI4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxMDFlIj40PC90ZXh0Pjx0ZXh0IHg9IjczMCIgeT0iNDcyIiBmaWxsPSIjZmZmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIj5Db3JyZWN0IGFuZCByZXZpZXcgYWdhaW48L3RleHQ+PHRleHQgeD0iNzMwIiB5PSI1MjciIGZpbGw9IiNjYmQ3ZWYiIGZvbnQtc2l6ZT0iMjIiPtin2LXZhNin2K0g2Ygg2K/ZiNio2KfYsdmHINmF2LHZiNixINqp2YY8L3RleHQ+PHRleHQgeD0iNjAwIiB5PSI3MTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM5N2E5YzgiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJBcmlhbCI+U3R1ZHlNYXRlIDIuMDwvdGV4dD48L3N2Zz4="
+    }
+  ],
+  "references": [
+    {
+      "id": "ies-organizing-instruction-2007",
+      "authors": "Pashler, H., Bain, P., Bottge, B., Graesser, A., Koedinger, K., McDaniel, M., & Metcalfe, J.",
+      "year": "2007",
+      "title": "Organizing Instruction and Study to Improve Student Learning",
+      "publication": "Institute of Education Sciences, What Works Clearinghouse Practice Guide",
+      "doi": "",
+      "url": "https://ies.ed.gov/ncee/wwc/practiceguide/1",
+      "type": "Evidence-based practice guide"
+    },
+    {
+      "id": "dunlosky-effective-learning-2013",
+      "authors": "Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T.",
+      "year": "2013",
+      "title": "Improving Students' Learning With Effective Learning Techniques",
+      "publication": "Psychological Science in the Public Interest, 14(1), 4–58",
+      "doi": "10.1177/1529100612453266",
+      "url": "https://doi.org/10.1177/1529100612453266",
+      "type": "Peer-reviewed research review"
+    },
+    {
+      "id": "roediger-karpicke-2006",
+      "authors": "Roediger, H. L., & Karpicke, J. D.",
+      "year": "2006",
+      "title": "Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention",
+      "publication": "Psychological Science, 17(3), 249–255",
+      "doi": "10.1111/j.1467-9280.2006.01693.x",
+      "url": "https://doi.org/10.1111/j.1467-9280.2006.01693.x",
+      "type": "Peer-reviewed journal article"
+    },
+    {
+      "id": "morris-feedback-review-2021",
+      "authors": "Morris, R., Perry, T., & Wardle, L.",
+      "year": "2021",
+      "title": "Formative Assessment and Feedback for Learning in Higher Education: A Systematic Review",
+      "publication": "Review of Education, 9(3), e3292",
+      "doi": "10.1002/rev3.3292",
+      "url": "https://doi.org/10.1002/rev3.3292",
+      "type": "Systematic review"
+    },
+    {
+      "id": "oecd-formative-feedback-2025",
+      "authors": "Organisation for Economic Co-operation and Development",
+      "year": "2025",
+      "title": "Unlocking High-Quality Teaching: Using Formative Assessment and Feedback",
+      "publication": "OECD",
+      "doi": "",
+      "url": "https://www.oecd.org/en/publications/unlocking-high-quality-teaching_f5b82176-en/full-report/using-formative-assessment-and-feedback_189fb6dc.html",
+      "type": "Policy and evidence synthesis"
+    },
+    {
+      "id": "eef-feedback-2021",
+      "authors": "Education Endowment Foundation",
+      "year": "2021",
+      "title": "Teacher Feedback to Improve Pupil Learning",
+      "publication": "Teaching and Learning Toolkit",
+      "doi": "",
+      "url": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/feedback",
+      "type": "Evidence summary"
+    },
+    {
+      "id": "pan-rickard-transfer-2018",
+      "authors": "Pan, S. C., & Rickard, T. C.",
+      "year": "2018",
+      "title": "Transfer of Test-Enhanced Learning: Meta-Analytic Review and Synthesis",
+      "publication": "Psychological Bulletin, 144(7), 710–756",
+      "doi": "10.1037/bul0000151",
+      "url": "https://doi.org/10.1037/bul0000151",
+      "type": "Meta-analysis"
+    },
+    {
+      "id": "national-academies-hpl2-2018",
+      "authors": "National Academies of Sciences, Engineering, and Medicine",
+      "year": "2018",
+      "title": "How People Learn II: Learners, Contexts, and Cultures",
+      "publication": "National Academies Press",
+      "doi": "10.17226/24783",
+      "url": "https://doi.org/10.17226/24783",
+      "type": "Consensus study report"
+    },
+    {
+      "id": "nrc-adding-it-up-2001",
+      "authors": "National Research Council",
+      "year": "2001",
+      "title": "Adding It Up: Helping Children Learn Mathematics",
+      "publication": "National Academies Press",
+      "doi": "10.17226/9822",
+      "url": "https://doi.org/10.17226/9822",
+      "type": "Consensus study report"
+    },
+    {
+      "id": "nrc-how-students-learn-2005",
+      "authors": "National Research Council",
+      "year": "2005",
+      "title": "How Students Learn: History, Mathematics, and Science in the Classroom",
+      "publication": "National Academies Press",
+      "doi": "10.17226/10126",
+      "url": "https://doi.org/10.17226/10126",
+      "type": "Consensus study report"
+    }
+  ]
+}

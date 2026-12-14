@@ -1,0 +1,1454 @@
+{
+  "schemaVersion": "1.1.0",
+  "contentPackId": "brain-lifestyle-v1",
+  "domainId": "lifestyle",
+  "domain": {
+    "title": {
+      "fa": "مغز و سبک زندگی",
+      "en": "Brain & Lifestyle"
+    },
+    "subtitle": {
+      "fa": "شناخت ارتباط خواب، فعالیت، تغذیه، روابط و عادت‌های روزانه با سلامت و آمادگی یادگیری.",
+      "en": "Understanding how sleep, activity, nutrition, relationships, and daily habits relate to wellbeing and learning readiness."
+    },
+    "icon": "🌿",
+    "level": "Foundational to Advanced",
+    "languageSupport": [
+      "fa",
+      "en"
+    ]
+  },
+  "editorialStandard": {
+    "languages": [
+      "fa",
+      "en"
+    ],
+    "chapterUnitsPerLanguage": 100,
+    "chapterSectionsPerLanguage": 10,
+    "unitsPerChapterSection": 10,
+    "topicUnitsPerLanguage": 10,
+    "visualPolicy": "Embedded bilingual SVG infographic; descriptive alt text and captions.",
+    "evidencePolicy": "Claims are calibrated to the cited source type; public guidance is not presented as individual medical advice."
+  },
+  "chapter": {
+    "fa": {
+      "title": "مغز و سبک زندگی",
+      "sections": [
+        {
+          "id": "brain-lifestyle-foundations",
+          "title": "۱. مبانی مغز و سبک زندگی",
+          "content": [
+            "عملکرد ذهنی فقط به اراده وابسته نیست؛ خواب، فعالیت بدنی، استرس، روابط و محیط نیز در آن نقش دارند.",
+            "مغز و بدن سامانه‌هایی جدا از هم نیستند؛ وضعیت جسمانی می‌تواند بر توجه، خلق و یادگیری اثر بگذارد.",
+            "سبک زندگی مجموعه‌ای از الگوهای روزمره است، نه یک تصمیم منفرد یا برنامه کوتاه‌مدت.",
+            "تفاوت‌های فردی، سن، شرایط خانوادگی و دسترسی به امکانات بر عادت‌های سالم اثر می‌گذارند.",
+            "هدف این قلمرو ارائه اصول عمومی و قابل‌اجراست، نه تجویز پزشکی یا نسخه یکسان برای همه.",
+            "رفتارهای کوچک و پایدار معمولاً از تغییرهای بزرگ و دشوار برای حفظ‌کردن عملی‌ترند.",
+            "برای بررسی یک عادت، هم رفتار و هم شرایطی را که آن رفتار را آسان یا دشوار می‌کند ثبت کن.",
+            "یک همبستگی آماری به‌تنهایی ثابت نمی‌کند که یک رفتار علت مستقیم یک پیامد است.",
+            "شواهد علمی ممکن است با مطالعات تازه دقیق‌تر شوند؛ تاریخ و کیفیت منبع را بررسی کن.",
+            "سلامت و یادگیری را با چند شاخص متنوع بسنج، نه با یک عدد یا یک روز خاص."
+          ],
+          "sourceIds": [
+            "who-adolescent-mental-health",
+            "cdc-physical-activity-2024"
+          ]
+        },
+        {
+          "id": "sleep-and-recovery",
+          "title": "۲. خواب و بازیابی",
+          "content": [
+            "خواب بخشی فعال از فرایندهای ترمیم و تنظیم بدن و مغز است.",
+            "در نوجوانی، تغییرات زیستی می‌توانند زمان طبیعی خواب‌آلودگی را به ساعات دیرتری منتقل کنند.",
+            "راهنمای CDC برای نوجوانان ۱۳ تا ۱۸ سال معمولاً ۸ تا ۱۰ ساعت خواب در شبانه‌روز را توصیه می‌کند.",
+            "مدت خواب تنها معیار نیست؛ نظم، کیفیت و تناسب آن با نیاز فرد نیز اهمیت دارند.",
+            "زمان بیدارشدن نسبتاً ثابت می‌تواند به منظم‌شدن ریتم شبانه‌روزی کمک کند.",
+            "نور صبحگاهی و فعالیت روزانه از نشانه‌های محیطی مهم برای تنظیم ساعت زیستی‌اند.",
+            "نور شدید و فعالیت ذهنی برانگیزاننده نزدیک زمان خواب ممکن است خوابیدن را دشوارتر کند.",
+            "کافئین می‌تواند بر خواب اثر بگذارد؛ حساسیت افراد و زمان مصرف آن متفاوت است.",
+            "کم‌خوابی ممکن است توجه، خلق، حافظه کاری و یادگیری روز بعد را مختل کند.",
+            "اگر مشکل خواب پایدار یا شدید است، به‌جای خودتشخیصی با والد یا متخصص سلامت گفت‌وگو کن."
+          ],
+          "sourceIds": [
+            "cdc-sleep-2026",
+            "carskadon-adolescent-sleep"
+          ]
+        },
+        {
+          "id": "movement-and-cognition",
+          "title": "۳. فعالیت بدنی و شناخت",
+          "content": [
+            "فعالیت بدنی می‌تواند به سلامت عمومی، خلق و آمادگی روزانه کمک کند.",
+            "راهنمای عمومی CDC برای سنین ۶ تا ۱۷ سال دست‌کم ۶۰ دقیقه فعالیت بدنی متوسط تا شدید در روز را پیشنهاد می‌کند.",
+            "این مقدار می‌تواند از فعالیت‌های گوناگون در طول روز تشکیل شود و لزوماً یک جلسه پیوسته نیست.",
+            "پیاده‌روی تند، دوچرخه‌سواری، بازی فعال و ورزش گروهی نمونه‌هایی از حرکت‌اند.",
+            "فعالیت‌های متنوع به رشد مهارت‌های حرکتی و تجربه انواع حرکت کمک می‌کنند.",
+            "فعالیت بدنی منظم با برخی شاخص‌های شناختی و سلامت روان ارتباط دارد، اما نتیجه برای همه یکسان نیست.",
+            "وقفه حرکتی کوتاه می‌تواند پس از نشستن طولانی فرصتی برای تغییر وضعیت و بازتنظیم توجه باشد.",
+            "انتخاب فعالیت باید با توانایی، ایمنی، علاقه و شرایط فرد متناسب باشد.",
+            "استراحت و افزایش تدریجی فشار تمرین از تلاش ناگهانی و بیش از توان منطقی‌تر است.",
+            "هدف از حرکت، حمایت از سلامت و عملکرد روزمره است؛ نه تنبیه بدن یا جبران غذا."
+          ],
+          "sourceIds": [
+            "cdc-physical-activity-2024",
+            "who-adolescent-mental-health"
+          ]
+        },
+        {
+          "id": "nutrition-and-hydration",
+          "title": "۴. تغذیه، آب و انرژی",
+          "content": [
+            "مغز برای فعالیت طبیعی به انرژی و مواد مغذی متنوع نیاز دارد.",
+            "الگوی غذایی متنوع می‌تواند شامل گروه‌های گوناگون غذایی و وعده‌های منظم متناسب با نیاز فرد باشد.",
+            "هیچ خوراکی منفردی به‌تنهایی هوش، حافظه یا نمره را تضمین نمی‌کند.",
+            "کیفیت کلی الگوی تغذیه از تمرکز افراطی بر یک ماده غذایی مهم‌تر است.",
+            "آب‌رسانی کافی به عملکرد طبیعی بدن کمک می‌کند؛ نیاز به آب با فعالیت، آب‌وهوا و شرایط فرد تغییر می‌کند.",
+            "تشنگی، رنگ ادرار و شرایط محیطی می‌توانند از نشانه‌های ساده برای توجه به آب‌رسانی باشند، اما ابزار تشخیصی قطعی نیستند.",
+            "وعده یا میان‌وعده مناسب می‌تواند از گرسنگی آزاردهنده هنگام فعالیت جلوگیری کند.",
+            "محدودیت غذایی شدید یا حذف خودسرانه گروه‌های غذایی برای بهتر درس‌خواندن راهبرد مناسبی نیست.",
+            "تبلیغات مکمل‌ها اغلب ادعاهایی فراتر از شواهد ارائه می‌کنند؛ پیش از مصرف با متخصص مشورت لازم است.",
+            "برای مشکلات پایدار تغذیه‌ای یا نگرانی درباره انرژی و سلامت، از بزرگسال مورد اعتماد و متخصص کمک بگیر."
+          ],
+          "sourceIds": [
+            "who-adolescent-mental-health",
+            "cdc-physical-activity-2024"
+          ]
+        },
+        {
+          "id": "stress-and-emotion",
+          "title": "۵. استرس و تنظیم هیجان",
+          "content": [
+            "استرس واکنشی چندوجهی به تقاضاهایی است که فرد آن‌ها را دشوار یا مهم ارزیابی می‌کند.",
+            "مقداری برانگیختگی می‌تواند برای شروع کار مفید باشد، اما فشار طولانی یا شدید ممکن است عملکرد را مختل کند.",
+            "نام‌گذاری هیجان به فرد کمک می‌کند تجربه خود را دقیق‌تر مشاهده کند.",
+            "تنفس آهسته و توجه به محیط می‌توانند برای بعضی افراد راه‌های کوتاه تنظیم برانگیختگی باشند.",
+            "حل مسئله زمانی مناسب است که عامل فشار قابل‌تغییر باشد؛ پذیرش و حمایت‌گرفتن نیز گاهی لازم است.",
+            "تقسیم کار بزرگ به گام‌های روشن می‌تواند احساس ابهام و فشار را کاهش دهد.",
+            "مقایسه مداوم خود با دیگران ممکن است فشار غیرضروری ایجاد کند و اطلاعات کاملی از شرایط آنان نمی‌دهد.",
+            "گفت‌وگو با فرد قابل اعتماد می‌تواند به روشن‌شدن راه‌حل‌ها و دریافت حمایت کمک کند.",
+            "اگر نگرانی یا ناراحتی در زندگی روزانه اختلال ایجاد می‌کند، کمک حرفه‌ای نشانه مسئولیت‌پذیری است.",
+            "روش‌های خودیاری جایگزین مراقبت تخصصی در شرایط شدید یا پایدار نیستند."
+          ],
+          "sourceIds": [
+            "who-adolescent-mental-health",
+            "cdc-sleep-2026"
+          ]
+        },
+        {
+          "id": "social-connection",
+          "title": "۶. روابط اجتماعی و یادگیری",
+          "content": [
+            "ارتباط اجتماعی باکیفیت می‌تواند احساس تعلق و حمایت را تقویت کند.",
+            "همکاری با همکلاسی‌ها فرصتی برای توضیح ایده‌ها و شنیدن دیدگاه‌های متفاوت فراهم می‌کند.",
+            "کیفیت رابطه از تعداد دنبال‌کنندگان یا پیام‌ها مهم‌تر است.",
+            "گوش‌دادن فعال یعنی تلاش برای فهم منظور طرف مقابل، نه فقط آماده‌کردن پاسخ.",
+            "در کار گروهی، نقش‌ها و انتظارها را از ابتدا روشن کنید.",
+            "درخواست کمک باید مشخص باشد؛ بیان اینکه کدام بخش دشوار است پاسخ‌گویی را آسان می‌کند.",
+            "مرزبندی محترمانه به حفظ زمان مطالعه و استراحت کمک می‌کند.",
+            "استفاده از فناوری می‌تواند ارتباط را تقویت کند، اما جای همه تعامل‌های حضوری را نمی‌گیرد.",
+            "تعارض را می‌توان با بیان مسئله، شنیدن دیدگاه‌ها و توافق بر گام بعدی مدیریت کرد.",
+            "آزار، تهدید یا احساس ناامنی را پنهان نکن؛ از بزرگسال قابل اعتماد یا مسئول مدرسه کمک بگیر."
+          ],
+          "sourceIds": [
+            "who-adolescent-mental-health"
+          ]
+        },
+        {
+          "id": "routines-and-habits",
+          "title": "۷. عادت‌ها و روتین‌ها",
+          "content": [
+            "عادت رفتاری است که با تکرار در شرایط مشابه، به‌تدریج آسان‌تر و خودکارتر می‌شود.",
+            "نشانه‌های محیطی مانند زمان، مکان یا وسیله می‌توانند شروع رفتار را یادآوری کنند.",
+            "برنامه‌ای که زمان و مکان مشخص دارد معمولاً از نیت مبهم قابل‌اجراتر است.",
+            "برای شروع عادت تازه، نسخه کوچک و واقع‌بینانه‌ای تعریف کن.",
+            "چسباندن رفتار جدید به یک روتین موجود می‌تواند یادآوری آن را آسان‌تر کند.",
+            "پیشرفت را با ثبت دفعات اجرا بسنج، نه با انتظار بی‌نقص‌بودن.",
+            "از دست‌رفتن یک نوبت به معنای شکست کامل نیست؛ به برنامه در فرصت بعدی بازگرد.",
+            "محیط را طوری بچین که رفتار مطلوب دسترس‌پذیرتر و مانع‌ها کمتر شوند.",
+            "پاداش فوری و معنادار می‌تواند به حفظ تکرار کمک کند، به شرطی که وابستگی افراطی نسازد.",
+            "هر چند هفته بررسی کن آیا عادت هنوز با هدف، شرایط و انرژی تو تناسب دارد."
+          ],
+          "sourceIds": [
+            "who-adolescent-mental-health",
+            "cdc-sleep-2026"
+          ]
+        },
+        {
+          "id": "digital-wellbeing",
+          "title": "۸. سلامت دیجیتال",
+          "content": [
+            "ابزار دیجیتال می‌تواند یادگیری، ارتباط و خلاقیت را پشتیبانی کند و هم‌زمان عامل وقفه باشد.",
+            "اثر فناوری به نوع فعالیت، زمان، زمینه و الگوی استفاده بستگی دارد.",
+            "خاموش‌کردن اعلان‌های غیرضروری می‌تواند تعداد وقفه‌های ناخواسته را کاهش دهد.",
+            "برای استفاده آموزشی، پیش از بازکردن برنامه هدف مشخص کن.",
+            "قرارگرفتن تلفن دور از دسترس هنگام تکلیف نیازمند تمرکز ممکن است وسوسه بررسی را کمتر کند.",
+            "زمان صفحه به‌تنهایی تصویر کاملی نمی‌دهد؛ محتوای مصرف‌شده و تأثیر آن بر زندگی نیز مهم است.",
+            "استفاده شبانه از صفحه‌نمایش ممکن است خواب برخی افراد را به تأخیر اندازد، به‌ویژه اگر فعالیت برانگیزاننده باشد.",
+            "حریم خصوصی، تنظیمات حساب و مجوز برنامه‌ها را دوره‌ای بازبینی کن.",
+            "در شبکه‌های اجتماعی، محتوای الگوریتمی لزوماً بازتاب واقعیت کامل یا دیدگاه عمومی نیست.",
+            "هدف سلامت دیجیتال حذف کامل فناوری نیست؛ استفاده آگاهانه و متناسب با هدف است."
+          ],
+          "sourceIds": [
+            "who-adolescent-mental-health",
+            "cdc-sleep-2026"
+          ]
+        },
+        {
+          "id": "environment-and-learning",
+          "title": "۹. محیط و آمادگی یادگیری",
+          "content": [
+            "محیط مطالعه می‌تواند بر حواس‌پرتی، دسترسی به منابع و آمادگی شروع کار اثر بگذارد.",
+            "نور کافی و وضعیت نشستن راحت به انجام فعالیت کمک می‌کنند.",
+            "سطح صدا برای افراد و تکلیف‌های مختلف یکسان اثر نمی‌گذارد.",
+            "برای مطالعه متنی، میز خلوت و منابع لازم در دسترس می‌تواند اصطکاک شروع را کم کند.",
+            "در صورت محدودیت فضا، یک جعبه یا پوشه قابل‌حمل می‌تواند وسایل مطالعه را یکجا نگه دارد.",
+            "دمای نامناسب یا ناراحتی جسمی ممکن است توجه را از تکلیف منحرف کند.",
+            "محیط ایده‌آل ضروری نیست؛ تغییر یک مانع مشخص می‌تواند مفید باشد.",
+            "برای کار آنلاین، تب‌ها و پنجره‌های غیرمرتبط را ببند.",
+            "در فضای مشترک، زمان و نشانه شروع و پایان مطالعه را با اطرافیان هماهنگ کن.",
+            "پس از پایان کار، وسایل را آماده بگذار تا شروع جلسه بعد آسان‌تر شود."
+          ],
+          "sourceIds": [
+            "cdc-sleep-2026",
+            "who-adolescent-mental-health"
+          ]
+        },
+        {
+          "id": "breaks-and-recovery",
+          "title": "۱۰. وقفه، بازیابی و تداوم",
+          "content": [
+            "وقفه زمانی فرصتی برای تغییر فعالیت و کاهش خستگی ناشی از یک کار طولانی است.",
+            "نیاز به وقفه با دشواری تکلیف، مدت کار، شرایط جسمی و ترجیح فرد تغییر می‌کند.",
+            "وقفه کوتاه همراه با حرکت یا نگاه‌کردن به دوردست می‌تواند از یکنواختی کار بکاهد.",
+            "وقفه نباید به‌طور خودکار با پیمایش بی‌پایان شبکه‌های اجتماعی پر شود.",
+            "پیش از شروع کار، زمان یا نشانه تقریبی وقفه را تعیین کن.",
+            "پس از وقفه، با مرور یک‌جمله‌ای هدف قبلی بازگشت را آسان کن.",
+            "خستگی شدید با یک استراحت چنددقیقه‌ای همیشه برطرف نمی‌شود؛ خواب و بازیابی کافی نیز لازم‌اند.",
+            "تفریح و ارتباط اجتماعی بخشی از زندگی سالم‌اند و نباید صرفاً مانع بهره‌وری تلقی شوند.",
+            "پایداری یعنی بتوانی در چند روز و هفته کار را ادامه دهی، نه اینکه هر روز حداکثر فشار را تحمل کنی.",
+            "برنامه را وقتی اصلاح کن که نشانه‌های خستگی، افت کیفیت یا ناسازگاری با زندگی روزانه تکرار شوند."
+          ],
+          "sourceIds": [
+            "cdc-sleep-2026",
+            "who-adolescent-mental-health"
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Brain & Lifestyle",
+      "sections": [
+        {
+          "id": "brain-lifestyle-foundations",
+          "title": "1. Foundations of Brain and Lifestyle",
+          "content": [
+            "Mental performance does not depend on willpower alone; sleep, movement, stress, relationships, and environment also matter.",
+            "The brain and body are not separate systems; physical state can influence attention, mood, and learning.",
+            "Lifestyle is a pattern of everyday choices, not a single decision or a short-term challenge.",
+            "Individual differences, age, family circumstances, and access to resources shape daily habits.",
+            "This domain offers general, practical principles rather than medical prescriptions or a one-size-fits-all plan.",
+            "Small, sustainable behaviours are often easier to maintain than ambitious changes that are difficult to repeat.",
+            "When examining a habit, record both the behaviour and the conditions that make it easier or harder.",
+            "A statistical association alone does not prove that one behaviour directly causes an outcome.",
+            "Scientific guidance can become more precise as new research appears; check the date and quality of a source.",
+            "Assess wellbeing and learning through several indicators rather than one number or one unusual day."
+          ],
+          "sourceIds": [
+            "who-adolescent-mental-health",
+            "cdc-physical-activity-2024"
+          ]
+        },
+        {
+          "id": "sleep-and-recovery",
+          "title": "2. Sleep and Recovery",
+          "content": [
+            "Sleep is an active part of the body’s and brain’s processes for restoration and regulation.",
+            "During adolescence, biological changes can shift the natural timing of sleepiness later.",
+            "CDC guidance generally recommends 8 to 10 hours of sleep per 24 hours for teenagers aged 13 to 18.",
+            "Duration is not the only measure; regularity, quality, and individual needs also matter.",
+            "A fairly consistent wake time can help stabilise the circadian rhythm.",
+            "Morning light and daytime activity are important environmental cues for the body clock.",
+            "Bright light and stimulating activity close to bedtime may make falling asleep more difficult.",
+            "Caffeine can affect sleep; individual sensitivity and timing vary.",
+            "Insufficient sleep may impair attention, mood, working memory, and next-day learning.",
+            "For persistent or severe sleep difficulties, talk with a parent or health professional rather than self-diagnosing."
+          ],
+          "sourceIds": [
+            "cdc-sleep-2026",
+            "carskadon-adolescent-sleep"
+          ]
+        },
+        {
+          "id": "movement-and-cognition",
+          "title": "3. Physical Activity and Cognition",
+          "content": [
+            "Physical activity can support general health, mood, and readiness for daily tasks.",
+            "CDC public guidance for ages 6 to 17 recommends at least 60 minutes of moderate-to-vigorous physical activity per day.",
+            "This amount can be accumulated through different activities across the day; it need not be one continuous session.",
+            "Brisk walking, cycling, active play, and team sports are examples of movement.",
+            "Varied activities provide opportunities to develop motor skills and experience different kinds of movement.",
+            "Regular activity is associated with some cognitive and mental-health indicators, although outcomes vary.",
+            "A brief movement break can provide a change of state after prolonged sitting and may help reset attention.",
+            "Choose activity according to ability, safety, interest, and circumstances.",
+            "Rest and gradual progression are more sensible than sudden efforts beyond one’s capacity.",
+            "The purpose of movement is to support health and everyday functioning, not to punish the body or compensate for food."
+          ],
+          "sourceIds": [
+            "cdc-physical-activity-2024",
+            "who-adolescent-mental-health"
+          ]
+        },
+        {
+          "id": "nutrition-and-hydration",
+          "title": "4. Nutrition, Hydration, and Energy",
+          "content": [
+            "The brain needs energy and a range of nutrients for normal functioning.",
+            "A varied eating pattern can include different food groups and regular meals suited to individual needs.",
+            "No single food can guarantee intelligence, memory, or grades.",
+            "The overall quality of an eating pattern matters more than focusing intensely on one nutrient.",
+            "Adequate hydration supports normal body function; needs vary with activity, weather, and individual circumstances.",
+            "Thirst, urine colour, and environmental conditions can be simple cues to consider hydration, but they are not definitive diagnostic tools.",
+            "A suitable meal or snack can help prevent uncomfortable hunger during an activity.",
+            "Severe restriction or removing food groups without guidance is not a sound way to improve studying.",
+            "Supplement marketing often makes claims that go beyond evidence; seek professional advice before using supplements.",
+            "For ongoing nutrition or energy concerns, speak with a trusted adult and a qualified professional."
+          ],
+          "sourceIds": [
+            "who-adolescent-mental-health",
+            "cdc-physical-activity-2024"
+          ]
+        },
+        {
+          "id": "stress-and-emotion",
+          "title": "5. Stress and Emotion Regulation",
+          "content": [
+            "Stress is a multidimensional response to demands a person appraises as difficult or important.",
+            "Some arousal can help initiate a task, while prolonged or intense pressure may interfere with performance.",
+            "Naming an emotion can help a person observe the experience more precisely.",
+            "Slow breathing and orienting to the environment may be brief regulation strategies for some people.",
+            "Problem-solving is useful when a stressor can be changed; acceptance and support may also be needed.",
+            "Breaking a large task into clear steps can reduce uncertainty and perceived pressure.",
+            "Constant comparison with others can create unnecessary pressure and does not reveal their full circumstances.",
+            "Talking with a trusted person can clarify options and provide support.",
+            "When distress disrupts daily life, seeking professional help is a responsible step.",
+            "Self-help strategies are not a substitute for professional care when difficulties are severe or persistent."
+          ],
+          "sourceIds": [
+            "who-adolescent-mental-health",
+            "cdc-sleep-2026"
+          ]
+        },
+        {
+          "id": "social-connection",
+          "title": "6. Social Connection and Learning",
+          "content": [
+            "High-quality social connection can strengthen belonging and perceived support.",
+            "Working with classmates creates opportunities to explain ideas and hear different perspectives.",
+            "The quality of relationships matters more than follower counts or message volume.",
+            "Active listening means trying to understand another person, not merely preparing a reply.",
+            "In group work, clarify roles and expectations from the beginning.",
+            "A specific request for help is easier to answer when it identifies the difficult part.",
+            "Respectful boundaries help protect study and rest time.",
+            "Technology can support connection, but it does not replace every form of in-person interaction.",
+            "Conflict can be addressed by describing the issue, listening to perspectives, and agreeing on a next step.",
+            "Do not hide bullying, threats, or feeling unsafe; seek help from a trusted adult or school staff member."
+          ],
+          "sourceIds": [
+            "who-adolescent-mental-health"
+          ]
+        },
+        {
+          "id": "routines-and-habits",
+          "title": "7. Habits and Routines",
+          "content": [
+            "A habit is a behaviour that can become easier and more automatic through repetition in consistent contexts.",
+            "Environmental cues such as time, place, or an object can signal when to begin.",
+            "A plan with a specific time and place is usually more actionable than a vague intention.",
+            "Define a small, realistic version when starting a new habit.",
+            "Attaching a new behaviour to an existing routine can make it easier to remember.",
+            "Measure progress by repeated practice, not by expecting perfection.",
+            "Missing one occasion does not mean total failure; return to the plan at the next opportunity.",
+            "Arrange the environment so the desired behaviour is easier to access and barriers are reduced.",
+            "An immediate, meaningful reward can support repetition when it does not create excessive dependence.",
+            "Review every few weeks whether the habit still fits your goal, circumstances, and energy."
+          ],
+          "sourceIds": [
+            "who-adolescent-mental-health",
+            "cdc-sleep-2026"
+          ]
+        },
+        {
+          "id": "digital-wellbeing",
+          "title": "8. Digital Wellbeing",
+          "content": [
+            "Digital tools can support learning, connection, and creativity while also creating interruptions.",
+            "Technology’s effects depend on the activity, timing, context, and pattern of use.",
+            "Turning off nonessential notifications can reduce unwanted interruptions.",
+            "Before opening an app for study, define the purpose of using it.",
+            "Keeping a phone out of reach during demanding work may reduce the temptation to check it.",
+            "Screen time alone is incomplete; content and effects on daily life also matter.",
+            "Night-time screen use may delay sleep for some people, especially when the activity is stimulating.",
+            "Review privacy settings, account controls, and app permissions periodically.",
+            "Algorithmic social-media content is not necessarily a complete picture of reality or public opinion.",
+            "Digital wellbeing is not about eliminating technology; it is about purposeful and balanced use."
+          ],
+          "sourceIds": [
+            "who-adolescent-mental-health",
+            "cdc-sleep-2026"
+          ]
+        },
+        {
+          "id": "environment-and-learning",
+          "title": "9. Environment and Learning Readiness",
+          "content": [
+            "A study environment can affect distraction, access to resources, and readiness to begin.",
+            "Adequate lighting and a comfortable posture support task engagement.",
+            "Sound levels do not affect every person or task in the same way.",
+            "For text study, a clear workspace with necessary resources nearby can reduce start-up friction.",
+            "When space is limited, a portable box or folder can keep study materials together.",
+            "Uncomfortable temperature or physical discomfort may draw attention away from a task.",
+            "A perfect environment is unnecessary; changing one specific barrier can help.",
+            "For online work, close unrelated tabs and windows.",
+            "In a shared space, coordinate study start and end cues with other people.",
+            "Prepare materials after finishing so the next session is easier to start."
+          ],
+          "sourceIds": [
+            "cdc-sleep-2026",
+            "who-adolescent-mental-health"
+          ]
+        },
+        {
+          "id": "breaks-and-recovery",
+          "title": "10. Breaks, Recovery, and Continuity",
+          "content": [
+            "A break provides an opportunity to change activity and reduce fatigue from prolonged work.",
+            "Break needs vary with task difficulty, duration, physical circumstances, and personal preference.",
+            "A brief movement break or looking into the distance may reduce monotony.",
+            "A break does not need to become endless social-media scrolling.",
+            "Before starting, set an approximate break time or cue.",
+            "After a break, restate the previous goal in one sentence to make returning easier.",
+            "Severe fatigue is not always resolved by a few minutes of rest; adequate sleep and recovery also matter.",
+            "Recreation and social connection are parts of a healthy life, not merely obstacles to productivity.",
+            "Sustainability means continuing over days and weeks, not tolerating maximum pressure every day.",
+            "Adjust the plan when fatigue, reduced quality, or conflict with daily life repeatedly appears."
+          ],
+          "sourceIds": [
+            "cdc-sleep-2026",
+            "who-adolescent-mental-health"
+          ]
+        }
+      ]
+    }
+  },
+  "branches": [
+    {
+      "id": "sleep-health",
+      "title": {
+        "fa": "خواب و سلامت شبانه",
+        "en": "Sleep and Night Health"
+      },
+      "description": {
+        "fa": "نقش خواب کافی و منظم در توجه، خلق، حافظه و آمادگی روزانه.",
+        "en": "How sufficient and regular sleep relates to attention, mood, memory, and daily readiness."
+      },
+      "topicIds": [
+        "life-sleep-teen"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "movement",
+      "title": {
+        "fa": "فعالیت بدنی و انرژی",
+        "en": "Physical Activity and Energy"
+      },
+      "description": {
+        "fa": "ارتباط فعالیت بدنی روزانه با سلامت، خلق و آمادگی برای فعالیت‌های شناختی.",
+        "en": "How daily physical activity relates to health, mood, and readiness for cognitive tasks."
+      },
+      "topicIds": [
+        "life-movement-cognition"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "nutrition",
+      "title": {
+        "fa": "تغذیه و آب‌رسانی",
+        "en": "Nutrition and Hydration"
+      },
+      "description": {
+        "fa": "اصول عمومی تغذیه و آب‌رسانی بدون رژیم‌های محدودکننده یا ادعاهای اغراق‌آمیز.",
+        "en": "General principles of nutrition and hydration without restrictive diets or exaggerated claims."
+      },
+      "topicIds": [
+        "life-nutrition-hydration"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "mental-wellbeing",
+      "title": {
+        "fa": "سلامت روان و تنظیم فشار",
+        "en": "Mental Wellbeing and Stress Regulation"
+      },
+      "description": {
+        "fa": "شناخت فشار روانی و انتخاب راهبردهای مناسب برای مدیریت آن.",
+        "en": "Recognising psychological stress and selecting appropriate ways to manage it."
+      },
+      "topicIds": [
+        "life-stress-regulation"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "social-wellbeing",
+      "title": {
+        "fa": "روابط اجتماعی",
+        "en": "Social Connection"
+      },
+      "description": {
+        "fa": "نقش ارتباط امن، همکاری و درخواست کمک در سلامت و یادگیری.",
+        "en": "The role of safe connection, collaboration, and help-seeking in wellbeing and learning."
+      },
+      "topicIds": [
+        "life-social-support"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "habits-routines",
+      "title": {
+        "fa": "عادت‌ها و روتین‌ها",
+        "en": "Habits and Routines"
+      },
+      "description": {
+        "fa": "ساخت روتین‌های کوچک با نشانه، رفتار مشخص و بازبینی دوره‌ای.",
+        "en": "Building small routines with cues, specific behaviours, and periodic review."
+      },
+      "topicIds": [
+        "life-habit-design"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "digital-balance",
+      "title": {
+        "fa": "تعادل دیجیتال",
+        "en": "Digital Balance"
+      },
+      "description": {
+        "fa": "استفاده هدفمند از فناوری و مدیریت اعلان‌ها، حریم خصوصی و زمان استراحت.",
+        "en": "Purposeful technology use and management of notifications, privacy, and rest time."
+      },
+      "topicIds": [
+        "life-digital-wellbeing"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "learning-environment",
+      "title": {
+        "fa": "محیط یادگیری",
+        "en": "Learning Environment"
+      },
+      "description": {
+        "fa": "کاهش اصطکاک شروع و تنظیم نور، صدا، ابزار و فضای کار.",
+        "en": "Reducing start-up friction and arranging light, sound, materials, and workspace."
+      },
+      "topicIds": [
+        "life-study-environment"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "recovery",
+      "title": {
+        "fa": "استراحت و بازیابی",
+        "en": "Rest and Recovery"
+      },
+      "description": {
+        "fa": "انتخاب وقفه‌های متناسب با نوع کار و بازگشت آسان به فعالیت.",
+        "en": "Choosing breaks suited to the task and making it easier to resume work."
+      },
+      "topicIds": [
+        "life-breaks-recovery"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "self-care",
+      "title": {
+        "fa": "خودمراقبتی و پایش",
+        "en": "Self-Care and Monitoring"
+      },
+      "description": {
+        "fa": "ثبت ساده الگوها و ارزیابی تغییرها بدون وسواس یا خودتشخیصی.",
+        "en": "Tracking patterns and evaluating changes without obsession or self-diagnosis."
+      },
+      "topicIds": [
+        "life-self-monitoring"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "circadian-rhythm",
+      "title": {
+        "fa": "ریتم شبانه‌روزی",
+        "en": "Circadian Rhythm"
+      },
+      "description": {
+        "fa": "شناخت ساعت زیستی و هماهنگ‌کردن نور، فعالیت و خواب با چرخه روز و شب.",
+        "en": "Understanding the body clock and coordinating light, activity, and sleep with the day-night cycle."
+      },
+      "topicIds": [
+        "life-circadian-rhythm"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "whole-person-health",
+      "title": {
+        "fa": "نگاه یکپارچه به سلامت",
+        "en": "Whole-Person Health"
+      },
+      "description": {
+        "fa": "هماهنگ‌کردن خواب، حرکت، روابط، مطالعه و تفریح با شرایط واقعی زندگی.",
+        "en": "Coordinating sleep, movement, relationships, study, and recreation with real-life circumstances."
+      },
+      "topicIds": [
+        "life-whole-person-balance"
+      ],
+      "status": "published"
+    }
+  ],
+  "topics": [
+    {
+      "id": "life-sleep-teen",
+      "branchId": "sleep-health",
+      "title": {
+        "fa": "خواب نوجوانان و یادگیری",
+        "en": "Adolescent Sleep and Learning"
+      },
+      "description": {
+        "fa": "نقش خواب کافی و منظم در توجه، خلق، حافظه و آمادگی روزانه.",
+        "en": "How sufficient and regular sleep relates to attention, mood, memory, and daily readiness."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "خواب کافی یکی از پایه‌های سلامت و یادگیری است؛ مقدار و نظم آن باید با سن و نیاز فرد متناسب باشد.",
+        "en": "Adequate sleep is a foundation of health and learning; duration and regularity should fit age and individual needs."
+      },
+      "content": {
+        "fa": [
+          "در دوره نوجوانی، راهنمای عمومی CDC برای ۱۳ تا ۱۸ سال ۸ تا ۱۰ ساعت خواب در شبانه‌روز است.",
+          "خواب فقط خاموشی مغز نیست؛ در تنظیم هیجان، توجه و فرایندهای حافظه نقش دارد.",
+          "کم‌خوابی می‌تواند باعث افزایش خواب‌آلودگی و دشوارترشدن حفظ توجه شود.",
+          "خواب منظم به ساعت زیستی کمک می‌کند الگوی شب و روز قابل پیش‌بینی‌تری داشته باشد.",
+          "سعی کن زمان بیدارشدن در روزهای مختلف خیلی نوسان نداشته باشد.",
+          "نور طبیعی صبحگاهی و فعالیت روزانه می‌توانند به تنظیم ریتم شبانه‌روزی کمک کنند.",
+          "کافئین در ساعات دیرهنگام ممکن است زمان به‌خواب‌رفتن را به تأخیر اندازد.",
+          "در صورت خواب‌آلودگی، صرفاً به نوشیدنی محرک تکیه نکن؛ علت و الگوی خواب را بررسی کن.",
+          "یک هفته زمان خواب، بیداری و احساس سرحالی را ثبت کن تا الگوها را ببینی.",
+          "اگر مشکل خواب ادامه دارد یا بر مدرسه و زندگی اثر جدی می‌گذارد، با والد یا متخصص سلامت صحبت کن."
+        ],
+        "en": [
+          "CDC guidance generally recommends 8 to 10 hours of sleep per 24 hours for adolescents aged 13 to 18.",
+          "Sleep is not simply brain inactivity; it contributes to emotion regulation, attention, and memory processes.",
+          "Insufficient sleep can increase sleepiness and make sustained attention more difficult.",
+          "Regular sleep helps the body clock maintain a more predictable day-night pattern.",
+          "Try to keep wake-up time from varying too much across different days.",
+          "Morning daylight and daytime activity can support circadian timing.",
+          "Caffeine later in the day may delay the time it takes to fall asleep.",
+          "When sleepy, do not rely only on stimulants; review the underlying sleep pattern.",
+          "Record bedtime, wake time, and how rested you feel for one week to notice patterns.",
+          "If sleep problems persist or seriously affect school and daily life, talk with a parent or health professional."
+        ]
+      },
+      "example": {
+        "fa": "خواب‌آلودگی در کلاس، دشواری تمرکز و تغییر خلق را می‌توان همراه با زمان خواب و بیداری ثبت کرد؛ این ثبت، تشخیص پزشکی نیست.",
+        "en": "Sleepiness in class, concentration difficulties, and mood changes can be recorded alongside sleep and wake times; this log is not a medical diagnosis."
+      },
+      "tips": {
+        "fa": [
+          "یک تغییر کوچک و قابل سنجش انتخاب کن.",
+          "اثر آن را در چند نوبت مشاهده و ثبت کن.",
+          "در صورت نیاز روش را متناسب با شرایط خود اصلاح کن."
+        ],
+        "en": [
+          "Choose one small, observable change.",
+          "Observe and record its effect across several occasions.",
+          "Adjust the approach to fit your circumstances."
+        ]
+      },
+      "sourceIds": [
+        "cdc-sleep-2026",
+        "carskadon-adolescent-sleep",
+        "galvan-adolescent-brain-sleep"
+      ]
+    },
+    {
+      "id": "life-circadian-rhythm",
+      "branchId": "circadian-rhythm",
+      "title": {
+        "fa": "ریتم شبانه‌روزی و زمان‌بندی روز",
+        "en": "Circadian Rhythm and Daily Timing"
+      },
+      "description": {
+        "fa": "شناخت ساعت زیستی و هماهنگ‌کردن نور، فعالیت و خواب با چرخه روز و شب.",
+        "en": "Understanding the body clock and coordinating light, activity, and sleep with the day-night cycle."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "ریتم شبانه‌روزی به زمان‌بندی خواب‌آلودگی، بیداری و برخی فرایندهای بدن کمک می‌کند.",
+        "en": "Circadian rhythms help time sleepiness, alertness, and several body processes."
+      },
+      "content": {
+        "fa": [
+          "ریتم شبانه‌روزی چرخه‌ای زیستی نزدیک به ۲۴ ساعت است که با نشانه‌های محیطی تنظیم می‌شود.",
+          "نور یکی از مهم‌ترین نشانه‌هایی است که ساعت زیستی را با روز و شب هماهنگ می‌کند.",
+          "نور صبحگاهی معمولاً به تثبیت زمان‌بندی شبانه‌روزی کمک می‌کند.",
+          "نور روشن در زمان نامناسب می‌تواند برای بعضی افراد زمان خواب را عقب بیندازد.",
+          "زمان غذا، فعالیت بدنی و تعامل اجتماعی نیز می‌توانند بر نظم روزانه اثر بگذارند.",
+          "در نوجوانی، تغییر زیستی زمان خواب‌آلودگی ممکن است دیرترشدن ساعت خواب را آسان‌تر کند.",
+          "تعطیلی آخر هفته با تغییر بسیار زیاد زمان خواب و بیداری ممکن است بازگشت به برنامه مدرسه را دشوار کند.",
+          "برای تغییر الگو، ساعت بیداری و مواجهه با نور صبح را به‌تدریج منظم کن.",
+          "نیازهای فردی و برنامه خانوادگی یا مدرسه باید در برنامه خواب در نظر گرفته شوند.",
+          "اختلال پایدار در چرخه خواب و بیداری نیازمند بررسی حرفه‌ای است، نه فقط یک برنامه عمومی."
+        ],
+        "en": [
+          "A circadian rhythm is a biological cycle close to 24 hours that is adjusted by environmental cues.",
+          "Light is one of the strongest cues aligning the body clock with day and night.",
+          "Morning light generally supports a stable circadian schedule.",
+          "Bright light at an unsuitable time may delay sleep timing for some people.",
+          "Meal timing, physical activity, and social interaction can also influence daily regularity.",
+          "During adolescence, biological changes can make a later sleep phase more likely.",
+          "Large weekend shifts in sleep and wake times can make returning to a school schedule harder.",
+          "To adjust a pattern, gradually regularise wake time and morning light exposure.",
+          "Individual needs and family or school schedules should be considered in any sleep plan.",
+          "Persistent circadian disruption deserves professional assessment rather than only a generic routine."
+        ]
+      },
+      "example": {
+        "fa": "فردی که در تعطیلات بسیار دیرتر بیدار می‌شود، می‌تواند به‌جای تغییر ناگهانی، زمان بیداری را به‌تدریج به برنامه روزهای مدرسه نزدیک کند.",
+        "en": "A student who wakes much later on weekends can gradually move wake time toward the school-day schedule instead of making a sudden change."
+      },
+      "tips": {
+        "fa": [
+          "یک تغییر کوچک و قابل سنجش انتخاب کن.",
+          "اثر آن را در چند نوبت مشاهده و ثبت کن.",
+          "در صورت نیاز روش را متناسب با شرایط خود اصلاح کن."
+        ],
+        "en": [
+          "Choose one small, observable change.",
+          "Observe and record its effect across several occasions.",
+          "Adjust the approach to fit your circumstances."
+        ]
+      },
+      "sourceIds": [
+        "cdc-sleep-2026",
+        "galvan-adolescent-brain-sleep"
+      ]
+    },
+    {
+      "id": "life-movement-cognition",
+      "branchId": "movement",
+      "title": {
+        "fa": "حرکت و آمادگی شناختی",
+        "en": "Movement and Cognitive Readiness"
+      },
+      "description": {
+        "fa": "ارتباط فعالیت بدنی روزانه با سلامت، خلق و آمادگی برای فعالیت‌های شناختی.",
+        "en": "How daily physical activity relates to health, mood, and readiness for cognitive tasks."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "حرکت منظم بخشی از سلامت عمومی است و می‌تواند با برخی جنبه‌های شناختی و روانی ارتباط داشته باشد.",
+        "en": "Regular movement is part of general health and is associated with some cognitive and psychological outcomes."
+      },
+      "content": {
+        "fa": [
+          "برای سنین ۶ تا ۱۷ سال، راهنمای CDC دست‌کم ۶۰ دقیقه فعالیت متوسط تا شدید در روز را پیشنهاد می‌کند.",
+          "این زمان می‌تواند در چند نوبت و از فعالیت‌های مختلف جمع شود.",
+          "فعالیت متوسط معمولاً تنفس و ضربان قلب را افزایش می‌دهد، اما فرد همچنان می‌تواند صحبت کند.",
+          "فعالیت شدید تنفس را بیشتر می‌کند و صحبت‌کردن پیوسته دشوارتر می‌شود.",
+          "پیاده‌روی، بازی فعال، دوچرخه‌سواری، رقص و ورزش گروهی گزینه‌های متنوعی هستند.",
+          "فعالیت بدنی منظم از سلامت استخوان، عضله و قلب نیز پشتیبانی می‌کند.",
+          "برخی پژوهش‌ها ارتباط فعالیت با توجه و عملکرد تحصیلی را گزارش کرده‌اند، ولی اثرها به شرایط وابسته‌اند.",
+          "وقفه حرکتی کوتاه می‌تواند پس از نشستن طولانی مفید باشد.",
+          "نوع فعالیت را با علاقه، ایمنی و توانایی فرد هماهنگ کن.",
+          "حرکت باید تجربه‌ای سالم و قابل‌دوام باشد، نه وسیله‌ای برای تنبیه یا مقایسه بدن‌ها."
+        ],
+        "en": [
+          "For ages 6 to 17, CDC guidance recommends at least 60 minutes of moderate-to-vigorous activity each day.",
+          "This time can be accumulated in several periods and through different activities.",
+          "Moderate activity usually raises breathing and heart rate while still allowing conversation.",
+          "Vigorous activity increases breathing more, making continuous conversation more difficult.",
+          "Walking, active play, cycling, dancing, and team sports provide varied options.",
+          "Regular physical activity also supports bone, muscle, and cardiovascular health.",
+          "Some studies report associations between activity, attention, and academic performance, but effects depend on context.",
+          "A short movement break can be useful after prolonged sitting.",
+          "Match activity to individual interest, safety, and ability.",
+          "Movement should be a healthy and sustainable experience, not a way to punish or compare bodies."
+        ]
+      },
+      "example": {
+        "fa": "پس از یک دوره مطالعه نشسته، چند دقیقه راه‌رفتن یا کشش سبک می‌تواند تغییر فعالیت ایجاد کند؛ این وقفه جایگزین فعالیت بدنی منظم نیست.",
+        "en": "After a period of seated study, a few minutes of walking or gentle stretching can change the activity; this break does not replace regular physical activity."
+      },
+      "tips": {
+        "fa": [
+          "یک تغییر کوچک و قابل سنجش انتخاب کن.",
+          "اثر آن را در چند نوبت مشاهده و ثبت کن.",
+          "در صورت نیاز روش را متناسب با شرایط خود اصلاح کن."
+        ],
+        "en": [
+          "Choose one small, observable change.",
+          "Observe and record its effect across several occasions.",
+          "Adjust the approach to fit your circumstances."
+        ]
+      },
+      "sourceIds": [
+        "cdc-physical-activity-2024",
+        "who-adolescent-mental-health"
+      ]
+    },
+    {
+      "id": "life-nutrition-hydration",
+      "branchId": "nutrition",
+      "title": {
+        "fa": "تغذیه متنوع و آب‌رسانی",
+        "en": "Balanced Nutrition and Hydration"
+      },
+      "description": {
+        "fa": "اصول عمومی تغذیه و آب‌رسانی بدون رژیم‌های محدودکننده یا ادعاهای اغراق‌آمیز.",
+        "en": "General principles of nutrition and hydration without restrictive diets or exaggerated claims."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "الگوی غذایی متنوع و آب‌رسانی متناسب از عملکرد طبیعی بدن پشتیبانی می‌کنند؛ هیچ غذای جادویی برای یادگیری وجود ندارد.",
+        "en": "A varied eating pattern and suitable hydration support normal body function; there is no magic food for learning."
+      },
+      "content": {
+        "fa": [
+          "بدن و مغز برای فعالیت طبیعی به انرژی و مواد مغذی متنوع نیاز دارند.",
+          "گروه‌های غذایی گوناگون می‌توانند در طول روز سهم‌های متفاوتی از مواد مغذی فراهم کنند.",
+          "نیاز غذایی با سن، رشد، فعالیت، وضعیت سلامت و شرایط فرد تفاوت دارد.",
+          "هیچ خوراکی یا نوشیدنی به‌تنهایی حافظه یا نمره را تضمین نمی‌کند.",
+          "آب‌رسانی کافی به تنظیم دمای بدن و عملکرد طبیعی کمک می‌کند.",
+          "نیاز به آب در گرما، فعالیت و بیماری ممکن است تغییر کند.",
+          "وعده‌های منظم و متناسب می‌توانند از گرسنگی آزاردهنده هنگام کلاس جلوگیری کنند.",
+          "حذف گروه‌های غذایی یا محدودیت شدید بدون راهنمایی تخصصی می‌تواند نامناسب باشد.",
+          "مکمل‌ها را صرفاً بر پایه تبلیغ یا توصیه شبکه اجتماعی مصرف نکن.",
+          "برای پرسش‌های شخصی درباره تغذیه، از متخصص سلامت یا تغذیه کمک بگیر."
+        ],
+        "en": [
+          "The body and brain need energy and a variety of nutrients for normal activity.",
+          "Different food groups can provide different nutrients across the day.",
+          "Nutritional needs vary with age, growth, activity, health, and individual circumstances.",
+          "No single food or drink can guarantee memory or grades.",
+          "Adequate hydration supports temperature regulation and normal body function.",
+          "Water needs can change with heat, activity, and illness.",
+          "Regular meals that fit personal needs can help prevent uncomfortable hunger during class.",
+          "Removing food groups or imposing severe restrictions without professional guidance may be inappropriate.",
+          "Do not use supplements solely because of advertising or social-media recommendations.",
+          "For personal nutrition questions, seek guidance from a qualified health or nutrition professional."
+        ]
+      },
+      "example": {
+        "fa": "برای روز مدرسه، همراه‌داشتن آب و انتخاب وعده‌ای متنوع و متناسب با نیاز فرد، راهبردی ساده‌تر از دنبال‌کردن خوراکی‌های موسوم به تقویت‌کننده حافظه است.",
+        "en": "For a school day, carrying water and choosing varied meals suited to individual needs is more sensible than chasing foods marketed as memory boosters."
+      },
+      "tips": {
+        "fa": [
+          "یک تغییر کوچک و قابل سنجش انتخاب کن.",
+          "اثر آن را در چند نوبت مشاهده و ثبت کن.",
+          "در صورت نیاز روش را متناسب با شرایط خود اصلاح کن."
+        ],
+        "en": [
+          "Choose one small, observable change.",
+          "Observe and record its effect across several occasions.",
+          "Adjust the approach to fit your circumstances."
+        ]
+      },
+      "sourceIds": [
+        "who-adolescent-mental-health"
+      ]
+    },
+    {
+      "id": "life-stress-regulation",
+      "branchId": "mental-wellbeing",
+      "title": {
+        "fa": "استرس، هیجان و خودتنظیمی",
+        "en": "Stress, Emotion, and Self-Regulation"
+      },
+      "description": {
+        "fa": "شناخت فشار روانی و انتخاب راهبردهای مناسب برای مدیریت آن.",
+        "en": "Recognising psychological stress and selecting appropriate ways to manage it."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "استرس پاسخ طبیعی به فشار است؛ شدت و تداوم آن و دسترسی به حمایت بر پیامدهایش اثر می‌گذارد.",
+        "en": "Stress is a natural response to pressure; its intensity, duration, and available support influence its effects."
+      },
+      "content": {
+        "fa": [
+          "استرس می‌تواند با تغییرات جسمی، فکری، هیجانی و رفتاری همراه باشد.",
+          "همه استرس‌ها زیان‌بار نیستند؛ فشار کوتاه ممکن است شروع کار را آسان کند.",
+          "فشار شدید یا مداوم ممکن است خواب، توجه و روابط را دشوار کند.",
+          "نام‌گذاری احساس به تشخیص دقیق‌تر تجربه کمک می‌کند.",
+          "وقتی عامل فشار قابل‌تغییر است، تعریف مسئله و بررسی گزینه‌ها می‌تواند مفید باشد.",
+          "وقتی عامل کاملاً در کنترل فرد نیست، حمایت اجتماعی و تنظیم انتظارها اهمیت پیدا می‌کند.",
+          "تنفس آهسته، مکث کوتاه یا تمرکز بر حواس محیطی ممکن است برای برخی افراد آرام‌کننده باشد.",
+          "تقسیم یک تکلیف مبهم به گام‌های کوچک می‌تواند احساس کنترل را افزایش دهد.",
+          "اگر ناراحتی شدید، پایدار یا مختل‌کننده است، با فرد قابل اعتماد یا متخصص سلامت صحبت کن.",
+          "تمرین‌های ساده جایگزین کمک حرفه‌ای در شرایط جدی نیستند."
+        ],
+        "en": [
+          "Stress can involve physical, cognitive, emotional, and behavioural changes.",
+          "Not all stress is harmful; brief pressure may help initiate action.",
+          "Intense or prolonged pressure can make sleep, attention, and relationships more difficult.",
+          "Naming an emotion helps identify the experience more precisely.",
+          "When a stressor can be changed, defining the problem and considering options may help.",
+          "When a stressor is not fully under personal control, social support and realistic expectations matter.",
+          "Slow breathing, a brief pause, or attention to sensory cues may feel calming for some people.",
+          "Breaking an unclear task into small steps can increase a sense of control.",
+          "If distress is severe, persistent, or disruptive, talk with a trusted person or health professional.",
+          "Simple exercises are not substitutes for professional help in serious situations."
+        ]
+      },
+      "example": {
+        "fa": "اگر پروژه‌ای اضطراب‌آور است، آن را به سه گام «فهم دستور، تهیه منابع، انجام بخش اول» تقسیم کن و برای هر گام زمان واقع‌بینانه بگذار.",
+        "en": "If a project feels overwhelming, divide it into three steps—understand the instructions, gather resources, and complete the first part—and give each a realistic time."
+      },
+      "tips": {
+        "fa": [
+          "یک تغییر کوچک و قابل سنجش انتخاب کن.",
+          "اثر آن را در چند نوبت مشاهده و ثبت کن.",
+          "در صورت نیاز روش را متناسب با شرایط خود اصلاح کن."
+        ],
+        "en": [
+          "Choose one small, observable change.",
+          "Observe and record its effect across several occasions.",
+          "Adjust the approach to fit your circumstances."
+        ]
+      },
+      "sourceIds": [
+        "who-adolescent-mental-health"
+      ]
+    },
+    {
+      "id": "life-social-support",
+      "branchId": "social-wellbeing",
+      "title": {
+        "fa": "روابط حمایتی و تعلق",
+        "en": "Supportive Relationships and Belonging"
+      },
+      "description": {
+        "fa": "نقش ارتباط امن، همکاری و درخواست کمک در سلامت و یادگیری.",
+        "en": "The role of safe connection, collaboration, and help-seeking in wellbeing and learning."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "روابط حمایتگر می‌توانند احساس تعلق و دسترسی به کمک را افزایش دهند.",
+        "en": "Supportive relationships can strengthen belonging and access to help."
+      },
+      "content": {
+        "fa": [
+          "احساس تعلق به خانواده، مدرسه یا گروه همسالان می‌تواند تجربه روزانه را تحت تأثیر قرار دهد.",
+          "رابطه حمایتگر فضایی فراهم می‌کند که فرد بتواند پرسش یا نگرانی خود را بیان کند.",
+          "کیفیت ارتباط از تعداد تماس‌ها یا دنبال‌کنندگان مهم‌تر است.",
+          "گوش‌دادن فعال شامل توجه، پرسش روشن‌کننده و بازگویی منصفانه منظور طرف مقابل است.",
+          "در گروه درسی، مسئولیت‌ها و زمان تحویل را روشن کنید.",
+          "درخواست کمک زمانی مؤثرتر است که مشکل و نوع کمک مورد نیاز مشخص باشد.",
+          "حریم خصوصی و مرزهای شخصی در رابطه آنلاین و حضوری اهمیت دارند.",
+          "اختلاف نظر الزاماً به معنای رابطه ناسالم نیست؛ شیوه حل اختلاف مهم است.",
+          "آزار، تهدید و احساس ناامنی را با بزرگسال قابل اعتماد یا مسئول مدرسه در میان بگذار.",
+          "مراقبت از رابطه دوطرفه است؛ احترام و توجه باید در هر دو جهت وجود داشته باشد."
+        ],
+        "en": [
+          "Belonging to family, school, or a peer group can influence everyday experience.",
+          "A supportive relationship provides space to express questions or concerns.",
+          "Relationship quality matters more than the number of contacts or followers.",
+          "Active listening involves attention, clarifying questions, and fair restatement of another person’s meaning.",
+          "In a study group, clarify responsibilities and deadlines.",
+          "Help-seeking is more effective when the difficulty and desired support are specific.",
+          "Privacy and personal boundaries matter in online and in-person relationships.",
+          "Disagreement does not automatically make a relationship unhealthy; the way conflict is handled matters.",
+          "Report bullying, threats, or feeling unsafe to a trusted adult or school staff member.",
+          "Care in a relationship is reciprocal; respect and attention should move in both directions."
+        ]
+      },
+      "example": {
+        "fa": "به‌جای گفتن «همه درس سخت است»، مشخص کن کدام مفهوم را نفهمیده‌ای و از همکلاسی یا معلم درباره همان بخش سؤال کن.",
+        "en": "Instead of saying “the whole subject is difficult,” identify the concept you do not understand and ask a classmate or teacher about that specific part."
+      },
+      "tips": {
+        "fa": [
+          "یک تغییر کوچک و قابل سنجش انتخاب کن.",
+          "اثر آن را در چند نوبت مشاهده و ثبت کن.",
+          "در صورت نیاز روش را متناسب با شرایط خود اصلاح کن."
+        ],
+        "en": [
+          "Choose one small, observable change.",
+          "Observe and record its effect across several occasions.",
+          "Adjust the approach to fit your circumstances."
+        ]
+      },
+      "sourceIds": [
+        "who-adolescent-mental-health"
+      ]
+    },
+    {
+      "id": "life-habit-design",
+      "branchId": "habits-routines",
+      "title": {
+        "fa": "طراحی عادت‌های پایدار",
+        "en": "Designing Sustainable Habits"
+      },
+      "description": {
+        "fa": "ساخت روتین‌های کوچک با نشانه، رفتار مشخص و بازبینی دوره‌ای.",
+        "en": "Building small routines with cues, specific behaviours, and periodic review."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "عادت پایدار با تکرار در زمینه‌ای قابل پیش‌بینی و کاهش موانع شکل می‌گیرد.",
+        "en": "A sustainable habit develops through repetition in a predictable context and by reducing barriers."
+      },
+      "content": {
+        "fa": [
+          "یک رفتار زمانی احتمال بیشتری دارد تکرار شود که زمان یا نشانه شروع آن روشن باشد.",
+          "هدف مبهم مانند «بیشتر مطالعه می‌کنم» را به رفتاری مشاهده‌پذیر تبدیل کن.",
+          "برای نمونه، «بعد از میان‌وعده، ده دقیقه مرور واژگان» روشن‌تر است.",
+          "نسخه کوچک رفتار را انتخاب کن تا شروع آن دشوار نباشد.",
+          "آماده‌کردن کتاب و ابزار از شب قبل می‌تواند مانع شروع را کاهش دهد.",
+          "تکرار در زمینه مشابه به پیوند نشانه و رفتار کمک می‌کند.",
+          "ثبت ساده انجام رفتار اطلاعاتی درباره روند پیشرفت فراهم می‌کند.",
+          "اگر یک روز برنامه اجرا نشد، به‌جای سرزنش، مانع را بررسی کن.",
+          "پاداش معنادار و فوری می‌تواند حس پیشرفت را تقویت کند.",
+          "عادت را بازبینی کن تا با تغییر فصل مدرسه یا مسئولیت‌ها سازگار بماند."
+        ],
+        "en": [
+          "A behaviour is more likely to repeat when its starting time or cue is clear.",
+          "Turn a vague goal such as “study more” into an observable behaviour.",
+          "For example, “review vocabulary for ten minutes after my snack” is more specific.",
+          "Choose a small version of the behaviour so that starting is manageable.",
+          "Preparing books and materials the night before can reduce start-up barriers.",
+          "Repeating a behaviour in a similar context strengthens the cue-behaviour link.",
+          "A simple record of completion provides information about progress.",
+          "If a day is missed, examine the barrier instead of blaming yourself.",
+          "A meaningful and immediate reward can reinforce a sense of progress.",
+          "Review the habit so it remains suitable when school terms or responsibilities change."
+        ]
+      },
+      "example": {
+        "fa": "اگر می‌خواهی مرور روزانه بسازی، کتاب را در محل مشخص بگذار و مرور کوتاه را به یک فعالیت ثابت روزانه پیوند بده.",
+        "en": "To build a daily review habit, keep the book in a designated place and attach a short review to an existing daily activity."
+      },
+      "tips": {
+        "fa": [
+          "یک تغییر کوچک و قابل سنجش انتخاب کن.",
+          "اثر آن را در چند نوبت مشاهده و ثبت کن.",
+          "در صورت نیاز روش را متناسب با شرایط خود اصلاح کن."
+        ],
+        "en": [
+          "Choose one small, observable change.",
+          "Observe and record its effect across several occasions.",
+          "Adjust the approach to fit your circumstances."
+        ]
+      },
+      "sourceIds": [
+        "who-adolescent-mental-health"
+      ]
+    },
+    {
+      "id": "life-digital-wellbeing",
+      "branchId": "digital-balance",
+      "title": {
+        "fa": "سلامت و تعادل دیجیتال",
+        "en": "Digital Wellbeing and Balance"
+      },
+      "description": {
+        "fa": "استفاده هدفمند از فناوری و مدیریت اعلان‌ها، حریم خصوصی و زمان استراحت.",
+        "en": "Purposeful technology use and management of notifications, privacy, and rest time."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "سلامت دیجیتال به کیفیت و زمینه استفاده از فناوری وابسته است، نه فقط شمارش ساعت صفحه‌نمایش.",
+        "en": "Digital wellbeing depends on the quality and context of technology use, not only screen-time totals."
+      },
+      "content": {
+        "fa": [
+          "یک ابزار دیجیتال می‌تواند برای یادگیری مفید و در زمان دیگر عامل حواس‌پرتی باشد.",
+          "پیش از بازکردن برنامه، هدف استفاده را در یک جمله مشخص کن.",
+          "اعلان‌های غیرضروری را خاموش یا زمان‌بندی کن.",
+          "هنگام مطالعه عمیق، ابزارهای غیرمرتبط را از میدان دید دور کن.",
+          "زمان صفحه‌نمایش باید همراه با نوع محتوا و تأثیر آن بر خواب و فعالیت بررسی شود.",
+          "پیمایش بی‌هدف ممکن است زمان استراحت را بدون ایجاد بازیابی واقعی مصرف کند.",
+          "حریم خصوصی شامل اطلاعات شخصی، مجوز برنامه‌ها و تنظیمات حساب است.",
+          "از اشتراک‌گذاری نشانی، رمز، اطلاعات خانوادگی یا اطلاعات حساس در فضای عمومی خودداری کن.",
+          "محتوای توصیه‌شده الگوریتمی ممکن است دیدگاه‌های متنوع را نشان ندهد.",
+          "به‌جای حذف کامل فناوری، مرزهای متناسب با هدف و شرایط خود طراحی کن."
+        ],
+        "en": [
+          "A digital tool may support learning in one context and create distraction in another.",
+          "Before opening an app, state the purpose of using it in one sentence.",
+          "Turn off or schedule nonessential notifications.",
+          "During deep study, move unrelated tools out of sight.",
+          "Screen time should be considered alongside content and effects on sleep and activity.",
+          "Aimless scrolling can consume break time without providing meaningful recovery.",
+          "Privacy includes personal information, app permissions, and account settings.",
+          "Avoid sharing addresses, passwords, family details, or sensitive information in public spaces.",
+          "Algorithmically recommended content may not represent a wide range of perspectives.",
+          "Instead of eliminating technology, design boundaries that fit your goals and circumstances."
+        ]
+      },
+      "example": {
+        "fa": "برای جلسه مطالعه، حالت مزاحم‌نشدن را فعال کن و فقط برنامه‌ای را باز نگه دار که برای تکلیف لازم است.",
+        "en": "For a study session, enable do-not-disturb and keep open only the application needed for the task."
+      },
+      "tips": {
+        "fa": [
+          "یک تغییر کوچک و قابل سنجش انتخاب کن.",
+          "اثر آن را در چند نوبت مشاهده و ثبت کن.",
+          "در صورت نیاز روش را متناسب با شرایط خود اصلاح کن."
+        ],
+        "en": [
+          "Choose one small, observable change.",
+          "Observe and record its effect across several occasions.",
+          "Adjust the approach to fit your circumstances."
+        ]
+      },
+      "sourceIds": [
+        "who-adolescent-mental-health",
+        "cdc-sleep-2026"
+      ]
+    },
+    {
+      "id": "life-study-environment",
+      "branchId": "learning-environment",
+      "title": {
+        "fa": "طراحی محیط مطالعه",
+        "en": "Designing a Study Environment"
+      },
+      "description": {
+        "fa": "کاهش اصطکاک شروع و تنظیم نور، صدا، ابزار و فضای کار.",
+        "en": "Reducing start-up friction and arranging light, sound, materials, and workspace."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "محیط مناسب محیطی کامل و گران نیست؛ محیطی است که نیازهای تکلیف را پشتیبانی کند.",
+        "en": "A suitable environment is not perfect or expensive; it supports the requirements of the task."
+      },
+      "content": {
+        "fa": [
+          "پیش از شروع، ابزارهایی را که واقعاً لازم داری آماده کن.",
+          "سطح کار خلوت می‌تواند جست‌وجوی وسایل و وقفه‌های غیرضروری را کمتر کند.",
+          "نور کافی خواندن را آسان‌تر می‌کند؛ بازتاب شدید نور ممکن است آزاردهنده باشد.",
+          "ترجیح صدا فردی است؛ بعضی تکلیف‌ها به سکوت بیشتری نیاز دارند.",
+          "صندلی و وضعیت بدن باید تا حد ممکن راحت و قابل‌تغییر باشند.",
+          "دمای نامناسب، گرسنگی یا ناراحتی می‌تواند توجه را از کار دور کند.",
+          "اگر میز اختصاصی نداری، یک پوشه یا جعبه برای جمع‌کردن وسایل مفید است.",
+          "در مطالعه آنلاین، تب‌های اضافی را ببند و فایل‌های لازم را از قبل باز کن.",
+          "در فضای مشترک، توافق درباره زمان آرامش و استفاده از فضا کمک‌کننده است.",
+          "در پایان، محیط را برای شروع آسان جلسه بعد آماده کن."
+        ],
+        "en": [
+          "Prepare the tools you genuinely need before beginning.",
+          "A clear work surface can reduce searching and unnecessary interruptions.",
+          "Adequate light makes reading easier; strong glare may be uncomfortable.",
+          "Sound preference is individual; some tasks require more quiet than others.",
+          "A chair and posture should be as comfortable and adjustable as possible.",
+          "Uncomfortable temperature, hunger, or physical discomfort can pull attention away.",
+          "If you do not have a dedicated desk, a folder or box can organise materials.",
+          "For online study, close extra tabs and open required files in advance.",
+          "In a shared space, agreements about quiet times and workspace use can help.",
+          "At the end, prepare the environment for an easier next session."
+        ]
+      },
+      "example": {
+        "fa": "اگر میز اختصاصی نداری، یک کیف یا جعبه کوچک برای دفتر، خودکار و کتاب‌های همان جلسه آماده کن.",
+        "en": "If you do not have a dedicated desk, prepare a small bag or box with the notebook, pen, and books for that session."
+      },
+      "tips": {
+        "fa": [
+          "یک تغییر کوچک و قابل سنجش انتخاب کن.",
+          "اثر آن را در چند نوبت مشاهده و ثبت کن.",
+          "در صورت نیاز روش را متناسب با شرایط خود اصلاح کن."
+        ],
+        "en": [
+          "Choose one small, observable change.",
+          "Observe and record its effect across several occasions.",
+          "Adjust the approach to fit your circumstances."
+        ]
+      },
+      "sourceIds": [
+        "cdc-sleep-2026"
+      ]
+    },
+    {
+      "id": "life-breaks-recovery",
+      "branchId": "recovery",
+      "title": {
+        "fa": "وقفه‌ها و بازیابی در طول روز",
+        "en": "Breaks and Recovery Across the Day"
+      },
+      "description": {
+        "fa": "انتخاب وقفه‌های متناسب با نوع کار و بازگشت آسان به فعالیت.",
+        "en": "Choosing breaks suited to the task and making it easier to resume work."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "وقفه مفید باید به نیاز واقعی پاسخ دهد و امکان بازگشت به تکلیف را حفظ کند.",
+        "en": "A useful break responds to a real need while preserving a route back to the task."
+      },
+      "content": {
+        "fa": [
+          "وقفه می‌تواند خستگی ناشی از فعالیت تکراری یا نشستن طولانی را کاهش دهد.",
+          "مدت و زمان وقفه برای همه افراد و تکلیف‌ها یکسان نیست.",
+          "بعد از خواندن طولانی، چند دقیقه حرکت یا نگاه‌کردن به دوردست ممکن است مناسب باشد.",
+          "بعد از حل مسئله دشوار، وقفه کوتاه می‌تواند فرصتی برای تغییر حالت ذهنی فراهم کند.",
+          "پیش از شروع، زمان تقریبی پایان وقفه را مشخص کن.",
+          "برای جلوگیری از گم‌کردن رشته کار، پیش از وقفه گام بعدی را یادداشت کن.",
+          "بازگشت را با خواندن هدف یا آخرین خط یادداشت آسان کن.",
+          "وقفه نباید جای خواب کافی یا استراحت طولانی مورد نیاز را بگیرد.",
+          "فعالیت آرامش‌بخش را با ترجیح خود انتخاب کن؛ همه افراد با روش یکسان بازیابی نمی‌شوند.",
+          "کیفیت کار و احساس خستگی را بررسی کن تا الگوی وقفه را اصلاح کنی."
+        ],
+        "en": [
+          "A break can reduce fatigue from repetitive activity or prolonged sitting.",
+          "Break duration and timing are not the same for every person or task.",
+          "After extended reading, a few minutes of movement or looking into the distance may be suitable.",
+          "After difficult problem-solving, a short break can provide a change of mental state.",
+          "Set an approximate end time before beginning the break.",
+          "Write down the next step before pausing so you do not lose your place.",
+          "Resume by reviewing the goal or the last line of your notes.",
+          "A break cannot replace adequate sleep or longer rest when needed.",
+          "Choose a restorative activity that suits you; not everyone recovers in the same way.",
+          "Review work quality and fatigue to adjust your break pattern."
+        ]
+      },
+      "example": {
+        "fa": "قبل از بلندشدن از میز، بنویس «بعد از برگشت، سؤال سوم را حل می‌کنم» تا شروع دوباره روشن باشد.",
+        "en": "Before leaving your desk, write “After I return, I will solve question three” so the restart is clear."
+      },
+      "tips": {
+        "fa": [
+          "یک تغییر کوچک و قابل سنجش انتخاب کن.",
+          "اثر آن را در چند نوبت مشاهده و ثبت کن.",
+          "در صورت نیاز روش را متناسب با شرایط خود اصلاح کن."
+        ],
+        "en": [
+          "Choose one small, observable change.",
+          "Observe and record its effect across several occasions.",
+          "Adjust the approach to fit your circumstances."
+        ]
+      },
+      "sourceIds": [
+        "cdc-sleep-2026",
+        "who-adolescent-mental-health"
+      ]
+    },
+    {
+      "id": "life-self-monitoring",
+      "branchId": "self-care",
+      "title": {
+        "fa": "خودپایشی و تصمیم‌گیری درباره سبک زندگی",
+        "en": "Self-Monitoring and Lifestyle Decisions"
+      },
+      "description": {
+        "fa": "ثبت ساده الگوها و ارزیابی تغییرها بدون وسواس یا خودتشخیصی.",
+        "en": "Tracking patterns and evaluating changes without obsession or self-diagnosis."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "خودپایشی زمانی مفید است که به تصمیم روشن کمک کند و به قضاوت سخت‌گیرانه تبدیل نشود.",
+        "en": "Self-monitoring is useful when it supports a clear decision rather than becoming harsh self-judgment."
+      },
+      "content": {
+        "fa": [
+          "برای بررسی یک تغییر، ابتدا پرسش مشخصی تعریف کن.",
+          "فقط چند شاخص مرتبط را ثبت کن تا کار به پروژه‌ای سنگین تبدیل نشود.",
+          "ثبت زمان خواب، احساس انرژی و میزان تمرکز می‌تواند الگوهای احتمالی را نشان دهد.",
+          "یک روز غیرمعمول را به‌عنوان نتیجه قطعی تفسیر نکن.",
+          "عوامل زمینه‌ای مانند امتحان، بیماری، سفر یا تغییر برنامه را یادداشت کن.",
+          "برای مقایسه، بازه زمانی کافی و شرایط نسبتاً مشابه لازم است.",
+          "عددها توضیح کامل تجربه فرد نیستند؛ احساس و عملکرد واقعی را نیز در نظر بگیر.",
+          "از داده‌های شخصی در دستگاه و حساب امن نگهداری کن.",
+          "اگر پایش باعث اضطراب یا رفتار وسواس‌گونه می‌شود، آن را متوقف و با فرد قابل اعتماد گفت‌وگو کن.",
+          "برای نگرانی‌های پزشکی، داده‌های شخصی جای ارزیابی حرفه‌ای را نمی‌گیرند."
+        ],
+        "en": [
+          "Define a specific question before tracking a change.",
+          "Record only a few relevant indicators so the process does not become burdensome.",
+          "Sleep timing, perceived energy, and concentration can reveal possible patterns.",
+          "Do not interpret one unusual day as a definitive result.",
+          "Record contextual factors such as exams, illness, travel, or schedule changes.",
+          "Comparison requires enough time and reasonably similar conditions.",
+          "Numbers do not fully explain personal experience; consider feelings and actual functioning too.",
+          "Keep personal data secure on your device and accounts.",
+          "If tracking creates anxiety or obsessive behaviour, stop and speak with a trusted person.",
+          "Personal records do not replace professional assessment for medical concerns."
+        ]
+      },
+      "example": {
+        "fa": "برای یک هفته، فقط ساعت خواب، زمان بیداری و احساس تمرکز در کلاس را ثبت کن و به دنبال الگوهای احتمالی باش، نه علت قطعی.",
+        "en": "For one week, record only sleep time, wake time, and perceived classroom focus; look for possible patterns, not definitive causes."
+      },
+      "tips": {
+        "fa": [
+          "یک تغییر کوچک و قابل سنجش انتخاب کن.",
+          "اثر آن را در چند نوبت مشاهده و ثبت کن.",
+          "در صورت نیاز روش را متناسب با شرایط خود اصلاح کن."
+        ],
+        "en": [
+          "Choose one small, observable change.",
+          "Observe and record its effect across several occasions.",
+          "Adjust the approach to fit your circumstances."
+        ]
+      },
+      "sourceIds": [
+        "who-adolescent-mental-health",
+        "cdc-sleep-2026"
+      ]
+    },
+    {
+      "id": "life-whole-person-balance",
+      "branchId": "whole-person-health",
+      "title": {
+        "fa": "تعادل یکپارچه و شخصی‌سازی سبک زندگی",
+        "en": "Whole-Person Balance and Personalisation"
+      },
+      "description": {
+        "fa": "هماهنگ‌کردن خواب، حرکت، روابط، مطالعه و تفریح با شرایط واقعی زندگی.",
+        "en": "Coordinating sleep, movement, relationships, study, and recreation with real-life circumstances."
+      },
+      "level": "Foundational to Intermediate",
+      "summary": {
+        "fa": "سبک زندگی سالم مجموعه‌ای متوازن از رفتارهاست؛ برتری یک عامل به معنای بی‌اهمیت‌بودن بقیه نیست.",
+        "en": "A healthy lifestyle is a balanced set of behaviours; the importance of one factor does not make the others irrelevant."
+      },
+      "content": {
+        "fa": [
+          "خواب، فعالیت، تغذیه، روابط و سلامت روان بر یکدیگر اثر متقابل دارند.",
+          "تغییر هم‌زمان چند عادت دشوار ممکن است پیگیری و ارزیابی را سخت کند.",
+          "از یک حوزه شروع کن که تغییر آن هم مفید و هم واقع‌بینانه باشد.",
+          "هدف را با شرایط مدرسه، خانواده و دسترسی به امکانات هماهنگ کن.",
+          "برای استراحت و تفریح نیز در برنامه جا بگذار.",
+          "پیشرفت را با ثبات و کیفیت زندگی بسنج، نه با مقایسه با دیگران.",
+          "برنامه سالم انعطاف دارد و در روزهای بیماری یا فشار قابل تعدیل است.",
+          "وقتی یک راهبرد اثر نمی‌کند، شرایط اجرا را بررسی کن و یک تغییر کوچک انجام بده.",
+          "از توصیه‌های افراطی و ادعاهای فوری درباره «بهینه‌سازی مغز» با احتیاط عبور کن.",
+          "در مسائل سلامت شخصی، راهنمایی بزرگسال مورد اعتماد و متخصص را در اولویت قرار بده."
+        ],
+        "en": [
+          "Sleep, activity, nutrition, relationships, and mental health interact with one another.",
+          "Changing several habits at once can make follow-through and evaluation difficult.",
+          "Start with one area where change is both useful and realistic.",
+          "Fit goals to school, family circumstances, and available resources.",
+          "Make room for rest and recreation in the schedule.",
+          "Measure progress through consistency and quality of life, not comparison with others.",
+          "A healthy plan is flexible and can be adjusted during illness or demanding periods.",
+          "When an approach does not work, examine the conditions and make one small adjustment.",
+          "Treat extreme advice and instant claims about “brain optimisation” with caution.",
+          "For personal health issues, prioritise guidance from a trusted adult and qualified professional."
+        ]
+      },
+      "example": {
+        "fa": "در هفته‌ای شلوغ، به‌جای افزودن پنج عادت تازه، یک هدف پایه مانند زمان بیداری نسبتاً منظم را حفظ کن.",
+        "en": "During a demanding week, maintain one foundational goal, such as a reasonably consistent wake time, rather than adding five new habits."
+      },
+      "tips": {
+        "fa": [
+          "یک تغییر کوچک و قابل سنجش انتخاب کن.",
+          "اثر آن را در چند نوبت مشاهده و ثبت کن.",
+          "در صورت نیاز روش را متناسب با شرایط خود اصلاح کن."
+        ],
+        "en": [
+          "Choose one small, observable change.",
+          "Observe and record its effect across several occasions.",
+          "Adjust the approach to fit your circumstances."
+        ]
+      },
+      "sourceIds": [
+        "cdc-sleep-2026",
+        "cdc-physical-activity-2024",
+        "who-adolescent-mental-health"
+      ]
+    }
+  ],
+  "visuals": [
+    {
+      "id": "brain-lifestyle-balance-visual",
+      "title": {
+        "fa": "نقشه تعادل مغز و سبک زندگی",
+        "en": "Brain and Lifestyle Balance Map"
+      },
+      "alt": {
+        "fa": "اینفوگرافیک چهار حوزه خواب و بازیابی، حرکت روزانه، ارتباط و حمایت، و عادت‌های پایدار را به‌عنوان عوامل مرتبط با سلامت و یادگیری نشان می‌دهد.",
+        "en": "Infographic showing sleep and recovery, daily movement, connection and support, and sustainable routines as interrelated influences on health and learning."
+      },
+      "caption": {
+        "fa": "سبک زندگی سالم از مجموعه‌ای از رفتارهای متعادل و متناسب با شرایط فرد ساخته می‌شود.",
+        "en": "A healthy lifestyle is built from a balanced set of behaviours adapted to individual circumstances."
+      },
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAwIiBoZWlnaHQ9Ijc2MCIgdmlld0JveD0iMCAwIDEyMDAgNzYwIj48cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI3NjAiIHJ4PSIzNCIgZmlsbD0iIzBCMTQyNCIvPjx0ZXh0IHg9IjcwIiB5PSI4NiIgZmlsbD0iI0ZGRkZGRiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtd2VpZ2h0PSI3MDAiPkJyYWluICYgTGlmZXN0eWxlPC90ZXh0Pjx0ZXh0IHg9IjcwIiB5PSIxNDAiIGZpbGw9IiNCOUM5RTAiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI4Ij7Zhdi62LIg2Ygg2LPYqNqpINiy2YbYr9qv24w8L3RleHQ+PHRleHQgeD0iNzAiIHk9IjE4NSIgZmlsbD0iIzhGQThDNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTkiPkRhaWx5IGJhbGFuY2UsIHdlbGxiZWluZywgYW5kIHJlYWRpbmVzcyB0byBsZWFybjwvdGV4dD48cmVjdCB4PSI3MCIgeT0iMjM1IiB3aWR0aD0iNTAwIiBoZWlnaHQ9IjE5MCIgcng9IjI0IiBmaWxsPSIjMTcyNjNFIiBzdHJva2U9IiM3M0M3RjIiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjExMiIgY3k9IjI4MyIgcj0iMTUiIGZpbGw9IiM3M0M3RjIiLz48dGV4dCB4PSIxNDUiIHk9IjI5NSIgZmlsbD0iI0YzRjdGRiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjciIGZvbnQtd2VpZ2h0PSI3MDAiPlNsZWVwICYgcmVjb3Zlcnk8L3RleHQ+PHRleHQgeD0iMTEyIiB5PSIzNTUiIGZpbGw9IiNDOUQ1RTgiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI0Ij7YrtmI2KfYqCDZiCDYqNin2LLbjNin2KjbjDwvdGV4dD48cmVjdCB4PSI2MzAiIHk9IjIzNSIgd2lkdGg9IjUwMCIgaGVpZ2h0PSIxOTAiIHJ4PSIyNCIgZmlsbD0iIzE3MjYzRSIgc3Ryb2tlPSIjOUQ5MUY1IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI2NzIiIGN5PSIyODMiIHI9IjE1IiBmaWxsPSIjOUQ5MUY1Ii8+PHRleHQgeD0iNzA1IiB5PSIyOTUiIGZpbGw9IiNGM0Y3RkYiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI3IiBmb250LXdlaWdodD0iNzAwIj5Nb3ZlbWVudCAmIGVuZXJneTwvdGV4dD48dGV4dCB4PSI2NzIiIHk9IjM1NSIgZmlsbD0iI0M5RDVFOCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiPtit2LHaqdiqINmIINin2YbYsdqY24w8L3RleHQ+PHJlY3QgeD0iNzAiIHk9IjQ4NSIgd2lkdGg9IjUwMCIgaGVpZ2h0PSIxOTAiIHJ4PSIyNCIgZmlsbD0iIzE3MjYzRSIgc3Ryb2tlPSIjNjZENkI0IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIxMTIiIGN5PSI1MzMiIHI9IjE1IiBmaWxsPSIjNjZENkI0Ii8+PHRleHQgeD0iMTQ1IiB5PSI1NDUiIGZpbGw9IiNGM0Y3RkYiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI3IiBmb250LXdlaWdodD0iNzAwIj5Db25uZWN0aW9uICYgc3VwcG9ydDwvdGV4dD48dGV4dCB4PSIxMTIiIHk9IjYwNSIgZmlsbD0iI0M5RDVFOCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiPtin2LHYqtio2KfYtyDZiCDYrdmF2KfbjNiqPC90ZXh0PjxyZWN0IHg9IjYzMCIgeT0iNDg1IiB3aWR0aD0iNTAwIiBoZWlnaHQ9IjE5MCIgcng9IjI0IiBmaWxsPSIjMTcyNjNFIiBzdHJva2U9IiNGNEJENzAiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjY3MiIgY3k9IjUzMyIgcj0iMTUiIGZpbGw9IiNGNEJENzAiLz48dGV4dCB4PSI3MDUiIHk9IjU0NSIgZmlsbD0iI0YzRjdGRiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjciIGZvbnQtd2VpZ2h0PSI3MDAiPlN1c3RhaW5hYmxlIGhhYml0czwvdGV4dD48dGV4dCB4PSI2NzIiIHk9IjYwNSIgZmlsbD0iI0M5RDVFOCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiPti52KfYr9iq4oCM2YfYp9uMINm+2KfbjNiv2KfYsTwvdGV4dD48dGV4dCB4PSI3MCIgeT0iNzE1IiBmaWxsPSIjOEZBOEM2IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNyI+U3R1ZHlNYXRlIDIuMCDigKIgQmlsaW5ndWFsIGxlYXJuaW5nIGluZm9ncmFwaGljPC90ZXh0Pjwvc3ZnPg=="
+    }
+  ],
+  "references": [
+    {
+      "id": "cdc-sleep-2026",
+      "authors": "Centers for Disease Control and Prevention",
+      "year": "2026",
+      "title": "Sleep",
+      "publication": "Youth Health in Focus",
+      "url": "https://www.cdc.gov/yrbs/youth-health-in-focus/sleep.html",
+      "type": "Public health guidance"
+    },
+    {
+      "id": "carskadon-adolescent-sleep",
+      "authors": "Carskadon, M. A.",
+      "year": "2011",
+      "title": "Sleep in Adolescents: The Perfect Storm",
+      "publication": "Pediatric Clinics of North America, 58(3), 637–647",
+      "doi": "10.1016/j.pcl.2011.03.003",
+      "url": "https://doi.org/10.1016/j.pcl.2011.03.003"
+    },
+    {
+      "id": "galvan-adolescent-brain-sleep",
+      "authors": "Galván, A.",
+      "year": "2020",
+      "title": "The Need for Sleep in the Adolescent Brain",
+      "publication": "Trends in Cognitive Sciences, 24(1), 79–89",
+      "doi": "10.1016/j.tics.2019.11.002",
+      "url": "https://doi.org/10.1016/j.tics.2019.11.002"
+    },
+    {
+      "id": "cdc-physical-activity-2024",
+      "authors": "Centers for Disease Control and Prevention",
+      "year": "2024",
+      "title": "Physical Activity Guidelines for School-Aged Students",
+      "publication": "CDC Physical Activity",
+      "url": "https://www.cdc.gov/physical-activity-education/guidelines/",
+      "type": "Public health guidance"
+    },
+    {
+      "id": "who-adolescent-mental-health",
+      "authors": "World Health Organization",
+      "year": "2025",
+      "title": "Adolescent Mental Health",
+      "publication": "WHO Fact Sheet",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/adolescent-mental-health",
+      "type": "Public health guidance"
+    },
+    {
+      "id": "sleep-adolescent-cognition-review",
+      "authors": "Short, M. A., & Louca, M.",
+      "year": "2015",
+      "title": " Sleep Deprivation Leads to Mood Deficits in Healthy Adolescents",
+      "publication": "Sleep Medicine, 16(8), 987–993",
+      "doi": "10.1016/j.sleep.2015.03.007",
+      "url": "https://doi.org/10.1016/j.sleep.2015.03.007"
+    }
+  ]
+}

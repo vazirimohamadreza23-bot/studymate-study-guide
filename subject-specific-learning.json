@@ -1,0 +1,1511 @@
+{
+  "schemaVersion": "1.1.0",
+  "contentPackId": "subject-specific-learning-v1",
+  "domainId": "subjects",
+  "domain": {
+    "title": {
+      "fa": "یادگیری درس‌محور",
+      "en": "Subject-Specific Learning"
+    },
+    "subtitle": {
+      "fa": "یادگیری متناسب با ماهیت هر رشته؛ از ریاضی و علوم تا زبان، ادبیات و علوم انسانی",
+      "en": "Learning that fits the nature of each discipline, from mathematics and science to languages and the humanities"
+    },
+    "icon": "🔬",
+    "level": "Foundational to Advanced",
+    "languageSupport": [
+      "fa",
+      "en"
+    ]
+  },
+  "editorialStandard": {
+    "chapterUnitsPerLanguage": 100,
+    "topicUnitsPerLanguage": {
+      "minimum": 10,
+      "maximum": 15
+    },
+    "note": {
+      "fa": "این فصل توضیح می‌دهد چرا هر درس به شیوه‌های ویژه‌ای از پرسشگری، بازنمایی، استدلال و تمرین نیاز دارد. هر بخش ۱۰ واحد محتوایی دارد.",
+      "en": "This chapter explains why each discipline calls for characteristic forms of inquiry, representation, reasoning, and practice. Each section contains 10 content units."
+    }
+  },
+  "chapter": {
+    "fa": {
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "۱. یادگیری درس‌محور و تفاوت رشته‌ها",
+          "content": [
+            "یادگیری درس‌محور یعنی هماهنگ‌کردن شیوه فهم، خواندن، استدلال و تمرین با ماهیت هر رشته؛ یک روش واحد برای همه درس‌ها کافی نیست.",
+            "هر رشته پرسش‌های محوری، واژگان تخصصی، شیوه‌های شواهدآوری و معیارهای اعتبار خاص خود را دارد.",
+            "در ریاضی، رابطه‌ها و استدلال معتبر اهمیت دارند؛ در تاریخ، تفسیر منبع و زمینه زمانی نقش محوری دارد.",
+            "در علوم طبیعی، مشاهده، مدل‌سازی، توضیح پدیده و ارزیابی شواهد به هم پیوند می‌خورند.",
+            "در ادبیات، معنا از تعامل واژگان، ساختار، لحن، زمینه و انتخاب‌های نویسنده ساخته می‌شود.",
+            "در جغرافیا، مقیاس، مکان، الگوهای فضایی و رابطه انسان و محیط اهمیت ویژه دارند.",
+            "در زبان‌آموزی، دریافت و تولید معنا در بافت واقعی همراه با توجه به صورت زبانی تمرین می‌شود.",
+            "یادگیرنده باید هم محتوای درس و هم شیوه فکرکردن و بیان‌کردن متخصصان آن حوزه را بشناسد.",
+            "شباهت میان درس‌ها می‌تواند به انتقال دانش کمک کند، اما تفاوت مفهومی و روشی آن‌ها نباید نادیده گرفته شود.",
+            "هدف این قلمرو انتخاب فعالیتی است که با نوع دانشی که قرار است فهمیده یا اجرا شود هماهنگ باشد."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "۲. مفاهیم، دانش پیشین و واژگان تخصصی",
+          "content": [
+            "دانش تازه زمانی بهتر فهمیده می‌شود که به ایده‌های قبلی مرتبط شود و شکاف‌های دانش پیشین آشکار شوند.",
+            "واژه‌ای آشنا ممکن است در یک رشته معنای دقیق‌تری داشته باشد؛ معنای روزمره همیشه جایگزین تعریف تخصصی نیست.",
+            "برای هر اصطلاح، تعریف، ویژگی‌های اصلی، مثال و یک نمونه غیرمثال پیدا کن.",
+            "مفهوم‌های نزدیک را در جدول مقایسه‌ای قرار بده و معیار تفاوت آن‌ها را مشخص کن.",
+            "نقشه مفهومی زمانی مفید است که رابطه‌ها با عبارت‌های دقیق توضیح داده شوند، نه فقط با خط و پیکان.",
+            "مثال و غیرمثال مرز یک مفهوم را روشن می‌کند و می‌تواند بدفهمی‌های رایج را آشکار سازد.",
+            "یک مفهوم را با زبان خود بازنویسی کن، اما ویژگی‌های ضروری آن را حذف نکن.",
+            "در درس‌های نمادمحور، هر نماد را به نام، معنا و کاربردش پیوند بده.",
+            "اصطلاح ناآشنا را در بافت جمله و فصل بررسی کن و سپس به تعریف معتبر مراجعه کن.",
+            "توانایی استفاده درست از واژه در توضیح یا حل مسئله، نشانه بهتری از فهم آن نسبت به حفظ طوطی‌وار است."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "۳. یادگیری ریاضی از راه ساختار و استدلال",
+          "content": [
+            "فهم ریاضی شامل مفهوم‌ها، رویه‌ها، واقعیت‌ها و توانایی انتخاب و توجیه یک روش است.",
+            "عبارت‌های نمادین زمانی معنادارتر می‌شوند که به واژه‌ها، نمودارها، جدول‌ها و کمیت‌ها وصل شوند.",
+            "مثال حل‌شده را برای فهم دلیل هر مرحله بررسی کن، نه برای کپی‌کردن حرکت‌های نمادین.",
+            "پیش از دست‌کاری عبارت، مشخص کن هر متغیر چه معنایی دارد و چه محدودیت‌هایی برای آن وجود دارد.",
+            "تخمین عددی پیش از محاسبه به تشخیص پاسخ‌های نامعقول کمک می‌کند.",
+            "حل مسئله با تفسیر موقعیت، شناسایی داده‌ها و مجهول‌ها و انتخاب بازنمایی مناسب آغاز می‌شود.",
+            "نمودار می‌تواند الگوهایی را آشکار کند که در معادله به‌آسانی دیده نمی‌شوند.",
+            "اثبات به دلیل‌هایی نیاز دارد که نتیجه را پشتیبانی کنند؛ چند مثال عددی به‌تنهایی قانون کلی را ثابت نمی‌کند.",
+            "هنگام خطا، نخستین فرض یا عملی را پیدا کن که معتبر نبوده است.",
+            "تمرین باید مثال‌های متنوع داشته باشد تا ساختار مشترک فهمیده شود، نه فقط ظاهر سؤال حفظ شود."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "۴. یادگیری فیزیک و مدل‌سازی کمّی",
+          "content": [
+            "فیزیک پدیده‌های طبیعی را با مدل‌هایی توضیح می‌دهد که مفهوم، اندازه‌گیری، رابطه ریاضی و شواهد را به هم متصل می‌کنند.",
+            "پیش از انتخاب معادله، وضعیت فیزیکی مسئله را با زبان خود توصیف کن.",
+            "شکل ساده‌ای رسم کن و اجسام، جهت‌ها، نیروها، انتقال انرژی یا مرز سیستم را نشان بده.",
+            "مرز سیستم اهمیت دارد؛ آنچه داخل یا خارج سیستم قرار می‌گیرد بر مدل و تفسیر قوانین پایستگی اثر می‌گذارد.",
+            "هر کمیت فیزیکی معنا و یکا دارد و یکاها برای کنترل سازگاری ابعادی معادله استفاده می‌شوند.",
+            "معادله فقط ابزار محاسبه نیست؛ رابطه میان کمیت‌های اندازه‌گیری‌پذیر را در شرایط مشخص بیان می‌کند.",
+            "نمودار را با توجه به محور، مقیاس، یکا، شیب و عرض از مبدأ تفسیر کن.",
+            "فرض‌های ایده‌آل‌ساز مانند ناچیزگرفتن اصطکاک مدل را ساده می‌کنند، اما باید مشخص باشند.",
+            "پیش‌بینی مدل را با مشاهده مقایسه کن و عدم‌قطعیت اندازه‌گیری را در نظر بگیر.",
+            "توضیح بده پاسخ عددی چه معنای فیزیکی دارد و آیا علامت، اندازه و یکای آن معقول است."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "۵. یادگیری شیمی از سه سطح بازنمایی",
+          "content": [
+            "شیمی میان ویژگی‌های قابل مشاهده، توضیح ذره‌ای و بازنمایی نمادین مانند فرمول و معادله ارتباط برقرار می‌کند.",
+            "آنچه مستقیماً مشاهده می‌شود باید از مدل میکروسکوپی‌ای که برای توضیح آن به کار می‌رود جدا شود.",
+            "نماد و فرمول شیمیایی بازنمایی فشرده‌اند و هر زیرنویس و ضریب معنای مشخصی دارد.",
+            "معادله موازنه‌شده پایستگی اتم‌ها را نشان می‌دهد، نه مسیر دیداری دقیق واکنش را.",
+            "شکل ذره‌ای می‌تواند به توضیح پیوند، ساختار، حالت ماده و تغییرات در یک فرایند کمک کند.",
+            "معادله را از نظر مواد، ذرات، نسبت‌ها و شرایط واکنش تفسیر کن.",
+            "مشاهده آزمایشگاهی باید پیش از ارائه توضیح یا نتیجه‌گیری با دقت ثبت شود.",
+            "دسته‌بندی مواد باید بر معیارهای روشن مانند ترکیب، پیوند یا رفتار شیمیایی استوار باشد.",
+            "محاسبه‌ها زمانی قابل اتکاترند که یکا و ضریب تبدیل در هر مرحله نوشته شوند.",
+            "در مطالعه واکنش، مشاهده ماکروسکوپی را به توضیح ذره‌ای و سپس به معادله نمادین پیوند بده."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "۶. یادگیری زیست‌شناسی به‌صورت سامانه و فرایند",
+          "content": [
+            "زیست‌شناسی سامانه‌های زنده را از سطح مولکول و سلول تا جاندار، جمعیت و بوم‌سازگان بررسی می‌کند.",
+            "در توضیح زیستی، سطح سازمان‌یابی را مشخص کن و بدون توضیح، سطح‌های مختلف را با هم مخلوط نکن.",
+            "نمودار فرایند زمانی مفید است که پیکان‌ها توالی، انتقال یا رابطه تنظیمی معنادار را نشان دهند.",
+            "ساختار و کارکرد به هم مرتبط‌اند، اما توصیف شکل به‌تنهایی توضیح کامل کارکرد نیست.",
+            "برای مقایسه ساختارها از معیارهای ثابت مانند محل، نقش، ورودی، خروجی و نیاز انرژی استفاده کن.",
+            "چرخه‌های بازخورد توضیح می‌دهند که سامانه‌های زیستی چگونه شرایط را حفظ یا تغییر می‌دهند.",
+            "در آزمایش، متغیر، شرایط کنترل، مشاهده و تفسیر را از هم جدا کن.",
+            "سامانه‌های زیستی تغییرپذیری دارند؛ یک الگوی مشاهده‌شده را بدون شواهد کافی قانون همگانی ندان.",
+            "تصویر سلول یا بافت را با توجه به مقیاس، برچسب‌ها، جهت و روش آماده‌سازی نمونه بخوان.",
+            "یک فرایند زیستی را با پیوند اجزا، توالی، شرایط و نقش کلی آن توضیح بده."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "۷. پژوهش علمی، داده و یادگیری آزمایشگاهی",
+          "content": [
+            "پرسش علمی باید به‌گونه‌ای باشد که بتوان آن را با مشاهده، اندازه‌گیری یا تحلیل بررسی کرد.",
+            "فرضیه یک توضیح یا پیش‌بینی آزمون‌پذیر است، نه صرفاً حدس یا بیان آرزو.",
+            "در طراحی بررسی، متغیرها را مشخص کن و توضیح بده اندازه‌گیری چگونه به پرسش مربوط می‌شود.",
+            "شرایط کنترل و مقایسه کمک می‌کنند بفهمیم تفاوت مشاهده‌شده با چه عاملی ارتباط دارد.",
+            "اندازه‌گیری تکراری تغییرپذیری را آشکار می‌کند، اما همه خطاهای نظام‌مند را حذف نمی‌کند.",
+            "جدول داده باید عنوان روشن، سرستون، یکا و زمینه کافی برای تفسیر داشته باشد.",
+            "نوع نمودار را متناسب با ساختار داده و پرسش انتخاب کن.",
+            "نتیجه باید به داده ارجاع دهد و روشن کند شواهد تا چه حد از فرضیه پشتیبانی می‌کنند.",
+            "محدودیت نمونه و روش را دقیق بیان کن و توضیح بده چگونه بر اطمینان نتیجه اثر می‌گذارند.",
+            "ایمنی آزمایشگاه، ثبت دقیق و گزارش صادقانه بخش جدایی‌ناپذیر کار علمی‌اند."
+          ]
+        },
+        {
+          "id": "section-8",
+          "title": "۸. یادگیری تاریخ و علوم اجتماعی",
+          "content": [
+            "یادگیری تاریخ شامل توضیح تغییر، تداوم، علت، پیامد و اهمیت رویدادها در طول زمان است.",
+            "منبع اولیه در دوره مورد مطالعه تولید شده و منبع ثانویه شواهد یا آن دوره را بعداً تحلیل می‌کند.",
+            "منبع را با توجه به نویسنده، هدف، مخاطب، زمینه تولید و محدودیت‌هایش بررسی کن.",
+            "یک منبع به‌ندرت روایت کاملی ارائه می‌دهد؛ مقایسه شواهد مستقل می‌تواند توافق و اختلاف را آشکار کند.",
+            "گاه‌شماری ترتیب رویدادها را سامان می‌دهد، اما به‌تنهایی علت وقوع آن‌ها را توضیح نمی‌دهد.",
+            "استدلال تاریخی به ادعا، شاهد مرتبط و توضیح پیوند میان شاهد و ادعا نیاز دارد.",
+            "مفهوم‌های علوم اجتماعی به تفسیر الگوهای گروه‌ها و نهادها کمک می‌کنند، اما تنوع فردی را حذف نمی‌کنند.",
+            "داده‌های اجتماعی را از نظر نمونه‌گیری، تعریف متغیرها، داده‌های گمشده و عوامل مخدوش‌کننده بررسی کن.",
+            "در مطالعات مدنی، ادعای واقع‌نما، داوری ارزشی، قاعده حقوقی و پیشنهاد سیاستی را از هم تشخیص بده.",
+            "تفسیر مبتنی بر شواهد باید عدم‌قطعیت را بپذیرد و یک دیدگاه را تمام واقعیت معرفی نکند."
+          ]
+        },
+        {
+          "id": "section-9",
+          "title": "۹. یادگیری جغرافیا، زبان و ادبیات",
+          "content": [
+            "استدلال جغرافیایی مکان، مقیاس، پراکندگی فضایی، حرکت، محیط و فعالیت انسان را به هم پیوند می‌دهد.",
+            "نقشه یک مدل است و نوع تصویر، مقیاس، نمادها و تاریخ داده بر آنچه نشان می‌دهد اثر دارد.",
+            "الگوها را در نقشه، نمودار، عکس و متن بررسی کن و به یک بازنمایی محدود نمان.",
+            "یادگیری زبان، شنیدن، خواندن، گفتن و نوشتن معنادار را با توجه به واژگان و دستور ترکیب می‌کند.",
+            "واژه‌ها زمانی دقیق‌تر به کار می‌روند که در ترکیب‌های رایج، الگوهای جمله و بافت واقعی آموخته شوند.",
+            "تحلیل ادبی بررسی می‌کند زبان، قالب، زاویه دید، تصویرسازی و ساختار چگونه در معنا نقش دارند.",
+            "نقل‌قول باید در بافت همان متن تفسیر شود و به‌تنهایی شاهد خودتوضیح نیست.",
+            "روانی با استفاده معنادار و مکرر رشد می‌کند؛ دقت با توجه به خطا، بازخورد و بازنگری تقویت می‌شود.",
+            "ترجمه می‌تواند برای مقایسه کمک‌کننده باشد، اما جایگزینی واژه‌به‌واژه تفاوت معنا و کاربرد را پنهان می‌کند.",
+            "میان برداشت متکی بر شواهد متن و واکنش شخصیِ بدون توجیه تفاوت بگذار."
+          ]
+        },
+        {
+          "id": "section-10",
+          "title": "۱۰. پیوند میان درس‌ها و انتقال دانش",
+          "content": [
+            "یادگیری میان‌رشته‌ای مفهوم‌ها یا روش‌های بیش از یک درس را برای پاسخ به پرسشی معنادار ترکیب می‌کند.",
+            "در یک پروژه مشخص کن چه دانشی از هر رشته لازم است و هر حوزه چه سهمی دارد.",
+            "انتقال دانش زمانی محتمل‌تر است که اصل مشترک میان دو موقعیت شناخته شود.",
+            "شباهت ظاهری می‌تواند گمراه‌کننده باشد؛ دو مسئله شبیه ممکن است مدل یا فرض متفاوتی بخواهند.",
+            "مقایسه نمونه‌ها هم ساختار مشترک و هم تفاوت‌های مهم را آشکار می‌کند.",
+            "یادگیرنده باید توضیح دهد چرا یک روش در زمینه تازه معتبر است، نه اینکه فقط آن را تقلید کند.",
+            "مدل بصری، داده، نوشتن و گفت‌وگو می‌توانند صورت‌های مختلف دانش را به هم وصل کنند.",
+            "پروژه میان‌رشته‌ای باید معیارهای هر رشته مانند محاسبه معتبر و ارزیابی دقیق منبع را حفظ کند.",
+            "در بازبینی مشخص کن چه دانشی منتقل شد، چه چیزی نیاز به تغییر داشت و چه پرسشی پدید آمد.",
+            "نشانه انتقال انعطاف‌پذیر، توضیح یا راه‌حل درست در موقعیتی است که عین تمرین قبلی نیست."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "sections": [
+        {
+          "id": "section-1",
+          "title": "1. What Makes Learning Discipline-Specific?",
+          "content": [
+            "Discipline-specific learning adapts reading, reasoning, evidence use, and practice to a subject; no single routine fits every course.",
+            "Each field has characteristic questions, specialist vocabulary, ways of using evidence, and standards for a convincing explanation.",
+            "Mathematics emphasises relationships and valid reasoning, while history examines sources and temporal context.",
+            "Natural sciences connect observation, modelling, explanation of phenomena, and evaluation of evidence.",
+            "In literature, meaning develops through words, structure, tone, context, and an author’s choices.",
+            "Geography gives special attention to place, scale, spatial patterns, and relationships between people and environments.",
+            "Language learning combines understanding and producing meaning in context with attention to linguistic form.",
+            "Learners need subject knowledge and an understanding of how people in that field think and justify claims.",
+            "Connections among subjects can support transfer, but important differences among concepts and methods should remain visible.",
+            "The goal is to choose activities that match the kind of knowledge or performance a subject requires."
+          ]
+        },
+        {
+          "id": "section-2",
+          "title": "2. Concepts, Prior Knowledge, and Subject Vocabulary",
+          "content": [
+            "New subject knowledge is easier to interpret when learners connect it to prior ideas and identify gaps in those ideas.",
+            "A familiar word may have a more precise disciplinary meaning; everyday usage should not replace a technical definition.",
+            "For each term, identify a definition, essential features, an example, and a non-example.",
+            "Place related concepts in a comparison table and state the criterion that separates them.",
+            "A concept map is useful when each link is labelled with a meaningful proposition rather than a decorative line.",
+            "Examples and non-examples clarify the boundaries of a concept and can reveal common misconceptions.",
+            "Restate a concept in your own words without removing its essential features.",
+            "In symbol-heavy subjects, connect each symbol to its name, meaning, and use.",
+            "When a term is unfamiliar, examine the sentence and chapter context before consulting a reliable definition.",
+            "Using a term accurately in an explanation or problem is stronger evidence of understanding than reciting it."
+          ]
+        },
+        {
+          "id": "section-3",
+          "title": "3. Learning Mathematics Through Structure and Reasoning",
+          "content": [
+            "Mathematical understanding includes concepts, procedures, facts, and the ability to choose and justify an approach.",
+            "Symbolic expressions become more meaningful when connected to words, diagrams, tables, and quantities.",
+            "Study a worked solution for the reason behind each step rather than copying unexplained symbol changes.",
+            "Before manipulating an expression, identify what each variable represents and what restrictions apply.",
+            "Estimation before calculation helps identify results that are unreasonable.",
+            "Problem solving begins by interpreting the situation, identifying known and unknown quantities, and selecting a representation.",
+            "Graphs can reveal patterns that may be difficult to see in an equation alone.",
+            "Proof requires reasons supporting a conclusion; several numerical examples do not establish a general rule.",
+            "When an answer is wrong, locate the first invalid assumption or operation.",
+            "Use varied practice so learners recognise underlying structures rather than memorise surface features."
+          ]
+        },
+        {
+          "id": "section-4",
+          "title": "4. Learning Physics and Quantitative Models",
+          "content": [
+            "Physics explains natural phenomena through models connecting concepts, measurements, mathematical relationships, and evidence.",
+            "Describe the physical situation in words before choosing equations or substituting numbers.",
+            "Draw a diagram showing objects, directions, forces, energy transfers, or relevant system boundaries.",
+            "The system boundary matters because what is inside or outside affects the model and conservation claims.",
+            "Every physical quantity has a meaning and a unit; units help check dimensional consistency.",
+            "An equation expresses a relationship among measurable quantities under stated conditions.",
+            "Interpret graphs through axes, scale, units, slope, and intercept rather than visual shape alone.",
+            "Idealising assumptions, such as negligible friction, simplify a model but should be stated.",
+            "Compare model predictions with observations and consider measurement uncertainty.",
+            "Explain the physical meaning of a numerical answer and whether its sign, magnitude, and units are reasonable."
+          ]
+        },
+        {
+          "id": "section-5",
+          "title": "5. Learning Chemistry Through Three Levels of Representation",
+          "content": [
+            "Chemistry links observable properties, particle-level explanations, and symbolic representations such as formulas and equations.",
+            "Distinguish what can be observed directly from the microscopic model used to explain it.",
+            "Chemical symbols and formulas are compact representations; every subscript and coefficient has a defined meaning.",
+            "A balanced chemical equation represents conservation of atoms, not the exact visual path of a reaction.",
+            "Particle diagrams can help explain bonding, structure, states of matter, and changes during a process.",
+            "Interpret an equation in terms of substances, particles, quantities, and reaction conditions.",
+            "Record laboratory observations carefully before proposing an explanation or conclusion.",
+            "Use explicit criteria, such as composition, bonding, or chemical behaviour, when classifying substances.",
+            "Calculations become more reliable when units and conversion factors are written at each step.",
+            "Connect a macroscopic observation to a particle-level explanation and then to the symbolic equation."
+          ]
+        },
+        {
+          "id": "section-6",
+          "title": "6. Learning Biology as Systems and Processes",
+          "content": [
+            "Biology studies living systems across levels, from molecules and cells to organisms, populations, and ecosystems.",
+            "Identify the level of organisation in a biological explanation and avoid mixing levels without explanation.",
+            "Process diagrams are useful when arrows show meaningful sequence, transfer, or regulatory relationships.",
+            "Structure and function are linked, but a description of shape alone does not fully explain biological function.",
+            "Compare structures using consistent criteria such as location, role, inputs, outputs, or energy requirements.",
+            "Feedback loops help explain how biological systems maintain or change conditions over time.",
+            "Experiments should distinguish variables, controls, observations, and interpretations.",
+            "Biological systems vary; a pattern in one sample should not automatically be treated as universal.",
+            "Read cell or tissue images with attention to scale, labels, orientation, and preparation method.",
+            "Explain a biological process by connecting its components, sequence, conditions, and overall role."
+          ]
+        },
+        {
+          "id": "section-7",
+          "title": "7. Scientific Inquiry, Data, and Laboratory Learning",
+          "content": [
+            "A scientific question should be open to investigation through observation, measurement, or analysis.",
+            "A hypothesis is a testable explanation or prediction, not simply a guess or statement of hope.",
+            "An investigation should identify variables and explain how measurements provide relevant evidence.",
+            "Controls and comparison conditions help assess whether an observed difference is associated with a factor.",
+            "Repeated measurements reveal variability but do not remove every systematic error.",
+            "Data tables need clear headings, units, and enough context for interpretation.",
+            "Choose a graph type that fits the structure of the data and the question.",
+            "A conclusion should refer to evidence and state how far it supports the hypothesis.",
+            "Describe limitations specifically and explain how they affect confidence in a conclusion.",
+            "Laboratory safety, accurate recording, and honest reporting are essential scientific practices."
+          ]
+        },
+        {
+          "id": "section-8",
+          "title": "8. Learning History and the Social Sciences",
+          "content": [
+            "Historical learning explains change, continuity, cause, consequence, and significance over time.",
+            "Primary sources were produced during the period studied; secondary sources later interpret that period or its evidence.",
+            "Examine a source through its author, purpose, audience, production context, and limitations.",
+            "One source rarely provides a complete account; comparing independent evidence can reveal agreement and disagreement.",
+            "Chronology organises events but does not by itself explain why they occurred.",
+            "Historical arguments require a claim, relevant evidence, and reasoning that links them.",
+            "Social-science concepts help interpret groups and institutions without erasing individual variation.",
+            "Examine social data for sampling, definitions, missing information, and possible confounding factors.",
+            "In civic studies, distinguish factual claims, value judgements, legal rules, and policy proposals.",
+            "An evidence-based interpretation acknowledges uncertainty and avoids treating one perspective as the whole story."
+          ]
+        },
+        {
+          "id": "section-9",
+          "title": "9. Learning Geography, Language, and Literature",
+          "content": [
+            "Geographical reasoning connects location, scale, spatial distribution, movement, environment, and human activity.",
+            "Maps are models; projection, scale, symbols, and data date influence what they show.",
+            "Interpret patterns across maps, graphs, photographs, and written descriptions rather than relying on one representation.",
+            "Language learning combines meaningful listening, reading, speaking, and writing with attention to vocabulary and grammar.",
+            "Words are used more accurately when learned in collocations, sentence patterns, and authentic contexts.",
+            "Literary analysis examines how language, form, point of view, imagery, and structure contribute to meaning.",
+            "Interpret a quotation in its surrounding passage rather than treating it as self-explanatory evidence.",
+            "Fluency develops through repeated meaningful use; accuracy improves through noticing, feedback, and revision.",
+            "Translation can support comparison, but word-for-word substitution may hide differences in meaning and usage.",
+            "Distinguish an interpretation supported by textual evidence from an unjustified personal reaction."
+          ]
+        },
+        {
+          "id": "section-10",
+          "title": "10. Connecting Subjects and Transferring Knowledge",
+          "content": [
+            "Interdisciplinary learning combines concepts or methods from more than one subject to address a meaningful question.",
+            "A project should identify the disciplinary knowledge needed and what each subject contributes.",
+            "Transfer is more likely when learners recognise an underlying principle shared by two situations.",
+            "Surface similarity can mislead; problems that look alike may require different models or assumptions.",
+            "Comparing cases reveals both shared structure and important differences.",
+            "Learners should explain why a method works in a new context rather than merely imitate it.",
+            "Visual models, data, writing, and discussion can connect different forms of subject knowledge.",
+            "An interdisciplinary product should preserve each field’s standards, such as valid calculation or careful source evaluation.",
+            "Reflection should identify what transferred, what had to change, and what new questions emerged.",
+            "Flexible learning is demonstrated by an accurate explanation or solution in a context unlike the original practice."
+          ]
+        }
+      ]
+    }
+  },
+  "branches": [
+    {
+      "id": "disciplinary-thinking",
+      "title": {
+        "fa": "تفکر و سواد رشته‌ای",
+        "en": "Disciplinary Thinking"
+      },
+      "description": {
+        "fa": "شناخت شیوه‌های پرسشگری، استدلال و استفاده از شواهد در رشته‌های مختلف.",
+        "en": "Understanding how fields ask questions, reason, and use evidence."
+      },
+      "topicIds": [
+        "subject-disciplinary-thinking",
+        "subject-concepts-vocabulary"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "mathematics-learning",
+      "title": {
+        "fa": "یادگیری ریاضی",
+        "en": "Learning Mathematics"
+      },
+      "description": {
+        "fa": "فهم مفاهیم، بازنمایی‌ها، استدلال و حل مسئله ریاضی.",
+        "en": "Developing concepts, representations, reasoning, and mathematical problem solving."
+      },
+      "topicIds": [
+        "subject-mathematical-reasoning"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "physics-learning",
+      "title": {
+        "fa": "یادگیری فیزیک",
+        "en": "Learning Physics"
+      },
+      "description": {
+        "fa": "ساخت مدل‌های فیزیکی و پیوند محاسبه با پدیده.",
+        "en": "Building physical models and connecting calculation with phenomena."
+      },
+      "topicIds": [
+        "subject-physics-models"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "chemistry-learning",
+      "title": {
+        "fa": "یادگیری شیمی",
+        "en": "Learning Chemistry"
+      },
+      "description": {
+        "fa": "پیوند مشاهده، ذره، نماد، فرمول و معادله شیمیایی.",
+        "en": "Connecting observations, particles, symbols, formulas, and equations."
+      },
+      "topicIds": [
+        "subject-chemistry-representations"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "biology-learning",
+      "title": {
+        "fa": "یادگیری زیست‌شناسی",
+        "en": "Learning Biology"
+      },
+      "description": {
+        "fa": "فهم ساختارها، فرایندها و سامانه‌های زنده.",
+        "en": "Understanding structures, processes, and living systems."
+      },
+      "topicIds": [
+        "subject-biology-systems"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "scientific-inquiry",
+      "title": {
+        "fa": "پژوهش و آزمایش علمی",
+        "en": "Scientific Inquiry and Laboratory Work"
+      },
+      "description": {
+        "fa": "طراحی پرسش، بررسی داده، آزمایش و ارزیابی نتیجه.",
+        "en": "Questioning, investigating, analysing data, and evaluating conclusions."
+      },
+      "topicIds": [
+        "subject-scientific-inquiry",
+        "subject-data-graphs"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "humanities-social-science",
+      "title": {
+        "fa": "علوم انسانی و اجتماعی",
+        "en": "Humanities and Social Sciences"
+      },
+      "description": {
+        "fa": "تحلیل منابع، زمینه تاریخی، استدلال و داده‌های اجتماعی.",
+        "en": "Analysing sources, historical context, arguments, and social data."
+      },
+      "topicIds": [
+        "subject-historical-thinking"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "geography-learning",
+      "title": {
+        "fa": "یادگیری جغرافیا",
+        "en": "Learning Geography"
+      },
+      "description": {
+        "fa": "خواندن نقشه، تحلیل الگوهای فضایی و مقیاس.",
+        "en": "Reading maps and analysing spatial patterns and scale."
+      },
+      "topicIds": [
+        "subject-geographical-reasoning"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "language-literature",
+      "title": {
+        "fa": "زبان و ادبیات",
+        "en": "Language and Literature"
+      },
+      "description": {
+        "fa": "تقویت درک متن، تحلیل ادبی، واژگان و تولید زبان.",
+        "en": "Developing comprehension, literary analysis, vocabulary, and language production."
+      },
+      "topicIds": [
+        "subject-language-literature"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "academic-literacy",
+      "title": {
+        "fa": "خواندن و نوشتن علمی",
+        "en": "Academic Reading and Writing"
+      },
+      "description": {
+        "fa": "خواندن انتقادی، نگارش استدلالی و استفاده مسئولانه از شواهد.",
+        "en": "Critical reading, argumentative writing, and responsible use of evidence."
+      },
+      "topicIds": [
+        "subject-academic-writing"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "practical-learning",
+      "title": {
+        "fa": "یادگیری مهارتی و عملی",
+        "en": "Practical and Performance Learning"
+      },
+      "description": {
+        "fa": "یادگیری مهارت‌های اجرایی با نمایش، تمرین و بازخورد.",
+        "en": "Learning performance skills through demonstration, practice, and feedback."
+      },
+      "topicIds": [
+        "subject-practical-skills"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "interdisciplinary-transfer",
+      "title": {
+        "fa": "یادگیری میان‌رشته‌ای",
+        "en": "Interdisciplinary Learning and Transfer"
+      },
+      "description": {
+        "fa": "ترکیب دانش چند رشته و انتقال مفهوم به موقعیت تازه.",
+        "en": "Combining knowledge across fields and transferring concepts to new contexts."
+      },
+      "topicIds": [
+        "subject-interdisciplinary-transfer"
+      ],
+      "status": "published"
+    }
+  ],
+  "topics": [
+    {
+      "id": "subject-disciplinary-thinking",
+      "branchId": "disciplinary-thinking",
+      "title": {
+        "fa": "تفکر و سواد رشته‌ای",
+        "en": "Disciplinary Thinking and Literacy"
+      },
+      "description": {
+        "fa": "شناخت روش‌های خاص هر رشته برای پرسیدن، استدلال و اعتبارسنجی دانش.",
+        "en": "Understanding how disciplines ask questions, reason, and validate knowledge."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "هر رشته علاوه بر محتوای خود، روش ویژه‌ای برای تولید و ارزیابی دانش دارد.",
+        "en": "Every discipline has characteristic ways of producing and evaluating knowledge."
+      },
+      "content": {
+        "fa": [
+          "سواد رشته‌ای یعنی خواندن، نوشتن، گفت‌وگو و استدلال به شیوه‌ای که با یک حوزه دانشی هماهنگ است.",
+          "پرسش ریاضی درباره اثبات با پرسش تاریخ درباره اعتبار منبع یکسان نیست.",
+          "در علوم، توضیح باید با مشاهده، داده و مدل سازگار باشد و امکان بررسی داشته باشد.",
+          "در علوم انسانی، زمینه، تفسیر و کیفیت شواهد در ساختن استدلال نقش دارند.",
+          "واژگان تخصصی گاهی معنایی دقیق‌تر از کاربرد روزمره دارند.",
+          "برای فهم متن تخصصی، نوع متن و هدف نویسنده را تشخیص بده.",
+          "بررسی کن نویسنده چه چیزی را شاهد می‌گیرد و چه نتیجه‌ای از آن می‌سازد.",
+          "خواندن چند متن از یک رشته به شناخت ساختار استدلال آن حوزه کمک می‌کند.",
+          "مقایسه رشته‌ها نشان می‌دهد کدام روش‌ها مشترک و کدام ویژه یک حوزه‌اند.",
+          "فهم عمیق یعنی بتوانی مفهوم را توضیح دهی و دلیل اعتبار استدلال را نیز بیان کنی."
+        ],
+        "en": [
+          "Disciplinary literacy means reading, writing, discussing, and reasoning in ways that fit a field of knowledge.",
+          "A mathematical question about proof differs from a historical question about source credibility.",
+          "In science, explanations should fit observations, data, and models and remain open to examination.",
+          "In the humanities, context, interpretation, and evidence quality shape an argument.",
+          "Specialist vocabulary may be more precise than everyday usage.",
+          "To understand a disciplinary text, identify its genre and the author's purpose.",
+          "Notice what the writer treats as evidence and what conclusion is built from it.",
+          "Reading several texts from one field reveals common structures of reasoning.",
+          "Comparing fields shows which practices are shared and which are discipline-specific.",
+          "Deep understanding involves explaining a concept and why the supporting reasoning is valid."
+        ]
+      },
+      "example": {
+        "fa": "برای پاسخ به پرسشی تاریخی، منبع و زمینه را بررسی می‌کنیم؛ برای اثبات هندسی، تعریف‌ها و زنجیره استدلال لازم است.",
+        "en": "For a historical question, we examine sources and context; a geometric proof requires definitions and a chain of reasoning."
+      },
+      "tips": {
+        "fa": [
+          "هدف تمرین را روشن کن.",
+          "از یک مثال معتبر و متناسب با درس استفاده کن.",
+          "در پایان، فهم خود را با خروجی قابل بررسی بسنج."
+        ],
+        "en": [
+          "Define the purpose of the task.",
+          "Use a reliable example suited to the subject.",
+          "Check understanding through an observable output."
+        ]
+      },
+      "sourceIds": [
+        "nrc-how-students-learn-2005",
+        "national-academies-hpl2-2018",
+        "shanahan-shanahan-2008"
+      ]
+    },
+    {
+      "id": "subject-concepts-vocabulary",
+      "branchId": "disciplinary-thinking",
+      "title": {
+        "fa": "مفاهیم و واژگان تخصصی",
+        "en": "Subject Concepts and Academic Vocabulary"
+      },
+      "description": {
+        "fa": "ساختن فهم دقیق از مفاهیم و واژه‌های کلیدی هر درس.",
+        "en": "Building precise understanding of concepts and key terms in each subject."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "واژگان زمانی به دانش قابل استفاده تبدیل می‌شوند که معنا و روابط آن‌ها فهمیده شود.",
+        "en": "Vocabulary becomes usable knowledge when meanings and relationships are understood."
+      },
+      "content": {
+        "fa": [
+          "فهرست‌کردن واژه‌ها به‌تنهایی برای فهم یک فصل کافی نیست؛ رابطه میان مفهوم‌ها نیز مهم است.",
+          "برای هر اصطلاح، تعریف، ویژگی اصلی، مثال و نمونه غیرمثال پیدا کن.",
+          "یک واژه ممکن است در زبان روزمره و یک درس معنای متفاوت داشته باشد.",
+          "مفهوم‌های نزدیک را در جدول مقایسه کن و معیار تفاوت را بنویس.",
+          "نقشه مفهومی باید رابطه‌ها را با عبارت‌های دقیق توضیح دهد.",
+          "مثال و غیرمثال مرز مفهوم و بدفهمی‌های رایج را روشن می‌کند.",
+          "تعریف را با زبان خود بازنویسی کن، اما ویژگی ضروری را حذف نکن.",
+          "در درس‌های نمادمحور، نماد را به نام و معنای آن وصل کن.",
+          "اصطلاح ناآشنا را در بافت جمله و فصل بررسی کن.",
+          "استفاده درست از واژه در توضیح یا مسئله نشانه فهم بهتر از حفظ طوطی‌وار است."
+        ],
+        "en": [
+          "Listing terms alone is not enough to understand a chapter; relationships among concepts also matter.",
+          "For each term, identify a definition, essential feature, example, and non-example.",
+          "A word may have a different meaning in everyday language and in a school subject.",
+          "Compare related concepts in a table and state the criterion that separates them.",
+          "A concept map should explain relationships with precise linking phrases.",
+          "Examples and non-examples clarify boundaries and common misconceptions.",
+          "Restate a definition in your own words without removing essential features.",
+          "In symbol-heavy subjects, connect each symbol to its name and meaning.",
+          "Examine an unfamiliar term in the context of its sentence and chapter.",
+          "Using a term correctly in an explanation or problem is stronger evidence than reciting it."
+        ]
+      },
+      "example": {
+        "fa": "برای یادگیری «شتاب»، تعریف را با تغییر سرعت در زمان، نمودار سرعت-زمان و یکای آن مرتبط کن.",
+        "en": "To learn “acceleration,” connect its definition to change in velocity over time, a velocity–time graph, and its unit."
+      },
+      "tips": {
+        "fa": [
+          "هدف تمرین را روشن کن.",
+          "از یک مثال معتبر و متناسب با درس استفاده کن.",
+          "در پایان، فهم خود را با خروجی قابل بررسی بسنج."
+        ],
+        "en": [
+          "Define the purpose of the task.",
+          "Use a reliable example suited to the subject.",
+          "Check understanding through an observable output."
+        ]
+      },
+      "sourceIds": [
+        "nrc-how-students-learn-2005",
+        "nrc-adding-it-up-2001"
+      ]
+    },
+    {
+      "id": "subject-mathematical-reasoning",
+      "branchId": "mathematics-learning",
+      "title": {
+        "fa": "استدلال و حل مسئله ریاضی",
+        "en": "Mathematical Reasoning and Problem Solving"
+      },
+      "description": {
+        "fa": "پیوند مفاهیم، بازنمایی‌ها، روش‌ها و توجیه پاسخ در ریاضی.",
+        "en": "Connecting concepts, representations, procedures, and justification in mathematics."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "ریاضی فقط اجرای فرمول نیست؛ انتخاب نمایش و توجیه مراحل نیز اهمیت دارد.",
+        "en": "Mathematics is more than applying formulas; choosing representations and justifying steps matter."
+      },
+      "content": {
+        "fa": [
+          "پیش از محاسبه، مسئله را به زبان ساده بازگو و خواسته را مشخص کن.",
+          "نمادها را با معنای کمیت‌ها پیوند بده و متغیرها را تعریف کن.",
+          "یک مفهوم را با شکل، جدول، نمودار، عبارت جبری و توضیح کلامی نمایش بده.",
+          "دلیل هر مرحله را بنویس؛ جابه‌جایی نمادها بدون دلیل ممکن است خطا بسازد.",
+          "تخمین پیش از محاسبه به کنترل بزرگی پاسخ کمک می‌کند.",
+          "برای یک مسئله روش‌های معتبر مختلف را از نظر روشنی و کارایی مقایسه کن.",
+          "مثال حل‌شده را مرحله‌به‌مرحله پیش‌بینی کن، سپس راه‌حل را ببین.",
+          "چند مثال عددی به‌تنهایی یک قانون کلی را ثابت نمی‌کنند.",
+          "پس از حل، پاسخ را در متن مسئله قرار بده و شرط‌ها و یکاها را بررسی کن.",
+          "خطاها را بر اساس مفهوم، محاسبه، علامت، نمایش یا برداشت از پرسش دسته‌بندی کن."
+        ],
+        "en": [
+          "Before calculating, restate the problem simply and identify what is requested.",
+          "Connect symbols to the quantities they represent and define variables.",
+          "Represent a concept with a diagram, table, graph, algebraic expression, and verbal explanation.",
+          "Explain why each step is valid; symbol changes without reasons can hide errors.",
+          "Estimation before calculation helps check the scale of an answer.",
+          "Compare valid methods for clarity and efficiency.",
+          "Predict each next step in a worked example before viewing the solution.",
+          "Several numerical examples do not establish a universal rule.",
+          "After solving, place the answer in context and check conditions and units.",
+          "Classify errors as conceptual, computational, sign, representational, or prompt-reading errors."
+        ]
+      },
+      "example": {
+        "fa": "برای حل مسئله تابع، دامنه و متغیرها را مشخص کن، رابطه را با جدول یا نمودار بررسی و پاسخ جبری را با شرط‌ها کنترل کن.",
+        "en": "For a function problem, identify the domain and variables, examine the relationship with a table or graph, and check the algebraic answer against the conditions."
+      },
+      "tips": {
+        "fa": [
+          "هدف تمرین را روشن کن.",
+          "از یک مثال معتبر و متناسب با درس استفاده کن.",
+          "در پایان، فهم خود را با خروجی قابل بررسی بسنج."
+        ],
+        "en": [
+          "Define the purpose of the task.",
+          "Use a reliable example suited to the subject.",
+          "Check understanding through an observable output."
+        ]
+      },
+      "sourceIds": [
+        "nrc-adding-it-up-2001",
+        "nrc-how-students-learn-2005"
+      ]
+    },
+    {
+      "id": "subject-physics-models",
+      "branchId": "physics-learning",
+      "title": {
+        "fa": "مدل‌سازی و حل مسئله فیزیک",
+        "en": "Physics Modelling and Problem Solving"
+      },
+      "description": {
+        "fa": "پیوند پدیده‌های فیزیکی با کمیت‌ها، نمودارها، معادله‌ها و فرض‌های مدل.",
+        "en": "Connecting physical phenomena with quantities, graphs, equations, and model assumptions."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "در فیزیک، معادله باید یک مدل و شرایط مشخص را بازنمایی کند.",
+        "en": "In physics, an equation should express a model under stated conditions."
+      },
+      "content": {
+        "fa": [
+          "مسئله را ابتدا به شکل یک موقعیت فیزیکی توصیف کن و سپس سراغ رابطه ریاضی برو.",
+          "شکل ساده‌ای رسم کن و جهت‌ها، اجسام و مرز سیستم را مشخص ساز.",
+          "کمیت‌های داده‌شده و خواسته‌شده را با نماد، مقدار و یکا بنویس.",
+          "فرض‌های مدل مانند ناچیزبودن مقاومت هوا را آشکار کن.",
+          "یکاها را در محاسبه حفظ کن تا ناسازگاری ابعادی دیده شود.",
+          "نمودار را با محور، مقیاس، شیب و یکا تفسیر کن.",
+          "در قانون پایستگی، مرز سیستم و انتقال انرژی یا ماده را مشخص کن.",
+          "اگر جواب نامعقول است، فرض‌ها و تبدیل واحدها را بررسی کن.",
+          "تفاوت کمیت برداری و نرده‌ای را در علامت و جهت رعایت کن.",
+          "معنای فیزیکی پاسخ و محدودیت مدل را در پایان توضیح بده."
+        ],
+        "en": [
+          "Describe the physical situation before selecting a mathematical relationship.",
+          "Draw a simple diagram and identify directions, objects, and the system boundary.",
+          "List known and unknown quantities with symbols, values, and units.",
+          "State model assumptions, such as negligible air resistance.",
+          "Keep units in calculations so dimensional inconsistencies can be noticed.",
+          "Interpret a graph through its axes, scale, slope, and units.",
+          "For a conservation law, define the system boundary and transfers of energy or matter.",
+          "If a result is unreasonable, review assumptions and unit conversions.",
+          "Distinguish vector and scalar quantities when assigning signs and directions.",
+          "Explain the physical meaning of the result and the limits of the model."
+        ]
+      },
+      "example": {
+        "fa": "در مسئله حرکت، مسیر را رسم کن، جهت مثبت را تعیین و داده‌ها را به یکاهای سازگار تبدیل کن؛ سپس رابطه متناسب با شرایط را انتخاب کن.",
+        "en": "In a motion problem, sketch the path, choose a positive direction, convert data to consistent units, and select a relationship that fits the conditions."
+      },
+      "tips": {
+        "fa": [
+          "هدف تمرین را روشن کن.",
+          "از یک مثال معتبر و متناسب با درس استفاده کن.",
+          "در پایان، فهم خود را با خروجی قابل بررسی بسنج."
+        ],
+        "en": [
+          "Define the purpose of the task.",
+          "Use a reliable example suited to the subject.",
+          "Check understanding through an observable output."
+        ]
+      },
+      "sourceIds": [
+        "nrc-science-framework-2012",
+        "nrc-how-students-learn-2005"
+      ]
+    },
+    {
+      "id": "subject-chemistry-representations",
+      "branchId": "chemistry-learning",
+      "title": {
+        "fa": "بازنمایی‌های سه‌گانه در شیمی",
+        "en": "Three Levels of Representation in Chemistry"
+      },
+      "description": {
+        "fa": "پیوند پدیده قابل مشاهده، توضیح ذره‌ای و زبان نمادین شیمی.",
+        "en": "Connecting observable phenomena, particle explanations, and chemistry’s symbolic language."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "فهم شیمی زمانی عمیق‌تر می‌شود که مشاهده، مدل ذره‌ای و نماد با هم معنا شوند.",
+        "en": "Chemical understanding deepens when observations, particle models, and symbols are connected."
+      },
+      "content": {
+        "fa": [
+          "یک پدیده شیمیایی را در سطح مشاهده، ذره و نماد بررسی کن.",
+          "تغییر رنگ مشاهده است؛ توضیح علت آن به مدل ذره‌ای و شواهد نیاز دارد.",
+          "فرمول نوع و نسبت اتم‌ها را نشان می‌دهد، نه تصویر واقعی آرایش فضایی مولکول.",
+          "ضرایب معادله نسبت ذره‌ای یا مولی را نشان می‌دهند و زیرنویس بخشی از فرمول است.",
+          "در موازنه، شمار اتم‌های هر عنصر باید در دو سوی معادله برابر باشد.",
+          "مدل ذره‌ای باید با حالت ماده و نوع پیوند یا برهم‌کنش سازگار باشد.",
+          "واکنش‌دهنده، فرآورده و شرایط واکنش را در خواندن معادله جدا کن.",
+          "در مسئله کمی، واحدها و نسبت تبدیل را همراه عدد بنویس.",
+          "از شکل ذره‌ای برای توضیح آنچه در سطح مشاهده رخ داده استفاده کن.",
+          "اگر مدل با مشاهده ناسازگار است، فرض یا برداشت از نمادها را بازبینی کن."
+        ],
+        "en": [
+          "Examine a chemical phenomenon at observable, particle, and symbolic levels.",
+          "A colour change is an observation; explaining its cause requires a particle model and evidence.",
+          "A formula shows atom types and ratios, not a literal picture of molecular geometry.",
+          "Equation coefficients express particle or mole ratios, while subscripts belong to the formula.",
+          "When balancing an equation, each element must have equal atom counts on both sides.",
+          "A particle model should fit the state of matter and relevant bonding or interactions.",
+          "Distinguish reactants, products, and reaction conditions when reading an equation.",
+          "In quantitative problems, write units and conversion relationships with the numbers.",
+          "Use a particle diagram to explain what occurs at the observable level.",
+          "If a model conflicts with an observation, review the assumptions or symbol interpretation."
+        ]
+      },
+      "example": {
+        "fa": "اگر محلولی رسوب تشکیل داد، ظاهر آن را ثبت کن، سپس با یون‌ها و حلالیت توضیح ذره‌ای بساز و معادله را بررسی کن.",
+        "en": "If a solution forms a precipitate, record its appearance, build a particle-level explanation using ions and solubility, and examine the equation."
+      },
+      "tips": {
+        "fa": [
+          "هدف تمرین را روشن کن.",
+          "از یک مثال معتبر و متناسب با درس استفاده کن.",
+          "در پایان، فهم خود را با خروجی قابل بررسی بسنج."
+        ],
+        "en": [
+          "Define the purpose of the task.",
+          "Use a reliable example suited to the subject.",
+          "Check understanding through an observable output."
+        ]
+      },
+      "sourceIds": [
+        "nrc-how-students-learn-2005",
+        "nrc-science-framework-2012"
+      ]
+    },
+    {
+      "id": "subject-biology-systems",
+      "branchId": "biology-learning",
+      "title": {
+        "fa": "یادگیری زیست‌شناسی به‌صورت سامانه‌ای",
+        "en": "Systems Thinking in Biology"
+      },
+      "description": {
+        "fa": "فهم رابطه ساختار، کارکرد، تنظیم و مقیاس در سامانه‌های زنده.",
+        "en": "Understanding structure, function, regulation, and scale in living systems."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "زیست‌شناسی با پیوند اجزا و فرایندها فهمیده می‌شود، نه با فهرست اصطلاحات جداگانه.",
+        "en": "Biology is understood through relationships among components and processes, not isolated vocabulary lists."
+      },
+      "content": {
+        "fa": [
+          "پیش از توضیح فرایند، سطح سازمان‌یابی مانند سلول، بافت یا اندام را مشخص کن.",
+          "ساختار و کارکرد را مرتبط کن، اما شباهت ظاهری را دلیل یکسانی عملکرد ندان.",
+          "نمودار فرایند باید ترتیب، جهت و شرایط را با پیکان‌های معنادار نشان دهد.",
+          "در چرخه‌ها، نقطه آغاز را روشن کن تا پیوستگی فرایند گم نشود.",
+          "برای مقایسه ساختارها معیارهایی مانند محل، نقش، ورودی، خروجی و انرژی انتخاب کن.",
+          "در سامانه‌های تنظیمی، بازخورد مثبت و منفی را از نظر اثر بر تغییر اولیه جدا کن.",
+          "توضیح سطح سلولی را بدون بیان سازوکار به کل جاندار تعمیم نده.",
+          "تصویر میکروسکوپی را با توجه به بزرگ‌نمایی، مقیاس و روش آماده‌سازی بخوان.",
+          "در آزمایش زیستی، متغیر و شرایط کنترل را ثبت و مشاهده را از تفسیر جدا کن.",
+          "پاسخ کامل باید اجزا، ارتباط‌ها، توالی و نقش کلی فرایند را نشان دهد."
+        ],
+        "en": [
+          "Before explaining a process, identify its level of organisation, such as cell, tissue, or organ.",
+          "Connect structure with function, but do not treat visual similarity as proof of identical function.",
+          "A process diagram should use arrows to show meaningful order, direction, and conditions.",
+          "In cycles, state the chosen starting point so continuity remains clear.",
+          "Compare structures using criteria such as location, role, inputs, outputs, and energy needs.",
+          "In regulatory systems, distinguish positive and negative feedback by their effects on the initial change.",
+          "Do not extend a cellular explanation to the whole organism without describing the mechanism.",
+          "Interpret microscope images using magnification, scale, and preparation method.",
+          "In a biological investigation, record variables and controls and separate observation from interpretation.",
+          "A complete answer identifies components, relationships, sequence, and the overall role of the process."
+        ]
+      },
+      "example": {
+        "fa": "برای انتقال مواد از غشا، نوع ماده، مسیر، جهت حرکت، نقش پروتئین و نیاز به انرژی را در جدولی مقایسه کن.",
+        "en": "For membrane transport, compare the substance, route, direction, protein involvement, and energy requirement in a table."
+      },
+      "tips": {
+        "fa": [
+          "هدف تمرین را روشن کن.",
+          "از یک مثال معتبر و متناسب با درس استفاده کن.",
+          "در پایان، فهم خود را با خروجی قابل بررسی بسنج."
+        ],
+        "en": [
+          "Define the purpose of the task.",
+          "Use a reliable example suited to the subject.",
+          "Check understanding through an observable output."
+        ]
+      },
+      "sourceIds": [
+        "nrc-science-framework-2012",
+        "national-academies-hpl2-2018"
+      ]
+    },
+    {
+      "id": "subject-scientific-inquiry",
+      "branchId": "scientific-inquiry",
+      "title": {
+        "fa": "پرسشگری و طراحی آزمایش علمی",
+        "en": "Scientific Inquiry and Experimental Design"
+      },
+      "description": {
+        "fa": "تبدیل پرسش به بررسی منظم با متغیرها، شواهد و نتیجه قابل ارزیابی.",
+        "en": "Turning a question into a structured investigation with variables, evidence, and an evaluable conclusion."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "آزمایش خوب باید شواهد مرتبط با پرسش تولید کند، نه فقط اجرای مراحل باشد.",
+        "en": "A good investigation must generate evidence relevant to its question, not merely follow steps."
+      },
+      "content": {
+        "fa": [
+          "پرسش علمی باید روشن و قابل بررسی با مشاهده، اندازه‌گیری یا تحلیل باشد.",
+          "فرضیه یک توضیح یا پیش‌بینی آزمون‌پذیر است، نه صرفاً حدس.",
+          "متغیر مستقل عامل تغییر داده‌شده و متغیر وابسته نتیجه اندازه‌گیری‌شده است.",
+          "متغیرهای کنترل‌شده تا حد امکان ثابت می‌مانند تا مقایسه معتبرتر شود.",
+          "شرط مقایسه کمک می‌کند نتیجه را نسبت به وضعیت دیگری تفسیر کنیم.",
+          "روش اندازه‌گیری باید ابزار، یکا و شیوه ثبت را مشخص کند.",
+          "تکرار اندازه‌گیری تغییرپذیری را نشان می‌دهد، اما خطای نظام‌مند را حذف نمی‌کند.",
+          "نتیجه نباید فراتر از داده‌ها ادعا کند و باید محدودیت روش را در نظر بگیرد.",
+          "اگر نتیجه با فرضیه سازگار نیست، داده را تغییر نده؛ روش و توضیح‌های جایگزین را بررسی کن.",
+          "گزارش علمی باید روش را روشن توصیف کند تا منطق بررسی دنبال‌کردنی باشد."
+        ],
+        "en": [
+          "A scientific question should be clear and investigable through observation, measurement, or analysis.",
+          "A hypothesis is a testable explanation or prediction, not simply a guess.",
+          "The independent variable is changed; the dependent variable is the measured outcome.",
+          "Controlled variables remain as consistent as possible to improve the comparison.",
+          "A comparison condition helps interpret a result against another situation.",
+          "The measurement method should specify instruments, units, and recording procedures.",
+          "Repeated measurements show variability but do not remove systematic error.",
+          "A conclusion should not claim more than the data support and should consider method limitations.",
+          "If results do not fit the hypothesis, do not alter the data; review the method and alternatives.",
+          "A scientific report should describe the method clearly enough for readers to follow the investigation."
+        ]
+      },
+      "example": {
+        "fa": "برای بررسی اثر نور بر رشد گیاه، نوع نور را تعریف کن و شرایط دیگر را تا حد ممکن ثابت نگه دار؛ رشد را با معیار مشخص ثبت کن.",
+        "en": "To investigate light and plant growth, define the light condition, keep other conditions as consistent as possible, and record growth using a clear measure."
+      },
+      "tips": {
+        "fa": [
+          "هدف تمرین را روشن کن.",
+          "از یک مثال معتبر و متناسب با درس استفاده کن.",
+          "در پایان، فهم خود را با خروجی قابل بررسی بسنج."
+        ],
+        "en": [
+          "Define the purpose of the task.",
+          "Use a reliable example suited to the subject.",
+          "Check understanding through an observable output."
+        ]
+      },
+      "sourceIds": [
+        "nrc-science-framework-2012",
+        "nrc-taking-science-to-school-2007"
+      ]
+    },
+    {
+      "id": "subject-data-graphs",
+      "branchId": "scientific-inquiry",
+      "title": {
+        "fa": "خواندن داده، جدول و نمودار",
+        "en": "Reading Data, Tables, and Graphs"
+      },
+      "description": {
+        "fa": "تفسیر داده با توجه به متغیر، مقیاس، عدم‌قطعیت و پرسش پژوهش.",
+        "en": "Interpreting data in light of variables, scale, uncertainty, and the research question."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "پیام نمودار به محورها، مقیاس و کیفیت داده وابسته است.",
+        "en": "A graph’s meaning depends on its axes, scale, and data quality."
+      },
+      "content": {
+        "fa": [
+          "عنوان باید مشخص کند داده درباره چه چیزی و در چه شرایطی جمع‌آوری شده است.",
+          "پیش از تفسیر، برچسب محورها، یکا، بازه زمانی و اندازه نمونه را بخوان.",
+          "نمودار خطی اغلب برای نمایش تغییر پیوسته در طول زمان مناسب است.",
+          "نمودار ستونی برای مقایسه دسته‌ها کاربرد دارد و مقیاس آن باید روشن باشد.",
+          "نمودار پراکندگی می‌تواند رابطه را نشان دهد، اما به‌تنهایی علت را ثابت نمی‌کند.",
+          "مقیاس محور ممکن است تفاوت را بزرگ یا کوچک جلوه دهد؛ بازه را بررسی کن.",
+          "میانگین، میانه و دامنه ویژگی‌های متفاوتی از داده را توصیف می‌کنند.",
+          "داده پرت را فوری حذف نکن؛ خطای ثبت یا تنوع واقعی را بررسی کن.",
+          "عدم‌قطعیت اندازه‌گیری را در نتیجه‌گیری لحاظ کن و دقت بیش از ابزار ادعا نکن.",
+          "تفسیر خوب هم الگو را بیان می‌کند و هم محدودیت نتیجه‌گیری را."
+        ],
+        "en": [
+          "A title should identify what was measured and under which conditions.",
+          "Before interpreting, read axis labels, units, time range, and sample size.",
+          "Line graphs are often useful for showing continuous change over time.",
+          "Bar graphs compare categories and should use a clear scale.",
+          "A scatterplot may show a relationship but does not by itself establish causation.",
+          "An axis scale can make differences look larger or smaller; inspect its range.",
+          "Mean, median, and range describe different features of data.",
+          "Do not remove an outlier immediately; investigate recording error or real variation.",
+          "Account for measurement uncertainty and do not claim precision beyond the instrument.",
+          "A strong interpretation states the visible pattern and the limits of the evidence."
+        ]
+      },
+      "example": {
+        "fa": "در نمودار دما بر حسب زمان، واحد محورها را بخوان، بازه‌های افزایش و کاهش را مشخص و معنای شیب را با توجه به متغیرها بررسی کن.",
+        "en": "For a temperature-versus-time graph, read axis units, identify intervals of increase and decrease, and interpret slope only in relation to the variables."
+      },
+      "tips": {
+        "fa": [
+          "هدف تمرین را روشن کن.",
+          "از یک مثال معتبر و متناسب با درس استفاده کن.",
+          "در پایان، فهم خود را با خروجی قابل بررسی بسنج."
+        ],
+        "en": [
+          "Define the purpose of the task.",
+          "Use a reliable example suited to the subject.",
+          "Check understanding through an observable output."
+        ]
+      },
+      "sourceIds": [
+        "nrc-science-framework-2012",
+        "nrc-taking-science-to-school-2007"
+      ]
+    },
+    {
+      "id": "subject-historical-thinking",
+      "branchId": "humanities-social-science",
+      "title": {
+        "fa": "تفکر تاریخی و تحلیل منابع",
+        "en": "Historical Thinking and Source Analysis"
+      },
+      "description": {
+        "fa": "بررسی منبع، زمینه، علت، پیامد و دیدگاه‌های متفاوت در مطالعه تاریخ.",
+        "en": "Examining sources, context, causes, consequences, and perspectives in history."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "تاریخ‌خوانی دقیق فراتر از حفظ تاریخ‌هاست و به تفسیر شواهد نیاز دارد.",
+        "en": "Careful historical learning goes beyond memorising dates and requires interpretation of evidence."
+      },
+      "content": {
+        "fa": [
+          "برای هر رویداد، زمان، مکان، بازیگران و زمینه اجتماعی و سیاسی را مشخص کن.",
+          "منبع اولیه در دوره مورد مطالعه تولید شده؛ منبع ثانویه آن دوره یا شواهدش را بعداً تحلیل می‌کند.",
+          "اعتبار منبع را با نویسنده، مخاطب، هدف، زمان تولید و محدودیت‌ها بسنج.",
+          "دیدگاه نویسنده را شناسایی کن، اما وجود دیدگاه به‌تنهایی منبع را بی‌اعتبار نمی‌کند.",
+          "منابع مختلف ممکن است بر جنبه‌های متفاوتی تأکید کنند؛ اختلاف را در بافت بررسی کن.",
+          "علت کوتاه‌مدت و بلندمدت را جدا کن و از توضیح تک‌علتی رویداد پیچیده بپرهیز.",
+          "هم‌زمانی دو رویداد لزوماً رابطه علّی آن‌ها را ثابت نمی‌کند.",
+          "استدلال تاریخی به ادعا، شاهد و توضیح ارتباط شاهد با ادعا نیاز دارد.",
+          "خط زمانی ترتیب رخدادها را نشان می‌دهد، اما جای تحلیل تغییر و تداوم را نمی‌گیرد.",
+          "پاسخ سنجیده محدودیت شواهد و عدم‌قطعیت را می‌پذیرد."
+        ],
+        "en": [
+          "For each event, identify its time, place, actors, and social and political context.",
+          "A primary source was produced during the period studied; a secondary source later analyses the period or evidence.",
+          "Assess a source through its author, audience, purpose, production date, and limitations.",
+          "Identify an author's perspective, but do not treat perspective alone as proof of unreliability.",
+          "Sources may emphasise different aspects; examine their differences in context.",
+          "Distinguish short-term and long-term causes and avoid single-cause explanations of complex events.",
+          "Two events occurring together does not automatically establish a causal relationship.",
+          "A historical argument requires a claim, evidence, and an explanation linking them.",
+          "A timeline shows sequence but does not replace analysis of change and continuity.",
+          "A thoughtful response acknowledges limits in evidence and uncertainty."
+        ]
+      },
+      "example": {
+        "fa": "برای بررسی یک اصلاح اجتماعی، متن قانون، روزنامه همان دوره و پژوهش تاریخی جدید را مقایسه کن و محدودیت هر منبع را توضیح بده.",
+        "en": "To study a social reform, compare the law, a newspaper from the period, and a modern historical study, explaining each source’s limitations."
+      },
+      "tips": {
+        "fa": [
+          "هدف تمرین را روشن کن.",
+          "از یک مثال معتبر و متناسب با درس استفاده کن.",
+          "در پایان، فهم خود را با خروجی قابل بررسی بسنج."
+        ],
+        "en": [
+          "Define the purpose of the task.",
+          "Use a reliable example suited to the subject.",
+          "Check understanding through an observable output."
+        ]
+      },
+      "sourceIds": [
+        "nrc-how-students-learn-2005",
+        "shanahan-shanahan-2008"
+      ]
+    },
+    {
+      "id": "subject-geographical-reasoning",
+      "branchId": "geography-learning",
+      "title": {
+        "fa": "استدلال جغرافیایی و نقشه‌خوانی",
+        "en": "Geographical Reasoning and Map Literacy"
+      },
+      "description": {
+        "fa": "تحلیل مکان، مقیاس، الگوی فضایی و رابطه انسان و محیط.",
+        "en": "Analysing place, scale, spatial patterns, and human–environment relationships."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "جغرافیا به فهم چرایی الگوهای مکانی می‌پردازد، نه فقط حفظ نام مکان‌ها.",
+        "en": "Geography examines why spatial patterns occur, not merely the names of places."
+      },
+      "content": {
+        "fa": [
+          "مکان ویژگی یک ناحیه را نشان می‌دهد و مقیاس سطح تحلیل پدیده را مشخص می‌کند.",
+          "نقشه بازنمایی گزینشی جهان است و همه جزئیات را نمایش نمی‌دهد.",
+          "پیش از تحلیل، علائم راهنما، جهت، مقیاس و نوع نقشه را بررسی کن.",
+          "پروژکشن نقشه می‌تواند شکل، مساحت یا فاصله را تغییر دهد.",
+          "الگوی فضایی را توصیف کن و سپس درباره عوامل شکل‌گیری آن پرسش بساز.",
+          "نقشه را با داده زمانی ترکیب کن تا تغییرات مکانی دیده شوند.",
+          "رابطه انسان و محیط دوطرفه است؛ هر دو بر یکدیگر اثر می‌گذارند.",
+          "همبستگی مکانی را با علت قطعی اشتباه نگیر و عوامل جایگزین را بررسی کن.",
+          "در داده مکانی، منبع، تاریخ گردآوری و واحد منطقه‌بندی اهمیت دارند.",
+          "توضیح جغرافیایی باید الگو را به فرایندهایی در مقیاس مناسب پیوند دهد."
+        ],
+        "en": [
+          "Place describes an area's location and characteristics; scale identifies the level of analysis.",
+          "A map is a selective representation of the world and cannot display every detail.",
+          "Check the legend, orientation, scale, and map type before analysing it.",
+          "A map projection can alter shape, area, or distance.",
+          "Describe a spatial pattern and then ask what factors might explain it.",
+          "Combine maps with time data to identify spatial change.",
+          "Human–environment relationships work both ways; people and environments influence one another.",
+          "Do not confuse spatial association with definite causation; consider alternatives.",
+          "For spatial data, the source, collection date, and geographic unit matter.",
+          "A geographical explanation connects a pattern with processes operating at an appropriate scale."
+        ]
+      },
+      "example": {
+        "fa": "برای بررسی پراکندگی بارش، راهنمای رنگ و بازه زمانی را بخوان، الگو را توصیف و عوامل اقلیمی را با داده‌های دیگر مقایسه کن.",
+        "en": "To study rainfall distribution, read the legend and time period, describe the pattern, and compare climate factors with other data."
+      },
+      "tips": {
+        "fa": [
+          "هدف تمرین را روشن کن.",
+          "از یک مثال معتبر و متناسب با درس استفاده کن.",
+          "در پایان، فهم خود را با خروجی قابل بررسی بسنج."
+        ],
+        "en": [
+          "Define the purpose of the task.",
+          "Use a reliable example suited to the subject.",
+          "Check understanding through an observable output."
+        ]
+      },
+      "sourceIds": [
+        "nrc-how-students-learn-2005",
+        "national-academies-hpl2-2018"
+      ]
+    },
+    {
+      "id": "subject-language-literature",
+      "branchId": "language-literature",
+      "title": {
+        "fa": "یادگیری زبان و تحلیل ادبی",
+        "en": "Language Learning and Literary Analysis"
+      },
+      "description": {
+        "fa": "ترکیب درک معنا، واژگان، دستور، ارتباط و تفسیر متن ادبی.",
+        "en": "Combining comprehension, vocabulary, grammar, communication, and literary interpretation."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "یادگیری زبان از استفاده معنادار و بازخورد بهره می‌برد؛ تحلیل ادبی به شواهد متنی تکیه دارد.",
+        "en": "Language learning benefits from meaningful use and feedback; literary analysis relies on textual evidence."
+      },
+      "content": {
+        "fa": [
+          "واژگان را در جمله و ترکیب‌های رایج یاد بگیر تا کاربرد طبیعی آن‌ها روشن شود.",
+          "شنیدن و خواندن را با هدف مشخص مانند یافتن ایده اصلی انجام بده.",
+          "پس از دریافت متن، معنا را با زبان خود بازگو و بخش‌های نامطمئن را بازبینی کن.",
+          "دستور زبان را در مثال واقعی ببین و اثر تغییر ساختار بر معنا را بررسی کن.",
+          "تمرین گفتار باید فرصت تولید زبان، دریافت بازخورد و تلاش دوباره فراهم کند.",
+          "در تحلیل ادبی، ادعا را به زبان، تصویرسازی، زاویه دید یا ساختار متن پیوند بده.",
+          "نقل‌قول کوتاه و دقیق انتخاب کن و نقش آن را در پشتیبانی از برداشت خود توضیح بده.",
+          "تفسیر قابل دفاع باید با متن سازگار باشد و شواهد مخالف مهم را نادیده نگیرد.",
+          "ترجمه واژه‌به‌واژه همیشه معنا و لحن را منتقل نمی‌کند؛ بافت را بررسی کن.",
+          "پیشرفت زبان را با توانایی فهم و ارتباط در موقعیت‌های متنوع بسنج."
+        ],
+        "en": [
+          "Learn vocabulary in sentences and common collocations to understand natural usage.",
+          "Listen and read with a clear purpose, such as identifying the main idea.",
+          "After reading or listening, restate meaning in your own words and revisit uncertain parts.",
+          "Study grammar in authentic examples and notice how structure changes meaning.",
+          "Speaking practice should provide opportunities to produce language, receive feedback, and try again.",
+          "In literary analysis, connect a claim to language, imagery, point of view, or structure.",
+          "Choose concise quotations and explain how they support your interpretation.",
+          "A defensible interpretation should fit the text and address important counter-evidence.",
+          "Word-for-word translation may fail to carry meaning and tone; examine context.",
+          "Measure language progress through understanding and communication across situations."
+        ]
+      },
+      "example": {
+        "fa": "برای تحلیل شعر، برداشت کلی را بنویس و با دو شاهد متنی نشان بده تصویرسازی یا لحن چگونه آن برداشت را پشتیبانی می‌کند.",
+        "en": "To analyse a poem, write an overall interpretation and use two textual details to show how imagery or tone supports it."
+      },
+      "tips": {
+        "fa": [
+          "هدف تمرین را روشن کن.",
+          "از یک مثال معتبر و متناسب با درس استفاده کن.",
+          "در پایان، فهم خود را با خروجی قابل بررسی بسنج."
+        ],
+        "en": [
+          "Define the purpose of the task.",
+          "Use a reliable example suited to the subject.",
+          "Check understanding through an observable output."
+        ]
+      },
+      "sourceIds": [
+        "national-academies-hpl2-2018",
+        "shanahan-shanahan-2008"
+      ]
+    },
+    {
+      "id": "subject-academic-writing",
+      "branchId": "academic-literacy",
+      "title": {
+        "fa": "خواندن انتقادی و نوشتن علمی",
+        "en": "Critical Reading and Academic Writing"
+      },
+      "description": {
+        "fa": "ساخت متن منسجم با ادعا، شواهد، استدلال و ارجاع مسئولانه.",
+        "en": "Constructing coherent texts with claims, evidence, reasoning, and responsible attribution."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "نوشتن علمی فقط انتقال اطلاعات نیست؛ سازمان‌دهی استدلال و نشان‌دادن پشتوانه ادعاهاست.",
+        "en": "Academic writing is not just conveying information; it organises reasoning and shows support for claims."
+      },
+      "content": {
+        "fa": [
+          "پیش از نوشتن، پرسش، مخاطب و نوع متن را مشخص کن.",
+          "برای هر بند یک نقش اصلی تعریف کن و آن را با شاهد و توضیح پشتیبانی کن.",
+          "منابع را برای پاسخ به پرسش بخوان، نه برای جمع‌آوری نقل‌قول‌های نامرتبط.",
+          "میان نقل مستقیم، بازنویسی و خلاصه تفاوت بگذار و منبع ایده را ذکر کن.",
+          "ادعا باید دقیق باشد تا بتوان آن را با شواهد ارزیابی کرد.",
+          "توضیح بده چرا داده یا نقل‌قول از ادعا پشتیبانی می‌کند.",
+          "واژه‌های پیونددهنده باید رابطه واقعی مانند علت، تضاد یا نتیجه را نشان دهند.",
+          "پیش‌نویس را از نظر ساختار، دقت مفهوم، شواهد و ارجاع جداگانه بازبینی کن.",
+          "از تعمیم گسترده‌تر از شواهد و ادعای بی‌منبع پرهیز کن.",
+          "بازنویسی مؤثر ممکن است ترتیب ایده‌ها را عوض کند، نه فقط چند واژه را."
+        ],
+        "en": [
+          "Before writing, identify the question, audience, and genre.",
+          "Give each paragraph a central role and support it with evidence and explanation.",
+          "Read sources to answer a question rather than to collect unrelated quotations.",
+          "Distinguish quotation, paraphrase, and summary, and acknowledge the source of ideas.",
+          "A claim should be precise enough to evaluate against evidence.",
+          "Explain why a datum or quotation supports the claim.",
+          "Transitions should express real relationships such as cause, contrast, or consequence.",
+          "Review the draft separately for structure, accuracy, evidence, and attribution.",
+          "Avoid generalisations broader than the evidence and unsupported claims.",
+          "Effective revision may change the order of ideas, not merely replace a few words."
+        ]
+      },
+      "example": {
+        "fa": "در پاسخ علمی ابتدا ادعا را بیان کن، داده معتبر را بیاور و سپس توضیح بده چگونه شاهد به نتیجه مربوط است.",
+        "en": "In a scientific response, state the claim, present reliable data, and explain how the evidence supports the conclusion."
+      },
+      "tips": {
+        "fa": [
+          "هدف تمرین را روشن کن.",
+          "از یک مثال معتبر و متناسب با درس استفاده کن.",
+          "در پایان، فهم خود را با خروجی قابل بررسی بسنج."
+        ],
+        "en": [
+          "Define the purpose of the task.",
+          "Use a reliable example suited to the subject.",
+          "Check understanding through an observable output."
+        ]
+      },
+      "sourceIds": [
+        "shanahan-shanahan-2008",
+        "national-academies-hpl2-2018"
+      ]
+    },
+    {
+      "id": "subject-practical-skills",
+      "branchId": "practical-learning",
+      "title": {
+        "fa": "یادگیری مهارت‌های عملی و اجرایی",
+        "en": "Learning Practical and Performance Skills"
+      },
+      "description": {
+        "fa": "یادگیری مهارت با مشاهده، تمرین مرحله‌ای، بازخورد و اجرای مستقل.",
+        "en": "Learning skills through observation, staged practice, feedback, and independent performance."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "مهارت عملی با معیار روشن کیفیت و بازخورد مشخص بهتر ارزیابی می‌شود.",
+        "en": "Practical skill is better assessed with clear quality criteria and specific feedback."
+      },
+      "content": {
+        "fa": [
+          "مهارت عملی را به اجزای قابل مشاهده تقسیم کن تا مراحل جداگانه تمرین شوند.",
+          "نمایش اجرای صحیح به فهم ترتیب و کیفیت عمل کمک می‌کند.",
+          "در آغاز، دقت و ایمنی را بر سرعت مقدم بدان.",
+          "تمرین بخش دشوار مفید است، اما باید دوباره در اجرای کامل ادغام شود.",
+          "معیار روشن مانند دقت، هماهنگی یا کیفیت خروجی انتخاب کن.",
+          "بازخورد باید مرحله قابل اصلاح را مشخص کند، نه فقط خوب یا بد بودن کار را.",
+          "پس از بازخورد، یک تغییر مشخص را در نوبت بعدی تمرین کن.",
+          "ابزار را طبق دستور آموزشی و اصول ایمنی به کار ببر.",
+          "اجرای مستقل در وضعیت کمی متفاوت، انتقال مهارت را می‌سنجد.",
+          "کیفیت اجرا را در چند نوبت و با معیار ثابت ثبت کن."
+        ],
+        "en": [
+          "Break a practical skill into observable components so that steps can be practised separately.",
+          "A clear demonstration helps learners understand sequence and quality.",
+          "Early practice should prioritise accuracy and safety over speed.",
+          "Practising a difficult part can help, but it must be reintegrated into the full performance.",
+          "Choose clear criteria such as accuracy, coordination, or output quality.",
+          "Feedback should identify an adjustable step rather than simply labelling the performance good or bad.",
+          "After feedback, practise one specific change in the next attempt.",
+          "Use equipment according to instructional guidance and safety principles.",
+          "Independent performance under slightly different conditions tests transfer.",
+          "Track performance across several attempts using consistent criteria."
+        ]
+      },
+      "example": {
+        "fa": "برای رسم نمودار، نمونه استاندارد را مشاهده کن، محورها و مقیاس را تمرین و سپس نمودار کامل را از نظر دقت و برچسب بررسی کن.",
+        "en": "To practise graph construction, study a model, practise axes and scale, then assess the full graph for accuracy and labels."
+      },
+      "tips": {
+        "fa": [
+          "هدف تمرین را روشن کن.",
+          "از یک مثال معتبر و متناسب با درس استفاده کن.",
+          "در پایان، فهم خود را با خروجی قابل بررسی بسنج."
+        ],
+        "en": [
+          "Define the purpose of the task.",
+          "Use a reliable example suited to the subject.",
+          "Check understanding through an observable output."
+        ]
+      },
+      "sourceIds": [
+        "nrc-how-students-learn-2005",
+        "national-academies-hpl2-2018"
+      ]
+    },
+    {
+      "id": "subject-interdisciplinary-transfer",
+      "branchId": "interdisciplinary-transfer",
+      "title": {
+        "fa": "یادگیری میان‌رشته‌ای و انتقال دانش",
+        "en": "Interdisciplinary Learning and Transfer"
+      },
+      "description": {
+        "fa": "ترکیب آگاهانه دانش چند رشته برای حل مسئله یا تبیین موضوع پیچیده.",
+        "en": "Purposefully combining knowledge from several fields to solve a problem or explain a complex issue."
+      },
+      "level": "Intermediate",
+      "summary": {
+        "fa": "انتقال دانش زمانی قوی‌تر است که اصل مشترک و تفاوت زمینه‌ها شناخته شود.",
+        "en": "Knowledge transfer is stronger when shared principles and contextual differences are identified."
+      },
+      "content": {
+        "fa": [
+          "پروژه میان‌رشته‌ای باید پرسشی روشن داشته باشد که پاسخ آن به بیش از یک حوزه وابسته است.",
+          "برای هر رشته مشخص کن چه مفهوم یا روشی به پروژه اضافه می‌کند.",
+          "اطلاعات نامرتبط را کنار هم نگذار؛ رابطه سهم رشته‌ها را توضیح بده.",
+          "یک اصل را در دو موقعیت مقایسه کن و شباهت و تفاوت شرایط را بنویس.",
+          "انتقال نزدیک به موقعیت مشابه و انتقال دور به زمینه متفاوت مربوط است.",
+          "پیش از استفاده از مدل در زمینه جدید، فرض‌ها و محدوده اعتبار آن را بررسی کن.",
+          "داده، نمودار، متن و مدل را در یک روایت منسجم به هم پیوند بده.",
+          "در کار گروهی، نقش و مسئولیت هر بخش دانشی را روشن کن.",
+          "ارزیابی پروژه باید محصول و دقت استدلال رشته‌ای را در نظر بگیرد.",
+          "در پایان مشخص کن چه دانشی منتقل شد و چه چیزی نیاز به تغییر داشت."
+        ],
+        "en": [
+          "An interdisciplinary project needs a clear question that depends on more than one field.",
+          "Identify the concept or method each discipline contributes.",
+          "Do not place unrelated information side by side; explain the relationship among contributions.",
+          "Compare a principle across two situations and state similarities and contextual differences.",
+          "Near transfer concerns similar situations; far transfer involves more distant contexts.",
+          "Before applying a model in a new setting, examine its assumptions and limits.",
+          "Connect data, graphs, text, and models into a coherent account.",
+          "In group work, clarify roles and responsibility for each disciplinary contribution.",
+          "Assessment should consider the final product and the accuracy of disciplinary reasoning.",
+          "At the end, identify what transferred and what had to change."
+        ]
+      },
+      "example": {
+        "fa": "در پروژه کیفیت آب، شیمی مواد محلول، زیست‌شناسی پیامدهای اکولوژیک و جغرافیا زمینه حوضه آبریز را بررسی می‌کند.",
+        "en": "In a water-quality project, chemistry examines dissolved substances, biology considers ecological effects, and geography studies the watershed context."
+      },
+      "tips": {
+        "fa": [
+          "هدف تمرین را روشن کن.",
+          "از یک مثال معتبر و متناسب با درس استفاده کن.",
+          "در پایان، فهم خود را با خروجی قابل بررسی بسنج."
+        ],
+        "en": [
+          "Define the purpose of the task.",
+          "Use a reliable example suited to the subject.",
+          "Check understanding through an observable output."
+        ]
+      },
+      "sourceIds": [
+        "national-academies-hpl2-2018",
+        "nrc-how-students-learn-2005"
+      ]
+    }
+  ],
+  "visuals": [
+    {
+      "id": "subject-learning-map",
+      "title": {
+        "fa": "انتخاب روش یادگیری متناسب با هر درس",
+        "en": "Choosing Learning Approaches by Subject"
+      },
+      "alt": {
+        "fa": "اینفوگرافیک چهارمرحله‌ای برای تشخیص نوع درس، انتخاب بازنمایی، تمرین روش تخصصی و بررسی فهم",
+        "en": "A four-step infographic: identify the discipline, choose representations, practise subject methods, and check understanding."
+      },
+      "caption": {
+        "fa": "روش یادگیری باید با نوع دانش و شیوه استدلال هر درس هماهنگ باشد.",
+        "en": "Learning approaches should fit the kind of knowledge and reasoning used in each subject."
+      },
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAwIiBoZWlnaHQ9Ijc2MCIgdmlld0JveD0iMCAwIDEyMDAgNzYwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMDkxMzI2Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMTkyYjRiIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjEyMDAiIGhlaWdodD0iNzYwIiByeD0iMzgiIGZpbGw9InVybCgjYmcpIi8+PHRleHQgeD0iNjAwIiB5PSI3MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iI2ZmZiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXdlaWdodD0iNzAwIj5MRUFSTiBCWSBTVUJKRUNUPC90ZXh0Pjx0ZXh0IHg9IjYwMCIgeT0iMTE2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjYmRjOWUyIiBmb250LXNpemU9IjI3IiBmb250LWZhbWlseT0iQXJpYWwiPtuM2KfYr9qv24zYsduMINmF2KrZhtin2LPYqCDYqNinINmH2LEg2K/YsdizPC90ZXh0PjxyZWN0IHg9IjcwIiB5PSIxNzAiIHdpZHRoPSI1MDAiIGhlaWdodD0iMTkwIiByeD0iMjUiIGZpbGw9IiMxNDIzM2QiIHN0cm9rZT0iIzZjOGNmZiIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iMTI1IiBjeT0iMjI1IiByPSIyOSIgZmlsbD0iIzZjOGNmZiIvPjx0ZXh0IHg9IjEyNSIgeT0iMjM1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjI4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxMDFlIj4xPC90ZXh0Pjx0ZXh0IHg9IjE3NSIgeT0iMjI3IiBmaWxsPSIjZmZmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIj5JZGVudGlmeSB0aGUgZGlzY2lwbGluZTwvdGV4dD48dGV4dCB4PSIxNzUiIHk9IjI4MiIgZmlsbD0iI2NiZDdlZiIgZm9udC1zaXplPSIyMiI+2YbZiNi5INiv2LHYsyDYsdinINio2LTZhtin2LM8L3RleHQ+PHJlY3QgeD0iNjI1IiB5PSIxNzAiIHdpZHRoPSI1MDAiIGhlaWdodD0iMTkwIiByeD0iMjUiIGZpbGw9IiMxNDIzM2QiIHN0cm9rZT0iI2E0NzdmZiIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNjgwIiBjeT0iMjI1IiByPSIyOSIgZmlsbD0iI2E0NzdmZiIvPjx0ZXh0IHg9IjY4MCIgeT0iMjM1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjI4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxMDFlIj4yPC90ZXh0Pjx0ZXh0IHg9IjczMCIgeT0iMjI3IiBmaWxsPSIjZmZmIiBmb250LXNpemU9IjI2IiBmb250LXdlaWdodD0iNzAwIj5DaG9vc2UgcmVwcmVzZW50YXRpb25zPC90ZXh0Pjx0ZXh0IHg9IjczMCIgeT0iMjgyIiBmaWxsPSIjY2JkN2VmIiBmb250LXNpemU9IjIyIj7YqNin2LLZhtmF2KfbjNuMINmF2YbYp9iz2Kgg2LHYpyDYp9mG2KrYrtin2Kgg2qnZhjwvdGV4dD48cmVjdCB4PSI3MCIgeT0iNDE1IiB3aWR0aD0iNTAwIiBoZWlnaHQ9IjE5MCIgcng9IjI1IiBmaWxsPSIjMTQyMzNkIiBzdHJva2U9IiMzNWM2YzkiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjEyNSIgY3k9IjQ3MCIgcj0iMjkiIGZpbGw9IiMzNWM2YzkiLz48dGV4dCB4PSIxMjUiIHk9IjQ4MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyOCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTAxZSI+MzwvdGV4dD48dGV4dCB4PSIxNzUiIHk9IjQ3MiIgZmlsbD0iI2ZmZiIgZm9udC1zaXplPSIyNiIgZm9udC13ZWlnaHQ9IjcwMCI+UHJhY3Rpc2Ugc3ViamVjdCBtZXRob2RzPC90ZXh0Pjx0ZXh0IHg9IjE3NSIgeT0iNTI3IiBmaWxsPSIjY2JkN2VmIiBmb250LXNpemU9IjIyIj7YsdmI2LQg2KrYrti12LXbjCDYsdinINiq2YXYsduM2YYg2qnZhjwvdGV4dD48cmVjdCB4PSI2MjUiIHk9IjQxNSIgd2lkdGg9IjUwMCIgaGVpZ2h0PSIxOTAiIHJ4PSIyNSIgZmlsbD0iIzE0MjMzZCIgc3Ryb2tlPSIjZThhZDU1IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI2ODAiIGN5PSI0NzAiIHI9IjI5IiBmaWxsPSIjZThhZDU1Ii8+PHRleHQgeD0iNjgwIiB5PSI0ODAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzEwMWUiPjQ8L3RleHQ+PHRleHQgeD0iNzMwIiB5PSI0NzIiIGZpbGw9IiNmZmYiIGZvbnQtc2l6ZT0iMjYiIGZvbnQtd2VpZ2h0PSI3MDAiPkNoZWNrIHlvdXIgdW5kZXJzdGFuZGluZzwvdGV4dD48dGV4dCB4PSI3MzAiIHk9IjUyNyIgZmlsbD0iI2NiZDdlZiIgZm9udC1zaXplPSIyMiI+2YHZh9mFINiu2YjYryDYsdinINio2LHYsdiz24wg2qnZhjwvdGV4dD48dGV4dCB4PSI2MDAiIHk9IjcxNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzk3YTljOCIgZm9udC1zaXplPSIxOCIgZm9udC1mYW1pbHk9IkFyaWFsIj5TdHVkeU1hdGUgMi4wPC90ZXh0Pjwvc3ZnPg=="
+    }
+  ],
+  "references": [
+    {
+      "id": "nrc-how-students-learn-2005",
+      "authors": "National Research Council",
+      "year": "2005",
+      "title": "How Students Learn: History, Mathematics, and Science in the Classroom",
+      "publication": "National Academies Press",
+      "doi": "10.17226/10126",
+      "url": "https://doi.org/10.17226/10126",
+      "type": "Consensus study report"
+    },
+    {
+      "id": "nrc-adding-it-up-2001",
+      "authors": "National Research Council",
+      "year": "2001",
+      "title": "Adding It Up: Helping Children Learn Mathematics",
+      "publication": "National Academies Press",
+      "doi": "10.17226/9822",
+      "url": "https://doi.org/10.17226/9822",
+      "type": "Consensus study report"
+    },
+    {
+      "id": "nrc-science-framework-2012",
+      "authors": "National Research Council",
+      "year": "2012",
+      "title": "A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas",
+      "publication": "National Academies Press",
+      "doi": "10.17226/13165",
+      "url": "https://doi.org/10.17226/13165",
+      "type": "Consensus study report"
+    },
+    {
+      "id": "national-academies-hpl2-2018",
+      "authors": "National Academies of Sciences, Engineering, and Medicine",
+      "year": "2018",
+      "title": "How People Learn II: Learners, Contexts, and Cultures",
+      "publication": "National Academies Press",
+      "doi": "10.17226/24783",
+      "url": "https://doi.org/10.17226/24783",
+      "type": "Consensus study report"
+    },
+    {
+      "id": "shanahan-shanahan-2008",
+      "authors": "Shanahan, T., & Shanahan, C.",
+      "year": "2008",
+      "title": "Teaching Disciplinary Literacy to Adolescents: Rethinking Content-Area Literacy",
+      "publication": "Harvard Educational Review, 78(1), 40–59",
+      "doi": "10.17763/haer.78.1.v62444321p602101",
+      "url": "https://doi.org/10.17763/haer.78.1.v62444321p602101",
+      "type": "Peer-reviewed journal article"
+    },
+    {
+      "id": "nrc-taking-science-to-school-2007",
+      "authors": "National Research Council",
+      "year": "2007",
+      "title": "Taking Science to School: Learning and Teaching Science in Grades K-8",
+      "publication": "National Academies Press",
+      "doi": "10.17226/11625",
+      "url": "https://doi.org/10.17226/11625",
+      "type": "Consensus study report"
+    }
+  ]
+}
