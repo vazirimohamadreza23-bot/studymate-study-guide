@@ -1,0 +1,1586 @@
+{
+  "schemaVersion": "1.0.0",
+  "packId": "natural-sciences-v1",
+  "categoryId": "natural-sciences",
+  "category": {
+    "title": {
+      "fa": "علوم طبیعی و فیزیکی",
+      "en": "Natural & Physical Sciences"
+    },
+    "description": {
+      "fa": "کاوشی مقدماتی اما دقیق در روش علمی، ماده، نیرو، انرژی، سلول، تکامل و سامانه‌های طبیعی.",
+      "en": "An introductory but rigorous exploration of scientific inquiry, matter, forces, energy, cells, evolution, and natural systems."
+    },
+    "icon": "⚛️"
+  },
+  "editorialStandard": {
+    "contentLanguages": [
+      "fa",
+      "en"
+    ],
+    "unitsPerArticlePerLanguage": 40,
+    "articlePurpose": {
+      "fa": "آشنایی میان‌رشته‌ای و ساختن بنیان مفهومی؛ نه جایگزین آموزش تخصصی.",
+      "en": "Interdisciplinary orientation and conceptual foundations; not a substitute for specialist instruction."
+    },
+    "contentPrinciples": [
+      "evidence-informed",
+      "original-paraphrase",
+      "conceptual-accuracy",
+      "limitations-explicit",
+      "bilingual-equivalence"
+    ]
+  },
+  "articles": [
+    {
+      "id": "scientific-method",
+      "title": {
+        "fa": "روش علمی",
+        "en": "The Scientific Method"
+      },
+      "description": {
+        "fa": "چارچوبی نظام‌مند اما انعطاف‌پذیر برای طرح پرسش، گردآوری شواهد، آزمودن توضیح‌ها و اصلاح دانش.",
+        "en": "A systematic yet flexible framework for asking questions, gathering evidence, testing explanations, and revising knowledge."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "روش علمی مجموعه‌ای از راهبردها برای بررسی پرسش‌های مربوط به جهان طبیعی و ارزیابی توضیح‌ها با شواهد است؛ یک دستورالعمل خشک و یکسان برای همه پژوهش‌ها نیست.",
+          "پژوهش معمولاً با مشاهده، تجربه قبلی، یک مسئله حل‌نشده یا ناسازگاری میان پیش‌بینی و داده آغاز می‌شود.",
+          "پرسش پژوهشی باید به اندازه کافی روشن باشد تا بتوان مشخص کرد چه شواهدی می‌توانند به آن پاسخ دهند.",
+          "پرسش خوب دامنه مشخصی دارد؛ پرسش بسیار گسترده پیش از جمع‌آوری داده باید به چند پرسش کوچک‌تر تقسیم شود.",
+          "پیشینه علمی نشان می‌دهد دیگر پژوهشگران چه یافته‌اند، از چه روش‌هایی استفاده کرده‌اند و کدام بخش‌ها هنوز نامطمئن‌اند.",
+          "فرضیه یک توضیح یا پیش‌بینی آزمون‌پذیر است؛ فرضیه صرفاً حدس دلخواه یا جمله‌ای نیست که هر نتیجه‌ای آن را تأیید کند.",
+          "پیش‌بینی مشخص می‌کند اگر فرضیه درست یا دست‌کم سازگار با داده‌ها باشد، چه الگوی قابل مشاهده‌ای انتظار می‌رود.",
+          "فرضیه باید در معرض امکان شکست قرار گیرد؛ اگر هیچ مشاهده‌ای نتواند آن را تضعیف کند، آزمون علمی آن دشوار است.",
+          "مدل علمی بازنمایی ساده‌شده‌ای از یک سامانه است و می‌تواند مفهومی، ریاضی، فیزیکی یا رایانه‌ای باشد.",
+          "مدل‌ها همه جزئیات جهان واقعی را نگه نمی‌دارند؛ ارزش آن‌ها به توانایی توضیح یا پیش‌بینی جنبه‌های مورد مطالعه وابسته است.",
+          "در طراحی آزمایش، متغیر مستقل عاملی است که پژوهشگر آن را تغییر می‌دهد یا سطح آن را مقایسه می‌کند.",
+          "متغیر وابسته پیامد یا اندازه‌گیری‌ای است که برای بررسی اثر تغییرها ثبت می‌شود.",
+          "متغیر کنترل‌شده عاملی است که در شرایط مقایسه تا حد امکان ثابت نگه داشته می‌شود تا تفسیر نتیجه روشن‌تر باشد.",
+          "گروه کنترل یا وضعیت مقایسه کمک می‌کند اثر مداخله از تغییرهایی که بدون مداخله نیز رخ می‌دهند جدا شود.",
+          "در بسیاری از پژوهش‌های طبیعی امکان دستکاری مستقیم متغیرها وجود ندارد؛ مشاهده نظام‌مند و مقایسه گروه‌ها نیز می‌تواند شواهد ارزشمند فراهم کند.",
+          "تعریف عملیاتی مشخص می‌کند یک مفهوم انتزاعی دقیقاً چگونه مشاهده یا اندازه‌گیری می‌شود.",
+          "برای مثال، «رشد گیاه» می‌تواند با ارتفاع، جرم خشک، تعداد برگ یا شاخص دیگری سنجیده شود؛ انتخاب شاخص بر نتیجه اثر می‌گذارد.",
+          "ابزار اندازه‌گیری باید با پرسش متناسب باشد و دقت، دامنه و محدودیت آن پیش از تفسیر نتیجه شناخته شود.",
+          "تکرار اندازه‌گیری‌ها به تشخیص نوسان تصادفی کمک می‌کند و معمولاً تصویر قابل‌اعتمادتری از یک مشاهده منفرد می‌دهد.",
+          "نمونه‌گیری تعیین می‌کند چه افراد، اشیا یا رویدادهایی وارد مطالعه شوند؛ نمونه نامناسب می‌تواند نتیجه را منحرف کند.",
+          "نمونه تصادفی در صورت اجرای درست، شانس انتخاب را میان اعضای جامعه توزیع می‌کند؛ اما به‌تنهایی همه منابع سوگیری را حذف نمی‌کند.",
+          "اندازه نمونه بر عدم‌قطعیت برآوردها اثر دارد؛ نمونه بزرگ‌تر معمولاً خطای تصادفی را کاهش می‌دهد، ولی طراحی ضعیف را جبران نمی‌کند.",
+          "سوگیری زمانی رخ می‌دهد که روش گردآوری یا تحلیل، نتیجه را به‌طور منظم از واقعیت موردنظر دور کند.",
+          "پژوهشگر باید میان همبستگی و رابطه علّی تفاوت بگذارد؛ دو متغیر ممکن است با هم تغییر کنند، بی‌آنکه یکی علت دیگری باشد.",
+          "متغیر مخدوش‌گر می‌تواند رابطه مشاهده‌شده را توضیح دهد؛ بنابراین پیش از ادعای علیت باید توضیح‌های جایگزین بررسی شوند.",
+          "داده کمی با عدد و اندازه‌گیری بیان می‌شود، درحالی‌که داده کیفی می‌تواند شامل توصیف، مصاحبه، مشاهده و طبقه‌بندی باشد.",
+          "روش تحلیل باید پیش از تفسیر با نوع داده و پرسش پژوهشی سازگار باشد؛ نمودار یا آزمون آماری نامتناسب می‌تواند گمراه‌کننده باشد.",
+          "عدم‌قطعیت بخشی طبیعی از علم است؛ نتیجه علمی معمولاً درجه‌ای از اطمینان دارد، نه قطعیت مطلق.",
+          "نتیجه‌ای که فرضیه را پشتیبانی نمی‌کند لزوماً شکست پژوهش نیست؛ می‌تواند مدل را محدود کند یا پرسش دقیق‌تری بسازد.",
+          "تکرارپذیری یعنی پژوهشگران دیگر بتوانند با روش و داده‌های توصیف‌شده، تحلیل یا نتیجه را دوباره بررسی کنند.",
+          "بازآزمایی مستقل می‌تواند نشان دهد یافته تا چه اندازه به نمونه، محیط یا گروه پژوهشی خاص وابسته بوده است.",
+          "داوری همتا فرایندی برای ارزیابی تخصصی روش، استدلال و گزارش پژوهش پیش از انتشار در برخی مجلات است؛ این فرایند تضمین بی‌خطایی نیست.",
+          "ثبت روش‌ها، داده‌ها و تصمیم‌های تحلیلی به شفافیت کمک می‌کند و امکان بررسی انتخاب‌های پژوهشگر را افزایش می‌دهد.",
+          "اخلاق پژوهش شامل صداقت در گزارش، رعایت ایمنی، احترام به انسان‌ها و حیوانات و جلوگیری از جعل یا دست‌کاری داده است.",
+          "علم در عمل رفت‌وبرگشتی است: مشاهده می‌تواند فرضیه بسازد، آزمایش پرسش تازه ایجاد کند و مدل جدید طراحی مطالعه بعدی را تغییر دهد.",
+          "نظریه علمی چارچوبی گسترده و پشتیبانی‌شده برای توضیح پدیده‌هاست؛ نظریه در علم به معنای حدس بی‌پایه نیست.",
+          "قانون علمی الگویی منظم را توصیف می‌کند؛ قانون و نظریه نقش‌های متفاوت دارند و یکی الزاماً به دیگری تبدیل نمی‌شود.",
+          "اجماع علمی از همگرایی شواهد و ارزیابی انتقادی جامعه تخصصی شکل می‌گیرد و با ظهور داده‌های قوی‌تر قابل بازنگری است.",
+          "گزارش علمی خوب روش، داده، محدودیت‌ها و نتیجه را به‌گونه‌ای ارائه می‌کند که خواننده بتواند مسیر استدلال را دنبال کند.",
+          "برای ارزیابی یک ادعای علمی بپرس: شواهد چیست، روش چگونه بوده، چه توضیح جایگزینی وجود دارد و نتیجه تا چه دامنه‌ای قابل تعمیم است."
+        ],
+        "en": [
+          "The scientific method is a family of strategies for investigating the natural world and evaluating explanations with evidence; it is not one rigid sequence used identically in every study.",
+          "Inquiry often begins with an observation, prior experience, an unresolved problem, or a mismatch between a prediction and the available data.",
+          "A research question should be clear enough to identify what evidence could help answer it.",
+          "A useful question has a defined scope; an overly broad question usually needs to be divided into smaller questions before data collection.",
+          "Background research shows what others have found, which methods they used, and which parts of the problem remain uncertain.",
+          "A hypothesis is a testable explanation or prediction; it is not an arbitrary guess or a statement that accommodates every possible outcome.",
+          "A prediction states what observable pattern should occur if the hypothesis is correct or at least consistent with the evidence.",
+          "A hypothesis should be open to possible failure; if no observation could count against it, scientific testing becomes difficult.",
+          "A scientific model is a simplified representation of a system and may be conceptual, mathematical, physical, or computational.",
+          "Models do not preserve every detail of reality; their value depends on how well they explain or predict the features under study.",
+          "In an experiment, the independent variable is a factor deliberately changed or compared by the researcher.",
+          "The dependent variable is the outcome or measurement recorded to examine the effect of the change.",
+          "A controlled variable is a factor kept as constant as possible across conditions so that the comparison is easier to interpret.",
+          "A control group or comparison condition helps separate the effect of an intervention from changes that might occur without it.",
+          "Direct manipulation is not possible in every natural-science study; systematic observation and group comparisons can also provide valuable evidence.",
+          "An operational definition states exactly how an abstract concept will be observed or measured.",
+          "For example, plant growth could be measured by height, dry mass, leaf number, or another indicator; the choice affects the conclusion.",
+          "Measuring instruments should fit the research question, and their precision, range, and limitations should be known before results are interpreted.",
+          "Repeated measurements help reveal random variation and usually provide a more reliable picture than a single observation.",
+          "Sampling determines which people, objects, or events enter a study; an unsuitable sample can distort the result.",
+          "Proper random sampling distributes selection chances across members of a population, but it does not automatically remove every source of bias.",
+          "Sample size affects uncertainty in estimates; a larger sample often reduces random error but cannot repair a poor design.",
+          "Bias occurs when a method of collection or analysis systematically pushes a result away from the phenomenon being studied.",
+          "Researchers must distinguish correlation from causation: two variables may change together without one causing the other.",
+          "A confounding variable may explain an observed relationship, so alternative explanations must be considered before making causal claims.",
+          "Quantitative data are expressed through numbers and measurements, whereas qualitative data may include descriptions, interviews, observations, and categories.",
+          "Analysis methods must fit the data and research question; an unsuitable graph or statistical test can produce a misleading interpretation.",
+          "Uncertainty is a normal part of science; a scientific conclusion usually has a degree of confidence rather than absolute certainty.",
+          "A result that does not support a hypothesis is not necessarily a failed study; it may constrain a model or generate a more precise question.",
+          "Reproducibility means that other researchers can use the described methods and data to examine the analysis or result again.",
+          "Independent replication can reveal how strongly a finding depends on a particular sample, setting, or research team.",
+          "Peer review is expert evaluation of methods, reasoning, and reporting before publication in some journals; it is not a guarantee of perfection.",
+          "Recording methods, data, and analytical decisions supports transparency and allows readers to examine the researcher’s choices.",
+          "Research ethics includes honest reporting, safety, respect for human and animal participants, and avoidance of fabrication or data manipulation.",
+          "Science is iterative in practice: observations can generate hypotheses, experiments can create new questions, and revised models can reshape later studies.",
+          "A scientific theory is a broad, evidence-supported framework for explaining phenomena; in science, theory does not mean an unsupported guess.",
+          "A scientific law describes a regular pattern; laws and theories play different roles, and one does not simply turn into the other.",
+          "Scientific consensus develops from converging evidence and critical evaluation by a research community, and it can be revised when stronger evidence appears.",
+          "A good scientific report presents methods, data, limitations, and conclusions so that readers can follow the reasoning.",
+          "To evaluate a scientific claim, ask what the evidence is, how the method worked, what alternatives exist, and how far the conclusion can be generalized."
+        ]
+      },
+      "example": {
+        "fa": "برای بررسی اثر نور بر رشد گیاه، پژوهشگر چند گروه گیاه هم‌سن را با مقدار نور متفاوت اما آب، خاک و دمای مشابه نگهداری می‌کند. سپس رشد را با یک شاخص از پیش تعیین‌شده در چند نوبت اندازه می‌گیرد، داده‌ها را مقایسه می‌کند و درباره محدودیت نمونه و اندازه‌گیری توضیح می‌دهد.",
+        "en": "To investigate how light affects plant growth, a researcher keeps similar plants under different light levels while controlling water, soil, and temperature. Growth is measured repeatedly with a predefined indicator, the groups are compared, and sampling and measurement limitations are reported."
+      },
+      "learningObjectives": {
+        "fa": [
+          "یک پرسش پژوهشی محدود و قابل پاسخ با شواهد تدوین کن.",
+          "فرضیه را از پیش‌بینی قابل مشاهده جدا کن.",
+          "متغیرهای مستقل، وابسته و کنترل‌شده را در یک طرح مشخص کن.",
+          "میان داده، تفسیر و ادعای علّی تمایز بگذار.",
+          "محدودیت‌ها و توضیح‌های جایگزین را در گزارش علمی بیان کن."
+        ],
+        "en": [
+          "Formulate a focused research question that can be addressed with evidence.",
+          "Distinguish a hypothesis from an observable prediction.",
+          "Identify independent, dependent, and controlled variables in a design.",
+          "Separate data, interpretation, and causal claims.",
+          "State limitations and alternative explanations in a scientific report."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا روش علمی را نباید یک دستورالعمل خطی و ثابت دانست؟",
+          "چه تفاوتی میان فرضیه و پیش‌بینی وجود دارد؟",
+          "چگونه یک متغیر مخدوش‌گر می‌تواند تفسیر رابطه را تغییر دهد؟",
+          "چرا نتیجه منفی یا ناسازگار می‌تواند از نظر علمی ارزشمند باشد؟"
+        ],
+        "en": [
+          "Why should the scientific method not be treated as one fixed linear recipe?",
+          "How does a hypothesis differ from a prediction?",
+          "How can a confounding variable change the interpretation of a relationship?",
+          "Why can a negative or unexpected result be scientifically valuable?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "چرخه تکرارشونده پژوهش علمی",
+          "en": "The Iterative Cycle of Scientific Inquiry"
+        },
+        "alt": {
+          "fa": "نمودار چرخه‌ای از پرسش، فرضیه، پیش‌بینی، گردآوری شواهد، تحلیل و بازنگری که نشان می‌دهد پژوهش می‌تواند به مراحل قبلی بازگردد.",
+          "en": "A cycle showing questions, hypotheses, predictions, evidence collection, analysis, and revision, emphasizing that inquiry can return to earlier stages."
+        },
+        "caption": {
+          "fa": "روش علمی چرخه‌ای و بازنگری‌پذیر است؛ ترتیب مراحل با پرسش و نوع پژوهش تغییر می‌کند.",
+          "en": "Scientific inquiry is iterative; the order of activities depends on the question and the type of study."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDAwIiBoZWlnaHQ9IjYyMCIgdmlld0JveD0iMCAwIDE0MDAgNjIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUgZGVzYyI+PHRpdGxlIGlkPSJ0aXRsZSI+U0NJRU5USUZJQyBJTlFVSVJZPC90aXRsZT48ZGVzYyBpZD0iZGVzYyI+QW4gZXhwbGFuYXRvcnkgZGlhZ3JhbTsgbGFiZWxzIGFyZSBjb25jZXB0dWFsIGFuZCBub3QgdG8gc2NhbGUuPC9kZXNjPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMwNzE0MjYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxMDJiNDkiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iMTQwMCIgaGVpZ2h0PSI2MjAiIHJ4PSIzNiIgZmlsbD0idXJsKCNiZykiLz48dGV4dCB4PSI4MCIgeT0iMTIwIiBmb250LXNpemU9IjQyIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+U0NJRU5USUZJQyBJTlFVSVJZPC90ZXh0Pjx0ZXh0IHg9IjgwIiB5PSIxNzAiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5TVFVEWU1BVEUgS05PV0xFREdFIEVOQ1lDTE9QRURJQSDigKIgQ0FURUdPUlkgMDE8L3RleHQ+PHJlY3QgeD0iODAiIHk9IjI0NSIgd2lkdGg9IjE5MCIgaGVpZ2h0PSIxNzAiIHJ4PSIyMiIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIxMTUiIGN5PSIyODMiIHI9IjE4IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iMTE1IiB5PSIyOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjE8L3RleHQ+PHRleHQgeD0iMTc1LjAiIHk9IjM0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+UVVFU1RJT048L3RleHQ+PHBhdGggZD0iTTI3NCAzMzAuMCBoMTcgbS04IC04IGw4IDggbC04IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSIyOTQiIHk9IjI0NSIgd2lkdGg9IjE5MCIgaGVpZ2h0PSIxNzAiIHJ4PSIyMiIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjYTc4YmZhIiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIzMjkiIGN5PSIyODMiIHI9IjE4IiBmaWxsPSIjYTc4YmZhIi8+PHRleHQgeD0iMzI5IiB5PSIyOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzg5LjAiIHk9IjM0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+SFlQT1RIRVNJUzwvdGV4dD48cGF0aCBkPSJNNDg4IDMzMC4wIGgxNyBtLTggLTggbDggOCBsLTggOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjUwOCIgeT0iMjQ1IiB3aWR0aD0iMTkwIiBoZWlnaHQ9IjE3MCIgcng9IjIyIiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzNGQzOTkiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjU0MyIgY3k9IjI4MyIgcj0iMTgiIGZpbGw9IiMzNGQzOTkiLz48dGV4dCB4PSI1NDMiIHk9IjI5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI2MDMuMCIgeT0iMzQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5QUkVESUNUSU9OPC90ZXh0PjxwYXRoIGQ9Ik03MDIgMzMwLjAgaDE3IG0tOCAtOCBsOCA4IGwtOCA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzIyIiB5PSIyNDUiIHdpZHRoPSIxOTAiIGhlaWdodD0iMTcwIiByeD0iMjIiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iI2ZiYmYyNCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNzU3IiBjeT0iMjgzIiByPSIxOCIgZmlsbD0iI2ZiYmYyNCIvPjx0ZXh0IHg9Ijc1NyIgeT0iMjkwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij40PC90ZXh0Pjx0ZXh0IHg9IjgxNy4wIiB5PSIzNDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkVWSURFTkNFPC90ZXh0PjxwYXRoIGQ9Ik05MTYgMzMwLjAgaDE3IG0tOCAtOCBsOCA4IGwtOCA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iOTM2IiB5PSIyNDUiIHdpZHRoPSIxOTAiIGhlaWdodD0iMTcwIiByeD0iMjIiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iI2ZiNzE4NSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iOTcxIiBjeT0iMjgzIiByPSIxOCIgZmlsbD0iI2ZiNzE4NSIvPjx0ZXh0IHg9Ijk3MSIgeT0iMjkwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij41PC90ZXh0Pjx0ZXh0IHg9IjEwMzEuMCIgeT0iMzQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5BTkFMWVNJUzwvdGV4dD48cGF0aCBkPSJNMTEzMCAzMzAuMCBoMTcgbS04IC04IGw4IDggbC04IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSIxMTUwIiB5PSIyNDUiIHdpZHRoPSIxOTAiIGhlaWdodD0iMTcwIiByeD0iMjIiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzYwYTVmYSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iMTE4NSIgY3k9IjI4MyIgcj0iMTgiIGZpbGw9IiM2MGE1ZmEiLz48dGV4dCB4PSIxMTg1IiB5PSIyOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjY8L3RleHQ+PHRleHQgeD0iMTI0NS4wIiB5PSIzNDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPlJFVklTSU9OPC90ZXh0Pjx0ZXh0IHg9IjgwIiB5PSI1MjAiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYjljY2UwIj5Db25jZXB0dWFsIGxlYXJuaW5nIG1hcCDigKIgVXNlIHRoZSBhcnRpY2xlIHRleHQgZm9yIHByZWNpc2UgZGVmaW5pdGlvbnMgYW5kIGNvbnRleHQuPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "national-academies-science-practices",
+        "national-academies-decoding-science"
+      ]
+    },
+    {
+      "id": "atoms-elements",
+      "title": {
+        "fa": "اتم‌ها و عنصرها",
+        "en": "Atoms and Elements"
+      },
+      "description": {
+        "fa": "ساختار بنیادی ماده، ذرات زیراتمی، عدد اتمی، ایزوتوپ‌ها و معنای عنصر شیمیایی.",
+        "en": "The basic structure of matter, subatomic particles, atomic number, isotopes, and the meaning of a chemical element."
+      },
+      "level": "Foundational to Intermediate",
+      "content": {
+        "fa": [
+          "اتم کوچک‌ترین واحد یک عنصر است که هویت شیمیایی آن عنصر را حفظ می‌کند؛ اتم خود از ذرات زیراتمی ساخته شده است.",
+          "اتم از هسته‌ای بسیار کوچک و متراکم و ناحیه‌ای پیرامون آن تشکیل می‌شود که احتمال یافتن الکترون‌ها در آن توصیف می‌شود.",
+          "هسته شامل پروتون‌های دارای بار مثبت و نوترون‌های بدون بار الکتریکی است.",
+          "الکترون ذره‌ای با بار منفی است که جرم آن بسیار کمتر از جرم پروتون و نوترون است.",
+          "بیشتر جرم اتم در هسته متمرکز است، درحالی‌که بخش عمده حجم اتم به ناحیه حضور الکترون‌ها مربوط می‌شود.",
+          "عدد اتمی تعداد پروتون‌های هسته است و هویت عنصر را تعیین می‌کند.",
+          "هر اتم خنثی از نظر الکتریکی تعداد الکترون‌هایی برابر با تعداد پروتون‌هایش دارد.",
+          "اگر اتم الکترون از دست بدهد یا بگیرد، به یون تبدیل می‌شود؛ تعداد پروتون‌های آن در فرایند یونش تغییر نمی‌کند.",
+          "عدد جرمی مجموع تعداد پروتون‌ها و نوترون‌های یک ایزوتوپ معین است.",
+          "ایزوتوپ‌های یک عنصر تعداد پروتون یکسان اما تعداد نوترون متفاوت دارند.",
+          "از آنجا که ایزوتوپ‌ها عدد اتمی یکسان دارند، در جدول تناوبی جایگاه یکسانی به آن‌ها تعلق می‌گیرد.",
+          "ویژگی‌های شیمیایی ایزوتوپ‌های یک عنصر معمولاً بسیار شبیه‌اند، زیرا آرایش الکترونی آن‌ها در حالت‌های خنثی مشابه است.",
+          "جرم اتمی درج‌شده در جدول تناوبی معمولاً میانگین وزنی جرم ایزوتوپ‌های طبیعی یک عنصر است، نه جرم یک اتم منفرد.",
+          "فراوانی ایزوتوپی نشان می‌دهد هر ایزوتوپ چه سهمی از نمونه طبیعی عنصر را تشکیل می‌دهد.",
+          "عنصر شیمیایی مجموعه اتم‌هایی است که تعداد پروتون یکسان دارند؛ تغییر تعداد نوترون عنصر را عوض نمی‌کند.",
+          "ترکیب شیمیایی ماده به نوع اتم‌ها و نسبت آن‌ها وابسته است؛ عنصر خالص فقط از یک نوع اتم از نظر عدد اتمی تشکیل می‌شود.",
+          "نماد شیمیایی هر عنصر یک یا دو حرف دارد و حرف نخست آن با حرف بزرگ نوشته می‌شود.",
+          "نمادها گاهی از نام لاتین یا تاریخی عنصر آمده‌اند؛ برای نمونه Fe برای آهن و Na برای سدیم به کار می‌رود.",
+          "جدول تناوبی عناصر را بر پایه عدد اتمی مرتب می‌کند و الگوهای تکرارشونده خواص را آشکار می‌سازد.",
+          "سطرهای جدول تناوبی دوره و ستون‌ها گروه نام دارند؛ عناصر یک گروه معمولاً الگوهای مشابهی در الکترون‌های ظرفیت دارند.",
+          "الکترون‌های ظرفیت در پیوندها و واکنش‌های شیمیایی نقش مهمی دارند، زیرا در برهم‌کنش اتم‌ها مشارکت می‌کنند.",
+          "مدل لایه‌ای برای آموزش مقدماتی مفید است، اما رفتار الکترون‌ها در مدل کوانتومی با مدارهای سیاره‌مانند ساده توصیف نمی‌شود.",
+          "اوربیتال اتمی ناحیه‌ای ریاضی برای توصیف توزیع احتمال یافتن الکترون است، نه مسیر دقیق حرکت آن.",
+          "ترازهای انرژی و زیرلایه‌ها به سازمان‌دهی حالت‌های ممکن الکترون در اتم کمک می‌کنند.",
+          "آرایش الکترونی نشان می‌دهد الکترون‌ها چگونه میان اوربیتال‌ها توزیع شده‌اند و برای توضیح واکنش‌پذیری به کار می‌رود.",
+          "اتم‌ها برای رسیدن به حالت‌های انرژی مناسب‌تر می‌توانند الکترون مبادله کنند یا الکترون‌ها را به اشتراک بگذارند.",
+          "پیوند شیمیایی حاصل برهم‌کنش الکتریکی میان هسته‌ها و الکترون‌هاست و آرایش اتم‌ها را در ماده پایدار می‌کند.",
+          "اتم‌های یک عنصر ممکن است در هسته ناپایدار باشند؛ برخی ایزوتوپ‌ها پرتوزا هستند و با گذشت زمان واپاشی می‌کنند.",
+          "پرتوزایی به هسته مربوط است و با واکنش‌های شیمیایی معمولی که عمدتاً الکترون‌ها را درگیر می‌کنند تفاوت دارد.",
+          "نیمه‌عمر زمانی است که در آن نیمی از هسته‌های پرتوزای یک نمونه، به‌طور متوسط، واپاشی می‌کنند.",
+          "طیف‌سنجی می‌تواند با بررسی تابش یا جذب انرژی، اطلاعاتی درباره عناصر و ساختار اتمی فراهم کند.",
+          "رنگ شعله برخی نمک‌ها از گذارهای انرژی الکترون‌ها ناشی می‌شود و برای شناسایی مقدماتی بعضی یون‌ها کاربرد دارد.",
+          "طیف خطی هر عنصر الگوی ویژه‌ای دارد و به همین دلیل در شناسایی عناصر در آزمایشگاه و اخترشناسی مفید است.",
+          "پیوند میان عدد اتمی، آرایش الکترونی و جایگاه تناوبی به توضیح روندهایی مانند اندازه اتم و انرژی یونش کمک می‌کند.",
+          "اندازه اتم مرز سخت و یگانه‌ای ندارد؛ شعاع اتمی به روش تعریف و نوع پیوند یا محیط اندازه‌گیری وابسته است.",
+          "اتم‌ها در طبیعت معمولاً به شکل مولکول‌ها، بلورها، یون‌ها یا شبکه‌های گسترده حضور دارند، نه همیشه به صورت اتم‌های جدا.",
+          "در واکنش شیمیایی معمول، اتم‌ها بازآرایی می‌شوند؛ هسته‌ها و تعداد هر نوع اتم در یک معادله موازنه‌شده حفظ می‌شوند.",
+          "شناخت اتم‌ها پایه فهم ساختار مواد، واکنش‌ها، فناوری نیمه‌رسانا، پزشکی هسته‌ای و تحلیل نور ستارگان است.",
+          "هنگام خواندن نماد ایزوتوپی، عدد اتمی را با عدد جرمی اشتباه نگیر؛ اولی تعداد پروتون‌ها و دومی مجموع پروتون و نوترون است.",
+          "مدل اتمی ابزار توضیح است؛ هر مدل بخشی از رفتار اتم را روشن می‌کند و باید در محدوده اعتبار خودش استفاده شود."
+        ],
+        "en": [
+          "An atom is the smallest unit of an element that retains that element’s chemical identity; an atom itself consists of subatomic particles.",
+          "An atom contains a very small, dense nucleus and a surrounding region described in terms of the probability of finding electrons.",
+          "The nucleus contains positively charged protons and neutrons, which have no electric charge.",
+          "An electron carries negative electric charge and has far less mass than a proton or neutron.",
+          "Most atomic mass is concentrated in the nucleus, while most of an atom’s volume is associated with the electron region.",
+          "Atomic number is the number of protons in a nucleus and determines the identity of the element.",
+          "A neutral atom has the same number of electrons as protons.",
+          "When an atom loses or gains electrons, it becomes an ion; ion formation does not change the number of protons.",
+          "Mass number is the total number of protons and neutrons in a particular isotope.",
+          "Isotopes of an element have the same number of protons but different numbers of neutrons.",
+          "Because isotopes share an atomic number, they occupy the same position in the periodic table.",
+          "The chemical properties of isotopes of one element are usually very similar because neutral isotopes have similar electron arrangements.",
+          "The atomic weight shown in a periodic table is usually a weighted average of the masses of an element’s naturally occurring isotopes, not the mass of one atom.",
+          "Isotopic abundance describes the fraction of a natural sample made up by each isotope.",
+          "A chemical element is defined by atoms with the same number of protons; changing the neutron number does not change the element.",
+          "The chemical composition of a substance depends on the kinds and proportions of atoms it contains; a pure element contains one atomic-number type.",
+          "An element symbol has one or two letters, with the first letter capitalized.",
+          "Symbols sometimes come from Latin or historical names; for example, Fe represents iron and Na represents sodium.",
+          "The periodic table arranges elements by atomic number and reveals repeating patterns in their properties.",
+          "Rows of the periodic table are periods and columns are groups; elements in a group often share patterns in their valence electrons.",
+          "Valence electrons are important in bonding and chemical reactions because they participate in interactions between atoms.",
+          "The shell model is useful for introductory teaching, but the quantum description does not treat electrons as tiny planets following simple paths.",
+          "An atomic orbital is a mathematical region describing the probability distribution of an electron, not an exact trajectory.",
+          "Energy levels and subshells organize the possible electron states in an atom.",
+          "An electron configuration describes how electrons are distributed among orbitals and helps explain chemical reactivity.",
+          "Atoms can share electrons or transfer them to reach energetically favorable arrangements.",
+          "A chemical bond results from electrical interactions among nuclei and electrons and helps stabilize arrangements of atoms in matter.",
+          "Some atomic nuclei are unstable; certain isotopes are radioactive and decay over time.",
+          "Radioactivity concerns the nucleus and differs from ordinary chemical reactions, which mainly involve electrons.",
+          "Half-life is the time in which, on average, half the radioactive nuclei in a sample decay.",
+          "Spectroscopy can provide information about elements and atomic structure by examining emitted or absorbed energy.",
+          "The flame colors of some salts result from electron energy transitions and can help identify certain ions at an introductory level.",
+          "Each element has a characteristic line spectrum, making spectroscopy useful in laboratories and astronomy.",
+          "The connection among atomic number, electron configuration, and periodic position helps explain trends such as atomic size and ionization energy.",
+          "An atom has no single hard boundary; atomic radius depends on its definition and on the bonding or measurement context.",
+          "In nature, atoms commonly occur in molecules, crystals, ions, and extended networks rather than always as isolated atoms.",
+          "In an ordinary chemical reaction, atoms are rearranged; a balanced chemical equation preserves the number of each type of atom.",
+          "Understanding atoms underpins materials science, chemical reactions, semiconductor technology, nuclear medicine, and the analysis of starlight.",
+          "When reading isotope notation, do not confuse atomic number with mass number: the first counts protons, and the second counts protons plus neutrons.",
+          "An atomic model is a tool for explanation; each model clarifies some aspects of atomic behavior and should be used within its range of validity."
+        ]
+      },
+      "example": {
+        "fa": "عنصر کربن عدد اتمی ۶ دارد؛ بنابراین هر اتم کربن شش پروتون دارد. کربن-۱۲ شش نوترون و کربن-۱۴ هشت نوترون دارد، اما هر دو کربن‌اند زیرا تعداد پروتون‌هایشان یکسان است.",
+        "en": "Carbon has atomic number 6, so every carbon atom has six protons. Carbon-12 has six neutrons and carbon-14 has eight, but both are carbon because their proton numbers are identical."
+      },
+      "learningObjectives": {
+        "fa": [
+          "عدد اتمی، عدد جرمی و تعداد ذرات زیراتمی را از نماد ایزوتوپی تعیین کن.",
+          "تفاوت اتم خنثی، یون مثبت و یون منفی را توضیح بده.",
+          "رابطه میان آرایش الکترونی و جایگاه عنصر در جدول تناوبی را شرح بده.",
+          "تفاوت مدل لایه‌ای و توصیف کوانتومی اوربیتال را بیان کن."
+        ],
+        "en": [
+          "Determine atomic number, mass number, and subatomic particle counts from isotope notation.",
+          "Explain the difference between a neutral atom, a positive ion, and a negative ion.",
+          "Describe the relationship between electron configuration and periodic-table position.",
+          "Explain how the shell model differs from the quantum description of orbitals."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا ایزوتوپ‌های یک عنصر با وجود جرم متفاوت، در یک خانه جدول تناوبی قرار می‌گیرند؟",
+          "چرا یون‌شدن تعداد پروتون‌ها را تغییر نمی‌دهد؟",
+          "جرم اتمی میانگین چه تفاوتی با عدد جرمی دارد؟",
+          "چرا طیف خطی برای شناسایی عناصر مفید است؟"
+        ],
+        "en": [
+          "Why do isotopes of one element occupy the same periodic-table position despite having different masses?",
+          "Why does ion formation not change the number of protons?",
+          "How does average atomic weight differ from mass number?",
+          "Why is a line spectrum useful for identifying elements?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "ساختار شماتیک اتم",
+          "en": "A Schematic Atom"
+        },
+        "alt": {
+          "fa": "نمایش یک هسته متراکم شامل پروتون و نوترون در میان ابر احتمالی الکترون؛ اندازه‌ها و فاصله‌ها در این تصویر مقیاس واقعی ندارند.",
+          "en": "A dense nucleus containing protons and neutrons surrounded by an electron probability cloud; sizes and distances are not to scale."
+        },
+        "caption": {
+          "fa": "این تصویر برای نمایش اجزای اتم است و نباید به‌عنوان مدار واقعی الکترون یا نسبت اندازه‌ها خوانده شود.",
+          "en": "This image identifies atomic components; it should not be interpreted as literal electron orbits or true relative scale."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDAwIiBoZWlnaHQ9IjYyMCIgdmlld0JveD0iMCAwIDE0MDAgNjIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUgZGVzYyI+PHRpdGxlIGlkPSJ0aXRsZSI+QVRPTUlDIFNUUlVDVFVSRTwvdGl0bGU+PGRlc2MgaWQ9ImRlc2MiPkFuIGV4cGxhbmF0b3J5IGRpYWdyYW07IGxhYmVscyBhcmUgY29uY2VwdHVhbCBhbmQgbm90IHRvIHNjYWxlLjwvZGVzYz48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMDcxNDI2Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMTAyYjQ5Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjE0MDAiIGhlaWdodD0iNjIwIiByeD0iMzYiIGZpbGw9InVybCgjYmcpIi8+PHRleHQgeD0iODAiIHk9IjEyMCIgZm9udC1zaXplPSI0MiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkFUT01JQyBTVFJVQ1RVUkU8L3RleHQ+PHRleHQgeD0iODAiIHk9IjE3MCIgZm9udC1zaXplPSIyMCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlNUVURZTUFURSBLTk9XTEVER0UgRU5DWUNMT1BFRElBIOKAoiBDQVRFR09SWSAwMTwvdGV4dD48cmVjdCB4PSI4MCIgeT0iMjQ1IiB3aWR0aD0iMTkwIiBoZWlnaHQ9IjE3MCIgcng9IjIyIiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjExNSIgY3k9IjI4MyIgcj0iMTgiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSIxMTUiIHk9IjI5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MTwvdGV4dD48dGV4dCB4PSIxNzUuMCIgeT0iMzQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5QUk9UT05TICgrKTwvdGV4dD48cGF0aCBkPSJNMjc0IDMzMC4wIGgxNyBtLTggLTggbDggOCBsLTggOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjI5NCIgeT0iMjQ1IiB3aWR0aD0iMTkwIiBoZWlnaHQ9IjE3MCIgcng9IjIyIiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiNhNzhiZmEiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjMyOSIgY3k9IjI4MyIgcj0iMTgiIGZpbGw9IiNhNzhiZmEiLz48dGV4dCB4PSIzMjkiIHk9IjI5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MjwvdGV4dD48dGV4dCB4PSIzODkuMCIgeT0iMzQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5ORVVUUk9OUyAoMCk8L3RleHQ+PHBhdGggZD0iTTQ4OCAzMzAuMCBoMTcgbS04IC04IGw4IDggbC04IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI1MDgiIHk9IjI0NSIgd2lkdGg9IjE5MCIgaGVpZ2h0PSIxNzAiIHJ4PSIyMiIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzRkMzk5IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1NDMiIGN5PSIyODMiIHI9IjE4IiBmaWxsPSIjMzRkMzk5Ii8+PHRleHQgeD0iNTQzIiB5PSIyOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjM8L3RleHQ+PHRleHQgeD0iNjAzLjAiIHk9IjM0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+RUxFQ1RST05TICgtKTwvdGV4dD48cGF0aCBkPSJNNzAyIDMzMC4wIGgxNyBtLTggLTggbDggOCBsLTggOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjcyMiIgeT0iMjQ1IiB3aWR0aD0iMTkwIiBoZWlnaHQ9IjE3MCIgcng9IjIyIiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiNmYmJmMjQiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9Ijc1NyIgY3k9IjI4MyIgcj0iMTgiIGZpbGw9IiNmYmJmMjQiLz48dGV4dCB4PSI3NTciIHk9IjI5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI4MTcuMCIgeT0iMzQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5BVE9NSUMgTlVNQkVSPC90ZXh0Pjx0ZXh0IHg9IjgwIiB5PSI1MjAiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYjljY2UwIj5Db25jZXB0dWFsIGxlYXJuaW5nIG1hcCDigKIgVXNlIHRoZSBhcnRpY2xlIHRleHQgZm9yIHByZWNpc2UgZGVmaW5pdGlvbnMgYW5kIGNvbnRleHQuPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "iupac-atom-gold-book",
+        "iupac-chemical-element-gold-book",
+        "openstax-chemistry-2e-atoms"
+      ]
+    },
+    {
+      "id": "chemical-bonding",
+      "title": {
+        "fa": "پیوندهای شیمیایی",
+        "en": "Chemical Bonding"
+      },
+      "description": {
+        "fa": "چگونگی برهم‌کنش الکترون‌ها و هسته‌ها برای شکل‌گیری پیوندهای یونی، کووالانسی و فلزی و تعیین ساختار و خواص مواد.",
+        "en": "How interactions among electrons and nuclei create ionic, covalent, and metallic bonding and shape the structures and properties of materials."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "پیوند شیمیایی برهم‌کنشی میان اتم‌ها یا یون‌هاست که آرایش آن‌ها را در یک ماده پایدار می‌کند.",
+          "پایداری پیوند را باید با انرژی کل سامانه توضیح داد؛ عبارت «اتم‌ها می‌خواهند کامل شوند» فقط یک میان‌بُر آموزشی محدود است.",
+          "الکترون‌های ظرفیت در شکل‌گیری بسیاری از پیوندهای شیمیایی نقش اصلی دارند.",
+          "هسته‌های مثبت و الکترون‌های منفی یکدیگر را جذب می‌کنند، درحالی‌که بارهای هم‌نام یکدیگر را دفع می‌کنند.",
+          "وقتی اتم‌ها به هم نزدیک می‌شوند، جاذبه و دافعه هم‌زمان تغییر می‌کند و ممکن است فاصله‌ای با انرژی کمینه پدید آید.",
+          "طول پیوند فاصله تعادلی میان هسته‌های دو اتم در یک پیوند است و به نوع اتم و محیط شیمیایی وابسته است.",
+          "انرژی پیوند معیاری از انرژی لازم برای جداکردن ذرات پیوندخورده در شرایط تعریف‌شده است.",
+          "پیوند یونی معمولاً از جاذبه الکترواستاتیکی میان یون‌های با بار مخالف در شبکه‌ای گسترده تشکیل می‌شود.",
+          "در مدل مقدماتی یونی، یک اتم الکترون از دست می‌دهد و کاتیون می‌شود و اتم دیگر الکترون می‌گیرد و آنیون می‌شود.",
+          "ترکیب یونی معمولاً با نسبت ساده‌ای از یون‌ها توصیف می‌شود که مجموع بارهای مثبت و منفی را خنثی می‌کند.",
+          "فرمول NaCl نشان می‌دهد نسبت یون سدیم به کلرید در بلور یک به یک است؛ این فرمول لزوماً مولکول‌های جداگانه را نشان نمی‌دهد.",
+          "بلورهای یونی در حالت جامد معمولاً شکننده‌اند؛ جابه‌جایی لایه‌ها می‌تواند یون‌های هم‌بار را روبه‌روی هم قرار دهد و شکست ایجاد کند.",
+          "بسیاری از ترکیب‌های یونی در حالت مذاب یا محلول آبی رسانای برق‌اند، زیرا یون‌ها می‌توانند حرکت کنند.",
+          "در حالت جامد، یون‌های شبکه معمولاً در جایگاه‌های خود محدودند و رسانایی یونی پایین‌تر است.",
+          "پیوند کووالانسی زمانی شکل می‌گیرد که اتم‌ها یک یا چند جفت الکترون را به اشتراک می‌گذارند.",
+          "مولکول آب نمونه‌ای از ترکیب کووالانسی است؛ پیوندهای O–H قطبی‌اند و شکل خمیده مولکول در قطبیت کلی آن نقش دارد.",
+          "اشتراک الکترون الزاماً برابر نیست؛ اختلاف الکترونگاتیوی می‌تواند چگالی الکترونی پیوند را به سوی یکی از اتم‌ها جابه‌جا کند.",
+          "پیوند کووالانسی قطبی دارای توزیع نامتقارن چگالی الکترونی است، اما پیوند غیرقطبی توزیع نزدیک‌تری به تقارن دارد.",
+          "قطبیت پیوند را نباید با قطبیت کل مولکول یکی دانست؛ هندسه مولکول نیز تعیین‌کننده است.",
+          "مولکول کربن‌دی‌اکسید پیوندهای قطبی دارد، اما شکل خطی آن باعث می‌شود گشتاورهای پیوندی در مجموع خنثی شوند.",
+          "پیوند یگانه، دوگانه و سه‌گانه به ترتیب شامل یک، دو و سه جفت الکترون مشترک در مدل ساده هستند.",
+          "پیوندهای چندگانه معمولاً کوتاه‌تر و قوی‌تر از پیوندهای یگانه میان همان دو اتم‌اند، هرچند محیط مولکولی نیز مهم است.",
+          "ساختار لوویس با نقطه‌ها و خط‌ها الکترون‌های ظرفیت و اتصال‌ها را نشان می‌دهد و برای پیش‌بینی ساختارهای ساده مفید است.",
+          "ساختار لوویس به‌تنهایی شکل سه‌بعدی و توزیع دقیق الکترون‌ها را نشان نمی‌دهد.",
+          "مدل دافعه جفت‌الکترون‌های لایه ظرفیت برای پیش‌بینی تقریبی هندسه مولکول‌ها از دافعه نواحی الکترونی استفاده می‌کند.",
+          "نظریه اوربیتال مولکولی، الکترون‌ها را در اوربیتال‌هایی توصیف می‌کند که به کل مولکول تعلق دارند.",
+          "پیوند فلزی در مدل ساده با الکترون‌های نسبتاً گسترده و متحرک در میان مراکز فلزی توضیح داده می‌شود.",
+          "تحرک الکترون‌ها در فلزها به رسانایی الکتریکی و گرمایی آن‌ها کمک می‌کند.",
+          "پیوند فلزی و شبکه فلزی در بسیاری از موارد شکل‌پذیری را توضیح می‌دهند، زیرا لایه‌های اتمی می‌توانند بدون شکستن کامل جاذبه جابه‌جا شوند.",
+          "ساختار شبکه‌ای کووالانسی مانند الماس از پیوندهای قوی در سراسر بلور تشکیل شده و خواص آن با مولکول‌های کوچک متفاوت است.",
+          "الکترونگاتیوی شاخصی مقایسه‌ای است، نه اندازه‌گیری مستقیم بار اتم؛ بار جزئی به محیط کامل پیوند وابسته است.",
+          "نیروهای بین‌مولکولی مانند پراکندگی لندن، دوقطبی–دوقطبی و پیوند هیدروژنی با پیوند درون‌مولکولی یکسان نیستند.",
+          "پیوند هیدروژنی نوعی جاذبه جهت‌دار میان گروه‌های مناسب است و در خواص آب و ساختار زیستی مولکول‌ها اهمیت دارد.",
+          "نقطه جوش و ذوب مواد به ساختار کلی و نیروهایی بستگی دارد که هنگام تغییر حالت باید بر آن‌ها غلبه شود.",
+          "حلالیت با قطبیت، نیروهای بین‌ذره‌ای، دما و ساختار ماده ارتباط دارد؛ قاعده «مشابه، مشابه را حل می‌کند» راهنمای تقریبی است.",
+          "خواص ماده فقط از نام نوع پیوند به دست نمی‌آید؛ آرایش فضایی، شبکه بلوری و شرایط محیطی نیز اثرگذارند.",
+          "پیوندها در واکنش شیمیایی شکسته و ساخته می‌شوند؛ اتم‌ها حفظ می‌شوند اما اتصال و آرایش آن‌ها تغییر می‌کند.",
+          "شکستن یک پیوند به انرژی نیاز دارد و تشکیل پیوند انرژی آزاد می‌کند؛ تغییر انرژی کل به مجموع این فرایندها وابسته است.",
+          "مقایسه مواد باید بر اساس ساختار و شرایط انجام شود؛ همه ترکیب‌های یونی محلول یا همه مواد کووالانسی گازی نیستند.",
+          "مدل‌های پیوند ابزارهای مکمل‌اند؛ انتخاب مدل مناسب به نوع ماده و پرسشی که بررسی می‌شود بستگی دارد."
+        ],
+        "en": [
+          "A chemical bond is an interaction between atoms or ions that stabilizes their arrangement in a substance.",
+          "Bond stability is explained through the total energy of a system; saying that atoms “want full shells” is only a limited teaching shortcut.",
+          "Valence electrons play a central role in the formation of many chemical bonds.",
+          "Positive nuclei and negative electrons attract one another, while like charges repel.",
+          "As atoms approach, attraction and repulsion change together, and an equilibrium separation with minimum energy may form.",
+          "Bond length is the equilibrium distance between the nuclei of two bonded atoms and depends on the atoms and chemical environment.",
+          "Bond energy measures the energy required to separate bonded particles under defined conditions.",
+          "Ionic bonding commonly involves electrostatic attraction between oppositely charged ions in an extended lattice.",
+          "In an introductory ionic model, one atom loses electrons to become a cation and another gains electrons to become an anion.",
+          "An ionic compound is usually described by a simple ion ratio that makes the total positive and negative charge balance.",
+          "The formula NaCl indicates a one-to-one ratio of sodium and chloride ions in the crystal; it does not necessarily represent separate molecules.",
+          "Ionic crystals are often brittle in the solid state; shifting layers can place like-charged ions next to one another and cause fracture.",
+          "Many ionic compounds conduct electricity when molten or dissolved in water because their ions can move.",
+          "In a solid ionic lattice, ions are generally constrained to their positions, so ionic conductivity is lower.",
+          "Covalent bonding occurs when atoms share one or more pairs of electrons.",
+          "Water is a covalent compound; its O–H bonds are polar, and its bent molecular shape contributes to its overall polarity.",
+          "Electron sharing is not always equal; electronegativity differences can shift electron density toward one atom.",
+          "A polar covalent bond has an uneven electron distribution, whereas a nonpolar bond has a more nearly even distribution.",
+          "Bond polarity is not the same as the polarity of an entire molecule; molecular geometry also matters.",
+          "Carbon dioxide contains polar bonds, but its linear shape causes the bond dipoles to cancel overall.",
+          "Single, double, and triple bonds contain one, two, and three shared electron pairs, respectively, in the simple model.",
+          "Multiple bonds are generally shorter and stronger than single bonds between the same atoms, although molecular context matters.",
+          "Lewis structures use dots and lines to represent valence electrons and connections and are useful for predicting simple structures.",
+          "A Lewis structure alone does not show a molecule’s full three-dimensional shape or its exact electron distribution.",
+          "Valence-shell electron-pair repulsion theory uses repulsion among electron regions to make approximate predictions of molecular geometry.",
+          "Molecular orbital theory describes electrons in orbitals that belong to the molecule as a whole.",
+          "Metallic bonding is often introduced using relatively delocalized, mobile electrons among metal centers.",
+          "Electron mobility in metals contributes to their electrical and thermal conductivity.",
+          "Metallic bonding and lattice structure help explain malleability in many metals because atomic layers can move without completely destroying attraction.",
+          "A covalent network solid such as diamond contains strong bonds throughout a crystal and behaves differently from small molecules.",
+          "Intermolecular forces such as London dispersion, dipole–dipole attraction, and hydrogen bonding are not the same as intramolecular chemical bonds.",
+          "Hydrogen bonding is a directional attraction between suitable groups and is important in the properties of water and the structures of biological molecules.",
+          "The melting and boiling points of substances depend on overall structure and on the interactions that must be overcome during a phase change.",
+          "Solubility is related to polarity, particle interactions, temperature, and material structure; “like dissolves like” is a useful approximation.",
+          "A material’s properties cannot be inferred from the bond label alone; spatial arrangement, crystal structure, and environmental conditions also matter.",
+          "During a chemical reaction, bonds are broken and formed; atoms are conserved while their connections and arrangements change.",
+          "Breaking a bond requires energy and forming a bond releases energy; the overall energy change depends on the balance of these processes.",
+          "Materials should be compared under specified conditions; not every ionic compound is soluble and not every covalent substance is a gas.",
+          "Bonding models are complementary tools; the appropriate model depends on the material and the question being investigated.",
+          "Electronegativity values are comparative guides rather than direct measurements of the charge on an atom; partial charges depend on the whole bonding environment."
+        ]
+      },
+      "example": {
+        "fa": "در آب، اکسیژن الکترونگاتیوتر از هیدروژن است و چگالی الکترونی پیوندهای O–H به سمت اکسیژن کشیده می‌شود. چون مولکول آب خمیده است، دوقطبی‌های پیوندی خنثی نمی‌شوند و مولکول قطبی باقی می‌ماند.",
+        "en": "In water, oxygen is more electronegative than hydrogen, so electron density in the O–H bonds is drawn toward oxygen. Because the molecule is bent, the bond dipoles do not cancel and water remains polar."
+      },
+      "learningObjectives": {
+        "fa": [
+          "سه نوع اصلی پیوند یونی، کووالانسی و فلزی را مقایسه کن.",
+          "قطبیت پیوند را از قطبیت مولکول تفکیک کن.",
+          "با ساختار لوویس و هندسه مولکولی یک مولکول ساده را تحلیل کن.",
+          "رابطه میان ساختار و ویژگی‌هایی مانند رسانایی، شکنندگی و حلالیت را توضیح بده."
+        ],
+        "en": [
+          "Compare the three major bonding types: ionic, covalent, and metallic.",
+          "Distinguish bond polarity from molecular polarity.",
+          "Use a Lewis structure and molecular geometry to analyze a simple molecule.",
+          "Explain how structure relates to properties such as conductivity, brittleness, and solubility."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا فرمول NaCl را نباید لزوماً یک مولکول مجزا دانست؟",
+          "چگونه شکل مولکول می‌تواند قطبیت پیوندها را خنثی کند؟",
+          "چرا محلول برخی ترکیب‌های یونی برق را هدایت می‌کند؟",
+          "تفاوت پیوند هیدروژنی و پیوند کووالانسی چیست؟"
+        ],
+        "en": [
+          "Why should NaCl not necessarily be described as a discrete molecule?",
+          "How can molecular shape cancel bond polarity?",
+          "Why can solutions of some ionic compounds conduct electricity?",
+          "How does hydrogen bonding differ from covalent bonding?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "مقایسه پیوندهای یونی، کووالانسی و فلزی",
+          "en": "Comparing Ionic, Covalent, and Metallic Bonds"
+        },
+        "alt": {
+          "fa": "نمایش شماتیک شبکه یون‌های مثبت و منفی، اشتراک جفت الکترون و الکترون‌های گسترده در ساختار فلزی.",
+          "en": "Schematic views of alternating positive and negative ions, shared electron pairs, and delocalized electrons in a metallic structure."
+        },
+        "caption": {
+          "fa": "این مدل‌ها ساده‌شده‌اند؛ ساختار واقعی مواد به آرایش سه‌بعدی و شرایط ماده وابسته است.",
+          "en": "These are simplified models; actual material structures depend on three-dimensional arrangement and conditions."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDAwIiBoZWlnaHQ9IjYyMCIgdmlld0JveD0iMCAwIDE0MDAgNjIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUgZGVzYyI+PHRpdGxlIGlkPSJ0aXRsZSI+Q0hFTUlDQUwgQk9ORElORzwvdGl0bGU+PGRlc2MgaWQ9ImRlc2MiPkFuIGV4cGxhbmF0b3J5IGRpYWdyYW07IGxhYmVscyBhcmUgY29uY2VwdHVhbCBhbmQgbm90IHRvIHNjYWxlLjwvZGVzYz48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMDcxNDI2Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMTAyYjQ5Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjE0MDAiIGhlaWdodD0iNjIwIiByeD0iMzYiIGZpbGw9InVybCgjYmcpIi8+PHRleHQgeD0iODAiIHk9IjEyMCIgZm9udC1zaXplPSI0MiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNIRU1JQ0FMIEJPTkRJTkc8L3RleHQ+PHRleHQgeD0iODAiIHk9IjE3MCIgZm9udC1zaXplPSIyMCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlNUVURZTUFURSBLTk9XTEVER0UgRU5DWUNMT1BFRElBIOKAoiBDQVRFR09SWSAwMTwvdGV4dD48cmVjdCB4PSI4MCIgeT0iMjQ1IiB3aWR0aD0iMTkwIiBoZWlnaHQ9IjE3MCIgcng9IjIyIiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjExNSIgY3k9IjI4MyIgcj0iMTgiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSIxMTUiIHk9IjI5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MTwvdGV4dD48dGV4dCB4PSIxNzUuMCIgeT0iMzQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5JT05JQzwvdGV4dD48cGF0aCBkPSJNMjc0IDMzMC4wIGgxNyBtLTggLTggbDggOCBsLTggOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjI5NCIgeT0iMjQ1IiB3aWR0aD0iMTkwIiBoZWlnaHQ9IjE3MCIgcng9IjIyIiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiNhNzhiZmEiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjMyOSIgY3k9IjI4MyIgcj0iMTgiIGZpbGw9IiNhNzhiZmEiLz48dGV4dCB4PSIzMjkiIHk9IjI5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MjwvdGV4dD48dGV4dCB4PSIzODkuMCIgeT0iMzQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5DT1ZBTEVOVDwvdGV4dD48cGF0aCBkPSJNNDg4IDMzMC4wIGgxNyBtLTggLTggbDggOCBsLTggOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjUwOCIgeT0iMjQ1IiB3aWR0aD0iMTkwIiBoZWlnaHQ9IjE3MCIgcng9IjIyIiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzNGQzOTkiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjU0MyIgY3k9IjI4MyIgcj0iMTgiIGZpbGw9IiMzNGQzOTkiLz48dGV4dCB4PSI1NDMiIHk9IjI5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI2MDMuMCIgeT0iMzQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5NRVRBTExJQzwvdGV4dD48cGF0aCBkPSJNNzAyIDMzMC4wIGgxNyBtLTggLTggbDggOCBsLTggOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjcyMiIgeT0iMjQ1IiB3aWR0aD0iMTkwIiBoZWlnaHQ9IjE3MCIgcng9IjIyIiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiNmYmJmMjQiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9Ijc1NyIgY3k9IjI4MyIgcj0iMTgiIGZpbGw9IiNmYmJmMjQiLz48dGV4dCB4PSI3NTciIHk9IjI5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI4MTcuMCIgeT0iMzQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5TVFJVQ1RVUkUg4oaSIFBST1BFUlRZPC90ZXh0Pjx0ZXh0IHg9IjgwIiB5PSI1MjAiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYjljY2UwIj5Db25jZXB0dWFsIGxlYXJuaW5nIG1hcCDigKIgVXNlIHRoZSBhcnRpY2xlIHRleHQgZm9yIHByZWNpc2UgZGVmaW5pdGlvbnMgYW5kIGNvbnRleHQuPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-chemistry-2e-ionic-bonding",
+        "openstax-chemistry-2e-covalent-bonding",
+        "openstax-chemistry-2e-electronegativity"
+      ]
+    },
+    {
+      "id": "motion-forces",
+      "title": {
+        "fa": "حرکت و نیروها",
+        "en": "Motion and Forces"
+      },
+      "description": {
+        "fa": "توصیف حرکت، سرعت و شتاب و بررسی نیروهایی که بر حرکت و تعادل اجسام اثر می‌گذارند.",
+        "en": "The description of motion, velocity, and acceleration, and the study of forces that affect motion and equilibrium."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "مکان، موقعیت جسم را نسبت به یک دستگاه مختصات و نقطه مرجع مشخص می‌کند.",
+          "حرکت زمانی توصیف می‌شود که موقعیت جسم نسبت به مرجع در طول زمان تغییر کند.",
+          "انتخاب چارچوب مرجع مهم است؛ یک مسافر در قطار نسبت به صندلی ساکن و نسبت به زمین در حال حرکت است.",
+          "مسافت طول کل مسیر طی‌شده است و کمیتی نرده‌ای به شمار می‌رود.",
+          "جابجایی تغییر مکان از نقطه آغاز به نقطه پایان است و جهت دارد.",
+          "اگر جسم به نقطه آغاز بازگردد، جابجایی کل آن صفر است، حتی اگر مسافت زیادی پیموده باشد.",
+          "تندی متوسط از تقسیم مسافت کل بر زمان کل به دست می‌آید و جهت را در نظر نمی‌گیرد.",
+          "سرعت متوسط از جابجایی تقسیم بر زمان به دست می‌آید و کمیتی برداری است.",
+          "سرعت لحظه‌ای سرعت جسم در یک لحظه معین است و در نمودار مکان–زمان با شیب مماس مرتبط است.",
+          "شتاب نرخ تغییر سرعت نسبت به زمان است و می‌تواند از تغییر اندازه سرعت یا تغییر جهت آن پدید آید.",
+          "در حرکت دایره‌ای یکنواخت، اندازه سرعت ثابت است اما جهت آن پیوسته تغییر می‌کند؛ بنابراین شتاب وجود دارد.",
+          "واحد استاندارد سرعت متر بر ثانیه و واحد استاندارد شتاب متر بر مجذور ثانیه است.",
+          "نمودار مکان–زمان اطلاعاتی درباره جهت و مقدار سرعت فراهم می‌کند؛ شیب بیشتر به معنای سرعت بزرگ‌تر در همان مقیاس است.",
+          "مساحت زیر نمودار سرعت–زمان در یک بازه، جابجایی در آن بازه را نشان می‌دهد.",
+          "مساحت زیر نمودار شتاب–زمان تغییر سرعت را نشان می‌دهد.",
+          "حرکت با شتاب ثابت را می‌توان با معادلات سینماتیک توصیف کرد؛ این معادلات فقط در شرایط مفروض خود معتبرند.",
+          "در سقوط آزاد نزدیک سطح زمین، اگر مقاومت هوا ناچیز باشد، اجسام شتابی تقریباً یکسان رو به پایین دارند.",
+          "جرم معیاری از لَختی یا مقاومت جسم در برابر تغییر حرکت است و با وزن یکسان نیست.",
+          "وزن نیروی گرانشی وارد بر جسم است و مقدار آن نزدیک سطح زمین تقریباً برابر جرم ضرب‌در شتاب گرانش است.",
+          "نیرو یک برهم‌کنش است که می‌تواند حرکت جسم را تغییر دهد یا باعث تغییر شکل آن شود.",
+          "نیرو کمیتی برداری است؛ برای توصیف کامل آن باید اندازه و جهت مشخص باشد.",
+          "قانون اول نیوتن می‌گوید اگر نیروی خالص بر جسم صفر باشد، جسم در سکون می‌ماند یا با سرعت برداری ثابت حرکت می‌کند.",
+          "لَختی تمایل جسم به حفظ حالت حرکت خود است و جرم بیشتر معمولاً با لختی بیشتر همراه است.",
+          "قانون دوم نیوتن رابطه نیروی خالص، جرم و شتاب را در قالب F=ma بیان می‌کند.",
+          "در یک جسم با جرم ثابت، نیروی خالص بزرگ‌تر شتاب بزرگ‌تری ایجاد می‌کند؛ برای نیروی یکسان، جرم بیشتر شتاب کمتری دارد.",
+          "اگر چند نیرو هم‌زمان وارد شوند، باید آن‌ها را برداری جمع کرد تا نیروی خالص به دست آید.",
+          "نیروهای متعادل نیروی خالص صفر می‌سازند؛ این وضعیت الزاماً به معنای سکون نیست و حرکت یکنواخت نیز ممکن است.",
+          "قانون سوم نیوتن می‌گوید نیروهای کنش و واکنش هم‌اندازه و مخالف‌اند و بر دو جسم متفاوت وارد می‌شوند.",
+          "وزن، نیروی عمودی سطح، کشش طناب، اصطکاک و مقاومت هوا از نیروهای رایج در مسائل مکانیک‌اند.",
+          "نیروی عمودی سطح عمود بر سطح تماس است و مقدار آن لزوماً برابر وزن جسم نیست.",
+          "اصطکاک جنبشی معمولاً مخالف لغزش نسبی دو سطح است و به ویژگی‌های سطح و نیروی عمودی وابسته است.",
+          "اصطکاک ایستایی می‌تواند از لغزش جلوگیری کند و مقدار آن تا یک بیشینه ممکن با شرایط سازگار تغییر می‌کند.",
+          "مقاومت هوا به سرعت، شکل جسم، ویژگی‌های سیال و سطح مقطع وابسته است و می‌تواند در سقوط اثر مهم داشته باشد.",
+          "تکانه خطی حاصل‌ضرب جرم در سرعت است و در سامانه بسته با نیروی خارجی خالص ناچیز پایسته می‌ماند.",
+          "ضربه نیرو در مدت اثر آن است و با تغییر تکانه ارتباط دارد.",
+          "در برخوردها، پایستگی تکانه می‌تواند تحلیل حرکت اجسام پیش و پس از برخورد را ساده کند.",
+          "گشتاور اثر چرخاننده نیرو حول یک محور است و به اندازه نیرو و بازوی عمود آن بستگی دارد.",
+          "تعادل انتقالی به نیروی خالص صفر و تعادل دورانی به گشتاور خالص صفر نیاز دارد.",
+          "قوانین نیوتن در چارچوب‌های مرجع لَخت و برای شرایط کلاسیکی به‌خوبی کاربرد دارند؛ در سرعت‌های نزدیک نور یا مقیاس اتمی نظریه‌های گسترده‌تری لازم است.",
+          "برای حل مسئله حرکت، ابتدا دستگاه مرجع و جهت مثبت را تعیین کن، سپس نمودار جسم آزاد بکش و رابطه‌ها را با واحدهای سازگار بنویس."
+        ],
+        "en": [
+          "Position describes an object’s location relative to a specified coordinate system and reference point.",
+          "Motion is described when an object’s position changes relative to a reference over time.",
+          "The reference frame matters: a passenger is at rest relative to a train seat but moving relative to the ground.",
+          "Distance is the total length of the path traveled and is a scalar quantity.",
+          "Displacement is the change from initial to final position and includes direction.",
+          "If an object returns to its starting point, its total displacement is zero even if it has traveled a long distance.",
+          "Average speed is total distance divided by total time and does not include direction.",
+          "Average velocity is displacement divided by time and is a vector quantity.",
+          "Instantaneous velocity is an object’s velocity at a particular moment and is related to the tangent slope of a position–time graph.",
+          "Acceleration is the rate of change of velocity with time and can result from a change in speed, direction, or both.",
+          "In uniform circular motion, speed is constant but direction continuously changes, so acceleration is present.",
+          "The SI unit of velocity is metres per second, and the SI unit of acceleration is metres per second squared.",
+          "A position–time graph provides information about the direction and magnitude of velocity; a steeper slope means greater speed on the same scale.",
+          "The area under a velocity–time graph over an interval represents displacement during that interval.",
+          "The area under an acceleration–time graph represents the change in velocity.",
+          "Constant-acceleration motion can be described with kinematic equations, which are valid only under their stated assumptions.",
+          "In free fall near Earth, when air resistance is negligible, objects have approximately the same downward acceleration.",
+          "Mass measures inertia, or resistance to changes in motion, and is not the same as weight.",
+          "Weight is the gravitational force on an object and near Earth’s surface is approximately mass multiplied by gravitational acceleration.",
+          "A force is an interaction that can change an object’s motion or deform it.",
+          "Force is a vector quantity, so both magnitude and direction are needed for a complete description.",
+          "Newton’s first law states that when the net force is zero, an object remains at rest or continues with constant vector velocity.",
+          "Inertia is an object’s tendency to maintain its state of motion; greater mass generally means greater inertia.",
+          "Newton’s second law relates net force, mass, and acceleration through F=ma.",
+          "For a fixed mass, a larger net force produces greater acceleration; for the same force, a larger mass produces less acceleration.",
+          "When several forces act together, they must be added as vectors to obtain the net force.",
+          "Balanced forces produce zero net force; this does not necessarily mean the object is at rest, because uniform motion is also possible.",
+          "Newton’s third law states that action and reaction forces are equal in magnitude and opposite in direction and act on different objects.",
+          "Weight, normal force, tension, friction, and air resistance are common forces in mechanics problems.",
+          "The normal force is perpendicular to a contact surface and is not necessarily equal to an object’s weight.",
+          "Kinetic friction usually opposes relative sliding and depends on surface properties and the normal force.",
+          "Static friction can prevent slipping and adjusts up to a possible maximum consistent with the conditions.",
+          "Air resistance depends on speed, object shape, fluid properties, and cross-sectional area and can strongly affect falling motion.",
+          "Linear momentum is mass multiplied by velocity and is conserved in a closed system when external net force is negligible.",
+          "Impulse is force multiplied by the time interval over which it acts and is related to a change in momentum.",
+          "In collisions, momentum conservation can simplify the analysis of objects before and after impact.",
+          "Torque is the turning effect of a force about an axis and depends on force magnitude and its perpendicular lever arm.",
+          "Translational equilibrium requires zero net force, while rotational equilibrium requires zero net torque.",
+          "Newton’s laws work well in inertial frames under classical conditions; speeds near light speed or atomic scales require broader theories.",
+          "To solve a motion problem, define the reference frame and positive direction, draw a free-body diagram, and use equations with consistent units."
+        ]
+      },
+      "example": {
+        "fa": "جسمی با جرم ۲ کیلوگرم روی سطح بدون اصطکاک، نیروی خالص ۶ نیوتن دریافت می‌کند. طبق قانون دوم نیوتن شتاب آن ۳ متر بر مجذور ثانیه است؛ جهت شتاب با جهت نیروی خالص یکسان خواهد بود.",
+        "en": "An object of mass 2 kg on a frictionless surface experiences a net force of 6 N. Newton’s second law gives an acceleration of 3 m/s², in the same direction as the net force."
+      },
+      "learningObjectives": {
+        "fa": [
+          "مسافت و جابجایی و نیز تندی و سرعت را از هم تشخیص بده.",
+          "نمودارهای مکان–زمان و سرعت–زمان را تفسیر کن.",
+          "با رسم نمودار جسم آزاد، نیروی خالص را تعیین کن.",
+          "قوانین سه‌گانه نیوتن را در موقعیت‌های واقعی به کار ببر.",
+          "شرایط کاربرد پایستگی تکانه و تعادل را توضیح بده."
+        ],
+        "en": [
+          "Distinguish distance from displacement and speed from velocity.",
+          "Interpret position–time and velocity–time graphs.",
+          "Determine net force using a free-body diagram.",
+          "Apply Newton’s three laws to real situations.",
+          "Explain when momentum conservation and equilibrium conditions apply."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا جسمی که با سرعت ثابت حرکت می‌کند می‌تواند نیروی خالص صفر داشته باشد؟",
+          "تفاوت جرم و وزن چیست؟",
+          "چرا نیروهای کنش و واکنش یکدیگر را در یک نمودار جسم آزاد خنثی نمی‌کنند؟",
+          "چه اطلاعاتی از مساحت زیر نمودار سرعت–زمان به دست می‌آید؟"
+        ],
+        "en": [
+          "Why can an object moving at constant velocity have zero net force?",
+          "What is the difference between mass and weight?",
+          "Why do action–reaction forces not cancel each other on one free-body diagram?",
+          "What information is obtained from the area under a velocity–time graph?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "حرکت، نیرو و شتاب",
+          "en": "Motion, Force, and Acceleration"
+        },
+        "alt": {
+          "fa": "نمودار شماتیک جسم روی سطح افقی با بردارهای نیروی واردشده، نیروی خالص و شتاب؛ جهت بردارها نمونه‌ای آموزشی است.",
+          "en": "A schematic object on a horizontal surface with force, net-force, and acceleration vectors; vector directions are illustrative."
+        },
+        "caption": {
+          "fa": "برای تحلیل حرکت باید همه نیروهای وارد بر یک جسم و جهت آن‌ها جداگانه مشخص شوند.",
+          "en": "Motion analysis begins by identifying each force acting on one object and its direction."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDAwIiBoZWlnaHQ9IjYyMCIgdmlld0JveD0iMCAwIDE0MDAgNjIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUgZGVzYyI+PHRpdGxlIGlkPSJ0aXRsZSI+TU9USU9OICZhbXA7IEZPUkNFUzwvdGl0bGU+PGRlc2MgaWQ9ImRlc2MiPkFuIGV4cGxhbmF0b3J5IGRpYWdyYW07IGxhYmVscyBhcmUgY29uY2VwdHVhbCBhbmQgbm90IHRvIHNjYWxlLjwvZGVzYz48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMDcxNDI2Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMTAyYjQ5Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjE0MDAiIGhlaWdodD0iNjIwIiByeD0iMzYiIGZpbGw9InVybCgjYmcpIi8+PHRleHQgeD0iODAiIHk9IjEyMCIgZm9udC1zaXplPSI0MiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPk1PVElPTiAmYW1wOyBGT1JDRVM8L3RleHQ+PHRleHQgeD0iODAiIHk9IjE3MCIgZm9udC1zaXplPSIyMCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlNUVURZTUFURSBLTk9XTEVER0UgRU5DWUNMT1BFRElBIOKAoiBDQVRFR09SWSAwMTwvdGV4dD48cmVjdCB4PSI4MCIgeT0iMjQ1IiB3aWR0aD0iMTkwIiBoZWlnaHQ9IjE3MCIgcng9IjIyIiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjExNSIgY3k9IjI4MyIgcj0iMTgiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSIxMTUiIHk9IjI5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MTwvdGV4dD48dGV4dCB4PSIxNzUuMCIgeT0iMzQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5QT1NJVElPTjwvdGV4dD48cGF0aCBkPSJNMjc0IDMzMC4wIGgxNyBtLTggLTggbDggOCBsLTggOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjI5NCIgeT0iMjQ1IiB3aWR0aD0iMTkwIiBoZWlnaHQ9IjE3MCIgcng9IjIyIiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiNhNzhiZmEiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjMyOSIgY3k9IjI4MyIgcj0iMTgiIGZpbGw9IiNhNzhiZmEiLz48dGV4dCB4PSIzMjkiIHk9IjI5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MjwvdGV4dD48dGV4dCB4PSIzODkuMCIgeT0iMzQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5WRUxPQ0lUWTwvdGV4dD48cGF0aCBkPSJNNDg4IDMzMC4wIGgxNyBtLTggLTggbDggOCBsLTggOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjUwOCIgeT0iMjQ1IiB3aWR0aD0iMTkwIiBoZWlnaHQ9IjE3MCIgcng9IjIyIiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzNGQzOTkiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjU0MyIgY3k9IjI4MyIgcj0iMTgiIGZpbGw9IiMzNGQzOTkiLz48dGV4dCB4PSI1NDMiIHk9IjI5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI2MDMuMCIgeT0iMzQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5ORVQgRk9SQ0U8L3RleHQ+PHBhdGggZD0iTTcwMiAzMzAuMCBoMTcgbS04IC04IGw4IDggbC04IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI3MjIiIHk9IjI0NSIgd2lkdGg9IjE5MCIgaGVpZ2h0PSIxNzAiIHJ4PSIyMiIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjZmJiZjI0IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI3NTciIGN5PSIyODMiIHI9IjE4IiBmaWxsPSIjZmJiZjI0Ii8+PHRleHQgeD0iNzU3IiB5PSIyOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjQ8L3RleHQ+PHRleHQgeD0iODE3LjAiIHk9IjM0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+QUNDRUxFUkFUSU9OPC90ZXh0Pjx0ZXh0IHg9IjgwIiB5PSI1MjAiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYjljY2UwIj5Db25jZXB0dWFsIGxlYXJuaW5nIG1hcCDigKIgVXNlIHRoZSBhcnRpY2xlIHRleHQgZm9yIHByZWNpc2UgZGVmaW5pdGlvbnMgYW5kIGNvbnRleHQuPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-university-physics-motion",
+        "openstax-newton-laws"
+      ]
+    },
+    {
+      "id": "energy-thermodynamics",
+      "title": {
+        "fa": "انرژی و ترمودینامیک",
+        "en": "Energy and Thermodynamics"
+      },
+      "description": {
+        "fa": "صورت‌های انرژی، انتقال و تبدیل آن، کار و گرما، دما و قوانین ترمودینامیک در سامانه‌های فیزیکی و شیمیایی.",
+        "en": "Forms of energy, its transfer and transformation, work and heat, temperature, and the laws of thermodynamics in physical and chemical systems."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "انرژی کمیتی فیزیکی است که در توصیف توانایی سامانه برای ایجاد تغییر یا انجام کار به کار می‌رود.",
+          "انرژی در شکل‌های گوناگون مانند جنبشی، پتانسیل، شیمیایی، گرمایی، الکتریکی، تابشی و هسته‌ای ظاهر می‌شود.",
+          "انرژی جنبشی با حرکت جسم ارتباط دارد و در مکانیک کلاسیک برای جسمی با جرم ثابت از رابطه نیم ام‌وی به توان دو محاسبه می‌شود.",
+          "انرژی پتانسیل به آرایش یا موقعیت اجسام در یک میدان نیرو مربوط است؛ نمونه آن انرژی پتانسیل گرانشی است.",
+          "انرژی شیمیایی به آرایش و برهم‌کنش‌های الکترونی در مواد مربوط است و در واکنش‌ها تغییر می‌کند.",
+          "کار در فیزیک انتقال انرژی از طریق نیرویی است که در راستای جابجایی مؤلفه دارد.",
+          "اگر نیروی واردشده بر جسم جابجایی ایجاد نکند، کار مکانیکی آن نیرو صفر است، هرچند ممکن است نیرو وجود داشته باشد.",
+          "توان نرخ انجام کار یا انتقال انرژی است و نشان می‌دهد یک فرایند با چه سرعتی انرژی را منتقل می‌کند.",
+          "واحد انرژی و کار در دستگاه SI ژول و واحد توان وات است.",
+          "قانون پایستگی انرژی می‌گوید انرژی کل یک سامانه منزوی ثابت می‌ماند، هرچند ممکن است میان شکل‌ها یا اجزای مختلف تبدیل و منتقل شود.",
+          "در یک فرایند واقعی، انرژی مکانیکی ممکن است به انرژی درونی تبدیل شود؛ بنابراین کاهش انرژی مکانیکی لزوماً به معنای ناپدیدشدن انرژی نیست.",
+          "گرما انرژی‌ای است که به علت اختلاف دما میان سامانه‌ها انتقال می‌یابد؛ گرما چیزی نیست که به‌عنوان ماده درون جسم ذخیره شود.",
+          "دما ویژگی‌ای است که وضعیت گرمایی جسم را توصیف می‌کند و با انرژی متوسط حرکت ذرات در مدل‌های ساده ارتباط دارد.",
+          "دما و گرما مترادف نیستند؛ دو جسم با دمای یکسان می‌توانند مقدار انرژی درونی متفاوتی داشته باشند.",
+          "انرژی درونی به مجموع انرژی‌های میکروسکوپی ذرات یک سامانه مربوط است، از جمله حرکت و برهم‌کنش آن‌ها.",
+          "ظرفیت گرمایی نشان می‌دهد برای تغییر دمای یک جسم به چه مقدار انرژی نیاز است.",
+          "گرمای ویژه مقدار انرژی لازم برای افزایش دمای واحد جرم ماده به اندازه یک درجه در شرایط تعریف‌شده است.",
+          "در گرماسنجی، انتقال گرما میان اجسام بررسی می‌شود و در یک سامانه تقریباً منزوی، انرژی از دست‌رفته و به‌دست‌آمده با هم توازن دارند.",
+          "تغییر حالت مانند ذوب یا تبخیر می‌تواند در فشار ثابت بدون تغییر دمای ماده رخ دهد، زیرا انرژی صرف تغییر آرایش ذرات می‌شود.",
+          "گرمای نهان به انرژی انتقال‌یافته در تغییر حالت مربوط است و مقدار آن به ماده و نوع تغییر حالت بستگی دارد.",
+          "انتقال گرما می‌تواند از راه رسانش، همرفت و تابش رخ دهد.",
+          "رسانش انتقال انرژی از طریق برهم‌کنش‌های ذره‌ای یا الکترون‌های متحرک در ماده است، بدون آنکه جابه‌جایی کلی ماده لازم باشد.",
+          "همرفت با حرکت توده‌ای سیال همراه است و در مایعات و گازها اهمیت دارد.",
+          "تابش گرمایی با امواج الکترومغناطیسی منتقل می‌شود و برای انتقال انرژی به محیط مادی نیاز ندارد.",
+          "قانون صفرم ترمودینامیک رابطه تعادل گرمایی را بیان می‌کند و بنیان تعریف عملی دما با دماسنج است.",
+          "قانون اول ترمودینامیک صورت‌بندی پایستگی انرژی برای سامانه‌های ترمودینامیکی است؛ تغییر انرژی درونی به گرما و کار وابسته است.",
+          "قرارداد علامت گرما و کار در کتاب‌ها ممکن است متفاوت باشد؛ هنگام استفاده از رابطه‌ها باید قرارداد همان منبع را حفظ کرد.",
+          "قانون دوم ترمودینامیک جهت طبیعی فرایندها را محدود می‌کند و با افزایش آنتروپی کل در فرایند خودبه‌خودی سامانه منزوی ارتباط دارد.",
+          "آنتروپی معیاری حالت‌وابسته در ترمودینامیک و مکانیک آماری است و نباید آن را صرفاً «بی‌نظمی» به معنای روزمره دانست.",
+          "انتقال گرما از جسم سرد به جسم گرم بدون اثر دیگری خودبه‌خود رخ نمی‌دهد؛ این بیان یکی از صورت‌های قانون دوم است.",
+          "ماشین گرمایی بخشی از انرژی دریافتی را به کار تبدیل می‌کند و نمی‌تواند همه گرمای ورودی را در یک چرخه به کار تبدیل کند.",
+          "بازده ماشین گرمایی نسبت کار مفید به انرژی یا گرمای ورودی تعریف می‌شود و در عمل کمتر از صد درصد است.",
+          "یخچال با صرف کار، انرژی گرمایی را از فضای سردتر به محیط گرم‌تر منتقل می‌کند.",
+          "منبع سرد و گرم، اختلاف دما و محدودیت‌های قانون دوم، عملکرد ماشین‌های گرمایی و یخچال‌ها را تعیین می‌کنند.",
+          "ترمودینامیک تعادلی وضعیت‌های کلان سامانه را مطالعه می‌کند، درحالی‌که ترمودینامیک آماری رفتار میکروسکوپی ذرات را به کمیت‌های کلان پیوند می‌دهد.",
+          "انرژی آزاد گیبس در شیمی برای بررسی امکان‌پذیری ترمودینامیکی فرایندها در دما و فشار ثابت کاربرد دارد.",
+          "خودبه‌خودی بودن ترمودینامیکی با سرعت واکنش یکی نیست؛ یک فرایند ممکن است از نظر انرژی مطلوب اما بسیار کند باشد.",
+          "در سامانه‌های زیستی و صنعتی، انرژی ورودی و خروجی، اتلاف‌ها و مرز سامانه باید به‌روشنی مشخص شوند.",
+          "تحلیل انرژی کمک می‌کند مصرف منابع، بازده دستگاه‌ها، تغییرات اقلیمی و محدودیت‌های فناوری را با زبان کمّی بررسی کنیم.",
+          "برای حل مسئله انرژی، ابتدا سامانه و مرز آن را تعیین کن، سپس شکل‌های انرژی، انتقال گرما، کار و فرض‌های مدل را مشخص کن."
+        ],
+        "en": [
+          "Energy is a physical quantity used to describe a system’s capacity to produce change or do work.",
+          "Energy appears in forms such as kinetic, potential, chemical, thermal, electrical, radiant, and nuclear energy.",
+          "Kinetic energy is associated with motion and, in classical mechanics for a constant-mass object, is calculated as one-half mv squared.",
+          "Potential energy is associated with the arrangement or position of objects in a force field; gravitational potential energy is one example.",
+          "Chemical energy is related to electronic arrangements and interactions in materials and changes during reactions.",
+          "In physics, work is energy transfer by a force that has a component along the displacement.",
+          "If an applied force produces no displacement, the mechanical work done by that force is zero even though the force exists.",
+          "Power is the rate of doing work or transferring energy and describes how quickly energy is transferred.",
+          "The SI unit of energy and work is the joule, and the unit of power is the watt.",
+          "Conservation of energy states that the total energy of an isolated system remains constant, although it can be transformed or transferred among forms and components.",
+          "In a real process, mechanical energy may become internal energy; a decrease in mechanical energy does not mean energy has disappeared.",
+          "Heat is energy transferred because of a temperature difference; it is not a material stored inside an object.",
+          "Temperature is a property describing the thermal state of an object and, in simple models, is related to the average motion energy of particles.",
+          "Temperature and heat are not synonyms; two objects at the same temperature can have different amounts of internal energy.",
+          "Internal energy is associated with the microscopic energies of a system’s particles, including their motion and interactions.",
+          "Heat capacity describes how much energy is required to change the temperature of an object.",
+          "Specific heat capacity is the energy needed to raise the temperature of a unit mass of a material by one degree under defined conditions.",
+          "Calorimetry studies heat transfer between objects; in an approximately isolated system, energy lost and gained balance.",
+          "A phase change such as melting or boiling can occur at constant temperature at fixed pressure because energy changes particle arrangement.",
+          "Latent heat concerns energy transferred during a phase change and depends on the material and type of transition.",
+          "Heat transfer can occur through conduction, convection, and radiation.",
+          "Conduction transfers energy through particle interactions or mobile electrons in a material without requiring bulk motion of the material.",
+          "Convection involves bulk movement of a fluid and is important in liquids and gases.",
+          "Thermal radiation transfers energy through electromagnetic waves and does not require a material medium.",
+          "The zeroth law of thermodynamics describes thermal equilibrium and provides the basis for operational temperature measurement with thermometers.",
+          "The first law of thermodynamics expresses energy conservation for thermodynamic systems; changes in internal energy depend on heat and work.",
+          "Sign conventions for heat and work can differ among textbooks; equations must be used consistently with the convention of the source.",
+          "The second law of thermodynamics constrains the natural direction of processes and is related to increasing total entropy in spontaneous processes of an isolated system.",
+          "Entropy is a state-related quantity in thermodynamics and statistical mechanics and should not be reduced to everyday “disorder.”",
+          "Heat does not spontaneously flow from a colder object to a hotter one without some other effect; this is one statement of the second law.",
+          "A heat engine converts part of the energy it receives into work and cannot convert all input heat into work in a cycle.",
+          "The efficiency of a heat engine is the ratio of useful work to input energy or heat and is below one hundred percent in practice.",
+          "A refrigerator uses work to transfer thermal energy from a colder space to a warmer environment.",
+          "The hot and cold reservoirs, temperature difference, and second-law limits determine the performance of engines and refrigerators.",
+          "Equilibrium thermodynamics studies macroscopic states, while statistical thermodynamics connects microscopic particle behavior to macroscopic quantities.",
+          "Gibbs free energy is used in chemistry to assess thermodynamic favorability at constant temperature and pressure.",
+          "Thermodynamic spontaneity is not the same as reaction speed; a process can be energetically favorable but very slow.",
+          "In biological and industrial systems, input and output energy, losses, and system boundaries must be clearly identified.",
+          "Energy analysis helps quantify resource use, device efficiency, climate change, and technological limits.",
+          "To solve an energy problem, define the system and its boundary, identify energy forms, heat transfer, work, and model assumptions."
+        ]
+      },
+      "example": {
+        "fa": "یک موتور گرمایی ۱۰۰۰ ژول انرژی به صورت گرما دریافت می‌کند و ۳۰۰ ژول کار مفید انجام می‌دهد. بازده آن ۳۰ درصد است؛ ۷۰۰ ژول باقی‌مانده به مخزن سرد یا محیط منتقل می‌شود، نه اینکه از بین برود.",
+        "en": "A heat engine receives 1,000 J of energy as heat and produces 300 J of useful work. Its efficiency is 30%; the remaining 700 J is transferred to the cold reservoir or surroundings rather than disappearing."
+      },
+      "learningObjectives": {
+        "fa": [
+          "شکل‌های اصلی انرژی و راه‌های انتقال آن را دسته‌بندی کن.",
+          "تفاوت دما، گرما و انرژی درونی را توضیح بده.",
+          "قوانین صفرم، اول و دوم ترمودینامیک را در سطح مفهومی بیان کن.",
+          "رسانش، همرفت و تابش را با مثال مقایسه کن.",
+          "بازده ماشین گرمایی و محدودیت تبدیل گرما به کار را تحلیل کن."
+        ],
+        "en": [
+          "Classify major forms of energy and pathways of energy transfer.",
+          "Explain the difference among temperature, heat, and internal energy.",
+          "State the conceptual meaning of the zeroth, first, and second laws of thermodynamics.",
+          "Compare conduction, convection, and radiation with examples.",
+          "Analyze heat-engine efficiency and the limits on converting heat into work."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا گرما را نباید ماده‌ای ذخیره‌شده در جسم دانست؟",
+          "چگونه ممکن است انرژی مکانیکی کاهش یابد اما انرژی کل پایسته بماند؟",
+          "چرا هیچ ماشین گرمایی چرخه‌ای بازده صددرصدی ندارد؟",
+          "تفاوت خودبه‌خودی بودن ترمودینامیکی و سرعت واکنش چیست؟"
+        ],
+        "en": [
+          "Why should heat not be treated as a substance stored inside an object?",
+          "How can mechanical energy decrease while total energy remains conserved?",
+          "Why can no cyclic heat engine have one-hundred-percent efficiency?",
+          "How does thermodynamic spontaneity differ from reaction rate?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "انتقال انرژی در ماشین گرمایی",
+          "en": "Energy Transfer in a Heat Engine"
+        },
+        "alt": {
+          "fa": "نمودار انرژی ورودی از مخزن گرم، تبدیل بخشی از آن به کار و انتقال باقی‌مانده به مخزن سرد؛ مقادیر صرفاً نمادین‌اند.",
+          "en": "A diagram showing energy entering from a hot reservoir, part converted to work, and the remainder transferred to a cold reservoir; values are symbolic."
+        },
+        "caption": {
+          "fa": "هیچ چرخه واقعی تمام انرژی گرمایی ورودی را به کار تبدیل نمی‌کند؛ قانون دوم چنین تبدیلی را محدود می‌سازد.",
+          "en": "No real cyclic engine converts all input heat into work; the second law places a limit on this conversion."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDAwIiBoZWlnaHQ9IjYyMCIgdmlld0JveD0iMCAwIDE0MDAgNjIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUgZGVzYyI+PHRpdGxlIGlkPSJ0aXRsZSI+RU5FUkdZICZhbXA7IFRIRVJNT0RZTkFNSUNTPC90aXRsZT48ZGVzYyBpZD0iZGVzYyI+QW4gZXhwbGFuYXRvcnkgZGlhZ3JhbTsgbGFiZWxzIGFyZSBjb25jZXB0dWFsIGFuZCBub3QgdG8gc2NhbGUuPC9kZXNjPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMwNzE0MjYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxMDJiNDkiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iMTQwMCIgaGVpZ2h0PSI2MjAiIHJ4PSIzNiIgZmlsbD0idXJsKCNiZykiLz48dGV4dCB4PSI4MCIgeT0iMTIwIiBmb250LXNpemU9IjQyIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+RU5FUkdZICZhbXA7IFRIRVJNT0RZTkFNSUNTPC90ZXh0Pjx0ZXh0IHg9IjgwIiB5PSIxNzAiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5TVFVEWU1BVEUgS05PV0xFREdFIEVOQ1lDTE9QRURJQSDigKIgQ0FURUdPUlkgMDE8L3RleHQ+PHJlY3QgeD0iODAiIHk9IjI0NSIgd2lkdGg9IjE5MCIgaGVpZ2h0PSIxNzAiIHJ4PSIyMiIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIxMTUiIGN5PSIyODMiIHI9IjE4IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iMTE1IiB5PSIyOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjE8L3RleHQ+PHRleHQgeD0iMTc1LjAiIHk9IjM0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+SE9UIFJFU0VSVk9JUjwvdGV4dD48cGF0aCBkPSJNMjc0IDMzMC4wIGgxNyBtLTggLTggbDggOCBsLTggOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjI5NCIgeT0iMjQ1IiB3aWR0aD0iMTkwIiBoZWlnaHQ9IjE3MCIgcng9IjIyIiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiNhNzhiZmEiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjMyOSIgY3k9IjI4MyIgcj0iMTgiIGZpbGw9IiNhNzhiZmEiLz48dGV4dCB4PSIzMjkiIHk9IjI5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MjwvdGV4dD48dGV4dCB4PSIzODkuMCIgeT0iMzQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5IRUFUIElOPC90ZXh0PjxwYXRoIGQ9Ik00ODggMzMwLjAgaDE3IG0tOCAtOCBsOCA4IGwtOCA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNTA4IiB5PSIyNDUiIHdpZHRoPSIxOTAiIGhlaWdodD0iMTcwIiByeD0iMjIiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM0ZDM5OSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTQzIiBjeT0iMjgzIiByPSIxOCIgZmlsbD0iIzM0ZDM5OSIvPjx0ZXh0IHg9IjU0MyIgeT0iMjkwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4zPC90ZXh0Pjx0ZXh0IHg9IjYwMy4wIiB5PSIzNDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPlVTRUZVTCBXT1JLPC90ZXh0PjxwYXRoIGQ9Ik03MDIgMzMwLjAgaDE3IG0tOCAtOCBsOCA4IGwtOCA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzIyIiB5PSIyNDUiIHdpZHRoPSIxOTAiIGhlaWdodD0iMTcwIiByeD0iMjIiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iI2ZiYmYyNCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNzU3IiBjeT0iMjgzIiByPSIxOCIgZmlsbD0iI2ZiYmYyNCIvPjx0ZXh0IHg9Ijc1NyIgeT0iMjkwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij40PC90ZXh0Pjx0ZXh0IHg9IjgxNy4wIiB5PSIzNDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNPTEQgUkVTRVJWT0lSPC90ZXh0Pjx0ZXh0IHg9IjgwIiB5PSI1MjAiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYjljY2UwIj5Db25jZXB0dWFsIGxlYXJuaW5nIG1hcCDigKIgVXNlIHRoZSBhcnRpY2xlIHRleHQgZm9yIHByZWNpc2UgZGVmaW5pdGlvbnMgYW5kIGNvbnRleHQuPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-university-physics-thermodynamics",
+        "openstax-chemistry-thermodynamics",
+        "openstax-heat-transfer",
+        "openstax-heat-engines"
+      ]
+    },
+    {
+      "id": "cells-cell-theory",
+      "title": {
+        "fa": "سلول‌ها و نظریه سلولی",
+        "en": "Cells and Cell Theory"
+      },
+      "description": {
+        "fa": "سلول به‌عنوان واحد بنیادی حیات، ساختارهای سلولی، تفاوت سلول‌های پروکاریوتی و یوکاریوتی و اصول نظریه سلولی.",
+        "en": "The cell as the fundamental unit of life, cellular structures, differences between prokaryotic and eukaryotic cells, and the principles of cell theory."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "سلول کوچک‌ترین واحد ساختاری و کارکردی است که ویژگی‌های بنیادی حیات را در یک سامانه سازمان‌یافته نشان می‌دهد.",
+          "جانداران ممکن است تک‌سلولی یا پرسلولی باشند؛ در هر دو حالت، فعالیت سلول‌ها برای حفظ حیات ضروری است.",
+          "نظریه سلولی در صورت‌بندی کلاسیک می‌گوید همه جانداران از یک یا چند سلول ساخته شده‌اند.",
+          "اصل دوم نظریه سلولی بیان می‌کند سلول واحد بنیادی ساختار و کارکرد در جانداران است.",
+          "اصل سوم می‌گوید سلول‌های جدید از سلول‌های ازپیش‌موجود به‌وجود می‌آیند، نه از ماده بی‌جان در شرایط معمول زیستی.",
+          "تاریخ شکل‌گیری نظریه سلولی به پیشرفت میکروسکوپ و مشاهده بافت‌ها و میکروارگانیسم‌ها در چند سده گذشته وابسته است.",
+          "رابرت هوک در قرن هفدهم ساختارهای خانه‌مانند چوب‌پنبه را دید و واژه cell را برای آن‌ها به کار برد.",
+          "آنتونی فان لیوونهوک جانداران میکروسکوپی و سلول‌های زنده را مشاهده کرد و دامنه شناخت حیات را گسترش داد.",
+          "شِلایدن و شوان در قرن نوزدهم نقش سلول را در ساختار گیاهان و جانوران برجسته کردند.",
+          "رودلف ویرشو به گسترش اصل پیدایش سلول از سلول پیشین کمک کرد؛ تاریخ نظریه حاصل مشارکت دانشمندان متعدد بود.",
+          "غشای پلاسمایی مرز انتخاب‌پذیر سلول است و ورود و خروج مواد و ارتباط با محیط را تنظیم می‌کند.",
+          "سیتوپلاسم شامل مایع سلولی و ساختارهای درون آن است و بسیاری از واکنش‌های زیستی در این محیط رخ می‌دهند.",
+          "اطلاعات وراثتی سلول عمدتاً در DNA ذخیره می‌شود و دستورهای لازم برای ساخت و تنظیم اجزای سلولی را در بر دارد.",
+          "ریبوزوم‌ها محل ساخت پروتئین‌اند و در سلول‌های پروکاریوتی و یوکاریوتی وجود دارند.",
+          "سلول‌های پروکاریوتی هسته محصور در غشا ندارند؛ DNA آن‌ها در ناحیه نوکلئوئید قرار می‌گیرد.",
+          "باکتری‌ها و آرکی‌ها دو گروه اصلی جانداران پروکاریوتی‌اند و از نظر زیستی و مولکولی تفاوت‌های مهمی دارند.",
+          "سلول‌های یوکاریوتی هسته محصور در غشا و اندامک‌های غشادار متنوع دارند.",
+          "هسته در سلول یوکاریوتی بخش عمده DNA را نگهداری می‌کند و در تنظیم فعالیت ژن‌ها نقش مرکزی دارد.",
+          "میتوکندری در بسیاری از سلول‌های یوکاریوتی در تولید ATP از مسیرهای تنفس سلولی نقش دارد.",
+          "کلروپلاست در گیاهان و برخی جانداران فتوسنتزکننده نور را به انرژی شیمیایی قابل استفاده تبدیل می‌کند.",
+          "شبکه آندوپلاسمی زبر با ریبوزوم‌ها در ساخت و پردازش بسیاری از پروتئین‌ها مشارکت دارد.",
+          "شبکه آندوپلاسمی صاف در ساخت برخی لیپیدها، سم‌زدایی و ذخیره کلسیم در انواعی از سلول‌ها نقش دارد.",
+          "دستگاه گلژی پروتئین‌ها و لیپیدها را تغییر می‌دهد، مرتب می‌کند و به مقصدهای مناسب می‌فرستد.",
+          "لیزوزوم‌ها در بسیاری از سلول‌های جانوری آنزیم‌هایی برای تجزیه مولکول‌ها و اجزای فرسوده دارند.",
+          "واکوئل‌ها در سلول‌های گیاهی می‌توانند در ذخیره مواد و حفظ فشار تورژسانس نقش مهمی داشته باشند.",
+          "دیواره سلولی در گیاهان، قارچ‌ها و بسیاری از پروکاریوت‌ها حمایت مکانیکی فراهم می‌کند، اما ترکیب آن در این گروه‌ها یکسان نیست.",
+          "اسکلت سلولی شبکه‌ای پویا از رشته‌های پروتئینی است که شکل، حرکت، سازمان درونی و جابه‌جایی سلولی را پشتیبانی می‌کند.",
+          "سلول‌ها با انتشار، اسمز، انتقال تسهیل‌شده و انتقال فعال مواد را از غشا عبور می‌دهند.",
+          "انتقال فعال می‌تواند انرژی مصرف کند تا ماده برخلاف شیب الکتروشیمیایی جابه‌جا شود.",
+          "سلول‌ها پیام‌های شیمیایی و فیزیکی دریافت می‌کنند و با مسیرهای پیام‌رسانی به تغییرهای محیطی پاسخ می‌دهند.",
+          "سوخت‌وساز مجموعه واکنش‌های شیمیایی سلول است و شامل مسیرهای ساخت‌وساز و تجزیه مواد می‌شود.",
+          "ATP حامل رایج انرژی قابل استفاده در بسیاری از فرایندهای سلولی است، اما تنها شکل انرژی یا حامل انرژی در جانداران نیست.",
+          "چرخه سلولی شامل رشد، همانندسازی DNA و تقسیم است و نقاط کنترلی به کاهش خطاهای مهم کمک می‌کنند.",
+          "میتوز در بسیاری از سلول‌های یوکاریوتی هسته را به دو مجموعه کروموزومی مشابه تقسیم می‌کند.",
+          "میوز تعداد کروموزوم‌ها را در سلول‌های زایشی کاهش می‌دهد و تنوع ژنتیکی را از راه فرایندهایی مانند نوترکیبی افزایش می‌دهد.",
+          "تمایز سلولی باعث می‌شود سلول‌ها با وجود داشتن ژنوم مشابه، ساختار و کارکردهای تخصصی پیدا کنند.",
+          "در جانداران پرسلولی، سلول‌ها در بافت‌ها و اندام‌ها همکاری می‌کنند و به پیام‌ها و محیط مشترک وابسته‌اند.",
+          "اندازه کوچک سلول نسبت سطح به حجم بالاتری ایجاد می‌کند و می‌تواند تبادل مواد را کارآمدتر سازد.",
+          "نظریه سلولی چارچوبی بنیادی است، اما پژوهش جدید درباره منشأ نخستین سامانه‌های سلولی، ویروس‌ها و همزیستی سلولی پرسش‌های تکمیلی مطرح می‌کند.",
+          "در مطالعه سلول باید میان ساختاری که در تصویر میکروسکوپی دیده می‌شود و تفسیر کارکردی آن تمایز گذاشت؛ ابزار و روش مشاهده بر آنچه دیده می‌شود اثر دارند."
+        ],
+        "en": [
+          "The cell is the smallest organized structural and functional unit that displays the fundamental characteristics of life.",
+          "Organisms may be unicellular or multicellular; in both cases, cellular activity is essential for sustaining life.",
+          "In its classical formulation, cell theory states that all organisms are made of one or more cells.",
+          "A second principle states that the cell is the basic unit of structure and function in organisms.",
+          "A third principle states that new cells arise from pre-existing cells rather than from nonliving matter under ordinary biological conditions.",
+          "The development of cell theory depended on advances in microscopy and observations of tissues and microorganisms over several centuries.",
+          "In the seventeenth century, Robert Hooke observed box-like structures in cork and used the word cell for them.",
+          "Antonie van Leeuwenhoek observed microscopic living organisms and cells, expanding the range of known life.",
+          "In the nineteenth century, Schleiden and Schwann emphasized the role of cells in the structure of plants and animals.",
+          "Rudolf Virchow helped popularize the principle that cells come from earlier cells; the theory developed through the work of many scientists.",
+          "The plasma membrane is a selectively permeable boundary that regulates exchange and communication with the environment.",
+          "The cytoplasm includes cellular fluid and internal structures, and many biological reactions occur within this environment.",
+          "Cellular hereditary information is stored mainly in DNA, which contains instructions for building and regulating cell components.",
+          "Ribosomes are the sites of protein synthesis and are found in both prokaryotic and eukaryotic cells.",
+          "Prokaryotic cells lack a membrane-enclosed nucleus; their DNA is located in a region called the nucleoid.",
+          "Bacteria and archaea are the two major groups of prokaryotic organisms and differ in important biological and molecular ways.",
+          "Eukaryotic cells contain a membrane-enclosed nucleus and a variety of membrane-bound organelles.",
+          "The nucleus stores most eukaryotic DNA and has a central role in regulating gene activity.",
+          "Mitochondria contribute to ATP production through cellular respiration in many eukaryotic cells.",
+          "Chloroplasts in plants and some photosynthetic organisms convert light energy into usable chemical energy.",
+          "The rough endoplasmic reticulum works with ribosomes in the synthesis and processing of many proteins.",
+          "The smooth endoplasmic reticulum contributes to lipid synthesis, detoxification, and calcium storage in certain cell types.",
+          "The Golgi apparatus modifies, sorts, and routes proteins and lipids to appropriate destinations.",
+          "Lysosomes in many animal cells contain enzymes that break down molecules and worn cellular components.",
+          "Vacuoles in plant cells can contribute to storage and maintenance of turgor pressure.",
+          "The cell wall provides mechanical support in plants, fungi, and many prokaryotes, but its composition differs among these groups.",
+          "The cytoskeleton is a dynamic network of protein filaments that supports shape, movement, internal organization, and transport.",
+          "Cells move substances across membranes through diffusion, osmosis, facilitated transport, and active transport.",
+          "Active transport can use energy to move a substance against its electrochemical gradient.",
+          "Cells receive chemical and physical signals and respond to environmental changes through signaling pathways.",
+          "Metabolism is the set of chemical reactions in a cell and includes both building and breakdown pathways.",
+          "ATP is a common carrier of usable energy in many cellular processes, but it is not the only energy form or carrier in organisms.",
+          "The cell cycle includes growth, DNA replication, and division; checkpoints help reduce important errors.",
+          "Mitosis divides the nucleus of many eukaryotic cells into two similar chromosome sets.",
+          "Meiosis reduces chromosome number in reproductive cells and increases genetic variation through processes such as recombination.",
+          "Cell differentiation allows cells with similar genomes to develop specialized structures and functions.",
+          "In multicellular organisms, cells cooperate in tissues and organs and depend on shared signals and environments.",
+          "Small cell size creates a higher surface-area-to-volume ratio, which can make material exchange more efficient.",
+          "Cell theory is a foundational framework, while modern research raises additional questions about the origin of the first cellular systems, viruses, and cellular symbiosis.",
+          "When studying cells, distinguish a structure visible in a micrograph from an interpretation of its function; tools and methods influence what can be observed."
+        ]
+      },
+      "example": {
+        "fa": "سلول پوششی روده دارای غشای پلاسمایی، هسته، میتوکندری و شبکه‌های غشادار است. چین‌خوردگی‌های سطحی آن سطح تماس را افزایش می‌دهند و ناقل‌های غشایی به جذب انتخابی مواد غذایی کمک می‌کنند.",
+        "en": "An intestinal epithelial cell contains a plasma membrane, nucleus, mitochondria, and membrane systems. Surface folds increase contact area, while membrane transporters support selective nutrient absorption."
+      },
+      "learningObjectives": {
+        "fa": [
+          "سه اصل نظریه سلولی را بیان کن.",
+          "تفاوت سلول پروکاریوتی و یوکاریوتی را با مثال توضیح بده.",
+          "کارکرد چند اندامک اصلی را به ساختار آن‌ها پیوند بده.",
+          "انواع اصلی انتقال از غشا را مقایسه کن.",
+          "رابطه سطح به حجم را در تبادل مواد سلولی توضیح بده."
+        ],
+        "en": [
+          "State the three major principles of cell theory.",
+          "Explain the differences between prokaryotic and eukaryotic cells with examples.",
+          "Connect the functions of major organelles to their structures.",
+          "Compare the major forms of membrane transport.",
+          "Explain how surface-area-to-volume ratio affects cellular exchange."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا ریبوزوم در سلول پروکاریوتی و یوکاریوتی وجود دارد؟",
+          "تفاوت انتشار و انتقال فعال چیست؟",
+          "چرا سلول‌های تخصص‌یافته با وجود ژنوم مشابه، عملکردهای متفاوت دارند؟",
+          "چگونه میتوکندری و کلروپلاست در تبدیل انرژی نقش دارند؟"
+        ],
+        "en": [
+          "Why are ribosomes found in both prokaryotic and eukaryotic cells?",
+          "How does diffusion differ from active transport?",
+          "Why do specialized cells perform different functions despite similar genomes?",
+          "How do mitochondria and chloroplasts contribute to energy transformations?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نمای کلی یک سلول یوکاریوتی",
+          "en": "Overview of a Eukaryotic Cell"
+        },
+        "alt": {
+          "fa": "طرح شماتیک یک سلول یوکاریوتی با هسته، میتوکندری، شبکه آندوپلاسمی، دستگاه گلژی، غشا و ریبوزوم‌ها؛ جایگاه‌ها ساده‌سازی شده‌اند.",
+          "en": "A schematic eukaryotic cell showing a nucleus, mitochondria, endoplasmic reticulum, Golgi apparatus, membrane, and ribosomes; positions are simplified."
+        },
+        "caption": {
+          "fa": "این طرح برای شناسایی اجزای رایج است؛ همه سلول‌های یوکاریوتی دقیقاً همین شکل یا همه این اندامک‌ها را ندارند.",
+          "en": "This diagram identifies common components; not every eukaryotic cell has exactly this shape or all of these organelles."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDAwIiBoZWlnaHQ9IjYyMCIgdmlld0JveD0iMCAwIDE0MDAgNjIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUgZGVzYyI+PHRpdGxlIGlkPSJ0aXRsZSI+Q0VMTCBPUkdBTklaQVRJT048L3RpdGxlPjxkZXNjIGlkPSJkZXNjIj5BbiBleHBsYW5hdG9yeSBkaWFncmFtOyBsYWJlbHMgYXJlIGNvbmNlcHR1YWwgYW5kIG5vdCB0byBzY2FsZS48L2Rlc2M+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJiZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzA3MTQyNiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzEwMmI0OSIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSIxNDAwIiBoZWlnaHQ9IjYyMCIgcng9IjM2IiBmaWxsPSJ1cmwoI2JnKSIvPjx0ZXh0IHg9IjgwIiB5PSIxMjAiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5DRUxMIE9SR0FOSVpBVElPTjwvdGV4dD48dGV4dCB4PSI4MCIgeT0iMTcwIiBmb250LXNpemU9IjIwIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U1RVRFlNQVRFIEtOT1dMRURHRSBFTkNZQ0xPUEVESUEg4oCiIENBVEVHT1JZIDAxPC90ZXh0PjxyZWN0IHg9IjgwIiB5PSIyNDUiIHdpZHRoPSIxOTAiIGhlaWdodD0iMTcwIiByeD0iMjIiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iMTE1IiBjeT0iMjgzIiByPSIxOCIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjExNSIgeT0iMjkwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjE3NS4wIiB5PSIzNDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPk1FTUJSQU5FPC90ZXh0PjxwYXRoIGQ9Ik0yNzQgMzMwLjAgaDE3IG0tOCAtOCBsOCA4IGwtOCA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjk0IiB5PSIyNDUiIHdpZHRoPSIxOTAiIGhlaWdodD0iMTcwIiByeD0iMjIiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iI2E3OGJmYSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iMzI5IiBjeT0iMjgzIiByPSIxOCIgZmlsbD0iI2E3OGJmYSIvPjx0ZXh0IHg9IjMyOSIgeT0iMjkwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4yPC90ZXh0Pjx0ZXh0IHg9IjM4OS4wIiB5PSIzNDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPk5VQ0xFVVMgLyBETkE8L3RleHQ+PHBhdGggZD0iTTQ4OCAzMzAuMCBoMTcgbS04IC04IGw4IDggbC04IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI1MDgiIHk9IjI0NSIgd2lkdGg9IjE5MCIgaGVpZ2h0PSIxNzAiIHJ4PSIyMiIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzRkMzk5IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1NDMiIGN5PSIyODMiIHI9IjE4IiBmaWxsPSIjMzRkMzk5Ii8+PHRleHQgeD0iNTQzIiB5PSIyOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjM8L3RleHQ+PHRleHQgeD0iNjAzLjAiIHk9IjM0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+T1JHQU5FTExFUzwvdGV4dD48cGF0aCBkPSJNNzAyIDMzMC4wIGgxNyBtLTggLTggbDggOCBsLTggOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjcyMiIgeT0iMjQ1IiB3aWR0aD0iMTkwIiBoZWlnaHQ9IjE3MCIgcng9IjIyIiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiNmYmJmMjQiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9Ijc1NyIgY3k9IjI4MyIgcj0iMTgiIGZpbGw9IiNmYmJmMjQiLz48dGV4dCB4PSI3NTciIHk9IjI5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI4MTcuMCIgeT0iMzQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5SSUJPU09NRVM8L3RleHQ+PHRleHQgeD0iODAiIHk9IjUyMCIgZm9udC1zaXplPSIxOCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNiOWNjZTAiPkNvbmNlcHR1YWwgbGVhcm5pbmcgbWFwIOKAoiBVc2UgdGhlIGFydGljbGUgdGV4dCBmb3IgcHJlY2lzZSBkZWZpbml0aW9ucyBhbmQgY29udGV4dC48L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-biology-cell-theory",
+        "openstax-biology-cell-structure",
+        "ncbi-cell-biology-overview"
+      ]
+    },
+    {
+      "id": "evolution-natural-selection",
+      "title": {
+        "fa": "تکامل و انتخاب طبیعی",
+        "en": "Evolution and Natural Selection"
+      },
+      "description": {
+        "fa": "تغییر ویژگی‌های ارثی جمعیت‌ها در نسل‌ها و سازوکارهایی مانند انتخاب طبیعی، جهش، رانش ژنتیکی و جریان ژن.",
+        "en": "Changes in heritable characteristics of populations across generations and mechanisms such as natural selection, mutation, genetic drift, and gene flow."
+      },
+      "level": "Intermediate to Advanced",
+      "content": {
+        "fa": [
+          "تکامل زیستی به تغییر ویژگی‌های ارثی جمعیت‌ها در نسل‌های متوالی اشاره دارد، نه تغییر عمدی یک فرد در طول زندگی.",
+          "جمعیت گروهی از افراد یک گونه است که در زمان و مکان معین با یکدیگر تعامل تولیدمثلی دارند.",
+          "تنوع ژنتیکی تفاوت‌های توالی DNA و شکل‌های ژنی را میان افراد یک جمعیت در بر می‌گیرد.",
+          "جهش تغییر در ماده ژنتیکی است و می‌تواند شکل‌های تازه‌ای از تنوع ایجاد کند؛ اثر آن بسته به جایگاه و زمینه متفاوت است.",
+          "بازآرایی ژن‌ها در تولیدمثل جنسی ترکیب‌های ژنتیکی تازه‌ای می‌سازد، حتی وقتی جهش جدیدی رخ نداده باشد.",
+          "انتخاب طبیعی زمانی رخ می‌دهد که تفاوت‌های ارثی با تفاوت در بقا یا موفقیت تولیدمثلی همراه باشند.",
+          "افرادی که در یک محیط خاص فرزندان بیشتری به‌جا می‌گذارند، می‌توانند سهم ژن‌های مرتبط با آن ویژگی را در نسل بعد افزایش دهند.",
+          "انتخاب طبیعی به نیاز یا هدف آینده آگاه نیست؛ پیامد آن از تفاوت موفقیت تولیدمثلی در شرایط کنونی پدید می‌آید.",
+          "سازگاری ویژگی ارثی‌ای است که در محیط معین می‌تواند به موفقیت تولیدمثلی کمک کند؛ هر ویژگی مفید الزاماً سازگاری تکاملی نیست.",
+          "یک ویژگی ممکن است در محیطی سودمند و در محیطی دیگر پرهزینه یا زیان‌آور باشد.",
+          "فشار انتخابی عاملی از محیط است که میان افراد دارای ویژگی‌های متفاوت، تفاوت در موفقیت ایجاد می‌کند.",
+          "انتخاب جهت‌دار فراوانی یک سویه از یک ویژگی را افزایش می‌دهد و می‌تواند میانگین جمعیت را جابه‌جا کند.",
+          "انتخاب پایدارکننده معمولاً افراد دارای مقادیر میانی یک ویژگی را نسبت به دو انتهای آن موفق‌تر می‌کند.",
+          "انتخاب گسلنده می‌تواند به سود دو سوی یک ویژگی باشد و در برخی شرایط تنوع درون جمعیت را افزایش دهد.",
+          "رانش ژنتیکی تغییر تصادفی فراوانی آلل‌هاست و در جمعیت‌های کوچک می‌تواند اثر قوی‌تری داشته باشد.",
+          "گلوگاه جمعیتی زمانی رخ می‌دهد که اندازه جمعیت به‌طور ناگهانی کاهش یابد و تنوع ژنتیکی ممکن است از دست برود.",
+          "اثر بنیان‌گذار زمانی پدید می‌آید که جمعیت جدید از تعداد کمی فرد آغاز شود و ترکیب ژنتیکی آن با جمعیت مبدأ تفاوت داشته باشد.",
+          "جریان ژن با انتقال آلل‌ها میان جمعیت‌ها از راه مهاجرت و تولیدمثل رخ می‌دهد.",
+          "جریان ژن می‌تواند تفاوت ژنتیکی میان جمعیت‌ها را کاهش دهد یا تنوع تازه‌ای وارد آن‌ها کند.",
+          "انتخاب جنسی به تفاوت موفقیت جفت‌یابی مربوط است و ممکن است ویژگی‌هایی را تقویت کند که هزینه بقا دارند.",
+          "تکامل الزاماً به معنای پیچیده‌تر شدن یا بهتر شدن در همه جنبه‌ها نیست؛ سازگاری همیشه وابسته به محیط است.",
+          "فسیل‌ها توالی زمانی و تنوع جانداران گذشته را نشان می‌دهند و شواهدی برای تغییر زیستی در طول زمان فراهم می‌کنند.",
+          "ساختارهای همتا میان گونه‌ها می‌توانند از نیای مشترک به ارث رسیده باشند، حتی اگر اکنون کارکردهای متفاوتی داشته باشند.",
+          "شباهت‌های مولکولی در DNA و پروتئین‌ها برای بررسی خویشاوندی تکاملی و بازسازی درخت‌های تبارزایی به کار می‌روند.",
+          "زیست‌جغرافیا الگوی پراکنش گونه‌ها را بررسی می‌کند و می‌تواند تاریخ جدایی جمعیت‌ها و حرکت قاره‌ها را روشن کند.",
+          "تکامل می‌تواند در مقیاس خرد، مانند تغییر فراوانی آلل‌ها، و در مقیاس کلان، مانند تنوع‌زایی و الگوهای انقراض، مطالعه شود.",
+          "گونه‌زایی زمانی رخ می‌دهد که جمعیت‌ها به اندازه‌ای از نظر تولیدمثلی جدا شوند که تبادل ژن میان آن‌ها محدود یا قطع شود.",
+          "جدایی جغرافیایی می‌تواند زمینه واگرایی جمعیت‌ها را فراهم کند، اما گونه‌زایی همیشه به جدایی جغرافیایی وابسته نیست.",
+          "مقاومت آنتی‌بیوتیکی نمونه‌ای از انتخاب طبیعی است؛ مصرف دارو باکتری‌های حساس را کاهش می‌دهد و انواع مقاوم می‌توانند بیشتر شوند.",
+          "در این مثال، باکتری‌ها به‌خاطر نیاز دارو مقاوم نمی‌شوند؛ تنوع از پیش موجود یا جهش‌ها و انتقال ژن در جمعیت نقش دارند.",
+          "ویروس‌ها تکثیر و تغییر می‌کنند، اما جایگاه آن‌ها در تعریف حیات و کاربرد چارچوب‌های تکاملی درباره آن‌ها موضوع بحث علمی است.",
+          "انتخاب طبیعی تنها سازوکار تکامل نیست؛ جهش، رانش ژنتیکی، جریان ژن و جفت‌گیری غیرتصادفی نیز الگوهای ژنتیکی را تغییر می‌دهند.",
+          "تکامل زیستی با منشأ نخستین حیات یک پرسش واحد نیست؛ نظریه تکامل عمدتاً تغییر و تنوع حیات پس از پیدایش سامانه‌های زنده را توضیح می‌دهد.",
+          "فرضیه‌های تکاملی با شواهد گوناگون آزموده می‌شوند و پیش‌بینی‌هایی درباره فسیل‌ها، ژن‌ها، پراکنش و صفات قابل مقایسه ارائه می‌کنند.",
+          "درخت تبارزایی فرضیه‌ای درباره روابط نیایی است؛ طول شاخه‌ها و شکل نمودار بسته به داده و روش تحلیل معناهای متفاوتی دارند.",
+          "انقراض بخشی از تاریخ حیات است و ترکیب جوامع زیستی را تغییر می‌دهد؛ رویدادهای انقراض می‌توانند مسیر تکامل گروه‌های باقی‌مانده را عوض کنند.",
+          "سازگاری یک جمعیت می‌تواند با تغییر محیط کاهش یابد؛ ویژگی برتر همیشگی یا جهانی وجود ندارد.",
+          "انسان نیز بخشی از درخت حیات است و از فرایندهای تکاملی مشترک با دیگر جانداران پیروی می‌کند.",
+          "تکامل چارچوبی مرکزی در زیست‌شناسی است و ژنتیک، بوم‌شناسی، پزشکی، کشاورزی و حفاظت تنوع زیستی را به هم پیوند می‌دهد.",
+          "برای تحلیل یک ادعای تکاملی بپرس: جمعیت موردنظر چیست، ویژگی ارثی کدام است، چه سازوکاری تغییر را توضیح می‌دهد و شواهد آن چیست."
+        ],
+        "en": [
+          "Biological evolution refers to changes in heritable characteristics of populations across generations, not intentional change in an individual during its lifetime.",
+          "A population is a group of individuals of one species that interact reproductively in a particular time and place.",
+          "Genetic variation includes differences in DNA sequences and gene forms among individuals in a population.",
+          "A mutation is a change in genetic material and can create new forms of variation; its effects depend on location and context.",
+          "Recombination during sexual reproduction creates new genetic combinations even when no new mutation occurs.",
+          "Natural selection occurs when heritable differences are associated with differences in survival or reproductive success.",
+          "Individuals that leave more offspring in a particular environment can increase the frequency of related inherited traits in later generations.",
+          "Natural selection has no conscious knowledge of future needs or goals; its outcomes arise from differences in reproductive success under current conditions.",
+          "An adaptation is an inherited feature that can contribute to reproductive success in a particular environment; not every useful trait is an evolutionary adaptation.",
+          "A trait may be beneficial in one environment and costly or harmful in another.",
+          "A selective pressure is an environmental factor that creates differences in success among individuals with different traits.",
+          "Directional selection increases one end of a trait distribution and can shift the population mean.",
+          "Stabilizing selection generally favors intermediate trait values over both extremes.",
+          "Disruptive selection can favor both ends of a trait distribution and may increase variation within a population under some conditions.",
+          "Genetic drift is a random change in allele frequencies and can have stronger effects in small populations.",
+          "A population bottleneck occurs when population size falls sharply, potentially causing genetic diversity to be lost.",
+          "The founder effect occurs when a new population begins with a small number of individuals and may differ genetically from its source population.",
+          "Gene flow transfers alleles among populations through migration and reproduction.",
+          "Gene flow can reduce genetic differences among populations or introduce new variation into them.",
+          "Sexual selection concerns differences in mating success and may favor traits that carry survival costs.",
+          "Evolution does not necessarily mean becoming more complex or better in every respect; adaptation is always relative to an environment.",
+          "Fossils reveal the temporal sequence and diversity of past organisms and provide evidence of biological change over time.",
+          "Homologous structures among species may be inherited from a common ancestor even when they now have different functions.",
+          "Molecular similarities in DNA and proteins help investigate evolutionary relationships and reconstruct phylogenetic trees.",
+          "Biogeography studies species distributions and can clarify the history of population separation and continental movement.",
+          "Evolution can be studied at microevolutionary scales, such as changes in allele frequencies, and at macroevolutionary scales, such as diversification and extinction patterns.",
+          "Speciation occurs when populations become reproductively separated enough that gene exchange between them is limited or stops.",
+          "Geographic isolation can support population divergence, but speciation does not always require geographic separation.",
+          "Antibiotic resistance is an example of natural selection: treatment reduces susceptible bacteria, while resistant variants can become more common.",
+          "In this example, bacteria do not become resistant because they need to; pre-existing variation, mutations, and gene transfer can contribute.",
+          "Viruses replicate and evolve, but their status in definitions of life and the application of evolutionary frameworks to them remain scientific topics of discussion.",
+          "Natural selection is not the only mechanism of evolution; mutation, genetic drift, gene flow, and nonrandom mating also change genetic patterns.",
+          "Biological evolution and the origin of the first life are not the same question; evolutionary theory mainly explains changes and diversification after living systems arose.",
+          "Evolutionary hypotheses are tested with multiple lines of evidence and make predictions about fossils, genes, distributions, and comparable traits.",
+          "A phylogenetic tree is a hypothesis about ancestral relationships; branch lengths and diagram shapes have different meanings depending on data and analysis methods.",
+          "Extinction is part of life’s history and changes biological communities; extinction events can alter the evolutionary paths of surviving groups.",
+          "A population’s adaptation can become less effective as environments change; no trait is universally or permanently superior.",
+          "Humans are part of the tree of life and share evolutionary processes with other organisms.",
+          "Evolution is a central framework in biology and connects genetics, ecology, medicine, agriculture, and biodiversity conservation.",
+          "To analyze an evolutionary claim, ask which population is involved, which trait is inherited, what mechanism explains change, and what evidence supports it."
+        ]
+      },
+      "example": {
+        "fa": "در یک جمعیت باکتری، تعداد کمی باکتری پیش از درمان دارای تغییر ژنتیکی مقاوم‌اند. آنتی‌بیوتیک باکتری‌های حساس را بیشتر حذف می‌کند؛ بازماندگان مقاوم تکثیر می‌شوند و سهم آن‌ها در نسل بعد افزایش می‌یابد.",
+        "en": "In a bacterial population, a small number of bacteria already carry a resistance-associated genetic variant before treatment. Antibiotics remove more susceptible bacteria, while resistant survivors reproduce and become a larger share of the next generation."
+      },
+      "learningObjectives": {
+        "fa": [
+          "تکامل را در سطح جمعیت و در طول نسل‌ها تعریف کن.",
+          "انتخاب طبیعی را از جهش و رانش ژنتیکی تفکیک کن.",
+          "چند نوع شواهد مستقل برای تکامل را توضیح بده.",
+          "سازوکار مقاومت آنتی‌بیوتیکی را بدون نسبت دادن تغییر هدفمند به باکتری شرح بده.",
+          "مفهوم نیای مشترک و خواندن ساده درخت تبارزایی را تمرین کن."
+        ],
+        "en": [
+          "Define evolution at the population level across generations.",
+          "Distinguish natural selection from mutation and genetic drift.",
+          "Explain several independent lines of evidence for evolution.",
+          "Describe antibiotic resistance without attributing purposeful change to bacteria.",
+          "Practice the idea of common ancestry and basic reading of a phylogenetic tree."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا انتخاب طبیعی بر جمعیت اثر می‌گذارد، نه اینکه یک فرد را در طول عمرش تکامل دهد؟",
+          "چه تفاوتی میان جهش و انتخاب طبیعی وجود دارد؟",
+          "چرا یک سازگاری ممکن است در محیط دیگر سودمند نباشد؟",
+          "چگونه فسیل و داده ژنتیکی می‌توانند از یک الگوی خویشاوندی پشتیبانی کنند؟"
+        ],
+        "en": [
+          "Why does natural selection act on populations rather than evolving one individual during its lifetime?",
+          "How do mutation and natural selection differ?",
+          "Why might an adaptation be unhelpful in another environment?",
+          "How can fossils and genetic data support a relatedness pattern?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "درخت تبارزایی و واگرایی جمعیت‌ها",
+          "en": "Phylogenetic Tree and Population Divergence"
+        },
+        "alt": {
+          "fa": "نمودار شاخه‌ای از نیای مشترک به چند دودمان؛ انشعاب‌ها نمایانگر فرضیه روابط تکاملی‌اند و مقیاس زمانی در تصویر واقعی نیست.",
+          "en": "A branching diagram from a common ancestor to several lineages; branches represent hypotheses of evolutionary relationships and are not a time scale."
+        },
+        "caption": {
+          "fa": "درخت تبارزایی رابطه نیایی را نشان می‌دهد، نه نردبانی از جانداران ساده به پیچیده.",
+          "en": "A phylogenetic tree represents ancestry, not a ladder from simple to complex organisms."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDAwIiBoZWlnaHQ9IjYyMCIgdmlld0JveD0iMCAwIDE0MDAgNjIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUgZGVzYyI+PHRpdGxlIGlkPSJ0aXRsZSI+RVZPTFVUSU9OQVJZIFJFTEFUSU9OU0hJUFM8L3RpdGxlPjxkZXNjIGlkPSJkZXNjIj5BbiBleHBsYW5hdG9yeSBkaWFncmFtOyBsYWJlbHMgYXJlIGNvbmNlcHR1YWwgYW5kIG5vdCB0byBzY2FsZS48L2Rlc2M+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJiZyIgeDE9IjAiIHkxPSIwIiB4Mj0iMSIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzA3MTQyNiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzEwMmI0OSIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSIxNDAwIiBoZWlnaHQ9IjYyMCIgcng9IjM2IiBmaWxsPSJ1cmwoI2JnKSIvPjx0ZXh0IHg9IjgwIiB5PSIxMjAiIGZvbnQtc2l6ZT0iNDIiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5FVk9MVVRJT05BUlkgUkVMQVRJT05TSElQUzwvdGV4dD48dGV4dCB4PSI4MCIgeT0iMTcwIiBmb250LXNpemU9IjIwIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U1RVRFlNQVRFIEtOT1dMRURHRSBFTkNZQ0xPUEVESUEg4oCiIENBVEVHT1JZIDAxPC90ZXh0PjxyZWN0IHg9IjgwIiB5PSIyNDUiIHdpZHRoPSIxOTAiIGhlaWdodD0iMTcwIiByeD0iMjIiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iMTE1IiBjeT0iMjgzIiByPSIxOCIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjExNSIgeT0iMjkwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjE3NS4wIiB5PSIzNDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNPTU1PTiBBTkNFU1RPUjwvdGV4dD48cGF0aCBkPSJNMjc0IDMzMC4wIGgxNyBtLTggLTggbDggOCBsLTggOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjI5NCIgeT0iMjQ1IiB3aWR0aD0iMTkwIiBoZWlnaHQ9IjE3MCIgcng9IjIyIiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiNhNzhiZmEiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjMyOSIgY3k9IjI4MyIgcj0iMTgiIGZpbGw9IiNhNzhiZmEiLz48dGV4dCB4PSIzMjkiIHk9IjI5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MjwvdGV4dD48dGV4dCB4PSIzODkuMCIgeT0iMzQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5MSU5FQUdFIEE8L3RleHQ+PHBhdGggZD0iTTQ4OCAzMzAuMCBoMTcgbS04IC04IGw4IDggbC04IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI1MDgiIHk9IjI0NSIgd2lkdGg9IjE5MCIgaGVpZ2h0PSIxNzAiIHJ4PSIyMiIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzRkMzk5IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1NDMiIGN5PSIyODMiIHI9IjE4IiBmaWxsPSIjMzRkMzk5Ii8+PHRleHQgeD0iNTQzIiB5PSIyOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjM8L3RleHQ+PHRleHQgeD0iNjAzLjAiIHk9IjM0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+TElORUFHRSBCPC90ZXh0PjxwYXRoIGQ9Ik03MDIgMzMwLjAgaDE3IG0tOCAtOCBsOCA4IGwtOCA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzIyIiB5PSIyNDUiIHdpZHRoPSIxOTAiIGhlaWdodD0iMTcwIiByeD0iMjIiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iI2ZiYmYyNCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNzU3IiBjeT0iMjgzIiByPSIxOCIgZmlsbD0iI2ZiYmYyNCIvPjx0ZXh0IHg9Ijc1NyIgeT0iMjkwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij40PC90ZXh0Pjx0ZXh0IHg9IjgxNy4wIiB5PSIzNDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkxJTkVBR0UgQzwvdGV4dD48dGV4dCB4PSI4MCIgeT0iNTIwIiBmb250LXNpemU9IjE4IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2I5Y2NlMCI+Q29uY2VwdHVhbCBsZWFybmluZyBtYXAg4oCiIFVzZSB0aGUgYXJ0aWNsZSB0ZXh0IGZvciBwcmVjaXNlIGRlZmluaXRpb25zIGFuZCBjb250ZXh0LjwvdGV4dD48L3N2Zz4=",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-biology-evolution",
+        "openstax-biology-natural-selection",
+        "openstax-biology-mechanisms-evolution"
+      ]
+    },
+    {
+      "id": "ecosystems",
+      "title": {
+        "fa": "بوم‌سازگان‌ها",
+        "en": "Ecosystems"
+      },
+      "description": {
+        "fa": "تعامل جانداران با یکدیگر و با عوامل غیرزنده، جریان انرژی، چرخه ماده، پویایی جمعیت و پایداری محیط‌های طبیعی.",
+        "en": "Interactions among organisms and abiotic factors, energy flow, matter cycling, population dynamics, and the stability of natural environments."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "بوم‌سازگان مجموعه جانداران یک ناحیه و عوامل غیرزنده‌ای است که با یکدیگر تعامل دارند.",
+          "عوامل زیستی شامل گیاهان، جانوران، قارچ‌ها، باکتری‌ها و دیگر جانداران‌اند.",
+          "عوامل غیرزیستی شامل نور، دما، آب، خاک، مواد معدنی، شوری و ویژگی‌های فیزیکی محیط هستند.",
+          "زیست‌بوم یا اکوسیستم می‌تواند در مقیاس کوچک مانند یک برکه یا در مقیاس بزرگ مانند یک جنگل بررسی شود.",
+          "زیستگاه مکانی است که یک جاندار در آن زندگی می‌کند؛ آشیان بوم‌شناختی نقش و شیوه استفاده آن از منابع را توصیف می‌کند.",
+          "جمعیت شامل افراد یک گونه در یک ناحیه و زمان معین است.",
+          "جامعه زیستی از جمعیت‌های گونه‌های مختلفی تشکیل می‌شود که در یک منطقه با هم تعامل دارند.",
+          "تولیدکنندگان خودپرورند و انرژی را از نور یا واکنش‌های شیمیایی به مواد آلی تبدیل می‌کنند.",
+          "مصرف‌کنندگان انرژی و ماده را از خوردن جانداران یا مواد آلی به دست می‌آورند.",
+          "تجزیه‌کنندگان و جانداران ریزه‌خوار مواد آلی مرده و پسماندها را به اجزای ساده‌تر تبدیل می‌کنند و به چرخه مواد کمک می‌رسانند.",
+          "زنجیره غذایی مسیر ساده‌ای از انتقال ماده و انرژی میان تغذیه‌کنندگان را نشان می‌دهد.",
+          "شبکه غذایی چند زنجیره غذایی به‌هم‌پیوسته را نمایش می‌دهد و روابط تغذیه‌ای واقعی را بهتر بازنمایی می‌کند.",
+          "سطوح غذایی جایگاه تغذیه‌ای جانداران را در یک زنجیره یا شبکه غذایی مشخص می‌کنند.",
+          "انرژی معمولاً از خورشید وارد بسیاری از بوم‌سازگان‌ها می‌شود و سپس از تولیدکنندگان به مصرف‌کنندگان منتقل می‌گردد.",
+          "در هر انتقال غذایی بخشی از انرژی به صورت گرما و فعالیت‌های زیستی پراکنده می‌شود؛ بنابراین انرژی در شبکه غذایی به‌طور کامل بازیافت نمی‌شود.",
+          "زیست‌توده مقدار کل ماده زنده در یک سطح یا ناحیه است و با انرژی موجود در آن یکسان نیست.",
+          "هرم انرژی مقدار انرژی منتقل‌شده در سطوح غذایی را نشان می‌دهد و معمولاً در جهت سطوح بالاتر کاهش می‌یابد.",
+          "ماده برخلاف انرژی می‌تواند در چرخه‌های زیست‌ژئوشیمیایی میان موجودات و محیط بارها جابه‌جا شود.",
+          "چرخه آب شامل تبخیر، تعرق، تراکم، بارش، نفوذ و رواناب است.",
+          "چرخه کربن کربن را میان جو، آب‌ها، خاک، سنگ‌ها و جانداران جابه‌جا می‌کند.",
+          "فتوسنتز دی‌اکسیدکربن را به ترکیبات آلی وارد می‌کند و تنفس و تجزیه می‌توانند کربن را دوباره آزاد کنند.",
+          "چرخه نیتروژن شامل تثبیت، آمونیفیکاسیون، نیتریفیکاسیون، جذب زیستی و دنیتریفیکاسیون است.",
+          "میکروارگانیسم‌های خاک و آب در بسیاری از مراحل چرخه نیتروژن نقش اساسی دارند.",
+          "چرخه فسفر با فرسایش سنگ‌ها، جذب زیستی، انتقال در شبکه غذایی و رسوب‌گذاری ارتباط دارد و مرحله گازی مهمی مانند چرخه کربن ندارد.",
+          "رقابت زمانی رخ می‌دهد که جانداران برای منابع محدود مانند نور، غذا، آب یا مکان با هم تداخل داشته باشند.",
+          "شکارگری رابطه‌ای است که در آن یک جاندار جاندار دیگری را می‌گیرد و مصرف می‌کند.",
+          "گیاه‌خواری، انگل‌گرایی، همیاری و هم‌سفرگی نمونه‌هایی از تعامل‌های دیگر میان گونه‌ها هستند.",
+          "در همیاری هر دو طرف می‌توانند سود ببرند، اما شدت وابستگی و سود در همه رابطه‌ها یکسان نیست.",
+          "ظرفیت برد بیشترین جمعیتی است که یک محیط می‌تواند در شرایط مشخص و در طول زمان پشتیبانی کند.",
+          "عوامل وابسته به تراکم، مانند رقابت و بیماری، با افزایش تراکم جمعیت معمولاً اثر بیشتری پیدا می‌کنند.",
+          "عوامل مستقل از تراکم، مانند برخی رخدادهای آب‌وهوایی شدید، می‌توانند جمعیت را در تراکم‌های مختلف تحت تأثیر قرار دهند.",
+          "جانشینی بوم‌شناختی تغییر تدریجی ترکیب جامعه در طول زمان است و می‌تواند پس از شکل‌گیری زیستگاه تازه یا آشفتگی رخ دهد.",
+          "تنوع زیستی در سطوح ژنتیکی، گونه‌ای و زیست‌بومی بررسی می‌شود و بر کارکرد و تاب‌آوری سامانه‌ها اثر دارد.",
+          "تاب‌آوری بوم‌سازگان به توانایی جذب آشفتگی و بازیابی یا سازمان‌دهی دوباره پس از آن مربوط است.",
+          "آلودگی، تغییر کاربری زمین، بهره‌برداری بیش از حد، گونه‌های مهاجم و تغییر اقلیم می‌توانند ساختار و کارکرد بوم‌سازگان را دگرگون کنند.",
+          "خدمات بوم‌سازگانی شامل تأمین غذا و آب، تنظیم اقلیم و سیلاب، چرخه مواد و ارزش‌های فرهنگی و تفریحی است.",
+          "حفاظت مؤثر باید نیازهای گونه‌ها، پیوند زیستگاه‌ها، جوامع محلی و فشارهای اقتصادی و اجتماعی را هم‌زمان در نظر بگیرد.",
+          "داده‌های بوم‌شناختی ممکن است فصلی و مکانی تغییر کنند؛ نمونه‌برداری در چند زمان و مکان برای تفسیر درست ضروری است.",
+          "مدل‌های بوم‌شناختی ساده‌سازی‌اند و نتیجه آن‌ها به فرض‌ها، کیفیت داده و مقیاس مکانی و زمانی وابسته است.",
+          "برای مطالعه یک بوم‌سازگان، مرز سامانه را تعیین کن، عوامل زیستی و غیرزیستی را فهرست کن و مسیر انرژی و چرخه ماده را دنبال کن."
+        ],
+        "en": [
+          "An ecosystem includes the organisms in an area and the nonliving factors with which they interact.",
+          "Biotic factors include plants, animals, fungi, bacteria, and other living organisms.",
+          "Abiotic factors include light, temperature, water, soil, minerals, salinity, and physical environmental conditions.",
+          "An ecosystem can be studied at a small scale, such as a pond, or a large scale, such as a forest.",
+          "A habitat is the place where an organism lives; a niche describes its role and pattern of resource use.",
+          "A population consists of individuals of one species in a particular area and time.",
+          "A biological community consists of populations of different species interacting in a region.",
+          "Producers are autotrophs that convert energy from light or chemical reactions into organic matter.",
+          "Consumers obtain energy and matter by eating organisms or organic material.",
+          "Decomposers and detritivores transform dead organic matter and waste into simpler components and support nutrient cycling.",
+          "A food chain shows a simplified pathway of matter and energy transfer among feeding organisms.",
+          "A food web connects multiple food chains and represents feeding relationships more realistically.",
+          "Trophic levels identify the feeding position of organisms within a food chain or web.",
+          "Energy enters many ecosystems from sunlight and is transferred from producers to consumers.",
+          "At each trophic transfer, some energy is dispersed as heat and through biological activity; energy is not fully recycled through the food web.",
+          "Biomass is the total amount of living material in a level or area and is not identical to available energy.",
+          "An energy pyramid shows energy available at trophic levels and generally decreases toward higher levels.",
+          "Unlike energy, matter can move repeatedly between organisms and the environment through biogeochemical cycles.",
+          "The water cycle includes evaporation, transpiration, condensation, precipitation, infiltration, and runoff.",
+          "The carbon cycle moves carbon among the atmosphere, waters, soils, rocks, and organisms.",
+          "Photosynthesis incorporates carbon dioxide into organic compounds, while respiration and decomposition can release carbon again.",
+          "The nitrogen cycle includes fixation, ammonification, nitrification, biological uptake, and denitrification.",
+          "Soil and aquatic microorganisms play essential roles in many stages of the nitrogen cycle.",
+          "The phosphorus cycle involves rock weathering, biological uptake, food-web transfer, and sedimentation and lacks a major gaseous phase like the carbon cycle.",
+          "Competition occurs when organisms overlap in their use of limited resources such as light, food, water, or space.",
+          "Predation is an interaction in which one organism captures and consumes another.",
+          "Herbivory, parasitism, mutualism, and commensalism are other forms of interactions among species.",
+          "In mutualism, both partners can benefit, although the strength of dependence and benefit varies among relationships.",
+          "Carrying capacity is the largest population an environment can support under specified conditions over time.",
+          "Density-dependent factors, such as competition and disease, often become more influential as population density increases.",
+          "Density-independent factors, such as some extreme weather events, can affect populations at different densities.",
+          "Ecological succession is a gradual change in community composition over time and can follow the creation of a new habitat or a disturbance.",
+          "Biodiversity is studied at genetic, species, and ecosystem levels and influences system functioning and resilience.",
+          "Ecosystem resilience concerns the ability to absorb disturbance and recover or reorganize afterward.",
+          "Pollution, land-use change, overexploitation, invasive species, and climate change can alter ecosystem structure and function.",
+          "Ecosystem services include food and water provision, climate and flood regulation, nutrient cycling, and cultural and recreational values.",
+          "Effective conservation must consider species needs, habitat connectivity, local communities, and economic and social pressures together.",
+          "Ecological data can vary across seasons and locations; sampling at multiple times and places is important for sound interpretation.",
+          "Ecological models are simplifications, and their results depend on assumptions, data quality, and spatial and temporal scale.",
+          "To study an ecosystem, define its boundary, list biotic and abiotic factors, and trace energy pathways and matter cycles."
+        ]
+      },
+      "example": {
+        "fa": "در یک برکه، جلبک‌ها تولیدکننده‌اند، حشرات آبزی و زئوپلانکتون از آن‌ها تغذیه می‌کنند و ماهی‌ها مصرف‌کنندگان سطوح بالاترند. با کاهش نور یا ورود مواد مغذی اضافی، تولید اولیه و ترکیب شبکه غذایی می‌تواند تغییر کند.",
+        "en": "In a pond, algae are producers, aquatic insects and zooplankton feed on them, and fish occupy higher consumer levels. Reduced light or excess nutrient inputs can change primary production and the structure of the food web."
+      },
+      "learningObjectives": {
+        "fa": [
+          "عوامل زیستی و غیرزیستی یک بوم‌سازگان را شناسایی کن.",
+          "تفاوت زنجیره غذایی، شبکه غذایی و هرم انرژی را توضیح بده.",
+          "جریان انرژی را از چرخه ماده تفکیک کن.",
+          "نقش چرخه‌های آب، کربن و نیتروژن را بیان کن.",
+          "چند تعامل میان‌گونه‌ای و عامل تغییر بوم‌سازگان را تحلیل کن."
+        ],
+        "en": [
+          "Identify biotic and abiotic factors in an ecosystem.",
+          "Explain the difference among a food chain, food web, and energy pyramid.",
+          "Distinguish energy flow from matter cycling.",
+          "Describe the roles of the water, carbon, and nitrogen cycles.",
+          "Analyze interspecific interactions and factors that change ecosystems."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا انرژی در شبکه غذایی بازیافت کامل نمی‌شود؟",
+          "تجزیه‌کنندگان چه نقشی در چرخه مواد دارند؟",
+          "تفاوت زیستگاه و آشیان بوم‌شناختی چیست؟",
+          "چگونه ورود بیش از حد مواد مغذی می‌تواند یک برکه را تغییر دهد؟"
+        ],
+        "en": [
+          "Why is energy not fully recycled in a food web?",
+          "What role do decomposers play in matter cycling?",
+          "How does a habitat differ from an ecological niche?",
+          "How can excessive nutrient input change a pond ecosystem?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "جریان انرژی و چرخه ماده در بوم‌سازگان",
+          "en": "Energy Flow and Matter Cycling in Ecosystems"
+        },
+        "alt": {
+          "fa": "نمایش انتقال انرژی از خورشید به تولیدکننده‌ها و مصرف‌کنندگان و بازگشت مواد از راه تجزیه‌کنندگان به محیط.",
+          "en": "A diagram of energy transfer from sunlight to producers and consumers, with decomposers returning matter to the environment."
+        },
+        "caption": {
+          "fa": "انرژی در مسیر غذایی جریان می‌یابد و بخشی از آن پراکنده می‌شود؛ مواد شیمیایی در چرخه‌های طبیعی دوباره جابه‌جا می‌شوند.",
+          "en": "Energy flows through feeding pathways and is dispersed, while chemical matter moves repeatedly through natural cycles."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDAwIiBoZWlnaHQ9IjYyMCIgdmlld0JveD0iMCAwIDE0MDAgNjIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUgZGVzYyI+PHRpdGxlIGlkPSJ0aXRsZSI+RUNPU1lTVEVNIERZTkFNSUNTPC90aXRsZT48ZGVzYyBpZD0iZGVzYyI+QW4gZXhwbGFuYXRvcnkgZGlhZ3JhbTsgbGFiZWxzIGFyZSBjb25jZXB0dWFsIGFuZCBub3QgdG8gc2NhbGUuPC9kZXNjPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMwNzE0MjYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMxMDJiNDkiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iMTQwMCIgaGVpZ2h0PSI2MjAiIHJ4PSIzNiIgZmlsbD0idXJsKCNiZykiLz48dGV4dCB4PSI4MCIgeT0iMTIwIiBmb250LXNpemU9IjQyIiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+RUNPU1lTVEVNIERZTkFNSUNTPC90ZXh0Pjx0ZXh0IHg9IjgwIiB5PSIxNzAiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5TVFVEWU1BVEUgS05PV0xFREdFIEVOQ1lDTE9QRURJQSDigKIgQ0FURUdPUlkgMDE8L3RleHQ+PHJlY3QgeD0iODAiIHk9IjI0NSIgd2lkdGg9IjE5MCIgaGVpZ2h0PSIxNzAiIHJ4PSIyMiIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIxMTUiIGN5PSIyODMiIHI9IjE4IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iMTE1IiB5PSIyOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjE8L3RleHQ+PHRleHQgeD0iMTc1LjAiIHk9IjM0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+U1VOTElHSFQ8L3RleHQ+PHBhdGggZD0iTTI3NCAzMzAuMCBoMTcgbS04IC04IGw4IDggbC04IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSIyOTQiIHk9IjI0NSIgd2lkdGg9IjE5MCIgaGVpZ2h0PSIxNzAiIHJ4PSIyMiIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjYTc4YmZhIiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIzMjkiIGN5PSIyODMiIHI9IjE4IiBmaWxsPSIjYTc4YmZhIi8+PHRleHQgeD0iMzI5IiB5PSIyOTAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzg5LjAiIHk9IjM0NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOSIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2Y4ZmFmYyI+UFJPRFVDRVJTPC90ZXh0PjxwYXRoIGQ9Ik00ODggMzMwLjAgaDE3IG0tOCAtOCBsOCA4IGwtOCA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNTA4IiB5PSIyNDUiIHdpZHRoPSIxOTAiIGhlaWdodD0iMTcwIiByeD0iMjIiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM0ZDM5OSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTQzIiBjeT0iMjgzIiByPSIxOCIgZmlsbD0iIzM0ZDM5OSIvPjx0ZXh0IHg9IjU0MyIgeT0iMjkwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4zPC90ZXh0Pjx0ZXh0IHg9IjYwMy4wIiB5PSIzNDUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTkiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNPTlNVTUVSUzwvdGV4dD48cGF0aCBkPSJNNzAyIDMzMC4wIGgxNyBtLTggLTggbDggOCBsLTggOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjcyMiIgeT0iMjQ1IiB3aWR0aD0iMTkwIiBoZWlnaHQ9IjE3MCIgcng9IjIyIiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiNmYmJmMjQiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9Ijc1NyIgY3k9IjI4MyIgcj0iMTgiIGZpbGw9IiNmYmJmMjQiLz48dGV4dCB4PSI3NTciIHk9IjI5MCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI4MTcuMCIgeT0iMzQ1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE5IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZjhmYWZjIj5ERUNPTVBPU0VSUzwvdGV4dD48dGV4dCB4PSI4MCIgeT0iNTIwIiBmb250LXNpemU9IjE4IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2I5Y2NlMCI+Q29uY2VwdHVhbCBsZWFybmluZyBtYXAg4oCiIFVzZSB0aGUgYXJ0aWNsZSB0ZXh0IGZvciBwcmVjaXNlIGRlZmluaXRpb25zIGFuZCBjb250ZXh0LjwvdGV4dD48L3N2Zz4=",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-biology-ecosystems",
+        "openstax-biology-energy-flow",
+        "openstax-biology-biogeochemical-cycles"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "national-academies-science-practices",
+      "authors": "National Research Council",
+      "year": 2012,
+      "title": "A Framework for K-12 Science Education: Practices, Crosscutting Concepts, and Core Ideas",
+      "type": "Consensus report",
+      "publisher": "The National Academies Press",
+      "url": "https://doi.org/10.17226/13165",
+      "supports": [
+        "scientific inquiry",
+        "scientific models",
+        "evidence and explanation",
+        "science and engineering practices"
+      ]
+    },
+    {
+      "id": "national-academies-decoding-science",
+      "authors": "National Academies of Sciences, Engineering, and Medicine",
+      "year": 2019,
+      "title": "Science and Engineering for Grades 6-12: Investigation and Design at the Center",
+      "type": "Consensus report",
+      "publisher": "The National Academies Press",
+      "url": "https://doi.org/10.17226/25216",
+      "supports": [
+        "investigation design",
+        "evidence evaluation",
+        "iterative inquiry"
+      ]
+    },
+    {
+      "id": "iupac-atom-gold-book",
+      "authors": "International Union of Pure and Applied Chemistry",
+      "year": 2019,
+      "title": "Compendium of Chemical Terminology (the Gold Book): Atom",
+      "type": "Terminology reference",
+      "url": "https://goldbook.iupac.org/",
+      "supports": [
+        "definition of an atom",
+        "chemical terminology"
+      ]
+    },
+    {
+      "id": "iupac-chemical-element-gold-book",
+      "authors": "International Union of Pure and Applied Chemistry",
+      "year": 2019,
+      "title": "Compendium of Chemical Terminology (the Gold Book): Chemical Element",
+      "type": "Terminology reference",
+      "url": "https://goldbook.iupac.org/",
+      "supports": [
+        "definition of chemical element",
+        "isotopes and atomic identity"
+      ]
+    },
+    {
+      "id": "openstax-chemistry-2e-atoms",
+      "authors": "Paul Flowers, Klaus Theopold, Richard Langley, and William R. Robinson",
+      "year": 2019,
+      "title": "Chemistry 2e",
+      "type": "Open textbook",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/details/books/chemistry-2e",
+      "supports": [
+        "atomic structure",
+        "isotopes",
+        "periodic table",
+        "electron configurations"
+      ]
+    },
+    {
+      "id": "openstax-chemistry-2e-ionic-bonding",
+      "authors": "OpenStax",
+      "year": 2019,
+      "title": "Chemistry 2e: Ionic Bonding",
+      "type": "Open textbook chapter",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-1-ionic-bonding",
+      "supports": [
+        "ionic bonding",
+        "lattice energy",
+        "ionic compounds"
+      ]
+    },
+    {
+      "id": "openstax-chemistry-2e-covalent-bonding",
+      "authors": "OpenStax",
+      "year": 2019,
+      "title": "Chemistry 2e: Covalent Bonding",
+      "type": "Open textbook chapter",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding",
+      "supports": [
+        "covalent bonding",
+        "Lewis structures",
+        "bond polarity"
+      ]
+    },
+    {
+      "id": "openstax-chemistry-2e-electronegativity",
+      "authors": "OpenStax",
+      "year": 2019,
+      "title": "Chemistry 2e: Electronegativity and Polarity",
+      "type": "Open textbook chapter",
+      "url": "https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding",
+      "supports": [
+        "electronegativity",
+        "molecular structure",
+        "bond polarity"
+      ]
+    },
+    {
+      "id": "openstax-university-physics-motion",
+      "authors": "Samuel J. Ling, Jeff Sanny, and William Moebs",
+      "year": 2016,
+      "title": "University Physics Volume 1",
+      "type": "Open textbook",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/details/books/university-physics-volume-1",
+      "supports": [
+        "kinematics",
+        "vectors",
+        "motion graphs"
+      ]
+    },
+    {
+      "id": "openstax-newton-laws",
+      "authors": "OpenStax",
+      "year": 2016,
+      "title": "University Physics Volume 1: Newton’s Laws of Motion",
+      "type": "Open textbook chapter",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/5-2-newtons-first-law",
+      "supports": [
+        "Newton laws",
+        "forces",
+        "friction",
+        "momentum"
+      ]
+    },
+    {
+      "id": "openstax-university-physics-thermodynamics",
+      "authors": "Samuel J. Ling, Jeff Sanny, and William Moebs",
+      "year": 2016,
+      "title": "University Physics Volume 2",
+      "type": "Open textbook",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/details/books/university-physics-volume-2",
+      "supports": [
+        "heat",
+        "temperature",
+        "first law",
+        "second law",
+        "entropy"
+      ]
+    },
+    {
+      "id": "openstax-chemistry-thermodynamics",
+      "authors": "OpenStax",
+      "year": 2019,
+      "title": "Chemistry 2e: Thermodynamics",
+      "type": "Open textbook",
+      "url": "https://openstax.org/books/chemistry-2e/pages/16-introduction",
+      "supports": [
+        "thermochemistry",
+        "energy changes",
+        "Gibbs free energy"
+      ]
+    },
+    {
+      "id": "openstax-heat-transfer",
+      "authors": "Samuel J. Ling, Jeff Sanny, and William Moebs",
+      "year": 2016,
+      "title": "University Physics Volume 2: Mechanisms of Heat Transfer",
+      "type": "Open textbook chapter",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer",
+      "supports": [
+        "conduction",
+        "convection",
+        "thermal radiation"
+      ]
+    },
+    {
+      "id": "openstax-heat-engines",
+      "authors": "Samuel J. Ling, Jeff Sanny, and William Moebs",
+      "year": 2016,
+      "title": "University Physics Volume 2: Heat Engines",
+      "type": "Open textbook chapter",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/4-2-heat-engines",
+      "supports": [
+        "heat engine",
+        "thermal efficiency",
+        "second law of thermodynamics"
+      ]
+    },
+    {
+      "id": "openstax-biology-cell-theory",
+      "authors": "Mary Ann Clark, Matthew Douglas, and Jung Choi",
+      "year": 2018,
+      "title": "Biology 2e: How Cells are Studied",
+      "type": "Open textbook chapter",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/biology-2e/pages/4-1-studying-cells",
+      "supports": [
+        "cell theory",
+        "history of microscopy",
+        "cell structure"
+      ]
+    },
+    {
+      "id": "openstax-biology-cell-structure",
+      "authors": "OpenStax",
+      "year": 2018,
+      "title": "Biology 2e: Eukaryotic Cells",
+      "type": "Open textbook chapter",
+      "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells",
+      "supports": [
+        "organelles",
+        "membranes",
+        "cell structure"
+      ]
+    },
+    {
+      "id": "ncbi-cell-biology-overview",
+      "authors": "National Center for Biotechnology Information",
+      "year": 2002,
+      "title": "Molecular Biology of the Cell: The Universal Features of Cells",
+      "type": "Open scientific book chapter",
+      "publisher": "NCBI Bookshelf",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK21054/",
+      "supports": [
+        "cell organization",
+        "cellular structures",
+        "cell function"
+      ]
+    },
+    {
+      "id": "openstax-biology-evolution",
+      "authors": "OpenStax",
+      "year": 2018,
+      "title": "Biology 2e: Understanding Evolution",
+      "type": "Open textbook chapter",
+      "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution",
+      "supports": [
+        "evolutionary theory",
+        "evidence for evolution",
+        "common ancestry"
+      ]
+    },
+    {
+      "id": "openstax-biology-natural-selection",
+      "authors": "OpenStax",
+      "year": 2018,
+      "title": "Biology 2e: Evolution and Natural Selection",
+      "type": "Open textbook chapter",
+      "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution",
+      "supports": [
+        "natural selection",
+        "adaptation",
+        "speciation"
+      ]
+    },
+    {
+      "id": "openstax-biology-mechanisms-evolution",
+      "authors": "OpenStax",
+      "year": 2018,
+      "title": "Biology 2e: Mechanisms of Evolution",
+      "type": "Open textbook chapter",
+      "url": "https://openstax.org/books/biology-2e/pages/19-introduction",
+      "supports": [
+        "mutation",
+        "genetic drift",
+        "gene flow",
+        "selection"
+      ]
+    },
+    {
+      "id": "openstax-biology-ecosystems",
+      "authors": "OpenStax",
+      "year": 2018,
+      "title": "Biology 2e: Ecology of Ecosystems",
+      "type": "Open textbook chapter",
+      "url": "https://openstax.org/books/biology-2e/pages/46-1-ecology-of-ecosystems",
+      "supports": [
+        "ecosystem structure",
+        "food webs",
+        "biotic and abiotic factors"
+      ]
+    },
+    {
+      "id": "openstax-biology-energy-flow",
+      "authors": "OpenStax",
+      "year": 2018,
+      "title": "Biology 2e: Energy Flow through Ecosystems",
+      "type": "Open textbook chapter",
+      "url": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems",
+      "supports": [
+        "trophic levels",
+        "energy pyramids",
+        "food webs"
+      ]
+    },
+    {
+      "id": "openstax-biology-biogeochemical-cycles",
+      "authors": "OpenStax",
+      "year": 2018,
+      "title": "Biology 2e: Biogeochemical Cycles",
+      "type": "Open textbook chapter",
+      "url": "https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles",
+      "supports": [
+        "water cycle",
+        "carbon cycle",
+        "nitrogen cycle",
+        "phosphorus cycle"
+      ]
+    }
+  ],
+  "editorialNotes": {
+    "fa": [
+      "شناسه‌ها و عنوان‌های هشت موضوع دقیقاً مطابق نقشه راه موجود نگه داشته شده‌اند.",
+      "هر مقاله ۴۰ واحد محتوایی فارسی و ۴۰ واحد انگلیسی دارد.",
+      "تصاویر به شکل SVG درون خود JSON جاسازی شده‌اند تا بارگذاری دسته تنها به یک فایل نیاز داشته باشد.",
+      "نمودارها شماتیک و آموزشی‌اند؛ متن مقاله محدوده اعتبار هر مدل را توضیح می‌دهد.",
+      "منابع پیشنهادی برای مطالعه بیشتر هستند؛ ادعاهای مقاله به صورت بازنویسی‌شده بیان شده‌اند."
+    ],
+    "en": [
+      "The eight topic IDs and titles are preserved from the existing roadmap.",
+      "Each article contains 40 Persian and 40 English content units.",
+      "SVG diagrams are embedded in the JSON so publishing a category requires only one file.",
+      "Diagrams are schematic teaching aids; the articles explain the limits of each model.",
+      "References are provided for further reading; article claims are paraphrased."
+    ]
+  }
+}
