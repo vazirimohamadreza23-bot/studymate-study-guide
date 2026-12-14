@@ -1,0 +1,1356 @@
+{
+  "schemaVersion": "1.0.0",
+  "packId": "brain-cognition-v1",
+  "categoryId": "brain-cognition",
+  "category": {
+    "title": {
+      "fa": "علوم مغز و شناخت",
+      "en": "Brain & Cognitive Sciences"
+    },
+    "description": {
+      "fa": "کاوشی مقدماتی در نورون‌ها، شبکه‌های مغزی، حافظه، توجه، ادراک، تصمیم‌گیری و انعطاف‌پذیری عصبی.",
+      "en": "An introductory exploration of neurons, brain networks, memory, attention, perception, decision-making, and neuroplasticity."
+    },
+    "icon": "🧠"
+  },
+  "editorialStandard": {
+    "contentLanguages": [
+      "fa",
+      "en"
+    ],
+    "unitsPerArticlePerLanguage": 40,
+    "articlePurpose": {
+      "fa": "آشنایی میان‌رشته‌ای و ساختن بنیان مفهومی؛ نه جایگزین آموزش تخصصی.",
+      "en": "Interdisciplinary orientation and conceptual foundations; not a substitute for specialist instruction."
+    },
+    "contentPrinciples": [
+      "evidence-informed",
+      "original-paraphrase",
+      "conceptual-accuracy",
+      "limitations-explicit",
+      "bilingual-equivalence"
+    ]
+  },
+  "articles": [
+    {
+      "id": "neuron-signaling",
+      "title": {
+        "fa": "ساختار نورون و پیام‌رسانی عصبی",
+        "en": "Neuron Structure and Signaling"
+      },
+      "description": {
+        "fa": "ساختار سلول‌های عصبی، ویژگی‌های الکتریکی غشا و انتقال پیام در سیناپس‌ها را معرفی می‌کند.",
+        "en": "Introduces neuron structure, electrical properties of cell membranes, and communication across synapses."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "نورون سلولی تخصص‌یافته است که اطلاعات را دریافت، پردازش و به سلول‌های دیگر منتقل می‌کند.",
+          "بدنۀ سلولی یا سوما هسته و بسیاری از اندامک‌های موردنیاز نورون را در خود جای می‌دهد.",
+          "دندریت‌ها شاخه‌هایی هستند که ورودی‌های فراوان را از نورون‌ها یا گیرنده‌های دیگر دریافت می‌کنند.",
+          "آکسون معمولاً پیام خروجی نورون را به سوی سلول هدف هدایت می‌کند.",
+          "پایانۀ آکسون می‌تواند با نورون، سلول ماهیچه‌ای یا سلول غده‌ای ارتباط برقرار کند.",
+          "محل ارتباط عملکردی میان دو سلول عصبی معمولاً سیناپس نامیده می‌شود.",
+          "بسیاری از آکسون‌ها با غلاف میلین پوشیده شده‌اند که از غشای سلول‌های گلیال ساخته می‌شود.",
+          "در دستگاه عصبی مرکزی، الیگودندروسیت‌ها و در دستگاه عصبی محیطی، سلول‌های شوان میلین می‌سازند.",
+          "میلین عایق الکتریکی آکسون است و سرعت هدایت پیام را افزایش می‌دهد.",
+          "گره‌های رانویه بخش‌های کوتاه بدون میلین در امتداد برخی آکسون‌ها هستند.",
+          "غشاهای نورون میان داخل و خارج سلول تفاوت غلظت یون‌ها را حفظ می‌کنند.",
+          "پمپ‌ها و کانال‌های یونی در ایجاد و نگهداری پتانسیل غشایی نقش دارند.",
+          "پتانسیل استراحت اختلاف ولتاژ نسبتاً پایداری در غشای نورونِ غیر‌فعال است.",
+          "ورود و خروج کنترل‌شدۀ یون‌ها می‌تواند ولتاژ غشا را تغییر دهد.",
+          "اگر دپلاریزاسیون به آستانه برسد، پتانسیل عمل آغاز می‌شود.",
+          "پتانسیل عمل در نورون معمولاً پاسخ همه یا هیچ است و دامنه آن با تحریک قوی‌تر بزرگ نمی‌شود.",
+          "در مرحلۀ صعودی پتانسیل عمل، کانال‌های سدیمی وابسته به ولتاژ باز می‌شوند.",
+          "پس از آن، غیرفعال‌شدن کانال‌های سدیمی و بازشدن کانال‌های پتاسیمی به بازگشت ولتاژ کمک می‌کند.",
+          "دورۀ مقاوم مانع یا محدودکنندۀ تولید پتانسیل عمل بلافاصله پس از پیام قبلی است.",
+          "در آکسون میلینه، پیام به‌طور مؤثر میان گره‌های رانویه پیش می‌رود.",
+          "رسیدن پتانسیل عمل به پایانه آکسون، ورود کلسیم از کانال‌های وابسته به ولتاژ را تحریک می‌کند.",
+          "افزایش کلسیم در پایانه، ادغام وزیکول‌ها با غشا و آزادشدن پیام‌رسان شیمیایی را تسهیل می‌کند.",
+          "انتقال‌دهنده عصبی در فضای سیناپسی منتشر و به گیرنده‌های سلول پس‌سیناپسی متصل می‌شود.",
+          "اثر یک انتقال‌دهنده به نوع گیرنده و وضعیت سلول هدف وابسته است.",
+          "پیام سیناپسی می‌تواند احتمال شلیک نورون بعدی را افزایش یا کاهش دهد.",
+          "سیناپس‌های تحریکی و مهاری در کنار هم ورودی‌های نورون را یکپارچه می‌کنند.",
+          "برخی ارتباط‌های عصبی به‌جای پیام‌رسان شیمیایی از اتصال الکتریکی مستقیم استفاده می‌کنند.",
+          "نورون‌ها فقط سیم‌های جداگانه نیستند؛ آن‌ها در مدارهای پیچیده و پویا فعالیت می‌کنند.",
+          "زمان‌بندی پیام‌ها و الگوی فعالیت گروهی نورون‌ها می‌تواند اطلاعات را رمزگذاری کند.",
+          "تعداد پیام‌ها در واحد زمان یکی از راه‌های توصیف نرخ شلیک نورون است.",
+          "سلول‌های گلیال در پشتیبانی، تغذیه، تنظیم محیط شیمیایی و ارتباط عصبی مشارکت دارند.",
+          "میکروگلیا در پایش ایمنی و پاک‌سازی برخی بقایای سلولی دستگاه عصبی نقش دارد.",
+          "آستروسیت‌ها به تنظیم محیط اطراف نورون‌ها و پشتیبانی از سیناپس‌ها کمک می‌کنند.",
+          "نورون‌ها از نظر شکل، گیرنده‌ها، پیام‌رسان‌ها و نقش عملکردی یکسان نیستند.",
+          "پیام‌رسانی عصبی با تعامل ویژگی‌های الکتریکی غشا و سازوکارهای شیمیایی انجام می‌شود.",
+          "داروها یا بیماری‌ها می‌توانند بر کانال‌های یونی، گیرنده‌ها یا آزادسازی پیام‌رسان‌ها اثر بگذارند.",
+          "ثبت فعالیت الکتریکی نورون‌ها به پژوهشگران برای بررسی ارتباط میان سلول و مدار کمک می‌کند.",
+          "مدل ساده یک نورون همۀ پیچیدگی‌های زمان‌بندی و تعامل شبکه را نشان نمی‌دهد.",
+          "برای فهم رفتار و شناخت باید فعالیت نورون‌ها را در سطح مدارها و سامانه‌ها نیز بررسی کرد.",
+          "هدایت پیام در طول آکسون با انتقال پیام در سیناپس یک فرایند یکسان نیست؛ اولی عمدتاً الکتریکی و دومی می‌تواند شیمیایی باشد."
+        ],
+        "en": [
+          "A neuron is a specialized cell that receives, processes, and transmits information to other cells.",
+          "The cell body, or soma, contains the nucleus and many organelles required for cell function.",
+          "Dendrites are branches that receive many inputs from other neurons or sensory receptors.",
+          "The axon usually carries a neuron's output toward its target cells.",
+          "An axon terminal may communicate with another neuron, a muscle cell, or a gland cell.",
+          "The functional junction between two communicating cells is commonly called a synapse.",
+          "Many axons are wrapped in myelin, a sheath formed by glial cell membranes.",
+          "Oligodendrocytes make myelin in the central nervous system, while Schwann cells do so in the peripheral nervous system.",
+          "Myelin electrically insulates an axon and increases the speed of signal conduction.",
+          "Nodes of Ranvier are short gaps in the myelin covering of some axons.",
+          "Neuronal membranes maintain differences in ion concentrations between the cell interior and exterior.",
+          "Ion pumps and channels help establish and maintain the membrane potential.",
+          "The resting potential is a relatively stable voltage difference across an inactive neuron's membrane.",
+          "Controlled ion movement can change the membrane voltage.",
+          "When depolarization reaches threshold, an action potential is initiated.",
+          "A neuronal action potential is usually an all-or-none event; stronger stimulation does not make its amplitude larger.",
+          "During the rising phase, voltage-gated sodium channels open.",
+          "Sodium-channel inactivation and potassium-channel opening help return the membrane voltage toward its resting level.",
+          "The refractory period prevents or limits another action potential immediately after the previous one.",
+          "In myelinated axons, the signal effectively travels between nodes of Ranvier.",
+          "Arrival of an action potential at an axon terminal triggers calcium entry through voltage-gated channels.",
+          "The rise in calcium helps synaptic vesicles fuse with the membrane and release chemical messengers.",
+          "A neurotransmitter diffuses across the synaptic cleft and binds to receptors on the postsynaptic cell.",
+          "The effect of a neurotransmitter depends on the receptor type and the state of the target cell.",
+          "A synaptic signal can increase or decrease the likelihood that the next neuron will fire.",
+          "Excitatory and inhibitory synapses work together to integrate a neuron's inputs.",
+          "Some neural connections use direct electrical coupling rather than chemical neurotransmitters.",
+          "Neurons are not isolated wires; they operate in complex and dynamic circuits.",
+          "The timing and coordinated patterns of groups of neurons can encode information.",
+          "The number of action potentials per unit of time is one way to describe a neuron's firing rate.",
+          "Glial cells support neurons, provide metabolic assistance, regulate the chemical environment, and participate in communication.",
+          "Microglia contribute to immune surveillance and removal of some cellular debris in nervous tissue.",
+          "Astrocytes help regulate the environment around neurons and support synaptic function.",
+          "Neurons differ in their shapes, receptors, transmitters, and functional roles.",
+          "Neural communication emerges from interactions between membrane electricity and chemical mechanisms.",
+          "Medicines and diseases can affect ion channels, receptors, or neurotransmitter release.",
+          "Recording electrical activity helps researchers investigate communication at cellular and circuit levels.",
+          "A simplified neuron model cannot capture every detail of timing and network interaction.",
+          "Understanding behavior and cognition also requires studying circuits and larger systems.",
+          "Conduction along an axon is not the same process as transmission across a synapse; the former is mainly electrical, while the latter may be chemical."
+        ]
+      },
+      "example": {
+        "fa": "وقتی پیام الکتریکی به پایانه آکسون می‌رسد، ورود کلسیم آزادسازی انتقال‌دهنده عصبی را تحریک می‌کند؛ انتقال‌دهنده سپس به گیرنده‌های سلول بعدی متصل می‌شود.",
+        "en": "When an electrical signal reaches an axon terminal, calcium entry promotes neurotransmitter release; the transmitter then binds to receptors on the next cell."
+      },
+      "learningObjectives": {
+        "fa": [
+          "اجزای اصلی نورون را نام ببر و نقش هرکدام را توضیح بده.",
+          "پتانسیل استراحت و پتانسیل عمل را از هم متمایز کن.",
+          "نقش کانال‌های سدیمی، پتاسیمی و کلسیمی را در پیام‌رسانی شرح بده.",
+          "تفاوت سیناپس شیمیایی و الکتریکی را بیان کن.",
+          "نقش سلول‌های گلیال را در عملکرد دستگاه عصبی توضیح بده."
+        ],
+        "en": [
+          "Identify the main parts of a neuron and explain their roles.",
+          "Distinguish resting potential from an action potential.",
+          "Explain the roles of sodium, potassium, and calcium channels in neural signaling.",
+          "Compare chemical and electrical synapses.",
+          "Describe how glial cells support nervous-system function."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا میلین می‌تواند سرعت هدایت پیام را افزایش دهد؟",
+          "چرا پتانسیل عمل را پاسخ همه یا هیچ می‌نامند؟",
+          "ورود کلسیم به پایانه آکسون چه نقشی دارد؟",
+          "چرا اثر یک انتقال‌دهنده عصبی به گیرنده وابسته است؟"
+        ],
+        "en": [
+          "Why can myelin increase the speed of signal conduction?",
+          "Why is an action potential described as all-or-none?",
+          "What role does calcium entry play at an axon terminal?",
+          "Why does a neurotransmitter’s effect depend on its receptor?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی ساختار نورون و پیام‌رسانی عصبی",
+          "en": "Concept Map: Neuron Structure and Signaling"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی دوزبانه درباره ساختار نورون و پیام‌رسانی عصبی.",
+          "en": "A conceptual diagram introducing Neuron Structure and Signaling."
+        },
+        "caption": {
+          "fa": "این نمودار فقط رابطه‌های اصلی ساختار نورون و پیام‌رسانی عصبی را خلاصه می‌کند و جایگزین توضیح کامل مقاله نیست.",
+          "en": "This diagram summarizes selected relationships in Neuron Structure and Signaling; it is not a substitute for the full article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNvbmNlcHQgTWFwOiBOZXVyb24gU3RydWN0dXJlIGFuZCBTaWduYWxpbmc8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjExMiIgZm9udC1zaXplPSIxOCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlRoaXMgZGlhZ3JhbSBzdW1tYXJpemVzIHNlbGVjdGVkIHJlbGF0aW9uc2hpcHMgaW4gTmV1cm9uIFN0cnVjdHVyZSBhbmQgU2lnbmFsaW5nOyBpdCBpcyBub3QgYSBzdWJzdGl0dXRlIGZvciB0aGUgZnVsbCBhcnRpY2xlLjwvdGV4dD48cmVjdCB4PSIyOC4wIiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjYTc4YmZhIiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1OC4wIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iI2E3OGJmYSIvPjx0ZXh0IHg9IjU4LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MTwvdGV4dD48dGV4dCB4PSIxMTUuMiIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5EZW5kcml0ZTwvdGV4dD48cGF0aCBkPSJNMjA0LjQgMjA5IEgyMTYuNCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjIyMC40IiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjYTc4YmZhIiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIyNTAuNCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiNhNzhiZmEiLz48dGV4dCB4PSIyNTAuNCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4yPC90ZXh0Pjx0ZXh0IHg9IjMwNy42IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlNvbWE8L3RleHQ+PHBhdGggZD0iTTM5Ni44IDIwOSBINDA4LjggbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI0MTIuOCIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iI2E3OGJmYSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNDQyLjgiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjYTc4YmZhIi8+PHRleHQgeD0iNDQyLjgiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI1MDAuMCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5BeG9uPC90ZXh0PjxwYXRoIGQ9Ik01ODkuMiAyMDkgSDYwMS4yIG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNjA1LjIiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiNhNzhiZmEiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjYzNS4yIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iI2E3OGJmYSIvPjx0ZXh0IHg9IjYzNS4yIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjQ8L3RleHQ+PHRleHQgeD0iNjkyLjQiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+U3luYXBzZTwvdGV4dD48cGF0aCBkPSJNNzgxLjYgMjA5IEg3OTMuNiBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc5Ny42IiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjYTc4YmZhIiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI4MjcuNiIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiNhNzhiZmEiLz48dGV4dCB4PSI4MjcuNiIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij41PC90ZXh0Pjx0ZXh0IHg9Ijg4NC44IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPk15ZWxpbjwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMzQwIiBmb250LXNpemU9IjE2IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIOKAoiBDb25jZXB0dWFsIGxlYXJuaW5nIGRpYWdyYW08L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-psychology-2e",
+        "ninds-brain-basics",
+        "brainfacts-neuroscience"
+      ]
+    },
+    {
+      "id": "brain-networks",
+      "title": {
+        "fa": "ناحیه‌ها و شبکه‌های مغز",
+        "en": "Brain Regions and Networks"
+      },
+      "description": {
+        "fa": "ناحیه‌های مهم مغز و چگونگی همکاری شبکه‌های گسترده در حرکت، ادراک، حافظه و شناخت را معرفی می‌کند.",
+        "en": "Introduces major brain regions and how distributed networks cooperate in movement, perception, memory, and cognition."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "مغز بخشی از دستگاه عصبی مرکزی است و همراه نخاع اطلاعات بدن و محیط را پردازش می‌کند.",
+          "قشر مخ لایه‌ای چین‌خورده است که در بسیاری از فرایندهای پیچیدۀ شناختی و حسی نقش دارد.",
+          "قشر مخ به‌طور قراردادی به لوب‌های پیشانی، آهیانه‌ای، گیجگاهی و پس‌سری تقسیم می‌شود.",
+          "لوب پیشانی در برنامه‌ریزی، کنترل رفتار، حرکت ارادی و برخی جنبه‌های زبان مشارکت دارد.",
+          "لوب آهیانه‌ای در پردازش حس‌های بدنی و ترکیب اطلاعات فضایی نقش دارد.",
+          "لوب گیجگاهی در پردازش شنوایی، شناخت اشیا و جنبه‌هایی از حافظه اهمیت دارد.",
+          "لوب پس‌سری بخش مهمی از پردازش بینایی را انجام می‌دهد.",
+          "این تقسیم‌بندی آموزشی است و مرزهای عملکردی مغز همیشه مطابق مرز لوب‌ها نیستند.",
+          "قشر حرکتی اولیه در بخشی از لوب پیشانی برای اجرای حرکت ارادی نقش دارد.",
+          "قشر حسی پیکری اولیه اطلاعات لمس، فشار و موقعیت اندام‌ها را دریافت می‌کند.",
+          "مخچه در هماهنگی حرکت، تعادل و تنظیم زمان‌بندی حرکتی نقش مهمی دارد.",
+          "مخچه همچنین در برخی فرایندهای یادگیری حرکتی و شناختی مشارکت می‌کند.",
+          "عقده‌های قاعده‌ای مجموعه‌ای از هسته‌های عمقی هستند که در انتخاب و تنظیم عمل نقش دارند.",
+          "تالاموس بسیاری از مسیرهای حسی و حرکتی را به نواحی قشر مخ هدایت و تنظیم می‌کند.",
+          "هیپوتالاموس در تنظیم دما، گرسنگی، تشنگی، ریتم‌های زیستی و ارتباط عصبی‌هورمونی مشارکت دارد.",
+          "هیپوکامپ برای شکل‌گیری و سازمان‌دهی برخی خاطرات جدید اهمیت دارد.",
+          "آمیگدال در پردازش اهمیت هیجانی رویدادها و یادگیری مرتبط با هیجان مشارکت می‌کند.",
+          "ساقۀ مغز عملکردهای حیاتی مانند تنفس، بیداری و برخی رفلکس‌ها را تنظیم می‌کند.",
+          "جسم پینه‌ای دسته بزرگی از رشته‌های عصبی است که دو نیمکره را به هم متصل می‌کند.",
+          "دو نیمکره در بسیاری از فعالیت‌ها با هم همکاری می‌کنند و تقسیم کار آن‌ها مطلق نیست.",
+          "شبکه عصبی مجموعه‌ای از ناحیه‌های متصل است که برای یک کار یا فرایند با هم فعالیت می‌کنند.",
+          "شبکه‌های مغزی می‌توانند از ناحیه‌های دور از هم تشکیل شوند و ارتباط آن‌ها پویا است.",
+          "شبکه حالت پیش‌فرض در برخی شرایط استراحت، تفکر درونی و یادآوری شخصی فعال‌تر می‌شود.",
+          "شبکه‌های توجه به انتخاب اطلاعات مرتبط و حفظ آمادگی برای پاسخ کمک می‌کنند.",
+          "شبکه‌های کنترل اجرایی در تنظیم هدف‌محور رفتار و هماهنگی فرایندهای شناختی مشارکت دارند.",
+          "شبکه برجستگی به تشخیص رویدادهای مهم و تغییر هماهنگی میان شبکه‌ها کمک می‌کند.",
+          "یک کار شناختی واحد اغلب به همکاری چند شبکه نیاز دارد.",
+          "تصویربرداری مغزی همبستگی فعالیت ناحیه‌ها را نشان می‌دهد، اما همیشه علت مستقیم رفتار را ثابت نمی‌کند.",
+          "ضایعه یا آسیب یک ناحیه می‌تواند عملکردهای وابسته به آن را مختل کند، ولی پیامدها به شبکه‌های مرتبط نیز وابسته‌اند.",
+          "مغز دارای رگ‌های خونی، مایع مغزی‌نخاعی و سدهای حفاظتی برای حفظ محیط پایدار است.",
+          "ماده خاکستری بیشتر شامل جسم سلولی نورون‌ها و سیناپس‌هاست، درحالی‌که ماده سفید عمدتاً مسیرهای آکسونی را دربر می‌گیرد.",
+          "نقشه‌های عملکردی مغز از فردی به فرد دیگر و با تجربه می‌توانند تفاوت داشته باشند.",
+          "زبان، حافظه و تصمیم‌گیری به یک نقطه منفرد در مغز محدود نمی‌شوند.",
+          "مدل‌های شبکه‌ای توضیح می‌دهند چگونه ارتباط میان ناحیه‌ها برای عملکرد هماهنگ ضروری است.",
+          "تفسیر علمی مغز باید میان محل فعالیت و نقش علّی آن تمایز بگذارد.",
+          "تصاویر رنگی مغز در رسانه‌ها معمولاً نمایش‌های پردازش‌شده‌اند، نه عکس مستقیم از فکرها.",
+          "شناخت شبکه‌ها به فهم بهتر اختلالات عصبی و طراحی پژوهش‌های دقیق‌تر کمک می‌کند.",
+          "هیچ ناحیه مغزی به‌تنهایی تمام شخصیت یا توانایی یک فرد را تعیین نمی‌کند.",
+          "اتصال‌های ساختاری مسیرهای فیزیکی میان ناحیه‌ها را نشان می‌دهند، اما اتصال کارکردی به هم‌تغییری فعالیت اشاره دارد.",
+          "برای نتیجه‌گیری درباره یک شبکه باید نوع تکلیف، روش اندازه‌گیری و محدودیت داده‌ها مشخص باشد."
+        ],
+        "en": [
+          "The brain is part of the central nervous system and processes information from the body and environment together with the spinal cord.",
+          "The cerebral cortex is a folded outer layer involved in many complex sensory and cognitive processes.",
+          "For teaching purposes, the cortex is commonly divided into frontal, parietal, temporal, and occipital lobes.",
+          "The frontal lobe contributes to planning, behavioral control, voluntary movement, and aspects of language.",
+          "The parietal lobe helps process body sensations and integrate spatial information.",
+          "The temporal lobe is important for auditory processing, object recognition, and aspects of memory.",
+          "The occipital lobe performs a major part of visual processing.",
+          "This division is a useful teaching map, but functional boundaries do not always match lobe boundaries.",
+          "The primary motor cortex, in the frontal lobe, contributes to voluntary movement execution.",
+          "The primary somatosensory cortex receives information about touch, pressure, and body position.",
+          "The cerebellum is important for movement coordination, balance, and motor timing.",
+          "The cerebellum also contributes to some forms of motor and cognitive learning.",
+          "The basal ganglia are deep nuclei involved in selecting and regulating actions.",
+          "The thalamus routes and regulates many sensory and motor pathways to the cerebral cortex.",
+          "The hypothalamus helps regulate temperature, hunger, thirst, biological rhythms, and neuroendocrine interactions.",
+          "The hippocampus is important for forming and organizing certain kinds of new memories.",
+          "The amygdala contributes to processing the emotional significance of events and emotion-related learning.",
+          "The brainstem regulates vital functions such as breathing, arousal, and some reflexes.",
+          "The corpus callosum is a large bundle of fibers connecting the two cerebral hemispheres.",
+          "The hemispheres cooperate in many activities; their division of labor is not absolute.",
+          "A neural network is a set of connected regions that work together during a task or process.",
+          "Brain networks may link distant regions, and their coordination is dynamic.",
+          "The default mode network is more active during some forms of rest, internal thought, and autobiographical remembering.",
+          "Attention networks help select relevant information and maintain readiness to respond.",
+          "Executive-control networks contribute to goal-directed behavior and coordination of cognitive processes.",
+          "The salience network helps detect important events and coordinate shifts between networks.",
+          "A single cognitive task often requires cooperation among several networks.",
+          "Brain imaging can show correlated activity, but correlation alone does not establish a direct cause of behavior.",
+          "Damage to one region can disrupt related functions, while outcomes also depend on connected networks.",
+          "The brain contains blood vessels, cerebrospinal fluid, and protective barriers that help maintain a stable environment.",
+          "Gray matter contains many neuronal cell bodies and synapses, while white matter consists largely of axonal pathways.",
+          "Functional brain maps can vary between individuals and change with experience.",
+          "Language, memory, and decision-making are not confined to one isolated brain point.",
+          "Network models explain why communication between regions is essential for coordinated function.",
+          "Scientific interpretation must distinguish a region associated with an activity from a region that causes it.",
+          "Colorful brain images in media are usually processed visualizations, not direct photographs of thoughts.",
+          "Understanding networks can improve research into neurological conditions and the design of precise studies.",
+          "No single brain region determines a person's entire personality or ability.",
+          "Structural connectivity describes physical pathways between regions, whereas functional connectivity refers to correlated activity.",
+          "Claims about a network should specify the task, measurement method, and limits of the data."
+        ]
+      },
+      "example": {
+        "fa": "برای خواندن یک جمله، پردازش دیداری، شناخت واژه، حافظه زبانی و کنترل توجه با همکاری چند ناحیه و شبکه انجام می‌شود؛ نمی‌توان این کار را به یک نقطه منفرد نسبت داد.",
+        "en": "Reading a sentence involves visual processing, word recognition, language memory, and attentional control across several regions and networks; it cannot be assigned to one isolated point."
+      },
+      "learningObjectives": {
+        "fa": [
+          "لوب‌های اصلی قشر مخ و نقش‌های کلی آن‌ها را معرفی کن.",
+          "تفاوت نقش مخچه، عقده‌های قاعده‌ای و هیپوکامپ را توضیح بده.",
+          "شبکه عصبی را تعریف کن و یک نمونه از همکاری چند ناحیه بیاور.",
+          "تفاوت ماده خاکستری و ماده سفید را بیان کن.",
+          "محدودیت استنباط علت از تصویربرداری مغزی را توضیح بده."
+        ],
+        "en": [
+          "Identify the major cortical lobes and their broad roles.",
+          "Explain the different contributions of the cerebellum, basal ganglia, and hippocampus.",
+          "Define a neural network and give an example of distributed cooperation.",
+          "Distinguish gray matter from white matter.",
+          "Explain why brain imaging alone has limits for causal inference."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا تقسیم مغز به لوب‌ها فقط یک نقشه آموزشی است؟",
+          "جسم پینه‌ای چه ارتباطی میان دو نیمکره برقرار می‌کند؟",
+          "چرا مشاهده فعالیت یک ناحیه، به‌تنهایی علت رفتار را ثابت نمی‌کند؟",
+          "یک فعالیت روزمره چگونه می‌تواند به چند شبکه وابسته باشد؟"
+        ],
+        "en": [
+          "Why is the division of the brain into lobes only a teaching map?",
+          "What connection does the corpus callosum provide?",
+          "Why does observing activity in one region not by itself prove causation?",
+          "How can an everyday activity depend on multiple networks?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی ناحیه‌ها و شبکه‌های مغز",
+          "en": "Concept Map: Brain Regions and Networks"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی دوزبانه درباره ناحیه‌ها و شبکه‌های مغز.",
+          "en": "A conceptual diagram introducing Brain Regions and Networks."
+        },
+        "caption": {
+          "fa": "این نمودار فقط رابطه‌های اصلی ناحیه‌ها و شبکه‌های مغز را خلاصه می‌کند و جایگزین توضیح کامل مقاله نیست.",
+          "en": "This diagram summarizes selected relationships in Brain Regions and Networks; it is not a substitute for the full article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNvbmNlcHQgTWFwOiBCcmFpbiBSZWdpb25zIGFuZCBOZXR3b3JrczwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE4IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+VGhpcyBkaWFncmFtIHN1bW1hcml6ZXMgc2VsZWN0ZWQgcmVsYXRpb25zaGlwcyBpbiBCcmFpbiBSZWdpb25zIGFuZCBOZXR3b3JrczsgaXQgaXMgbm90IGEgc3Vic3RpdHV0ZSBmb3IgdGhlIGZ1bGwgYXJ0aWNsZS48L3RleHQ+PHJlY3QgeD0iMjguMCIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iI2E3OGJmYSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTguMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiNhNzhiZmEiLz48dGV4dCB4PSI1OC4wIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjE8L3RleHQ+PHRleHQgeD0iMTE1LjIiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+Q29ydGV4PC90ZXh0PjxwYXRoIGQ9Ik0yMDQuNCAyMDkgSDIxNi40IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjIwLjQiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiNhNzhiZmEiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjI1MC40IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iI2E3OGJmYSIvPjx0ZXh0IHg9IjI1MC40IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzA3LjYiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+SGlwcG9jYW1wdXM8L3RleHQ+PHBhdGggZD0iTTM5Ni44IDIwOSBINDA4LjggbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI0MTIuOCIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iI2E3OGJmYSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNDQyLjgiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjYTc4YmZhIi8+PHRleHQgeD0iNDQyLjgiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI1MDAuMCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5DZXJlYmVsbHVtPC90ZXh0PjxwYXRoIGQ9Ik01ODkuMiAyMDkgSDYwMS4yIG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNjA1LjIiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiNhNzhiZmEiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjYzNS4yIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iI2E3OGJmYSIvPjx0ZXh0IHg9IjYzNS4yIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjQ8L3RleHQ+PHRleHQgeD0iNjkyLjQiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+VGhhbGFtdXM8L3RleHQ+PHBhdGggZD0iTTc4MS42IDIwOSBINzkzLjYgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI3OTcuNiIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iI2E3OGJmYSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iODI3LjYiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjYTc4YmZhIi8+PHRleHQgeD0iODI3LjYiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NTwvdGV4dD48dGV4dCB4PSI4ODQuOCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5OZXR3b3JrczwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMzQwIiBmb250LXNpemU9IjE2IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIOKAoiBDb25jZXB0dWFsIGxlYXJuaW5nIGRpYWdyYW08L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-psychology-2e",
+        "ninds-brain-basics",
+        "brainfacts-neuroscience"
+      ]
+    },
+    {
+      "id": "working-memory",
+      "title": {
+        "fa": "حافظه کاری",
+        "en": "Working Memory"
+      },
+      "description": {
+        "fa": "سامانه محدود نگهداری و دست‌کاری موقت اطلاعات را بررسی می‌کند؛ سامانه‌ای که برای فهم، استدلال و انجام تکلیف ضروری است.",
+        "en": "Examines the limited system for temporarily maintaining and manipulating information during comprehension, reasoning, and task performance."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "حافظه کاری به نگهداری موقت اطلاعات و استفاده فعال از آن‌ها هنگام انجام یک کار اشاره دارد.",
+          "این سامانه با حافظه کوتاه‌مدت مرتبط است، اما بر دست‌کاری و کنترل اطلاعات نیز تأکید دارد.",
+          "هنگام حل یک مسئله، فرد ممکن است داده‌ها را در ذهن نگه دارد و هم‌زمان روی آن‌ها عملیات انجام دهد.",
+          "مدل‌های حافظه کاری چند مؤلفه کارکردی را برای توضیح این فرایند پیشنهاد می‌کنند.",
+          "حلقه واج‌شناختی به نگهداری موقت اطلاعات کلامی و صوتی کمک می‌کند.",
+          "مرور ذهنی می‌تواند اطلاعات کلامی را برای مدت کوتاهی فعال نگه دارد.",
+          "دفترچۀ دیداری‌فضایی اطلاعات مربوط به شکل، مکان و حرکت را نگهداری و دست‌کاری می‌کند.",
+          "بافر رویدادی در برخی مدل‌ها اطلاعات چندوجهی را در یک بازنمایی یکپارچه ترکیب می‌کند.",
+          "سامان‌دهندۀ مرکزی توجه را تنظیم و میان فعالیت‌های ذهنی هماهنگی ایجاد می‌کند.",
+          "ظرفیت حافظه کاری محدود است و با پیچیدگی، تداخل و شرایط فرد تغییر می‌کند.",
+          "یک عدد ثابت مانند هفت، ظرفیت همۀ افراد و همۀ تکلیف‌ها را توصیف نمی‌کند.",
+          "قطعه‌بندی اطلاعات به گروه‌های معنادار می‌تواند بار حافظه کاری را کاهش دهد.",
+          "دانش قبلی به ساختن قطعه‌های بزرگ‌تر و معنادارتر کمک می‌کند.",
+          "تکرار ذهنی راهبردی برای حفظ موقت اطلاعات است، اما برای درک عمیق کافی نیست.",
+          "توجه نقش مهمی در واردکردن اطلاعات به حافظه کاری دارد.",
+          "حواس‌پرتی می‌تواند اطلاعات فعال را جابه‌جا یا با آن رقابت کند.",
+          "تغییر مکرر میان چند کار بار اضافی بر کنترل شناختی تحمیل می‌کند.",
+          "دستورهای چندمرحله‌ای ممکن است بیش از ظرفیت فعال فرد اطلاعات طلب کنند.",
+          "نوشتن مراحل می‌تواند بخشی از بار نگهداری ذهنی را به محیط منتقل کند.",
+          "تقسیم مسئله پیچیده به گام‌های کوچک، نیاز هم‌زمان به نگهداری اطلاعات را کاهش می‌دهد.",
+          "نمادگذاری روشن و واحدهای یکسان می‌توانند بار غیرضروری را کم کنند.",
+          "در حل معادله، فرد باید مقدارها، علامت‌ها و هدف مرحله را فعال نگه دارد.",
+          "در خواندن متن، حافظه کاری به ارتباط دادن جمله جاری با جمله‌های پیشین کمک می‌کند.",
+          "در گفت‌وگو، اطلاعات شنیده‌شده تا زمان پاسخ‌دادن موقتاً نگهداری می‌شوند.",
+          "در محاسبات ذهنی، نگهداری نتایج میانی به ادامه عملیات کمک می‌کند.",
+          "خستگی و فشار زمانی ممکن است عملکرد حافظه کاری را کاهش دهند.",
+          "خواب کافی و شرایط مناسب به عملکرد شناختی روزانه کمک می‌کنند، اما اثر آن‌ها یکسان و فوری نیست.",
+          "تمرین یک مهارت می‌تواند نیاز آگاهانه به حافظه کاری را در همان مهارت کاهش دهد.",
+          "خودکارشدن یک مرحله، منابع توجه را برای بخش‌های دشوارتر آزاد می‌کند.",
+          "حافظه کاری با هوش، یادگیری و عملکرد تحصیلی ارتباط دارد، اما تنها عامل تعیین‌کننده نیست.",
+          "آزمون حافظه کاری عملکرد در یک تکلیف مشخص را می‌سنجد و تمام ظرفیت ذهن را نشان نمی‌دهد.",
+          "تفاوت‌های فردی و تفاوت میان تکلیف‌ها باید هنگام تفسیر نتایج در نظر گرفته شوند.",
+          "راهبردهای بیرونی مانند فهرست، نمودار و یادداشت می‌توانند کمک‌کننده باشند.",
+          "اطلاعات غیرضروری باید از دستور کار ذهنی جدا شوند تا تمرکز بر هدف حفظ شود.",
+          "بازخوانی منفعلانه همیشه به حفظ فعال اطلاعات منجر نمی‌شود.",
+          "خودآزمایی کوتاه می‌تواند نشان دهد کدام اطلاعات واقعاً در دسترس حافظه قرار دارد.",
+          "حافظه کاری و حافظه بلندمدت دو سامانه متفاوت اما در تعامل با یکدیگرند.",
+          "شناخت محدودیت حافظه کاری به طراحی آموزش و وظیفه‌های قابل مدیریت کمک می‌کند.",
+          "بار شناختی ذاتی به پیچیدگی خود مسئله وابسته است، درحالی‌که بار غیرضروری می‌تواند از ارائه نامنظم اطلاعات ناشی شود.",
+          "طراحی آموزشی روشن می‌تواند بار غیرضروری را کم کند، بی‌آنکه محتوای اصلی بیش از حد ساده شود."
+        ],
+        "en": [
+          "Working memory refers to the temporary maintenance and active use of information while performing a task.",
+          "It is related to short-term memory but places greater emphasis on manipulating and controlling information.",
+          "When solving a problem, a person may keep data in mind while operating on it.",
+          "Models of working memory propose several functional components to explain these processes.",
+          "The phonological loop helps temporarily maintain verbal and auditory information.",
+          "Mental rehearsal can keep verbal material active for a short period.",
+          "The visuospatial sketchpad maintains and manipulates information about form, location, and movement.",
+          "In some models, the episodic buffer combines information from different sources into an integrated representation.",
+          "The central executive regulates attention and coordinates mental activities.",
+          "Working-memory capacity is limited and varies with complexity, interference, and individual conditions.",
+          "A fixed number such as seven does not describe the capacity of every person or every task.",
+          "Chunking information into meaningful groups can reduce working-memory load.",
+          "Prior knowledge helps create larger and more meaningful chunks.",
+          "Mental repetition can maintain information temporarily, but it is not sufficient for deep understanding.",
+          "Attention plays an important role in bringing information into working memory.",
+          "Distraction can displace active information or compete with it.",
+          "Frequent switching between tasks places extra demands on cognitive control.",
+          "Multistep instructions may require more simultaneously active information than a person can comfortably maintain.",
+          "Writing steps down can transfer part of the mental storage burden to the environment.",
+          "Breaking a complex problem into smaller steps reduces simultaneous maintenance demands.",
+          "Clear notation and consistent units can reduce unnecessary cognitive load.",
+          "When solving an equation, a learner must maintain values, signs, and the goal of the current step.",
+          "During reading, working memory helps connect the current sentence with earlier sentences.",
+          "In conversation, recently heard information is temporarily maintained until a response is formed.",
+          "In mental arithmetic, intermediate results must remain available for the next operation.",
+          "Fatigue and time pressure can reduce working-memory performance.",
+          "Adequate sleep and supportive conditions help daily cognitive functioning, although effects vary.",
+          "Practicing a skill can reduce the working-memory resources needed for that skill.",
+          "Automation of one step can free attention for more difficult parts of a task.",
+          "Working memory is related to intelligence, learning, and academic performance, but it is not the only determinant.",
+          "A working-memory test measures performance on a particular task and does not reveal the whole mind's capacity.",
+          "Individual differences and task differences should be considered when interpreting test results.",
+          "External strategies such as lists, diagrams, and notes can provide useful support.",
+          "Irrelevant information should be separated from the task goal to help maintain focus.",
+          "Passive rereading does not always make information actively accessible.",
+          "Brief self-testing can reveal which information is genuinely available from memory.",
+          "Working memory and long-term memory are different systems that interact with each other.",
+          "Understanding working-memory limits helps educators design manageable tasks and instruction.",
+          "Intrinsic cognitive load is related to the complexity of the task itself, while unnecessary load can arise from poorly organized presentation.",
+          "Clear instructional design can reduce unnecessary load without oversimplifying essential content."
+        ]
+      },
+      "example": {
+        "fa": "در حل ذهنی ۳۷×۴، نگهداری حاصل ۳۰×۴ و ۷×۴ و سپس جمع آن‌ها نمونه‌ای از کار حافظه کاری است؛ نوشتن مراحل بار ذهنی را کاهش می‌دهد.",
+        "en": "When mentally calculating 37 × 4, maintaining 30 × 4 and 7 × 4 before adding them illustrates working memory; writing the steps down reduces mental load."
+      },
+      "learningObjectives": {
+        "fa": [
+          "حافظه کاری را از حافظه کوتاه‌مدت صرف متمایز کن.",
+          "چهار مؤلفه رایج در مدل چندبخشی حافظه کاری را نام ببر.",
+          "توضیح بده قطعه‌بندی چگونه بار حافظه کاری را کاهش می‌دهد.",
+          "دو راهبرد محیطی برای پشتیبانی از حافظه کاری معرفی کن.",
+          "محدودیت آزمون‌های حافظه کاری را بیان کن."
+        ],
+        "en": [
+          "Distinguish working memory from simple short-term storage.",
+          "Name four commonly described components in the multicomponent model.",
+          "Explain how chunking can reduce working-memory load.",
+          "Identify two external strategies that can support working memory.",
+          "State a limitation of working-memory tests."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا عدد هفت ظرفیت ثابت حافظه کاری همه افراد نیست؟",
+          "چگونه نوشتن مراحل به حل یک مسئله دشوار کمک می‌کند؟",
+          "تفاوت حلقه واج‌شناختی و دفترچۀ دیداری‌فضایی چیست؟",
+          "چرا خودکارشدن یک مهارت می‌تواند منابع توجه را آزاد کند؟"
+        ],
+        "en": [
+          "Why is seven not a fixed working-memory capacity for everyone?",
+          "How can writing down steps help solve a difficult problem?",
+          "How do the phonological loop and visuospatial sketchpad differ?",
+          "Why can skill automation free attentional resources?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی حافظه کاری",
+          "en": "Concept Map: Working Memory"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی دوزبانه درباره حافظه کاری.",
+          "en": "A conceptual diagram introducing Working Memory."
+        },
+        "caption": {
+          "fa": "این نمودار فقط رابطه‌های اصلی حافظه کاری را خلاصه می‌کند و جایگزین توضیح کامل مقاله نیست.",
+          "en": "This diagram summarizes selected relationships in Working Memory; it is not a substitute for the full article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNvbmNlcHQgTWFwOiBXb3JraW5nIE1lbW9yeTwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE4IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+VGhpcyBkaWFncmFtIHN1bW1hcml6ZXMgc2VsZWN0ZWQgcmVsYXRpb25zaGlwcyBpbiBXb3JraW5nIE1lbW9yeTsgaXQgaXMgbm90IGEgc3Vic3RpdHV0ZSBmb3IgdGhlIGZ1bGwgYXJ0aWNsZS48L3RleHQ+PHJlY3QgeD0iMjguMCIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iI2E3OGJmYSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTguMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiNhNzhiZmEiLz48dGV4dCB4PSI1OC4wIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjE8L3RleHQ+PHRleHQgeD0iMTE1LjIiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+TWFpbnRlbmFuY2U8L3RleHQ+PHBhdGggZD0iTTIwNC40IDIwOSBIMjE2LjQgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSIyMjAuNCIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iI2E3OGJmYSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iMjUwLjQiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjYTc4YmZhIi8+PHRleHQgeD0iMjUwLjQiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MjwvdGV4dD48dGV4dCB4PSIzMDcuNiIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5NYW5pcHVsYXRpb248L3RleHQ+PHBhdGggZD0iTTM5Ni44IDIwOSBINDA4LjggbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI0MTIuOCIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iI2E3OGJmYSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNDQyLjgiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjYTc4YmZhIi8+PHRleHQgeD0iNDQyLjgiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI1MDAuMCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5BdHRlbnRpb248L3RleHQ+PHBhdGggZD0iTTU4OS4yIDIwOSBINjAxLjIgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI2MDUuMiIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iI2E3OGJmYSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNjM1LjIiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjYTc4YmZhIi8+PHRleHQgeD0iNjM1LjIiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI2OTIuNCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5DaHVua2luZzwvdGV4dD48cGF0aCBkPSJNNzgxLjYgMjA5IEg3OTMuNiBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc5Ny42IiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjYTc4YmZhIiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI4MjcuNiIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiNhNzhiZmEiLz48dGV4dCB4PSI4MjcuNiIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij41PC90ZXh0Pjx0ZXh0IHg9Ijg4NC44IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkNvbnRyb2w8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjM0MCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSDigKIgQ29uY2VwdHVhbCBsZWFybmluZyBkaWFncmFtPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-psychology-2e",
+        "brainfacts-neuroscience"
+      ]
+    },
+    {
+      "id": "long-term-memory",
+      "title": {
+        "fa": "حافظه بلندمدت",
+        "en": "Long-Term Memory"
+      },
+      "description": {
+        "fa": "رمزگردانی، تثبیت، ذخیره و بازیابی اطلاعات در حافظه بلندمدت و نقش انواع مختلف حافظه را توضیح می‌دهد.",
+        "en": "Explains encoding, consolidation, storage, and retrieval in long-term memory and the roles of different memory systems."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "حافظه بلندمدت به سامانه‌هایی گفته می‌شود که اطلاعات را فراتر از چند لحظه نگهداری می‌کنند.",
+          "این حافظه یک مخزن واحد و ساده نیست و چند شکل کارکردی دارد.",
+          "حافظه آشکار یا بیانی شامل اطلاعاتی است که فرد می‌تواند آگاهانه بیان کند.",
+          "حافظه رویدادی خاطرات تجربه‌های شخصی را همراه با زمینه زمانی و مکانی دربر می‌گیرد.",
+          "حافظه معنایی شامل دانش عمومی، مفاهیم و معنی واژه‌هاست.",
+          "حافظه ناآشکار در عملکردهایی مانند مهارت‌ها و برخی عادت‌های آموخته‌شده نقش دارد.",
+          "حافظه رویه‌ای به یادگیری چگونگی انجام مهارت‌ها مربوط است.",
+          "شرطی‌سازی و برخی اثرهای تسهیل‌شده نیز می‌توانند بدون یادآوری آگاهانه ظاهر شوند.",
+          "رمزگردانی فرایندی است که اطلاعات را به بازنمایی قابل‌استفاده برای حافظه تبدیل می‌کند.",
+          "توجه و معناپردازی بر کیفیت رمزگردانی اثر می‌گذارند.",
+          "ارتباط دادن مطلب تازه به دانش قبلی می‌تواند شبکه معنایی غنی‌تری ایجاد کند.",
+          "سازمان‌دهی اطلاعات در دسته‌ها و ساختارها بازیابی را آسان‌تر می‌کند.",
+          "تثبیت حافظه به فرایندهایی گفته می‌شود که بازنمایی خاطره را در طول زمان پایدارتر می‌کنند.",
+          "هیپوکامپ در شکل‌گیری بسیاری از خاطرات آشکار جدید اهمیت دارد.",
+          "با گذشت زمان، برخی خاطرات به شبکه‌های گسترده قشر مخ وابستگی بیشتری پیدا می‌کنند.",
+          "این فرایند به معنای انتقال ساده و کامل همه خاطرات از یک نقطه به نقطه دیگر نیست.",
+          "خواب در تثبیت برخی انواع حافظه نقش دارد و اثر آن به نوع تکلیف وابسته است.",
+          "بازیابی یعنی دسترسی دوباره به اطلاعات ذخیره‌شده برای استفاده در موقعیت کنونی.",
+          "سرنخ‌های مناسب می‌توانند دسترسی به خاطره را آسان کنند.",
+          "یادآوری وابسته به زمینه نشان می‌دهد محیط یادگیری گاهی بر بازیابی اثر می‌گذارد.",
+          "بازیابی همیشه بازپخش دقیق نسخه‌ای ثابت از گذشته نیست.",
+          "خاطرات ممکن است با اطلاعات تازه، انتظارها و سرنخ‌های کنونی بازسازی شوند.",
+          "فراموشی می‌تواند به تداخل، ناکافی‌بودن سرنخ یا تغییر دسترس‌پذیری مربوط باشد.",
+          "تداخل پیش‌گستر زمانی رخ می‌دهد که یادگیری قبلی بازیابی اطلاعات جدید را دشوار کند.",
+          "تداخل پس‌گستر زمانی رخ می‌دهد که یادگیری تازه دسترسی به اطلاعات قبلی را مختل کند.",
+          "مرور فاصله‌دار فرصت بازیابی را در زمان‌های جداگانه فراهم می‌کند.",
+          "تمرین بازیابی معمولاً برای یادگیری پایدارتر از فقط دوباره‌خوانی مفید است.",
+          "بازخورد پس از خودآزمایی می‌تواند برداشت نادرست را اصلاح کند.",
+          "معنا و ارتباط مطالب با هدف یادگیری بر ماندگاری آن‌ها اثر دارند.",
+          "خاطرات هیجانی ممکن است برجسته و پرقدرت به نظر برسند، اما لزوماً دقیق‌تر نیستند.",
+          "اطمینان فرد به یک خاطره همیشه با دقت آن برابر نیست.",
+          "حافظه شاهدان ممکن است تحت تأثیر پرسش‌های جهت‌دار یا اطلاعات پس از رویداد قرار گیرد.",
+          "تفاوت حافظه رویدادی، معنایی و رویه‌ای برای فهم یادگیری مهارت‌ها مهم است.",
+          "آسیب مغزی یا بیماری می‌تواند بر برخی انواع حافظه بیش از انواع دیگر اثر بگذارد.",
+          "آزمون حافظه تنها جنبه‌ای از عملکرد را اندازه‌گیری می‌کند و باید با احتیاط تفسیر شود.",
+          "خواب، سلامت عمومی و توجه از عوامل مؤثر بر عملکرد حافظه‌اند.",
+          "راهبردهای رمزگردانی و بازیابی باید با نوع محتوای موردنظر هماهنگ باشند.",
+          "حافظه بلندمدت محصول تعامل مغز، تجربه، تمرین و زمینه است.",
+          "یادگیری پایدار به معنای یادآوری بی‌نقص و همیشگی نیست؛ دسترسی به اطلاعات ممکن است با گذر زمان تغییر کند.",
+          "ترکیب فاصله‌گذاری، بازیابی، توضیح و کاربرد، راهبردی مناسب‌تر از اتکا به یک روش منفرد است."
+        ],
+        "en": [
+          "Long-term memory refers to systems that retain information beyond a few moments.",
+          "It is not a single, simple store and includes several functional forms.",
+          "Explicit or declarative memory involves information that a person can consciously report.",
+          "Episodic memory includes personal experiences together with temporal and spatial context.",
+          "Semantic memory includes general knowledge, concepts, and word meanings.",
+          "Nondeclarative memory contributes to skills and some learned habits.",
+          "Procedural memory concerns learning how to perform skills.",
+          "Conditioning and some forms of priming can also occur without conscious recollection.",
+          "Encoding is the process of transforming information into a representation that memory can use.",
+          "Attention and elaboration influence the quality of encoding.",
+          "Connecting new material to prior knowledge can create a richer semantic network.",
+          "Organizing information into categories and structures can make retrieval easier.",
+          "Memory consolidation refers to processes that stabilize memory representations over time.",
+          "The hippocampus is important for forming many kinds of new explicit memories.",
+          "Over time, some memories become more dependent on distributed cortical networks.",
+          "This does not mean that every memory is simply and completely transferred from one place to another.",
+          "Sleep contributes to consolidation for some kinds of memory, with effects depending on the task.",
+          "Retrieval is access to stored information for use in the present situation.",
+          "Appropriate cues can make access to a memory easier.",
+          "Context-dependent remembering shows that the learning environment can sometimes influence retrieval.",
+          "Remembering is not always an exact replay of a fixed recording of the past.",
+          "Memories can be reconstructed using new information, expectations, and current cues.",
+          "Forgetting can involve interference, insufficient cues, or changes in accessibility.",
+          "Proactive interference occurs when earlier learning makes newer information harder to retrieve.",
+          "Retroactive interference occurs when newer learning disrupts access to earlier information.",
+          "Spaced review creates retrieval opportunities at separated times.",
+          "Retrieval practice is often more useful for durable learning than rereading alone.",
+          "Feedback after a self-test can correct mistaken understanding.",
+          "Meaning and connection to learning goals influence how well material is retained.",
+          "Emotional memories may feel vivid, but vividness does not guarantee accuracy.",
+          "A person's confidence in a memory does not always match its accuracy.",
+          "Eyewitness memory can be influenced by leading questions or information introduced after an event.",
+          "Distinguishing episodic, semantic, and procedural memory helps explain different forms of learning.",
+          "Brain injury or disease can affect some memory systems more than others.",
+          "A memory test measures only selected aspects of performance and should be interpreted carefully.",
+          "Sleep, general health, and attention are among the factors that influence memory performance.",
+          "Encoding and retrieval strategies should fit the type of material being learned.",
+          "Long-term memory emerges from interactions among the brain, experience, practice, and context.",
+          "Durable learning does not mean perfect and permanent recall; access to information can change over time.",
+          "Combining spacing, retrieval, explanation, and application is generally more robust than relying on one method alone."
+        ]
+      },
+      "example": {
+        "fa": "دانش‌آموزی که پس از مطالعه کتاب را می‌بندد و تعریف‌ها را از حافظه بازگو می‌کند، از بازیابی فعال استفاده می‌کند؛ بازخورد به او کمک می‌کند شکاف‌های دانشی را بیابد.",
+        "en": "A learner who closes a book and recalls definitions is using retrieval practice; feedback helps identify gaps in knowledge."
+      },
+      "learningObjectives": {
+        "fa": [
+          "حافظه رویدادی، معنایی و رویه‌ای را مقایسه کن.",
+          "نقش هیپوکامپ در حافظه جدید را توضیح بده.",
+          "تداخل پیش‌گستر و پس‌گستر را با مثال جدا کن.",
+          "تفاوت مرور فاصله‌دار و بازیابی فعال را شرح بده.",
+          "چرا وضوح و اطمینان خاطره تضمین‌کنندۀ دقت آن نیست؟"
+        ],
+        "en": [
+          "Compare episodic, semantic, and procedural memory.",
+          "Explain the hippocampus’s role in new memory formation.",
+          "Distinguish proactive from retroactive interference with examples.",
+          "Explain spaced review and retrieval practice.",
+          "Why do vividness and confidence not guarantee memory accuracy?"
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "حافظه آشکار چه تفاوتی با حافظه ناآشکار دارد؟",
+          "چرا خواب می‌تواند در تثبیت برخی خاطرات نقش داشته باشد؟",
+          "یک نمونه از تداخل پیش‌گستر بیان کن.",
+          "چرا بازیابی فعال باید همراه با بازخورد باشد؟"
+        ],
+        "en": [
+          "How does explicit memory differ from nondeclarative memory?",
+          "Why can sleep contribute to the consolidation of some memories?",
+          "Give an example of proactive interference.",
+          "Why should retrieval practice be accompanied by feedback?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی حافظه بلندمدت",
+          "en": "Concept Map: Long-Term Memory"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی دوزبانه درباره حافظه بلندمدت.",
+          "en": "A conceptual diagram introducing Long-Term Memory."
+        },
+        "caption": {
+          "fa": "این نمودار فقط رابطه‌های اصلی حافظه بلندمدت را خلاصه می‌کند و جایگزین توضیح کامل مقاله نیست.",
+          "en": "This diagram summarizes selected relationships in Long-Term Memory; it is not a substitute for the full article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNvbmNlcHQgTWFwOiBMb25nLVRlcm0gTWVtb3J5PC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIxMTIiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5UaGlzIGRpYWdyYW0gc3VtbWFyaXplcyBzZWxlY3RlZCByZWxhdGlvbnNoaXBzIGluIExvbmctVGVybSBNZW1vcnk7IGl0IGlzIG5vdCBhIHN1YnN0aXR1dGUgZm9yIHRoZSBmdWxsIGFydGljbGUuPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiNhNzhiZmEiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjU4LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjYTc4YmZhIi8+PHRleHQgeD0iNTguMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjExNS4yIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkVuY29kaW5nPC90ZXh0PjxwYXRoIGQ9Ik0yMDQuNCAyMDkgSDIxNi40IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjIwLjQiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiNhNzhiZmEiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjI1MC40IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iI2E3OGJmYSIvPjx0ZXh0IHg9IjI1MC40IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzA3LjYiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+Q29uc29saWRhdGlvbjwvdGV4dD48cGF0aCBkPSJNMzk2LjggMjA5IEg0MDguOCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjQxMi44IiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjYTc4YmZhIiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI0NDIuOCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiNhNzhiZmEiLz48dGV4dCB4PSI0NDIuOCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4zPC90ZXh0Pjx0ZXh0IHg9IjUwMC4wIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlN0b3JhZ2U8L3RleHQ+PHBhdGggZD0iTTU4OS4yIDIwOSBINjAxLjIgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI2MDUuMiIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iI2E3OGJmYSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNjM1LjIiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjYTc4YmZhIi8+PHRleHQgeD0iNjM1LjIiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI2OTIuNCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5SZXRyaWV2YWw8L3RleHQ+PHBhdGggZD0iTTc4MS42IDIwOSBINzkzLjYgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI3OTcuNiIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iI2E3OGJmYSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iODI3LjYiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjYTc4YmZhIi8+PHRleHQgeD0iODI3LjYiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NTwvdGV4dD48dGV4dCB4PSI4ODQuOCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5JbnRlcmZlcmVuY2U8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjM0MCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSDigKIgQ29uY2VwdHVhbCBsZWFybmluZyBkaWFncmFtPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-psychology-2e",
+        "brainfacts-neuroscience",
+        "nih-memory-learning"
+      ]
+    },
+    {
+      "id": "attention-executive-control",
+      "title": {
+        "fa": "توجه و کنترل اجرایی",
+        "en": "Attention and Executive Control"
+      },
+      "description": {
+        "fa": "انواع توجه و کارکردهای اجرایی مانند بازداری، حافظه کاری، انعطاف شناختی و برنامه‌ریزی را بررسی می‌کند.",
+        "en": "Examines forms of attention and executive functions such as inhibition, working memory, cognitive flexibility, and planning."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "توجه فرایندی است که منابع محدود پردازش را به برخی اطلاعات یا فعالیت‌ها اختصاص می‌دهد.",
+          "توجه انتخابی به اولویت‌دادن به یک منبع اطلاعاتی در میان محرک‌های رقیب اشاره دارد.",
+          "توجه پایدار توانایی حفظ آمادگی و تمرکز در طول زمان است.",
+          "توجه جابه‌جاشونده به تغییر هدفمند تمرکز میان تکلیف‌ها یا قواعد مربوط می‌شود.",
+          "توجه تقسیم‌شده در تلاش برای رسیدگی هم‌زمان به چند جریان اطلاعاتی مطرح می‌شود.",
+          "عملکرد هم‌زمان در چند تکلیف پیچیده معمولاً محدود است و اغلب شامل جابه‌جایی سریع توجه می‌شود.",
+          "محرک‌های برجسته مانند صدای ناگهانی ممکن است به‌طور خودکار توجه را جلب کنند.",
+          "هدف‌ها و انتظارهای فرد نیز بر انتخاب اطلاعات اثر می‌گذارند.",
+          "شبکه‌های توجه در آماده‌سازی، جهت‌دهی و کنترل انتخاب اطلاعات مشارکت دارند.",
+          "کنترل اجرایی مجموعه‌ای از فرایندها برای هدایت رفتار به سوی هدف است.",
+          "بازداری پاسخ به متوقف‌کردن واکنش نامناسب یا غالب کمک می‌کند.",
+          "انعطاف شناختی توانایی تغییر راهبرد یا دیدگاه با تغییر شرایط است.",
+          "حافظه کاری به نگهداری هدف و دستور کار ذهنی کمک می‌کند.",
+          "برنامه‌ریزی شامل تعیین گام‌ها، ترتیب و منابع برای رسیدن به هدف است.",
+          "پایش عملکرد به مقایسه پیشرفت با معیار یا هدف کمک می‌کند.",
+          "این مؤلفه‌ها جدا از هم نیستند و در فعالیت‌های واقعی با هم تعامل دارند.",
+          "قشر پیش‌پیشانی و شبکه‌های گسترده‌تر در کنترل اجرایی نقش دارند.",
+          "کنترل اجرایی تنها در یک ناحیه مغزی منفرد قرار ندارد.",
+          "خستگی، فشار هیجانی و کمبود خواب می‌توانند بعضی کارکردهای توجهی را تحت تأثیر قرار دهند.",
+          "تغییر مکرر میان اعلان‌ها و تکلیف‌ها هزینه بازگشت به فعالیت اصلی ایجاد می‌کند.",
+          "نشانه‌های محیطی روشن می‌توانند شروع و ادامه رفتار هدفمند را آسان‌تر کنند.",
+          "تقسیم تکلیف بزرگ به بخش‌های مشخص به کاهش بار برنامه‌ریزی کمک می‌کند.",
+          "استراحت کوتاه می‌تواند در برخی شرایط به مدیریت خستگی توجهی کمک کند.",
+          "اثر استراحت به نوع کار، مدت فعالیت و ویژگی فرد بستگی دارد.",
+          "تمرین یک تکلیف مشخص ممکن است عملکرد همان تکلیف را بهبود دهد.",
+          "بهبود در یک آزمون توجه الزاماً به همۀ موقعیت‌های روزمره منتقل نمی‌شود.",
+          "بازی‌های شناختی ادعاهای گسترده درباره افزایش هوش را به‌تنهایی اثبات نمی‌کنند.",
+          "اندازه‌گیری توجه باید شرایط، انگیزه و آشنایی آزمون‌شونده را در نظر بگیرد.",
+          "زمان واکنش سریع‌تر همیشه به معنی پاسخ دقیق‌تر نیست.",
+          "سرعت و دقت ممکن است با هم مبادله داشته باشند.",
+          "در مطالعه، تعیین هدف مشخص برای هر بازه می‌تواند جهت توجه را روشن کند.",
+          "یادداشت‌کردن کارهای آینده احتمال درگیری ذهنی با آن‌ها را کاهش می‌دهد.",
+          "محیط کم‌حواس‌پرتی برای کارهای نیازمند تمرکز عمیق مفید است.",
+          "برای تکلیف‌های گروهی، هماهنگی و قواعد روشن بخشی از کنترل توجه جمعی هستند.",
+          "عوامل حسی مانند نور، صدا و راحتی فیزیکی می‌توانند شرایط توجه را تغییر دهند.",
+          "توجه انتخابی به معنی نادیده‌گرفتن همیشگی اطلاعات نادیده نیست؛ برخی محرک‌ها دوباره وارد آگاهی می‌شوند.",
+          "کنترل اجرایی با تمرین و راهبردهای محیطی حمایت می‌شود، اما ظرفیت آن نامحدود نیست.",
+          "شناخت محدودیت‌های توجه به طراحی بهتر یادگیری و کار کمک می‌کند.",
+          "هدف روشن و نشانه شروع مشخص می‌تواند تصمیم‌گیری درباره آغاز کار را ساده‌تر کند.",
+          "ثبت عوامل حواس‌پرتی پس از پایان کار به شناسایی الگوهای محیطی کمک می‌کند."
+        ],
+        "en": [
+          "Attention is the process of allocating limited processing resources to selected information or activities.",
+          "Selective attention prioritizes one source of information among competing stimuli.",
+          "Sustained attention is the ability to maintain readiness and focus over time.",
+          "Alternating attention involves intentionally shifting focus between tasks or rules.",
+          "Divided attention is discussed when attempting to handle multiple information streams at once.",
+          "Performance on several complex tasks at the same time is usually limited and often involves rapid switching.",
+          "Salient stimuli, such as a sudden sound, may capture attention automatically.",
+          "A person's goals and expectations also influence which information is selected.",
+          "Attention networks contribute to alerting, orienting, and controlling information selection.",
+          "Executive control is a set of processes that guide behavior toward goals.",
+          "Response inhibition helps stop an inappropriate or dominant reaction.",
+          "Cognitive flexibility is the ability to change strategies or perspectives when conditions change.",
+          "Working memory helps maintain a goal and the current mental task set.",
+          "Planning involves selecting steps, order, and resources to reach a goal.",
+          "Performance monitoring compares progress with a standard or target.",
+          "These components are not isolated and interact during real activities.",
+          "The prefrontal cortex and wider networks contribute to executive control.",
+          "Executive control is not located in one single brain region.",
+          "Fatigue, emotional pressure, and insufficient sleep can influence some attentional functions.",
+          "Frequent switching between notifications and tasks creates a cost when returning to the main activity.",
+          "Clear environmental cues can make goal-directed behavior easier to start and sustain.",
+          "Breaking a large task into defined parts can reduce planning demands.",
+          "Short breaks may help manage attentional fatigue in some situations.",
+          "The effect of a break depends on the task, activity duration, and individual characteristics.",
+          "Practicing a specific task may improve performance on that task.",
+          "Improvement on one attention test does not necessarily transfer to every everyday situation.",
+          "Cognitive games alone do not establish broad claims about increasing intelligence.",
+          "Attention measurement should consider context, motivation, and test familiarity.",
+          "A faster response time does not always mean a more accurate response.",
+          "Speed and accuracy can involve a trade-off.",
+          "In studying, setting a clear goal for each session can guide attention.",
+          "Writing down future tasks may reduce mental preoccupation with them.",
+          "A low-distraction environment can support tasks that require deep concentration.",
+          "In group tasks, coordination and clear rules are part of shared attentional control.",
+          "Sensory conditions such as light, sound, and physical comfort can alter attentional conditions.",
+          "Selective attention does not mean ignored information can never re-enter awareness; some stimuli capture attention later.",
+          "Executive control can be supported by practice and environmental strategies, but its capacity is not unlimited.",
+          "Understanding attentional limits helps improve learning and work design.",
+          "A clear goal and a defined starting cue can make task initiation easier.",
+          "Recording distractions after a work session can help identify recurring environmental patterns."
+        ]
+      },
+      "example": {
+        "fa": "هنگام حل مسئله‌ای دشوار، خاموش‌کردن اعلان‌های غیرضروری و نوشتن هدف مرحله می‌تواند رقابت محرک‌ها را کمتر کند؛ این راهبرد محیطی جایگزین کنترل شناختی نیست، بلکه از آن پشتیبانی می‌کند.",
+        "en": "When solving a difficult problem, silencing unnecessary notifications and writing down the immediate goal can reduce competing stimuli; this environmental strategy supports rather than replaces cognitive control."
+      },
+      "learningObjectives": {
+        "fa": [
+          "توجه انتخابی، پایدار و جابه‌جاشونده را تعریف کن.",
+          "سه مؤلفه مهم کنترل اجرایی را توضیح بده.",
+          "هزینه جابه‌جایی میان تکلیف‌ها چیست؟",
+          "چرا عملکرد بهتر در یک آزمون الزاماً به همه موقعیت‌ها منتقل نمی‌شود؟",
+          "دو راهبرد محیطی برای حمایت از توجه بیان کن."
+        ],
+        "en": [
+          "Define selective, sustained, and alternating attention.",
+          "Explain three important components of executive control.",
+          "What is the task-switching cost?",
+          "Why does better performance on one test not necessarily transfer to all situations?",
+          "Describe two environmental strategies that support attention."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا انجام هم‌زمان چند تکلیف پیچیده اغلب دشوار است؟",
+          "تفاوت بازداری پاسخ و انعطاف شناختی چیست؟",
+          "چرا زمان واکنش به‌تنهایی معیار کامل توجه نیست؟",
+          "چه عواملی می‌توانند عملکرد توجه را تغییر دهند؟"
+        ],
+        "en": [
+          "Why is performing several complex tasks simultaneously often difficult?",
+          "How do response inhibition and cognitive flexibility differ?",
+          "Why is reaction time alone an incomplete measure of attention?",
+          "Which factors can alter attentional performance?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی توجه و کنترل اجرایی",
+          "en": "Concept Map: Attention and Executive Control"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی دوزبانه درباره توجه و کنترل اجرایی.",
+          "en": "A conceptual diagram introducing Attention and Executive Control."
+        },
+        "caption": {
+          "fa": "این نمودار فقط رابطه‌های اصلی توجه و کنترل اجرایی را خلاصه می‌کند و جایگزین توضیح کامل مقاله نیست.",
+          "en": "This diagram summarizes selected relationships in Attention and Executive Control; it is not a substitute for the full article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNvbmNlcHQgTWFwOiBBdHRlbnRpb24gYW5kIEV4ZWN1dGl2ZSBDb250cm9sPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIxMTIiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5UaGlzIGRpYWdyYW0gc3VtbWFyaXplcyBzZWxlY3RlZCByZWxhdGlvbnNoaXBzIGluIEF0dGVudGlvbiBhbmQgRXhlY3V0aXZlIENvbnRyb2w7IGl0IGlzIG5vdCBhIHN1YnN0aXR1dGUgZm9yIHRoZSBmdWxsIGFydGljbGUuPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiNhNzhiZmEiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjU4LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjYTc4YmZhIi8+PHRleHQgeD0iNTguMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjExNS4yIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlNlbGVjdGlvbjwvdGV4dD48cGF0aCBkPSJNMjA0LjQgMjA5IEgyMTYuNCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjIyMC40IiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjYTc4YmZhIiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIyNTAuNCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiNhNzhiZmEiLz48dGV4dCB4PSIyNTAuNCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4yPC90ZXh0Pjx0ZXh0IHg9IjMwNy42IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlN1c3RhaW5pbmc8L3RleHQ+PHBhdGggZD0iTTM5Ni44IDIwOSBINDA4LjggbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI0MTIuOCIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iI2E3OGJmYSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNDQyLjgiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjYTc4YmZhIi8+PHRleHQgeD0iNDQyLjgiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI1MDAuMCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5JbmhpYml0aW9uPC90ZXh0PjxwYXRoIGQ9Ik01ODkuMiAyMDkgSDYwMS4yIG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNjA1LjIiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiNhNzhiZmEiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjYzNS4yIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iI2E3OGJmYSIvPjx0ZXh0IHg9IjYzNS4yIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjQ8L3RleHQ+PHRleHQgeD0iNjkyLjQiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+RmxleGliaWxpdHk8L3RleHQ+PHBhdGggZD0iTTc4MS42IDIwOSBINzkzLjYgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI3OTcuNiIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iI2E3OGJmYSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iODI3LjYiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjYTc4YmZhIi8+PHRleHQgeD0iODI3LjYiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NTwvdGV4dD48dGV4dCB4PSI4ODQuOCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5QbGFubmluZzwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMzQwIiBmb250LXNpemU9IjE2IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIOKAoiBDb25jZXB0dWFsIGxlYXJuaW5nIGRpYWdyYW08L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-psychology-2e",
+        "brainfacts-neuroscience"
+      ]
+    },
+    {
+      "id": "perception",
+      "title": {
+        "fa": "ادراک",
+        "en": "Perception"
+      },
+      "description": {
+        "fa": "فرایند تبدیل و سازمان‌دهی اطلاعات حسی به تجربه معنادار را بررسی می‌کند و نقش داده‌های حسی و دانش پیشین را توضیح می‌دهد.",
+        "en": "Examines how sensory information is organized into meaningful experience and explains the roles of sensory input and prior knowledge."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "ادراک فرایندی است که مغز از راه آن اطلاعات حسی را سازمان می‌دهد و تفسیر می‌کند.",
+          "احساس به دریافت محرک و تبدیل آن به پیام عصبی اشاره دارد، درحالی‌که ادراک بر تفسیر آن تأکید می‌کند.",
+          "گیرنده‌های حسی به انواع معینی از انرژی یا مولکول‌ها حساس هستند.",
+          "تبدیل حسی یعنی تبدیل انرژی محرک به سیگنال قابل پردازش در دستگاه عصبی.",
+          "بینایی، شنوایی، بویایی، چشایی، لمس و حس وضعیت بدن اطلاعات متفاوتی فراهم می‌کنند.",
+          "پردازش پایین‌به‌بالا از ویژگی‌های خود محرک آغاز می‌شود.",
+          "پردازش بالا‌به‌پایین از انتظار، دانش، هدف و زمینه استفاده می‌کند.",
+          "در ادراک واقعی، پردازش پایین‌به‌بالا و بالا‌به‌پایین با هم تعامل دارند.",
+          "سامان‌دهی ادراکی به مغز کمک می‌کند اجزا را در قالب شیء یا الگو تشخیص دهد.",
+          "اصول گشتالت مانند مجاورت و شباهت نمونه‌هایی از گرایش‌های سازمان‌دهی ادراک‌اند.",
+          "اصل شکل و زمینه به تفکیک موضوع اصلی از پس‌زمینه کمک می‌کند.",
+          "ثبات ادراکی باعث می‌شود اشیا با وجود تغییر زاویه یا نور تا حدی پایدار شناخته شوند.",
+          "ادراک عمق از نشانه‌های دوچشمی و تک‌چشمی استفاده می‌کند.",
+          "اختلاف تصویر دو چشم یکی از نشانه‌های دوچشمی عمق است.",
+          "پرسپکتیو خطی، اندازه نسبی و هم‌پوشانی می‌توانند نشانه‌های تک‌چشمی باشند.",
+          "حرکت ظاهری و حرکت واقعی از راه پردازش الگوهای زمانی و مکانی تشخیص داده می‌شوند.",
+          "در شنوایی، گوش ارتعاشات صوتی را به پیام‌های عصبی تبدیل می‌کند.",
+          "زیرایی صدا عمدتاً با بسامد و بلندی ادراک‌شده با دامنه و ویژگی‌های دیگر موج ارتباط دارد.",
+          "مغز منابع صوتی را با نشانه‌های شدت، زمان و تغییر طیفی مکان‌یابی می‌کند.",
+          "بو و مزه از تعامل گیرنده‌های شیمیایی و تجربه ادراکی پدید می‌آیند.",
+          "حس پیکری شامل لمس، دما، درد و اطلاعات موقعیت اندام‌هاست.",
+          "ادراک درد فقط بازتاب شدت آسیب بافتی نیست و عوامل زیستی و زمینه‌ای نیز بر آن اثر دارند.",
+          "توجه می‌تواند تعیین کند کدام ویژگی حسی برجسته‌تر پردازش شود.",
+          "انتظارها گاهی باعث می‌شوند محرک مبهم به شکلی خاص تفسیر شود.",
+          "خطای ادراکی نشان می‌دهد تجربه آگاهانه همیشه نسخه‌ای مستقیم از جهان بیرون نیست.",
+          "توهم‌های دیداری ابزار پژوهش برای فهم قواعد پردازش ادراکی‌اند.",
+          "زمینه فرهنگی و تجربه قبلی می‌توانند تفسیر برخی محرک‌ها را تغییر دهند.",
+          "ادراک با تصمیم‌گیری تفاوت دارد، هرچند اطلاعات ادراکی در تصمیم‌ها استفاده می‌شود.",
+          "تشخیص شیء معمولاً به ترکیب ویژگی‌هایی مانند شکل، رنگ و حرکت وابسته است.",
+          "ادراک چهره به شبکه‌های تخصص‌یافته و فرایندهای گسترده شناختی وابسته است.",
+          "مغز برای تفسیر اطلاعات ناقص از الگوها و پیش‌بینی‌های آموخته‌شده استفاده می‌کند.",
+          "وقتی پیش‌بینی با داده حسی ناسازگار باشد، تفسیر ممکن است بازنگری شود.",
+          "آستانه حسی به شرایط، نوع محرک و معیار پاسخ وابسته است.",
+          "تفاوت فردی در حساسیت حسی الزاماً به معنی برتری کلی ادراکی نیست.",
+          "اندازه‌گیری ادراک باید محرک، دستورالعمل و سوگیری پاسخ را کنترل کند.",
+          "ابزارهای تصویری و صوتی آموزشی می‌توانند چند مسیر حسی را برای فهم بهتر ترکیب کنند.",
+          "ادراک فرایندی فعال، احتمالی و وابسته به زمینه است.",
+          "شناخت سازوکارهای ادراک به درک خطاهای مشاهده و تفسیر داده کمک می‌کند.",
+          "خطای مشاهده ممکن است از محدودیت ابزار، انتظار ناظر یا شرایط ثبت داده ناشی شود.",
+          "تکرار مشاهده با روش‌های مستقل می‌تواند اعتماد به تفسیر را افزایش دهد."
+        ],
+        "en": [
+          "Perception is the process through which the brain organizes and interprets sensory information.",
+          "Sensation refers to detecting a stimulus and converting it into neural signals, whereas perception emphasizes interpretation.",
+          "Sensory receptors are sensitive to particular forms of energy or molecules.",
+          "Sensory transduction converts stimulus energy into signals that the nervous system can process.",
+          "Vision, hearing, smell, taste, touch, and body-position senses provide different information.",
+          "Bottom-up processing begins with features of the stimulus itself.",
+          "Top-down processing uses expectations, knowledge, goals, and context.",
+          "In real perception, bottom-up and top-down processes interact.",
+          "Perceptual organization helps the brain recognize components as objects or patterns.",
+          "Gestalt principles such as proximity and similarity are examples of organizational tendencies.",
+          "Figure-ground organization helps separate a main object from its background.",
+          "Perceptual constancy allows objects to be recognized as relatively stable despite changes in angle or lighting.",
+          "Depth perception uses binocular and monocular cues.",
+          "The difference between the two eyes' images is one binocular cue to depth.",
+          "Linear perspective, relative size, and overlap can serve as monocular cues.",
+          "Apparent and real motion are detected through processing spatial and temporal patterns.",
+          "In hearing, the ear converts sound vibrations into neural signals.",
+          "Pitch is strongly related to frequency, while perceived loudness relates to amplitude and other wave properties.",
+          "The brain localizes sound sources using intensity, timing, and spectral cues.",
+          "Smell and taste arise from interactions among chemical receptors and perceptual experience.",
+          "Somatic senses include touch, temperature, pain, and information about body position.",
+          "Pain perception is not simply a reflection of tissue damage; biological and contextual factors also contribute.",
+          "Attention can influence which sensory features receive greater processing.",
+          "Expectations can sometimes cause an ambiguous stimulus to be interpreted in a particular way.",
+          "Perceptual illusions show that conscious experience is not always a direct copy of the external world.",
+          "Visual illusions are research tools for understanding perceptual processing rules.",
+          "Cultural context and prior experience can change the interpretation of some stimuli.",
+          "Perception differs from decision-making, although perceptual information is used in decisions.",
+          "Object recognition usually depends on combining features such as shape, color, and movement.",
+          "Face perception relies on specialized networks and broader cognitive processes.",
+          "The brain uses learned patterns and predictions to interpret incomplete information.",
+          "When a prediction conflicts with sensory input, the interpretation may be revised.",
+          "Sensory thresholds depend on conditions, stimulus type, and response criteria.",
+          "Individual differences in sensory sensitivity do not necessarily imply overall perceptual superiority.",
+          "Perception research must control stimuli, instructions, and response biases.",
+          "Visual and auditory learning materials can combine sensory channels to support understanding.",
+          "Perception is an active, probabilistic, and context-dependent process.",
+          "Understanding perception helps explain errors in observation and data interpretation.",
+          "Observation errors can arise from instrument limits, observer expectations, or data-collection conditions.",
+          "Repeating observations with independent methods can increase confidence in an interpretation."
+        ]
+      },
+      "example": {
+        "fa": "یک شکل مبهم ممکن است با تغییر زمینه دو جور دیده شود؛ خود خطوط تغییر نکرده‌اند، اما انتظار و سازمان‌دهی ادراکی تفسیر را عوض می‌کند.",
+        "en": "An ambiguous figure may be seen in two ways when context changes; the lines remain the same, but expectations and perceptual organization alter interpretation."
+      },
+      "learningObjectives": {
+        "fa": [
+          "تفاوت احساس و ادراک را توضیح بده.",
+          "پردازش پایین‌به‌بالا و بالا‌به‌پایین را با مثال مقایسه کن.",
+          "دو نشانه عمق را نام ببر.",
+          "اصل شکل و زمینه چه کمکی به سازمان‌دهی دیداری می‌کند؟",
+          "چرا خطای ادراکی برای پژوهش علمی مفید است؟"
+        ],
+        "en": [
+          "Explain the difference between sensation and perception.",
+          "Compare bottom-up and top-down processing with examples.",
+          "Name two depth cues.",
+          "How does figure-ground organization support visual processing?",
+          "Why are perceptual illusions useful in scientific research?"
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "تبدیل حسی چیست؟",
+          "چرا دوچشمی بودن به درک عمق کمک می‌کند؟",
+          "انتظار چگونه می‌تواند بر تفسیر محرک مبهم اثر بگذارد؟",
+          "چرا ادراک را فرایندی فعال می‌دانند؟"
+        ],
+        "en": [
+          "What is sensory transduction?",
+          "Why does binocular vision help with depth perception?",
+          "How can expectation influence an ambiguous stimulus?",
+          "Why is perception described as an active process?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی ادراک",
+          "en": "Concept Map: Perception"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی دوزبانه درباره ادراک.",
+          "en": "A conceptual diagram introducing Perception."
+        },
+        "caption": {
+          "fa": "این نمودار فقط رابطه‌های اصلی ادراک را خلاصه می‌کند و جایگزین توضیح کامل مقاله نیست.",
+          "en": "This diagram summarizes selected relationships in Perception; it is not a substitute for the full article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNvbmNlcHQgTWFwOiBQZXJjZXB0aW9uPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIxMTIiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5UaGlzIGRpYWdyYW0gc3VtbWFyaXplcyBzZWxlY3RlZCByZWxhdGlvbnNoaXBzIGluIFBlcmNlcHRpb247IGl0IGlzIG5vdCBhIHN1YnN0aXR1dGUgZm9yIHRoZSBmdWxsIGFydGljbGUuPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiNhNzhiZmEiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjU4LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjYTc4YmZhIi8+PHRleHQgeD0iNTguMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjExNS4yIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlJlY2VwdG9yPC90ZXh0PjxwYXRoIGQ9Ik0yMDQuNCAyMDkgSDIxNi40IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjIwLjQiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiNhNzhiZmEiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjI1MC40IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iI2E3OGJmYSIvPjx0ZXh0IHg9IjI1MC40IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzA3LjYiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+VHJhbnNkdWN0aW9uPC90ZXh0PjxwYXRoIGQ9Ik0zOTYuOCAyMDkgSDQwOC44IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNDEyLjgiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiNhNzhiZmEiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjQ0Mi44IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iI2E3OGJmYSIvPjx0ZXh0IHg9IjQ0Mi44IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjM8L3RleHQ+PHRleHQgeD0iNTAwLjAiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+Q29udGV4dDwvdGV4dD48cGF0aCBkPSJNNTg5LjIgMjA5IEg2MDEuMiBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjYwNS4yIiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjYTc4YmZhIiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI2MzUuMiIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiNhNzhiZmEiLz48dGV4dCB4PSI2MzUuMiIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij40PC90ZXh0Pjx0ZXh0IHg9IjY5Mi40IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkRlcHRoPC90ZXh0PjxwYXRoIGQ9Ik03ODEuNiAyMDkgSDc5My42IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzk3LjYiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiNhNzhiZmEiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjgyNy42IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iI2E3OGJmYSIvPjx0ZXh0IHg9IjgyNy42IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjU8L3RleHQ+PHRleHQgeD0iODg0LjgiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+SW50ZXJwcmV0YXRpb248L3RleHQ+PHRleHQgeD0iNTAiIHk9IjM0MCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSDigKIgQ29uY2VwdHVhbCBsZWFybmluZyBkaWFncmFtPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-psychology-2e",
+        "brainfacts-neuroscience"
+      ]
+    },
+    {
+      "id": "decision-making",
+      "title": {
+        "fa": "تصمیم‌گیری",
+        "en": "Decision-Making"
+      },
+      "description": {
+        "fa": "فرایند انتخاب میان گزینه‌ها را با توجه به هدف‌ها، شواهد، احتمال‌ها، محدودیت‌های شناختی و میان‌برهای ذهنی بررسی می‌کند.",
+        "en": "Examines how people choose among options in light of goals, evidence, probabilities, cognitive limits, and mental shortcuts."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "تصمیم‌گیری فرایند انتخاب یک گزینه یا مسیر از میان چند امکان است.",
+          "تصمیم‌ها می‌توانند ساده و روزمره یا پیچیده و دارای پیامدهای بلندمدت باشند.",
+          "تعریف دقیق مسئله نخستین گام برای مقایسه گزینه‌هاست.",
+          "گزینه‌های در دسترس باید با هدف و محدودیت‌های واقعی سنجیده شوند.",
+          "اطلاعات مرتبط می‌تواند کیفیت تصمیم را بهبود دهد، اما گردآوری بیش از حد اطلاعات نیز هزینه دارد.",
+          "هزینه فرصت ارزش بهترین گزینه‌ای است که با انتخاب فعلی کنار گذاشته می‌شود.",
+          "تصمیم‌گیرنده ممکن است پیامدها، احتمال‌ها و ارزش‌های مختلف را ارزیابی کند.",
+          "ارزش مورد انتظار میانگینی وزن‌دار از پیامدها با توجه به احتمال آن‌هاست.",
+          "ارزش مورد انتظار در شرایط عدم قطعیت به مقایسه برخی گزینه‌ها کمک می‌کند.",
+          "بیشینه‌کردن ارزش عددی همیشه تنها معیار تصمیم نیست؛ انصاف و ترجیح شخصی نیز مهم‌اند.",
+          "ریسک به موقعیتی اشاره دارد که پیامدهای احتمالی و احتمال‌های آن‌ها تا حدی قابل برآوردند.",
+          "ابهام زمانی مطرح است که احتمال‌ها یا خود پیامدها به‌خوبی شناخته نشده‌اند.",
+          "میان‌بر ذهنی یا ابتکاری می‌تواند تصمیم را سریع‌تر و کم‌هزینه‌تر کند.",
+          "ابتکار دسترس‌پذیری بر آسانی یادآوری نمونه‌ها تکیه می‌کند.",
+          "ابتکار نمایندگی به شباهت با یک الگوی ذهنی توجه می‌کند و ممکن است نرخ پایه را نادیده بگیرد.",
+          "اثر لنگراندازی باعث می‌شود عدد یا اطلاعات اولیه بر برآورد بعدی اثر بگذارد.",
+          "سوگیری تأییدی توجه انتخابی به شواهد سازگار با باور اولیه را تقویت می‌کند.",
+          "اثر چارچوب‌بندی نشان می‌دهد بیان یک گزینه به شکل سود یا زیان می‌تواند ترجیح را تغییر دهد.",
+          "سوگیری پس‌نگر باعث می‌شود رویداد گذشته پس از دانستن نتیجه قابل‌پیش‌بینی‌تر به نظر برسد.",
+          "این سوگیری‌ها در همۀ افراد و همۀ موقعیت‌ها به یک شکل رخ نمی‌دهند.",
+          "نرخ پایه برای تفسیر احتمال یک رویداد در جمعیت مرجع اهمیت دارد.",
+          "اندیشیدن احتمالاتی به جای قطعیت‌نمایی، دامنه عدم اطمینان را در نظر می‌گیرد.",
+          "همبستگی میان دو متغیر به‌تنهایی نشان نمی‌دهد یکی علت دیگری است.",
+          "نمودار و داده می‌توانند تصمیم را پشتیبانی کنند، اما کیفیت داده باید بررسی شود.",
+          "داده گزینش‌شده یا نمونه کوچک ممکن است نتیجه گمراه‌کننده ایجاد کند.",
+          "تصمیم گروهی می‌تواند دانش متنوع فراهم کند، اما خطر هم‌رأیی سطحی نیز دارد.",
+          "گروه‌فکری زمانی رخ می‌دهد که حفظ توافق جای ارزیابی انتقادی را بگیرد.",
+          "گرفتن دیدگاه مخالف و جست‌وجوی شواهد ناسازگار می‌تواند بررسی گزینه‌ها را بهتر کند.",
+          "فهرست معیارها به روشن‌شدن اولویت‌ها در تصمیم‌های چندمعیاره کمک می‌کند.",
+          "ثبت دلیل تصمیم می‌تواند بازبینی بعدی را دقیق‌تر سازد.",
+          "تصمیم‌گیری تحت فشار زمان ممکن است تکیه بر میان‌برها را افزایش دهد.",
+          "هیجان‌ها می‌توانند به برجسته‌شدن ارزش‌ها کمک کنند و گاهی ارزیابی را منحرف سازند.",
+          "خستگی و بار شناختی ممکن است توان مقایسه گزینه‌های متعدد را کاهش دهند.",
+          "تصمیم خوب لزوماً نتیجه‌ای خوشایند ندارد؛ کیفیت آن باید با اطلاعات در دسترس سنجیده شود.",
+          "پس از دریافت اطلاعات تازه، بازنگری تصمیم می‌تواند نشانه یادگیری باشد نه بی‌ثباتی.",
+          "در موقعیت‌های پرپیامد باید محدودیت تخصص و داده را شناخت و از منابع معتبر کمک گرفت.",
+          "آموزش سواد آماری به تشخیص احتمال، خطر و عدم قطعیت کمک می‌کند.",
+          "تصمیم‌گیری مهارتی قابل بررسی است، اما پاسخ واحد و همیشگی برای همه موقعیت‌ها ندارد.",
+          "تحلیل حساسیت نشان می‌دهد اگر یک فرض یا احتمال تغییر کند، نتیجه تصمیم تا چه اندازه عوض می‌شود.",
+          "تصمیم‌های قابل بازگشت را می‌توان با اطلاعات محدودتر آغاز کرد و سپس بر اساس بازخورد اصلاح نمود."
+        ],
+        "en": [
+          "Decision-making is the process of selecting an option or course of action from several possibilities.",
+          "Decisions may be simple and everyday or complex with long-term consequences.",
+          "Clearly defining the problem is the first step in comparing options.",
+          "Available options should be evaluated against the goal and real constraints.",
+          "Relevant information can improve a decision, but collecting too much information also has costs.",
+          "Opportunity cost is the value of the best alternative given up when a choice is made.",
+          "A decision-maker may evaluate outcomes, probabilities, and different values.",
+          "Expected value is a probability-weighted average of possible outcomes.",
+          "Expected value can help compare some options under uncertainty.",
+          "Maximizing a numerical value is not always the only criterion; fairness and personal preferences also matter.",
+          "Risk refers to situations in which possible outcomes and their probabilities can be estimated to some degree.",
+          "Ambiguity arises when probabilities or outcomes are not well known.",
+          "A heuristic is a mental shortcut that can make decisions faster and less demanding.",
+          "The availability heuristic relies on how easily examples come to mind.",
+          "The representativeness heuristic focuses on similarity to a mental prototype and may neglect base rates.",
+          "Anchoring occurs when an initial number or piece of information influences later estimates.",
+          "Confirmation bias encourages selective attention to evidence consistent with an initial belief.",
+          "The framing effect shows that presenting an option as a gain or a loss can change preferences.",
+          "Hindsight bias makes past events seem more predictable after the outcome is known.",
+          "These biases do not occur identically in every person or every situation.",
+          "Base rates matter when interpreting the probability of an event in a reference population.",
+          "Probabilistic thinking considers uncertainty rather than pretending certainty.",
+          "A correlation between two variables does not by itself show that one causes the other.",
+          "Charts and data can support decisions, but data quality must be evaluated.",
+          "Selected data or a small sample can produce misleading conclusions.",
+          "Group decisions can provide diverse knowledge but also carry a risk of superficial agreement.",
+          "Groupthink occurs when preserving consensus replaces critical evaluation.",
+          "Considering opposing views and searching for disconfirming evidence can improve option evaluation.",
+          "A criteria list helps clarify priorities in decisions involving multiple factors.",
+          "Recording reasons for a choice can make later review more accurate.",
+          "Time pressure may increase reliance on mental shortcuts.",
+          "Emotions can highlight important values and can sometimes distort evaluation.",
+          "Fatigue and cognitive load may reduce the ability to compare many options.",
+          "A good decision does not guarantee a pleasant outcome; its quality should be judged using information available at the time.",
+          "Revising a decision after receiving new information can indicate learning rather than instability.",
+          "In high-impact situations, people should recognize limits in their expertise and data and consult reliable sources.",
+          "Statistical literacy helps people interpret probability, risk, and uncertainty.",
+          "Decision-making is a skill that can be studied, but no single answer fits every situation.",
+          "Sensitivity analysis shows how much a decision changes when an assumption or probability changes.",
+          "Reversible decisions can sometimes begin with limited information and then be refined using feedback."
+        ]
+      },
+      "example": {
+        "fa": "اگر دو انتخاب سود احتمالی یکسانی داشته باشند اما احتمال پیامدهایشان متفاوت باشد، بررسی ارزش مورد انتظار و نیز میزان ابهام می‌تواند مقایسه را روشن‌تر کند.",
+        "en": "When two options offer similar potential gains but differ in the probabilities of their outcomes, considering expected value and ambiguity can clarify the comparison."
+      },
+      "learningObjectives": {
+        "fa": [
+          "هزینه فرصت و ارزش مورد انتظار را تعریف کن.",
+          "ابتکار دسترس‌پذیری و نمایندگی را مقایسه کن.",
+          "اثر چارچوب‌بندی و لنگراندازی را توضیح بده.",
+          "چرا همبستگی دلیل کافی برای رابطه علّی نیست؟",
+          "دو راهکار برای کاهش سوگیری در تصمیم گروهی بیان کن."
+        ],
+        "en": [
+          "Define opportunity cost and expected value.",
+          "Compare the availability and representativeness heuristics.",
+          "Explain framing and anchoring effects.",
+          "Why is correlation insufficient evidence of causation?",
+          "Describe two ways to reduce bias in group decisions."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا نرخ پایه در ارزیابی احتمال اهمیت دارد؟",
+          "تصمیم خوب چگونه از نتیجه خوشایند متمایز می‌شود؟",
+          "سوگیری تأییدی چگونه جست‌وجوی شواهد را تغییر می‌دهد؟",
+          "چه زمانی بازنگری یک تصمیم منطقی است؟"
+        ],
+        "en": [
+          "Why do base rates matter when estimating probability?",
+          "How does a good decision differ from a favorable outcome?",
+          "How can confirmation bias change the search for evidence?",
+          "When is revising a decision rational?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی تصمیم‌گیری",
+          "en": "Concept Map: Decision-Making"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی دوزبانه درباره تصمیم‌گیری.",
+          "en": "A conceptual diagram introducing Decision-Making."
+        },
+        "caption": {
+          "fa": "این نمودار فقط رابطه‌های اصلی تصمیم‌گیری را خلاصه می‌کند و جایگزین توضیح کامل مقاله نیست.",
+          "en": "This diagram summarizes selected relationships in Decision-Making; it is not a substitute for the full article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNvbmNlcHQgTWFwOiBEZWNpc2lvbi1NYWtpbmc8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjExMiIgZm9udC1zaXplPSIxOCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlRoaXMgZGlhZ3JhbSBzdW1tYXJpemVzIHNlbGVjdGVkIHJlbGF0aW9uc2hpcHMgaW4gRGVjaXNpb24tTWFraW5nOyBpdCBpcyBub3QgYSBzdWJzdGl0dXRlIGZvciB0aGUgZnVsbCBhcnRpY2xlLjwvdGV4dD48cmVjdCB4PSIyOC4wIiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjYTc4YmZhIiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1OC4wIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iI2E3OGJmYSIvPjx0ZXh0IHg9IjU4LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MTwvdGV4dD48dGV4dCB4PSIxMTUuMiIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5PcHRpb25zPC90ZXh0PjxwYXRoIGQ9Ik0yMDQuNCAyMDkgSDIxNi40IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjIwLjQiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiNhNzhiZmEiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjI1MC40IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iI2E3OGJmYSIvPjx0ZXh0IHg9IjI1MC40IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzA3LjYiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+UHJvYmFiaWxpdHk8L3RleHQ+PHBhdGggZD0iTTM5Ni44IDIwOSBINDA4LjggbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI0MTIuOCIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iI2E3OGJmYSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNDQyLjgiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjYTc4YmZhIi8+PHRleHQgeD0iNDQyLjgiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI1MDAuMCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5IZXVyaXN0aWM8L3RleHQ+PHBhdGggZD0iTTU4OS4yIDIwOSBINjAxLjIgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI2MDUuMiIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iI2E3OGJmYSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNjM1LjIiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjYTc4YmZhIi8+PHRleHQgeD0iNjM1LjIiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI2OTIuNCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5CaWFzPC90ZXh0PjxwYXRoIGQ9Ik03ODEuNiAyMDkgSDc5My42IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzk3LjYiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiNhNzhiZmEiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjgyNy42IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iI2E3OGJmYSIvPjx0ZXh0IHg9IjgyNy42IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjU8L3RleHQ+PHRleHQgeD0iODg0LjgiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+UmV2aXNpb248L3RleHQ+PHRleHQgeD0iNTAiIHk9IjM0MCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSDigKIgQ29uY2VwdHVhbCBsZWFybmluZyBkaWFncmFtPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-psychology-2e",
+        "apa-decision-making"
+      ]
+    },
+    {
+      "id": "learning-neuroplasticity",
+      "title": {
+        "fa": "یادگیری و انعطاف‌پذیری عصبی",
+        "en": "Learning and Neuroplasticity"
+      },
+      "description": {
+        "fa": "چگونگی تغییر دستگاه عصبی در اثر تجربه، تمرین و یادگیری را معرفی می‌کند و میان یافته‌های معتبر و افسانه‌های عصبی تمایز می‌گذارد.",
+        "en": "Introduces how the nervous system changes with experience, practice, and learning, while distinguishing evidence from neuromyths."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "انعطاف‌پذیری عصبی توانایی دستگاه عصبی برای تغییر ساختار یا عملکرد در پاسخ به تجربه است.",
+          "این تغییر می‌تواند در قدرت ارتباط‌های سیناپسی، سازمان شبکه‌ها یا ویژگی‌های سلول‌ها رخ دهد.",
+          "یادگیری معمولاً با تغییر در الگوهای فعالیت و ارتباط نورونی همراه است.",
+          "تغییر سیناپسی یکی از سازوکارهای مهم برای توضیح برخی انواع یادگیری است.",
+          "تقویت طولانی‌مدت اصطلاحی برای افزایش پایدار کارایی برخی ارتباط‌های سیناپسی پس از الگوی معینی از فعالیت است.",
+          "تضعیف طولانی‌مدت به کاهش پایدار کارایی برخی ارتباط‌های سیناپسی اشاره دارد.",
+          "این پدیده‌ها در مدارها و شرایط مشخص بررسی می‌شوند و توضیح کامل همۀ یادگیری نیستند.",
+          "انعطاف‌پذیری وابسته به تجربه می‌تواند در طول رشد و بزرگسالی رخ دهد.",
+          "رشد عصبی دوره‌هایی دارد که برخی تجربه‌ها اثر ویژه‌ای بر شکل‌گیری سامانه‌ها می‌گذارند.",
+          "دوره حساس به زمانی گفته می‌شود که نوعی تجربه برای رشد عملکردی خاص اهمیت بیشتری دارد.",
+          "دوره حساس به معنی پایان قطعی امکان یادگیری پس از آن زمان نیست.",
+          "تمرین مکرر و هدفمند می‌تواند عملکرد مدارهای مرتبط با مهارت را تغییر دهد.",
+          "بازخورد به تشخیص خطا و اصلاح راهبرد کمک می‌کند.",
+          "تمرین با فاصله‌های زمانی می‌تواند فرصت بازیابی و تثبیت فراهم کند.",
+          "خواب پس از یادگیری در برخی انواع تثبیت حافظه نقش دارد.",
+          "تغییرات عصبی به تجربه، سن، سلامت، محیط و نوع مهارت وابسته‌اند.",
+          "یادگیری مهارت حرکتی می‌تواند به هماهنگی بهتر مدارهای حرکتی منجر شود.",
+          "یادگیری زبان به همکاری شبکه‌های شنوایی، حرکتی، حافظه و کنترل شناختی وابسته است.",
+          "یادگیری مفهومی با ساختن و اصلاح رابطه‌های دانشی در شبکه‌های شناختی همراه است.",
+          "انتقال یادگیری زمانی رخ می‌دهد که آموخته‌ها در موقعیت یا مسئله‌ای تازه استفاده شوند.",
+          "انتقال نزدیک معمولاً میان تکلیف‌های مشابه‌تر رخ می‌دهد.",
+          "انتقال دور میان موقعیت‌های متفاوت‌تر دشوارتر است و به درک اصول بنیادی نیاز دارد.",
+          "تمرین بدون فهم ممکن است عملکرد یک تکلیف خاص را بهتر کند ولی انتقال محدودی داشته باشد.",
+          "یادگیری فعال فرصت بازیابی، توضیح و کاربرد دانش را فراهم می‌کند.",
+          "مغز در بزرگسالی نیز توان تغییر دارد، اما شکل و سرعت تغییر با مرحله رشد فرق می‌کند.",
+          "بازتوانی عصبی می‌تواند از ظرفیت سازگاری و یادگیری برای بهبود برخی عملکردها استفاده کند.",
+          "میزان بهبود پس از آسیب به عوامل متعدد از جمله نوع آسیب و دسترسی به مراقبت وابسته است.",
+          "انعطاف‌پذیری همیشه فقط مفید نیست؛ برخی تغییرهای نامطلوب نیز ممکن است رخ دهند.",
+          "درد مزمن و برخی شرایط عصبی می‌توانند با تغییر در شبکه‌های عصبی همراه باشند.",
+          "ادعای «استفاده از تنها ده درصد مغز» افسانه‌ای نادرست است.",
+          "افراد معمولاً یک سبک یادگیری ثابت ندارند که آموزش باید فقط بر همان اساس تنظیم شود.",
+          "تفاوت دو نیمکره واقعی است، اما تقسیم انسان‌ها به «چپ‌مغز» و «راست‌مغز» ساده‌سازی نادرست است.",
+          "تمرین‌های مغزی لزوماً توانایی عمومی یا هوش را به‌طور گسترده افزایش نمی‌دهند.",
+          "تغییر در تصویر مغزی به‌تنهایی نشان نمی‌دهد فرد مطلب را بهتر آموخته است.",
+          "سنجش یادگیری باید عملکرد و انتقال را نیز بررسی کند، نه فقط شاخص عصبی را.",
+          "خواب، فرصت تمرین، بازخورد و محیط آموزشی مناسب از یادگیری پشتیبانی می‌کنند.",
+          "یادگیری فرایندی پویا میان مغز، بدن، تجربه و محیط است.",
+          "دانش انعطاف‌پذیری عصبی زمانی سودمند است که از ادعاهای اغراق‌آمیز جدا شود.",
+          "یادگیری قابل مشاهده در رفتار یا عملکرد باید از ادعای مستقیم درباره تغییر ساختاری خاص مغز جدا نگه داشته شود.",
+          "پژوهش‌های انعطاف‌پذیری عصبی معمولاً از چند روش و سطح تحلیل برای تفسیر تغییر استفاده می‌کنند."
+        ],
+        "en": [
+          "Neuroplasticity is the nervous system's ability to change its structure or function in response to experience.",
+          "Such change may occur in synaptic strength, network organization, or cellular properties.",
+          "Learning is commonly accompanied by changes in patterns of neural activity and connectivity.",
+          "Synaptic change is an important mechanism for explaining some forms of learning.",
+          "Long-term potentiation refers to a lasting increase in the effectiveness of certain synaptic connections after particular activity patterns.",
+          "Long-term depression refers to a lasting decrease in the effectiveness of some synaptic connections.",
+          "These phenomena are studied in specific circuits and conditions and do not explain all learning by themselves.",
+          "Experience-dependent plasticity can occur during development and adulthood.",
+          "Neural development includes periods when some experiences have especially strong effects on system formation.",
+          "A sensitive period is a time when a particular experience has greater importance for the development of a function.",
+          "A sensitive period does not mean that learning becomes impossible afterward.",
+          "Repeated and purposeful practice can change the performance of circuits involved in a skill.",
+          "Feedback helps identify errors and improve strategies.",
+          "Spaced practice can provide opportunities for retrieval and consolidation.",
+          "Sleep after learning contributes to consolidation for some kinds of memory.",
+          "Neural changes depend on experience, age, health, environment, and the type of skill.",
+          "Motor-skill learning can improve coordination in relevant motor circuits.",
+          "Language learning depends on cooperation among auditory, motor, memory, and cognitive-control networks.",
+          "Conceptual learning involves building and revising relationships in knowledge networks.",
+          "Transfer occurs when learning is applied to a new situation or problem.",
+          "Near transfer usually occurs between more similar tasks.",
+          "Far transfer across more different situations is harder and requires understanding underlying principles.",
+          "Practice without understanding may improve a specific task while producing limited transfer.",
+          "Active learning provides opportunities for retrieval, explanation, and application.",
+          "The adult brain retains the ability to change, although the form and rate of change differ across development.",
+          "Neurorehabilitation can use adaptation and learning to improve some functions.",
+          "Recovery after injury depends on many factors, including injury type and access to care.",
+          "Plasticity is not always beneficial; some changes can be maladaptive.",
+          "Chronic pain and some neurological conditions can be associated with changes in neural networks.",
+          "The claim that people use only ten percent of their brains is a false myth.",
+          "People do not generally have one fixed learning style that instruction must exclusively match.",
+          "Hemispheric differences are real, but dividing people into “left-brained” and “right-brained” types is an inaccurate simplification.",
+          "Brain-training exercises do not necessarily produce broad increases in general ability or intelligence.",
+          "A change in a brain scan alone does not show that a person learned material better.",
+          "Learning assessment should examine performance and transfer, not only neural indicators.",
+          "Sleep, practice opportunities, feedback, and a supportive learning environment can support learning.",
+          "Learning is a dynamic process involving the brain, body, experience, and environment.",
+          "Knowledge of neuroplasticity is useful when separated from exaggerated claims.",
+          "Observable learning in behavior or performance should be distinguished from claims about a specific structural brain change.",
+          "Neuroplasticity research commonly uses multiple methods and levels of analysis to interpret change."
+        ]
+      },
+      "example": {
+        "fa": "تمرین حل مسئله در فاصله‌های زمانی همراه با بازخورد، هم فرصت بازیابی ایجاد می‌کند و هم به اصلاح راهبرد کمک می‌کند؛ تغییر عصبی حاصل را نمی‌توان با یک تصویر مغزی ساده سنجید.",
+        "en": "Spaced problem-solving practice with feedback creates retrieval opportunities and helps revise strategies; resulting neural change cannot be assessed with a single simple brain image."
+      },
+      "learningObjectives": {
+        "fa": [
+          "انعطاف‌پذیری عصبی را تعریف کن.",
+          "تقویت و تضعیف طولانی‌مدت سیناپسی را مقایسه کن.",
+          "تفاوت دوره حساس با دوره‌ای که یادگیری در آن ناممکن است چیست؟",
+          "انتقال نزدیک و دور را توضیح بده.",
+          "سه افسانه رایج عصبی را اصلاح کن."
+        ],
+        "en": [
+          "Define neuroplasticity.",
+          "Compare long-term potentiation and long-term depression.",
+          "How does a sensitive period differ from a period after which learning is impossible?",
+          "Explain near and far transfer.",
+          "Correct three common neuromyths."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا انعطاف‌پذیری عصبی همیشه مفید نیست؟",
+          "تمرین فاصله‌دار چگونه می‌تواند به یادگیری کمک کند؟",
+          "چرا تغییر در تصویر مغزی به‌تنهایی مدرک یادگیری بهتر نیست؟",
+          "چرا سبک یادگیری ثابت برای افراد ایده‌ای ساده‌سازی‌شده است؟"
+        ],
+        "en": [
+          "Why is neuroplasticity not always beneficial?",
+          "How can spaced practice support learning?",
+          "Why is a change in a brain image alone not proof of better learning?",
+          "Why is the idea of fixed learning styles an oversimplification?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی یادگیری و انعطاف‌پذیری عصبی",
+          "en": "Concept Map: Learning and Neuroplasticity"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی دوزبانه درباره یادگیری و انعطاف‌پذیری عصبی.",
+          "en": "A conceptual diagram introducing Learning and Neuroplasticity."
+        },
+        "caption": {
+          "fa": "این نمودار فقط رابطه‌های اصلی یادگیری و انعطاف‌پذیری عصبی را خلاصه می‌کند و جایگزین توضیح کامل مقاله نیست.",
+          "en": "This diagram summarizes selected relationships in Learning and Neuroplasticity; it is not a substitute for the full article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNvbmNlcHQgTWFwOiBMZWFybmluZyBhbmQgTmV1cm9wbGFzdGljaXR5PC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIxMTIiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5UaGlzIGRpYWdyYW0gc3VtbWFyaXplcyBzZWxlY3RlZCByZWxhdGlvbnNoaXBzIGluIExlYXJuaW5nIGFuZCBOZXVyb3BsYXN0aWNpdHk7IGl0IGlzIG5vdCBhIHN1YnN0aXR1dGUgZm9yIHRoZSBmdWxsIGFydGljbGUuPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiNhNzhiZmEiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjU4LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjYTc4YmZhIi8+PHRleHQgeD0iNTguMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjExNS4yIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkV4cGVyaWVuY2U8L3RleHQ+PHBhdGggZD0iTTIwNC40IDIwOSBIMjE2LjQgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSIyMjAuNCIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iI2E3OGJmYSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iMjUwLjQiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjYTc4YmZhIi8+PHRleHQgeD0iMjUwLjQiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MjwvdGV4dD48dGV4dCB4PSIzMDcuNiIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5TeW5hcHNlPC90ZXh0PjxwYXRoIGQ9Ik0zOTYuOCAyMDkgSDQwOC44IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNDEyLjgiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiNhNzhiZmEiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjQ0Mi44IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iI2E3OGJmYSIvPjx0ZXh0IHg9IjQ0Mi44IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjM8L3RleHQ+PHRleHQgeD0iNTAwLjAiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+UHJhY3RpY2U8L3RleHQ+PHBhdGggZD0iTTU4OS4yIDIwOSBINjAxLjIgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI2MDUuMiIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iI2E3OGJmYSIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNjM1LjIiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjYTc4YmZhIi8+PHRleHQgeD0iNjM1LjIiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI2OTIuNCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5GZWVkYmFjazwvdGV4dD48cGF0aCBkPSJNNzgxLjYgMjA5IEg3OTMuNiBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc5Ny42IiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjYTc4YmZhIiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI4MjcuNiIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiNhNzhiZmEiLz48dGV4dCB4PSI4MjcuNiIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij41PC90ZXh0Pjx0ZXh0IHg9Ijg4NC44IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlRyYW5zZmVyPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIzNDAiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5TdHVkeU1hdGUg4oCiIENvbmNlcHR1YWwgbGVhcm5pbmcgZGlhZ3JhbTwvdGV4dD48L3N2Zz4=",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-psychology-2e",
+        "brainfacts-neuroscience",
+        "nih-memory-learning"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "openstax-psychology-2e",
+      "authors": "Rose M. Spielman, William J. Jenkins, and Marilyn D. Lovett",
+      "year": 2020,
+      "title": "Psychology 2e",
+      "type": "Open textbook",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/details/books/psychology-2e",
+      "supports": [
+        "biopsychology",
+        "neurons",
+        "brain systems",
+        "memory",
+        "attention",
+        "perception",
+        "decision-making",
+        "learning"
+      ]
+    },
+    {
+      "id": "ninds-brain-basics",
+      "authors": "National Institute of Neurological Disorders and Stroke",
+      "year": 2024,
+      "title": "Brain Basics",
+      "type": "Public science resource",
+      "publisher": "National Institutes of Health",
+      "url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics",
+      "supports": [
+        "brain anatomy",
+        "neurons",
+        "neural communication",
+        "brain function"
+      ]
+    },
+    {
+      "id": "brainfacts-neuroscience",
+      "authors": "Society for Neuroscience",
+      "year": 2024,
+      "title": "Brain Facts: A Primer on the Brain and Nervous System",
+      "type": "Educational reference",
+      "publisher": "Society for Neuroscience",
+      "url": "https://www.brainfacts.org/the-brain-facts-book",
+      "supports": [
+        "neurons",
+        "neural circuits",
+        "memory",
+        "attention",
+        "perception",
+        "plasticity"
+      ]
+    },
+    {
+      "id": "nih-memory-learning",
+      "authors": "National Institute of Neurological Disorders and Stroke",
+      "year": 2023,
+      "title": "Understanding Sleep and Brain Health",
+      "type": "Public science resource",
+      "publisher": "National Institutes of Health",
+      "url": "https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-understanding-sleep",
+      "supports": [
+        "memory consolidation",
+        "learning",
+        "sleep and cognition"
+      ]
+    },
+    {
+      "id": "apa-decision-making",
+      "authors": "American Psychological Association",
+      "year": 2023,
+      "title": "Decision Making and Cognitive Biases: Psychology Topics",
+      "type": "Psychology resource",
+      "publisher": "American Psychological Association",
+      "url": "https://www.apa.org/topics/cognitive-biases",
+      "supports": [
+        "judgment",
+        "heuristics",
+        "decision-making",
+        "cognitive biases"
+      ]
+    }
+  ],
+  "editorialNotes": {
+    "fa": [
+      "این فایل دسته چهارم دانشنامه عمومی و مطابق شناسه‌های رسمی categoryId=brain-cognition و هشت شناسه موضوعی نقشه راه تدوین شده است.",
+      "هر مقاله دقیقاً ۴۰ واحد محتوایی فارسی و ۴۰ واحد انگلیسی دارد؛ محتوای دو زبان از نظر مفهومی هم‌ارز است.",
+      "مقاله‌ها مفاهیم علوم اعصاب و شناخت را به‌صورت آموزشی و مقدماتی معرفی می‌کنند و جایگزین آموزش تخصصی یا ارزیابی بالینی نیستند.",
+      "در توضیح عملکرد مغز از نسبت‌دادن توانایی‌های پیچیده به یک ناحیه منفرد پرهیز شده و نقش شبکه‌ها و زمینه توضیح داده شده است.",
+      "ادعاهای رایج نادرست مانند استفاده از تنها ده درصد مغز و تقسیم قطعی افراد به چپ‌مغز و راست‌مغز اصلاح شده‌اند.",
+      "نمودارهای SVG مستقیماً در JSON جاسازی شده‌اند و فایل تصویری جداگانه لازم نیست."
+    ],
+    "en": [
+      "This is the fourth general encyclopedia category and follows the official brain-cognition category identifier and eight roadmap topic IDs.",
+      "Each article contains exactly 40 Persian and 40 English content units with conceptual equivalence across languages.",
+      "The articles provide introductory educational explanations of neuroscience and cognition; they are not specialist training or clinical assessment.",
+      "Complex brain functions are not assigned to a single isolated region; networks and context are emphasized.",
+      "Common false claims, including the ten-percent brain myth and rigid left-brain/right-brain personality types, are corrected.",
+      "SVG diagrams are embedded directly in the JSON, so no separate image files are needed."
+    ]
+  }
+}

@@ -1,0 +1,1374 @@
+{
+  "schemaVersion": "1.0.0",
+  "packId": "astronomy-space-v1",
+  "categoryId": "astronomy-space",
+  "category": {
+    "title": {
+      "fa": "نجوم و علوم فضایی",
+      "en": "Astronomy & Space Science"
+    },
+    "description": {
+      "fa": "آشنایی با مقیاس منظومه شمسی، شکل‌گیری سیاره‌ها، تحول ستارگان، سیاه‌چاله‌ها، کهکشان‌ها، گرانش و اکتشاف فضا.",
+      "en": "An introduction to Solar System scales, planet formation, stellar evolution, black holes, galaxies, gravity, and space exploration."
+    },
+    "icon": "🌌"
+  },
+  "editorialStandard": {
+    "contentLanguages": [
+      "fa",
+      "en"
+    ],
+    "unitsPerArticlePerLanguage": 40,
+    "articlePurpose": {
+      "fa": "آشنایی میان‌رشته‌ای و ساختن بنیان مفهومی؛ نه جایگزین آموزش تخصصی.",
+      "en": "Interdisciplinary orientation and conceptual foundations; not a substitute for specialist instruction."
+    },
+    "contentPrinciples": [
+      "evidence-informed",
+      "original-paraphrase",
+      "conceptual-accuracy",
+      "limitations-explicit",
+      "bilingual-equivalence"
+    ]
+  },
+  "articles": [
+    {
+      "id": "solar-system-scale",
+      "title": {
+        "fa": "مقیاس منظومه شمسی",
+        "en": "Scale of the Solar System"
+      },
+      "description": {
+        "fa": "فاصله‌ها، اندازه‌ها و جایگاه اجرام منظومه شمسی را معرفی می‌کند و روش‌های مناسب نمایش مقیاس‌های بسیار بزرگ را توضیح می‌دهد.",
+        "en": "Introduces distances, sizes, and the arrangement of Solar System objects, together with ways to represent extremely large scales."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "منظومه شمسی شامل خورشید و اجرامی است که تحت گرانش آن در مدار قرار دارند.",
+          "خورشید بیشترین جرم منظومه شمسی را در خود دارد و منبع اصلی نور و انرژی آن است.",
+          "هشت سیاره در دو گروه کلی سیاره‌های سنگی و غول‌های گازی یا یخی دسته‌بندی می‌شوند.",
+          "چهار سیاره درونی عطارد، زهره، زمین و مریخ‌اند.",
+          "سیاره‌های بیرونی مشتری، زحل، اورانوس و نپتون هستند.",
+          "سیارک‌ها، دنباله‌دارها، قمرها و اجرام فرانپتونی نیز بخشی از منظومه‌اند.",
+          "فاصله میان اجرام در فضا بسیار بزرگ‌تر از اندازه ظاهری آن‌ها در بیشتر تصویرهاست.",
+          "واحد نجومی تقریب مناسبی برای فاصله میان زمین و خورشید است.",
+          "یک واحد نجومی حدود ۱۵۰ میلیون کیلومتر است و مقدار دقیق آن تعریف استاندارد دارد.",
+          "سال نوری مسافتی است که نور در یک سال طی می‌کند، نه واحد زمان.",
+          "پارسک واحد دیگری برای فاصله‌های بزرگ اخترشناختی است.",
+          "نور خورشید کمی بیش از هشت دقیقه طول می‌کشد تا به زمین برسد.",
+          "این تأخیر نشان می‌دهد مشاهده اجرام دور، مشاهده آن‌ها در گذشته است.",
+          "اندازه‌گیری فاصله در اخترشناسی با روش‌هایی مانند اختلاف منظر و شمع‌های استاندارد انجام می‌شود.",
+          "اختلاف منظر ظاهری ستاره نسبت به زمینه دور با تغییر جایگاه ناظر اندازه‌گیری می‌شود.",
+          "اندازه ظاهری یک جرم به اندازه واقعی و فاصله آن بستگی دارد.",
+          "مدل‌های مقیاس منظومه شمسی معمولاً ناچارند اندازه اجرام یا فاصله‌ها را فشرده کنند.",
+          "در یک مدل مقیاس دقیق، نمایش هم‌زمان اندازه سیاره‌ها و فاصله‌های میان آن‌ها دشوار است.",
+          "مقیاس لگاریتمی به نمایش گستره‌ای از اندازه‌ها و فاصله‌های بسیار متفاوت کمک می‌کند.",
+          "گرانش خورشید حرکت مداری سیاره‌ها و بسیاری از اجرام کوچک‌تر را سازمان می‌دهد.",
+          "مدار سیاره‌ها تقریباً بیضی است و خورشید در یکی از کانون‌های بیضی قرار می‌گیرد.",
+          "فاصله سیاره از خورشید در طول مدار می‌تواند تغییر کند.",
+          "دوره مداری با فاصله متوسط از خورشید ارتباط دارد.",
+          "قمر طبیعی جرمی است که به دور یک سیاره یا جرم بزرگ‌تر می‌گردد.",
+          "برخی سیاره‌ها قمرهای متعدد دارند و برخی قمر شناخته‌شده‌ای ندارند.",
+          "کمربند سیارکی میان مدار مریخ و مشتری قرار دارد.",
+          "کمربند کویپر در ناحیه بیرونی منظومه شمسی گروهی از اجرام یخی را دربر می‌گیرد.",
+          "ابر اورت ساختاری فرضی و بسیار دوردست برای جمعیت دنباله‌دارهاست.",
+          "دنباله‌دار هنگام نزدیک‌شدن به خورشید می‌تواند از مواد فرار خود گیسو و دنباله بسازد.",
+          "دنباله دنباله‌دار معمولاً تحت تأثیر تابش و باد خورشیدی جهت می‌گیرد.",
+          "کمربندها و ناحیه‌های منظومه مرزهای کاملاً خالی و تیز ندارند.",
+          "پلوتو در طبقه‌بندی امروزی سیاره کوتوله شناخته می‌شود.",
+          "سیاره کوتوله به دور خورشید می‌گردد اما همۀ معیارهای تعریف سیاره را برآورده نمی‌کند.",
+          "مقیاس فاصله‌های بین‌ستاره‌ای بسیار بزرگ‌تر از مقیاس منظومه شمسی است.",
+          "نزدیک‌ترین سامانه ستاره‌ای به خورشید نیز چندین سال نوری فاصله دارد.",
+          "مدل سه‌بعدی و داده‌های مداری می‌توانند حرکت اجرام را بهتر از یک تصویر ثابت نشان دهند.",
+          "نقشه‌های دوبعدی منظومه ممکن است زاویه و فاصله واقعی مدارها را ساده‌سازی کنند.",
+          "شناخت مقیاس از برداشت نادرست درباره نزدیکی یا اندازۀ اجرام جلوگیری می‌کند.",
+          "منظومه شمسی بخشی کوچک از کهکشان راه شیری است.",
+          "موقعیت کمربندها و ناحیه‌های دوردست با مشاهدات و مدل‌ها تعیین می‌شود و مرزهای آن‌ها کاملاً قطعی نیست."
+        ],
+        "en": [
+          "The Solar System includes the Sun and objects held in orbit by its gravity.",
+          "The Sun contains most of the Solar System's mass and is its primary source of light and energy.",
+          "The eight planets are commonly grouped as rocky planets and gas or ice giants.",
+          "The four inner planets are Mercury, Venus, Earth, and Mars.",
+          "The outer planets are Jupiter, Saturn, Uranus, and Neptune.",
+          "Asteroids, comets, moons, and trans-Neptunian objects are also part of the system.",
+          "Distances between objects in space are much larger than their sizes in most illustrations.",
+          "The astronomical unit is a useful scale for distances near the Earth-Sun distance.",
+          "One astronomical unit is about 150 million kilometers and has an exact standard definition.",
+          "A light-year is the distance light travels in one year, not a unit of time.",
+          "A parsec is another unit used for large astronomical distances.",
+          "Sunlight takes a little more than eight minutes to reach Earth.",
+          "This delay shows that observing a distant object means seeing it as it was in the past.",
+          "Astronomical distances are measured using methods such as parallax and standard candles.",
+          "Stellar parallax measures a star's apparent shift against distant background objects as the observer moves.",
+          "An object's apparent size depends on both its actual size and its distance.",
+          "Solar System scale models often have to compress either object sizes or distances.",
+          "A truly scaled model makes it difficult to show both planetary sizes and their separations at once.",
+          "Logarithmic scales help display very different sizes and distances together.",
+          "The Sun's gravity organizes the orbital motion of planets and many smaller objects.",
+          "Planetary orbits are approximately elliptical, with the Sun at one focus.",
+          "A planet's distance from the Sun changes along its orbit.",
+          "Orbital period is related to average distance from the Sun.",
+          "A natural satellite is an object that orbits a planet or another larger body.",
+          "Some planets have many moons, while others have no confirmed natural moons.",
+          "The asteroid belt lies between the orbits of Mars and Jupiter.",
+          "The Kuiper Belt contains a population of icy objects in the outer Solar System.",
+          "The Oort Cloud is a proposed very distant reservoir of comets.",
+          "As a comet approaches the Sun, escaping volatile material can form a coma and tail.",
+          "A comet's tail is shaped by radiation and the solar wind.",
+          "Solar System regions do not have perfectly empty or sharply defined boundaries.",
+          "Pluto is classified as a dwarf planet in current astronomical terminology.",
+          "A dwarf planet orbits the Sun but does not meet every criterion used for a planet.",
+          "Interstellar distances are vastly larger than the scale of the Solar System.",
+          "Even the nearest stellar systems are several light-years away.",
+          "Three-dimensional models and orbital data can show motion better than a static picture.",
+          "Two-dimensional Solar System maps may simplify the true angles and distances of orbits.",
+          "Understanding scale prevents mistaken impressions about the proximity or size of objects.",
+          "The Solar System is a small part of the Milky Way galaxy.",
+          "The locations of belts and distant regions are established through observations and models, and their boundaries are not perfectly sharp."
+        ]
+      },
+      "example": {
+        "fa": "اگر خورشید را به اندازۀ یک توپ کوچک در نظر بگیریم، فاصله زمین در همان مدل هنوز چندین متر خواهد بود؛ بنابراین نمایش هم‌زمان اندازه و فاصله در یک تصویر معمولی دشوار است.",
+        "en": "If the Sun were represented by a small ball, Earth would still be several meters away in the same model; showing both size and distance in an ordinary picture is therefore difficult."
+      },
+      "learningObjectives": {
+        "fa": [
+          "واحد نجومی، سال نوری و پارسک را از هم متمایز کن.",
+          "سیاره‌های درونی و بیرونی منظومه شمسی را نام ببر.",
+          "چرا مدل‌های مقیاس اغلب اندازه یا فاصله‌ها را ساده‌سازی می‌کنند؟",
+          "نقش گرانش خورشید در مدار اجرام را توضیح بده.",
+          "چرا مشاهده اجرام دور به معنی دیدن گذشته آن‌هاست؟"
+        ],
+        "en": [
+          "Distinguish the astronomical unit, light-year, and parsec.",
+          "Name the inner and outer planets of the Solar System.",
+          "Why do scale models often simplify sizes or distances?",
+          "Explain the role of solar gravity in object orbits.",
+          "Why does observing distant objects mean seeing them in the past?"
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "سال نوری واحد زمان است یا فاصله؟",
+          "کمربند سیارکی در کجا قرار دارد؟",
+          "چرا پلوتو سیاره کوتوله طبقه‌بندی می‌شود؟",
+          "اختلاف منظر چگونه برای اندازه‌گیری فاصله به کار می‌رود؟"
+        ],
+        "en": [
+          "Is a light-year a unit of time or distance?",
+          "Where is the asteroid belt located?",
+          "Why is Pluto classified as a dwarf planet?",
+          "How is parallax used to measure distance?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی مقیاس منظومه شمسی",
+          "en": "Concept Map: Scale of the Solar System"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی دوزبانه درباره مقیاس منظومه شمسی.",
+          "en": "A conceptual diagram introducing Scale of the Solar System."
+        },
+        "caption": {
+          "fa": "این نمودار فقط رابطه‌های اصلی مقیاس منظومه شمسی را خلاصه می‌کند و جایگزین توضیح کامل مقاله نیست.",
+          "en": "This diagram summarizes selected relationships in Scale of the Solar System; it is not a substitute for the full article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNvbmNlcHQgTWFwOiBTY2FsZSBvZiB0aGUgU29sYXIgU3lzdGVtPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIxMTIiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5UaGlzIGRpYWdyYW0gc3VtbWFyaXplcyBzZWxlY3RlZCByZWxhdGlvbnNoaXBzIGluIFNjYWxlIG9mIHRoZSBTb2xhciBTeXN0ZW07IGl0IGlzIG5vdCBhIHN1YnN0aXR1dGUgZm9yIHRoZSBmdWxsIGFydGljbGUuPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiM4MThjZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjU4LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjODE4Y2Y4Ii8+PHRleHQgeD0iNTguMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjExNS4yIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlN1bjwvdGV4dD48cGF0aCBkPSJNMjA0LjQgMjA5IEgyMTYuNCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjIyMC40IiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjODE4Y2Y4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIyNTAuNCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiM4MThjZjgiLz48dGV4dCB4PSIyNTAuNCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4yPC90ZXh0Pjx0ZXh0IHg9IjMwNy42IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlBsYW5ldDwvdGV4dD48cGF0aCBkPSJNMzk2LjggMjA5IEg0MDguOCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjQxMi44IiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjODE4Y2Y4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI0NDIuOCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiM4MThjZjgiLz48dGV4dCB4PSI0NDIuOCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4zPC90ZXh0Pjx0ZXh0IHg9IjUwMC4wIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkFzdHJvbm9taWNhbCBVbml0PC90ZXh0PjxwYXRoIGQ9Ik01ODkuMiAyMDkgSDYwMS4yIG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNjA1LjIiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiM4MThjZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjYzNS4yIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzgxOGNmOCIvPjx0ZXh0IHg9IjYzNS4yIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjQ8L3RleHQ+PHRleHQgeD0iNjkyLjQiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+T3JiaXQ8L3RleHQ+PHBhdGggZD0iTTc4MS42IDIwOSBINzkzLjYgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI3OTcuNiIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzgxOGNmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iODI3LjYiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjODE4Y2Y4Ii8+PHRleHQgeD0iODI3LjYiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NTwvdGV4dD48dGV4dCB4PSI4ODQuOCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5HYWxheHk8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjM0MCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSDigKIgQ29uY2VwdHVhbCBsZWFybmluZyBkaWFncmFtPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-astronomy-2e",
+        "nasa-solar-system-exploration"
+      ]
+    },
+    {
+      "id": "planet-formation",
+      "title": {
+        "fa": "شکل‌گیری سیاره‌ها",
+        "en": "Planet Formation"
+      },
+      "description": {
+        "fa": "فرایند شکل‌گیری ستاره و سیاره از دیسک گاز و غبار، انباشت مواد و تنوع سامانه‌های سیاره‌ای را بررسی می‌کند.",
+        "en": "Examines how stars and planets form from gas-and-dust disks through accretion, and why planetary systems vary."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "ستاره‌ها و سیاره‌ها در ابرهای بزرگ گاز و غبار میان‌ستاره‌ای شکل می‌گیرند.",
+          "بخشی از ابر بر اثر گرانش منقبض می‌شود و چگالی آن افزایش می‌یابد.",
+          "با انقباض ابر، بخش مرکزی می‌تواند به پیش‌ستاره تبدیل شود.",
+          "پایستگی تکانه زاویه‌ای به چرخش سریع‌تر بخش منقبض‌شونده کمک می‌کند.",
+          "مواد اطراف پیش‌ستاره ممکن است در یک دیسک پیش‌سیاره‌ای سازمان یابند.",
+          "دیسک از گاز، غبار و ذرات جامد با اندازه‌های گوناگون تشکیل می‌شود.",
+          "ذرات غبار می‌توانند با برخورد و چسبیدن، تجمع‌های بزرگ‌تر بسازند.",
+          "انباشت تدریجی مواد در فرایند رشد سیاره‌ای نقش دارد.",
+          "تجمع‌های سنگی و یخی می‌توانند به سیاره‌واره تبدیل شوند.",
+          "گرانش اجرام بزرگ‌تر به جذب مواد بیشتر و رشد آن‌ها کمک می‌کند.",
+          "برخوردهای بزرگ می‌توانند مدار و ترکیب اجرام در حال شکل‌گیری را تغییر دهند.",
+          "در نواحی گرم‌تر دیسک، مواد سنگی و فلزی پایدارتر از یخ‌های فرارند.",
+          "در نواحی سردتر، یخ آب و برخی مواد دیگر می‌توانند به جامد تبدیل شوند.",
+          "مرز تقریبی میان ناحیه‌های تشکیل مواد سنگی و یخی گاهی خط برف نامیده می‌شود.",
+          "هسته‌های بزرگ در دیسک سردتر ممکن است گاز هیدروژن و هلیوم جذب کنند.",
+          "این فرایند یکی از مسیرهای شکل‌گیری غول‌های گازی است.",
+          "اورانوس و نپتون به‌طور معمول غول‌های یخی طبقه‌بندی می‌شوند.",
+          "سیاره‌های سنگی مانند زمین عمدتاً از مواد سنگی و فلزی ساخته شده‌اند.",
+          "ترکیب نهایی سیاره به محل شکل‌گیری و تاریخچه برخورد و مهاجرت آن وابسته است.",
+          "تعامل گرانشی میان سیاره‌ها و دیسک می‌تواند مدار سیاره را جابه‌جا کند.",
+          "مهاجرت سیاره‌ای یکی از فرایندهای مهم در توضیح سامانه‌های متفاوت است.",
+          "برخی سامانه‌های فراخورشیدی سیاره‌های غول نزدیک به ستاره مرکزی دارند.",
+          "وجود این سیاره‌ها نشان می‌دهد منظومه‌های دیگر الزاماً شبیه منظومه شمسی نیستند.",
+          "رصد دیسک‌های پیرامون ستارگان جوان سرنخ‌هایی از شکل‌گیری سیاره‌ها فراهم می‌کند.",
+          "تلسکوپ‌ها می‌توانند ساختارهای حلقه‌ای و شکاف‌های دیسک را آشکار کنند.",
+          "این ساختارها ممکن است با تعامل سیاره‌های در حال شکل‌گیری ارتباط داشته باشند.",
+          "روش گذر، کاهش نور ستاره هنگام عبور سیاره از مقابل آن را اندازه می‌گیرد.",
+          "روش سرعت شعاعی اثر گرانشی سیاره بر حرکت ستاره را بررسی می‌کند.",
+          "تصویربرداری مستقیم در شرایط مناسب می‌تواند نور برخی سیاره‌ها را جداگانه ثبت کند.",
+          "روش‌های کشف سیاره هرکدام سوگیری مشاهده‌ای و محدودیت خود را دارند.",
+          "توزیع اندازه و جرم سیاره‌ها اطلاعاتی درباره مسیرهای شکل‌گیری ارائه می‌کند.",
+          "سن ستاره و ترکیب شیمیایی آن نیز در تحلیل سامانه سیاره‌ای اهمیت دارند.",
+          "مدل‌های شکل‌گیری باید با داده‌های رصدی قابل مقایسه باشند.",
+          "شبیه‌سازی رایانه‌ای به بررسی برخوردها و تحول دیسک کمک می‌کند.",
+          "فرایند شکل‌گیری در همۀ سامانه‌ها یکسان نیست و چند مسیر می‌تواند نتیجه‌های مشابه ایجاد کند.",
+          "پژوهش درباره منظومه‌های فراخورشیدی، نظریه‌های سیاره‌زایی را اصلاح می‌کند.",
+          "سیاره‌های قابل زیست به عوامل بسیاری وابسته‌اند و فاصله از ستاره تنها معیار نیست.",
+          "جو، میدان مغناطیسی، ترکیب و تاریخچه سیاره بر شرایط سطحی اثر می‌گذارند.",
+          "شکل‌گیری سیاره بخشی از فرایند گسترده‌تر تولد و تحول سامانه‌های ستاره‌ای است.",
+          "بقایای دیسک پس از شکل‌گیری سیاره‌ها می‌توانند به‌صورت اجرام کوچک‌تر در سامانه باقی بمانند."
+        ],
+        "en": [
+          "Stars and planets form in large clouds of interstellar gas and dust.",
+          "Parts of a cloud can contract under gravity, increasing their density.",
+          "As a cloud contracts, its central region can become a protostar.",
+          "Conservation of angular momentum helps the contracting material rotate faster.",
+          "Material around a protostar may organize into a protoplanetary disk.",
+          "A disk contains gas, dust, and solid particles of different sizes.",
+          "Dust grains can collide and stick together to form larger aggregates.",
+          "Gradual accumulation of material contributes to planetary growth.",
+          "Rocky and icy aggregates can develop into planetesimals.",
+          "The gravity of larger bodies helps them collect more material and grow.",
+          "Large collisions can change the orbits and compositions of developing bodies.",
+          "In warmer disk regions, rock and metal are more stable than volatile ices.",
+          "In colder regions, water ice and some other materials can become solid.",
+          "The approximate boundary between regions favoring rocky and icy solids is sometimes called the snow line.",
+          "Large cores in colder parts of a disk may capture hydrogen and helium gas.",
+          "This is one pathway for forming gas giant planets.",
+          "Uranus and Neptune are generally classified as ice giants.",
+          "Rocky planets such as Earth are made mainly of rocky and metallic materials.",
+          "A planet's final composition depends on its formation location and collision and migration history.",
+          "Gravitational interactions among planets and a disk can move planetary orbits.",
+          "Planetary migration is an important process in explaining diverse systems.",
+          "Some exoplanet systems contain giant planets close to their host stars.",
+          "These planets show that other systems do not have to resemble our Solar System.",
+          "Observations of disks around young stars provide clues about planet formation.",
+          "Telescopes can reveal rings and gaps in protoplanetary disks.",
+          "Such structures may be related to interactions with forming planets.",
+          "The transit method measures a dip in starlight when a planet crosses in front of its star.",
+          "The radial-velocity method studies the gravitational effect of a planet on its star's motion.",
+          "Direct imaging can separate the light of some planets under suitable conditions.",
+          "Each planet-detection method has observational biases and limitations.",
+          "The distribution of planetary sizes and masses provides evidence about formation pathways.",
+          "A star's age and chemical composition also matter when studying its planetary system.",
+          "Formation models must be compared with observational data.",
+          "Computer simulations help investigate collisions and disk evolution.",
+          "Formation is not identical in every system, and multiple pathways can produce similar outcomes.",
+          "Research on exoplanet systems continues to refine planet-formation theories.",
+          "Potential habitability depends on many factors; distance from a star is not the only criterion.",
+          "Atmosphere, magnetic field, composition, and planetary history influence surface conditions.",
+          "Planet formation is part of the broader birth and evolution of stellar systems.",
+          "Leftover disk material after planet formation can remain in the system as smaller bodies."
+        ]
+      },
+      "example": {
+        "fa": "در یک دیسک جوان، ذرات غبار ابتدا تجمع‌های کوچک می‌سازند؛ سپس گرانش و برخوردها می‌توانند برخی اجرام را به اندازه‌های سیاره‌واره‌ای برسانند.",
+        "en": "In a young disk, dust grains first form small aggregates; gravity and collisions can then grow some bodies to planetesimal sizes."
+      },
+      "learningObjectives": {
+        "fa": [
+          "دیسک پیش‌سیاره‌ای را تعریف کن.",
+          "تفاوت مواد سازنده سیاره‌های سنگی و غول‌های گازی را توضیح بده.",
+          "خط برف در شکل‌گیری سیاره چه اهمیتی دارد؟",
+          "دو روش رصد سیاره فراخورشیدی را توضیح بده.",
+          "چرا مهاجرت سیاره‌ای برای فهم تنوع سامانه‌ها اهمیت دارد؟"
+        ],
+        "en": [
+          "Define a protoplanetary disk.",
+          "Explain the difference between the materials forming rocky planets and gas giants.",
+          "Why is the snow line important in planet formation?",
+          "Explain two methods used to detect exoplanets.",
+          "Why does planetary migration matter for understanding system diversity?"
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "پیش‌ستاره چگونه شکل می‌گیرد؟",
+          "چرا سیاره‌های بیرونی می‌توانند گاز بیشتری جذب کنند؟",
+          "روش گذر چه چیزی را اندازه‌گیری می‌کند؟",
+          "چرا فاصله از ستاره به‌تنهایی معیار زیست‌پذیری نیست؟"
+        ],
+        "en": [
+          "How does a protostar form?",
+          "Why can outer planets accrete more gas?",
+          "What does the transit method measure?",
+          "Why is distance from a star alone not a habitability criterion?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی شکل‌گیری سیاره‌ها",
+          "en": "Concept Map: Planet Formation"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی دوزبانه درباره شکل‌گیری سیاره‌ها.",
+          "en": "A conceptual diagram introducing Planet Formation."
+        },
+        "caption": {
+          "fa": "این نمودار فقط رابطه‌های اصلی شکل‌گیری سیاره‌ها را خلاصه می‌کند و جایگزین توضیح کامل مقاله نیست.",
+          "en": "This diagram summarizes selected relationships in Planet Formation; it is not a substitute for the full article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNvbmNlcHQgTWFwOiBQbGFuZXQgRm9ybWF0aW9uPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIxMTIiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5UaGlzIGRpYWdyYW0gc3VtbWFyaXplcyBzZWxlY3RlZCByZWxhdGlvbnNoaXBzIGluIFBsYW5ldCBGb3JtYXRpb247IGl0IGlzIG5vdCBhIHN1YnN0aXR1dGUgZm9yIHRoZSBmdWxsIGFydGljbGUuPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiM4MThjZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjU4LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjODE4Y2Y4Ii8+PHRleHQgeD0iNTguMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjExNS4yIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkdhcyBjbG91ZDwvdGV4dD48cGF0aCBkPSJNMjA0LjQgMjA5IEgyMTYuNCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjIyMC40IiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjODE4Y2Y4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIyNTAuNCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiM4MThjZjgiLz48dGV4dCB4PSIyNTAuNCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4yPC90ZXh0Pjx0ZXh0IHg9IjMwNy42IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkRpc2s8L3RleHQ+PHBhdGggZD0iTTM5Ni44IDIwOSBINDA4LjggbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI0MTIuOCIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzgxOGNmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNDQyLjgiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjODE4Y2Y4Ii8+PHRleHQgeD0iNDQyLjgiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI1MDAuMCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5BY2NyZXRpb248L3RleHQ+PHBhdGggZD0iTTU4OS4yIDIwOSBINjAxLjIgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI2MDUuMiIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzgxOGNmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNjM1LjIiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjODE4Y2Y4Ii8+PHRleHQgeD0iNjM1LjIiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI2OTIuNCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5NaWdyYXRpb248L3RleHQ+PHBhdGggZD0iTTc4MS42IDIwOSBINzkzLjYgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI3OTcuNiIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzgxOGNmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iODI3LjYiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjODE4Y2Y4Ii8+PHRleHQgeD0iODI3LjYiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NTwvdGV4dD48dGV4dCB4PSI4ODQuOCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5FeG9wbGFuZXQ8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjM0MCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSDigKIgQ29uY2VwdHVhbCBsZWFybmluZyBkaWFncmFtPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-astronomy-2e",
+        "nasa-solar-system-exploration",
+        "nasa-exoplanets"
+      ]
+    },
+    {
+      "id": "stellar-life-cycle",
+      "title": {
+        "fa": "چرخه زندگی ستارگان",
+        "en": "The Life Cycle of Stars"
+      },
+      "description": {
+        "fa": "تولد، تعادل، تحول و پایان زندگی ستارگان را با توجه به جرم اولیه و سازوکار همجوشی هسته‌ای توضیح می‌دهد.",
+        "en": "Explains stellar birth, equilibrium, evolution, and endpoints in relation to initial mass and nuclear fusion."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "ستاره کره‌ای از گاز داغ و یونیده است که انرژی آن عمدتاً از همجوشی هسته‌ای در مرکز تأمین می‌شود.",
+          "ستاره‌ها از انقباض نواحی متراکم ابرهای میان‌ستاره‌ای آغاز می‌شوند.",
+          "با افزایش دما و فشار در مرکز پیش‌ستاره، شرایط برای آغاز همجوشی فراهم می‌شود.",
+          "همجوشی هسته‌ای هسته‌های سبک را به هسته‌های سنگین‌تر تبدیل می‌کند و انرژی آزاد می‌سازد.",
+          "در ستاره‌های شبیه خورشید، زنجیره پروتون-پروتون مسیر مهم تولید انرژی است.",
+          "در ستاره‌های پرجرم‌تر، چرخه کربن-نیتروژن-اکسیژن سهم بیشتری می‌تواند داشته باشد.",
+          "انرژی تولیدشده در مرکز از راه تابش و همرفت به لایه‌های بیرونی منتقل می‌شود.",
+          "تعادل هیدروستاتیک میان فشار رو به بیرون و گرانش رو به داخل برقرار می‌شود.",
+          "تعادل انرژی نیز به ارتباط میان تولید، انتقال و تابش انرژی وابسته است.",
+          "ستاره در بخش بزرگی از عمر خود در رشته اصلی نمودار هرتزشپرونگ-راسل قرار دارد.",
+          "جرم اولیه یکی از مهم‌ترین عوامل تعیین‌کنندۀ دما، درخشندگی و طول عمر ستاره است.",
+          "ستاره‌های پرجرم سوخت خود را سریع‌تر مصرف می‌کنند و معمولاً عمر کوتاه‌تری دارند.",
+          "خورشید ستاره‌ای میان‌جرم و در مرحلۀ رشته اصلی است.",
+          "با کاهش هیدروژن مرکز، ساختار درونی ستاره تغییر می‌کند.",
+          "در ستاره‌های کم‌جرم و میان‌جرم، انبساط لایه‌های بیرونی می‌تواند مرحلۀ غول سرخ را بسازد.",
+          "در این مرحله، دمای سطح ممکن است کاهش یابد، هرچند درخشندگی کل افزایش پیدا کند.",
+          "همجوشی هلیوم می‌تواند کربن و اکسیژن تولید کند.",
+          "ستاره‌های شبیه خورشید معمولاً در پایان لایه‌های بیرونی خود را به فضا می‌افشانند.",
+          "هستۀ باقی‌مانده ممکن است به کوتولۀ سفید تبدیل شود.",
+          "کوتولۀ سفید دیگر همجوشی پایدار مرکزی مانند رشته اصلی ندارد و به‌تدریج سرد می‌شود.",
+          "ستاره‌های بسیار پرجرم می‌توانند عناصر سنگین‌تری را در مراحل پایانی بسازند.",
+          "ساخت عناصر در ستارگان به شرایط دما، فشار و زمان واکنش وابسته است.",
+          "در برخی ستاره‌های پرجرم، فروپاشی هسته با انفجار ابرنواختری همراه می‌شود.",
+          "بقایای هسته ممکن است ستارۀ نوترونی یا سیاه‌چاله تشکیل دهند.",
+          "سرنوشت نهایی به جرم هسته و جزئیات تحول ستاره بستگی دارد.",
+          "ستارۀ نوترونی جسمی بسیار چگال است که بخش بزرگی از آن از نوترون تشکیل شده است.",
+          "تپ‌اختر نوعی ستارۀ نوترونی چرخان با پرتوهای مشاهده‌پذیر منظم است.",
+          "سیاه‌چاله زمانی می‌تواند شکل بگیرد که جرم هسته در حجم بسیار کوچکی فروبریزد.",
+          "بادهای ستاره‌ای بخشی از جرم ستاره را در طول عمر آن به محیط پیرامون منتقل می‌کنند.",
+          "فلزینگی در اخترشناسی به فراوانی عناصر سنگین‌تر از هیدروژن و هلیوم گفته می‌شود.",
+          "نسل‌های ستاره‌ای با غنی‌سازی محیط میان‌ستاره‌ای بر ترکیب ستاره‌های بعدی اثر می‌گذارند.",
+          "نمودار رنگ-قدر یا هرتزشپرونگ-راسل رابطه دما، رنگ، درخشندگی و مرحلۀ تحول ستاره را نشان می‌دهد.",
+          "قدر مطلق برای مقایسه درخشندگی ذاتی اجرام در فاصله مرجع به کار می‌رود.",
+          "طیف ستاره اطلاعاتی درباره دما، ترکیب و حرکت آن فراهم می‌کند.",
+          "خوشه‌های ستاره‌ای برای مقایسۀ تحول ستاره‌هایی با سن نزدیک مفیدند.",
+          "تعیین جرم و سن ستاره از مشاهدۀ مستقیم همیشه ساده نیست و به مدل وابسته است.",
+          "مدل‌های رایانه‌ای تحول ستاره با داده‌های طیفی و رصدی آزموده می‌شوند.",
+          "چرخه زندگی ستارگان مواد لازم برای نسل‌های بعدی ستاره و سیاره را در کیهان پخش می‌کند.",
+          "فهم سرنوشت ستاره باید با توجه به جرم اولیه و مرحلۀ تحول آن انجام شود.",
+          "همجوشی در هسته در برابر گرانش انرژی آزاد می‌کند و تحول ستاره با تغییر سوخت و ساختار درونی ادامه می‌یابد."
+        ],
+        "en": [
+          "A star is a hot, ionized sphere of gas whose energy is produced mainly by nuclear fusion in its interior.",
+          "Stars begin when dense regions of interstellar clouds contract.",
+          "As temperature and pressure rise in a protostar's center, conditions for fusion can develop.",
+          "Nuclear fusion combines light nuclei into heavier nuclei and releases energy.",
+          "In Sun-like stars, the proton-proton chain is an important energy-producing pathway.",
+          "In more massive stars, the carbon-nitrogen-oxygen cycle can contribute more strongly.",
+          "Energy produced in the core is transported outward through radiation and convection.",
+          "Hydrostatic equilibrium balances outward pressure against inward gravity.",
+          "Energy equilibrium also depends on the relationship among energy production, transport, and radiation.",
+          "A star spends much of its life on the main sequence of the Hertzsprung-Russell diagram.",
+          "Initial mass is one of the most important factors determining a star's temperature, luminosity, and lifetime.",
+          "Massive stars use their fuel more rapidly and usually have shorter lifetimes.",
+          "The Sun is a star of intermediate mass on the main sequence.",
+          "As central hydrogen becomes depleted, the star's internal structure changes.",
+          "In low- and intermediate-mass stars, expansion of the outer layers can produce a red-giant phase.",
+          "During this phase, surface temperature may decrease even as total luminosity increases.",
+          "Helium fusion can produce carbon and oxygen.",
+          "Sun-like stars generally expel their outer layers near the end of their evolution.",
+          "The remaining core may become a white dwarf.",
+          "A white dwarf no longer has sustained central fusion like a main-sequence star and gradually cools.",
+          "Very massive stars can build heavier elements during their later stages.",
+          "Element production in stars depends on temperature, pressure, and reaction timescales.",
+          "In some massive stars, core collapse is accompanied by a supernova explosion.",
+          "The remnant core may form a neutron star or a black hole.",
+          "The final outcome depends on core mass and details of stellar evolution.",
+          "A neutron star is an extremely dense object made largely of neutrons.",
+          "A pulsar is a rotating neutron star whose beams produce regularly observed pulses.",
+          "A black hole can form when a core collapses into an extremely compact volume.",
+          "Stellar winds transfer some of a star's mass into its surrounding environment during its lifetime.",
+          "In astronomy, metallicity refers to the abundance of elements heavier than hydrogen and helium.",
+          "Successive generations of stars influence later stars by enriching interstellar material.",
+          "The Hertzsprung-Russell diagram relates temperature, color, luminosity, and stellar evolutionary stage.",
+          "Absolute magnitude is used to compare intrinsic brightness at a reference distance.",
+          "A star's spectrum provides information about its temperature, composition, and motion.",
+          "Star clusters are useful for comparing stars with similar ages.",
+          "Directly determining stellar mass and age is not always simple and depends on models.",
+          "Computer models of stellar evolution are tested against spectral and observational data.",
+          "Stellar life cycles distribute material needed for later generations of stars and planets.",
+          "A star's fate must be understood in relation to its initial mass and evolutionary stage.",
+          "Fusion in the core releases energy that counters gravity, and stellar evolution continues as fuel and internal structure change."
+        ]
+      },
+      "example": {
+        "fa": "دو ستاره با جرم اولیه متفاوت، حتی اگر در یک ابر شکل گرفته باشند، ممکن است طول عمر و سرنوشت متفاوتی داشته باشند؛ ستاره پرجرم سوخت خود را سریع‌تر مصرف می‌کند.",
+        "en": "Two stars with different initial masses may have different lifetimes and endpoints even if they formed in the same cloud; a massive star consumes its fuel faster."
+      },
+      "learningObjectives": {
+        "fa": [
+          "تعادل هیدروستاتیک را توضیح بده.",
+          "چرا جرم اولیه بر طول عمر ستاره اثر می‌گذارد؟",
+          "سرنوشت معمول ستاره‌ای شبیه خورشید چیست؟",
+          "تفاوت کوتوله سفید، ستاره نوترونی و سیاه‌چاله را بیان کن.",
+          "نمودار هرتزشپرونگ-راسل چه اطلاعاتی ارائه می‌کند؟"
+        ],
+        "en": [
+          "Explain hydrostatic equilibrium.",
+          "Why does initial mass influence a star’s lifetime?",
+          "What is the likely endpoint of a Sun-like star?",
+          "Distinguish a white dwarf, neutron star, and black hole.",
+          "What information does the Hertzsprung-Russell diagram provide?"
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "همجوشی هسته‌ای چه نقشی در ستاره دارد؟",
+          "چرا ستاره‌های پرجرم معمولاً عمر کوتاه‌تری دارند؟",
+          "ابرنواختر در چه شرایطی ممکن است رخ دهد؟",
+          "فلزینگی در اخترشناسی به چه معناست؟"
+        ],
+        "en": [
+          "What role does nuclear fusion play in a star?",
+          "Why do massive stars usually have shorter lifetimes?",
+          "Under what conditions may a supernova occur?",
+          "What does metallicity mean in astronomy?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی چرخه زندگی ستارگان",
+          "en": "Concept Map: The Life Cycle of Stars"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی دوزبانه درباره چرخه زندگی ستارگان.",
+          "en": "A conceptual diagram introducing The Life Cycle of Stars."
+        },
+        "caption": {
+          "fa": "این نمودار فقط رابطه‌های اصلی چرخه زندگی ستارگان را خلاصه می‌کند و جایگزین توضیح کامل مقاله نیست.",
+          "en": "This diagram summarizes selected relationships in The Life Cycle of Stars; it is not a substitute for the full article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNvbmNlcHQgTWFwOiBUaGUgTGlmZSBDeWNsZSBvZiBTdGFyczwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE4IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+VGhpcyBkaWFncmFtIHN1bW1hcml6ZXMgc2VsZWN0ZWQgcmVsYXRpb25zaGlwcyBpbiBUaGUgTGlmZSBDeWNsZSBvZiBTdGFyczsgaXQgaXMgbm90IGEgc3Vic3RpdHV0ZSBmb3IgdGhlIGZ1bGwgYXJ0aWNsZS48L3RleHQ+PHJlY3QgeD0iMjguMCIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzgxOGNmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTguMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiM4MThjZjgiLz48dGV4dCB4PSI1OC4wIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjE8L3RleHQ+PHRleHQgeD0iMTE1LjIiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+UHJvdG9zdGFyPC90ZXh0PjxwYXRoIGQ9Ik0yMDQuNCAyMDkgSDIxNi40IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjIwLjQiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiM4MThjZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjI1MC40IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzgxOGNmOCIvPjx0ZXh0IHg9IjI1MC40IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzA3LjYiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+RnVzaW9uPC90ZXh0PjxwYXRoIGQ9Ik0zOTYuOCAyMDkgSDQwOC44IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNDEyLjgiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiM4MThjZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjQ0Mi44IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzgxOGNmOCIvPjx0ZXh0IHg9IjQ0Mi44IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjM8L3RleHQ+PHRleHQgeD0iNTAwLjAiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+TWFpbiBTZXF1ZW5jZTwvdGV4dD48cGF0aCBkPSJNNTg5LjIgMjA5IEg2MDEuMiBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjYwNS4yIiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjODE4Y2Y4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI2MzUuMiIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiM4MThjZjgiLz48dGV4dCB4PSI2MzUuMiIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij40PC90ZXh0Pjx0ZXh0IHg9IjY5Mi40IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlJlZCBHaWFudDwvdGV4dD48cGF0aCBkPSJNNzgxLjYgMjA5IEg3OTMuNiBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc5Ny42IiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjODE4Y2Y4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI4MjcuNiIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiM4MThjZjgiLz48dGV4dCB4PSI4MjcuNiIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij41PC90ZXh0Pjx0ZXh0IHg9Ijg4NC44IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlN0ZWxsYXIgUmVtbmFudDwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMzQwIiBmb250LXNpemU9IjE2IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIOKAoiBDb25jZXB0dWFsIGxlYXJuaW5nIGRpYWdyYW08L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-astronomy-2e",
+        "nasa-universe"
+      ]
+    },
+    {
+      "id": "black-holes",
+      "title": {
+        "fa": "سیاه‌چاله‌ها",
+        "en": "Black Holes"
+      },
+      "description": {
+        "fa": "ماهیت سیاه‌چاله، افق رویداد، اثر گرانش شدید و روش‌های غیرمستقیم مشاهده این اجرام را معرفی می‌کند.",
+        "en": "Introduces black holes, event horizons, strong-gravity effects, and indirect methods used to observe these objects."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "سیاه‌چاله ناحیه‌ای از فضا-زمان است که از مرز افق رویداد آن، مسیر خروج به سوی ناظر دوردست ممکن نیست.",
+          "سیاه‌چاله یک جسم جامد با سطح معمولی نیست.",
+          "افق رویداد مرزی است که پس از عبور از آن، حتی نور نمی‌تواند به بیرون بازگردد.",
+          "شعاع شوارتزشیلد در مدل ساده و بدون چرخش، اندازۀ افق رویداد را تعیین می‌کند.",
+          "این شعاع با جرم سیاه‌چاله متناسب است.",
+          "سیاه‌چاله‌ها می‌توانند از فروپاشی هسته برخی ستاره‌های پرجرم شکل بگیرند.",
+          "سیاه‌چاله‌های کلان‌جرم در مرکز بسیاری از کهکشان‌ها وجود دارند.",
+          "سیاه‌چاله‌های جرم‌ستاره‌ای معمولاً از تحول ستاره‌های پرجرم پدید می‌آیند.",
+          "سیاه‌چاله‌های جرم‌میانی نیز موضوع پژوهش و مشاهده‌اند.",
+          "گرانش نزدیک سیاه‌چاله می‌تواند مسیر نور و ماده را به‌شدت خم کند.",
+          "اثر عدسی گرانشی می‌تواند تصویر اجرام پس‌زمینه را تغییر دهد.",
+          "ماده نزدیک سیاه‌چاله ممکن است در دیسک برافزایشی داغ و درخشان جمع شود.",
+          "گرمای دیسک برافزایشی می‌تواند تابش پرانرژی تولید کند.",
+          "بخشی از سامانه‌های برافزایشی ممکن است جت‌های پرسرعت در راستای قطب‌ها داشته باشند.",
+          "جت‌ها از خود افق رویداد بیرون نمی‌آیند؛ آن‌ها به فرایندهای ماده و میدان مغناطیسی اطراف مربوط‌اند.",
+          "سیاه‌چاله را معمولاً از اثرش بر ستاره‌ها، گاز و نور پیرامون تشخیص می‌دهند.",
+          "حرکت ستاره‌ها در اطراف جرم نامرئی می‌تواند وجود یک جرم فشرده را نشان دهد.",
+          "تابش پرتو ایکس از گاز داغ پیرامون یکی از نشانه‌های احتمالی حضور سیاه‌چاله است.",
+          "آشکارسازی امواج گرانشی از ادغام سیاه‌چاله‌ها روش مستقلی برای مطالعه آن‌ها فراهم کرده است.",
+          "تلسکوپ افق رویداد تصویر ناحیه روشن پیرامون سایه سیاه‌چاله را بازسازی کرده است.",
+          "این تصویر عکس مستقیم از خود افق یا سطح سیاه‌چاله نیست.",
+          "سیاه‌چاله‌ها همگی به یک اندازه یا جرم نیستند.",
+          "سیاه‌چاله‌ای با جرم بیشتر می‌تواند افق رویداد بزرگ‌تری داشته باشد.",
+          "کشش گرانشی به فاصله از جرم و توزیع جرم وابسته است.",
+          "در فاصله دور، میدان گرانشی سیاه‌چاله با جرم هم‌ارز دیگر تفاوت بنیادی در حرکت مداری ندارد.",
+          "سیاه‌چاله جارویی کیهانی نیست که هر جسم دوری را ناگزیر ببلعد.",
+          "جسمی که در مدار پایدار مناسب باشد می‌تواند دور سیاه‌چاله بگردد.",
+          "نیروهای کشندی از تفاوت گرانش در نقاط مختلف یک جسم ناشی می‌شوند.",
+          "نزدیک برخی سیاه‌چاله‌ها، اختلاف نیروهای کشندی می‌تواند شدید باشد.",
+          "اثر ناظر دوردست و ناظر سقوط‌کننده در توصیف زمان و نور تفاوت دارد.",
+          "نسبیت عام چارچوب اصلی توصیف گرانش شدید در اطراف سیاه‌چاله‌هاست.",
+          "سیاه‌چاله‌ها پرسش‌هایی درباره رابطه گرانش، کوانتوم و اطلاعات مطرح می‌کنند.",
+          "تابش هاوکینگ پیش‌بینی نظری است و برای سیاه‌چاله‌های اخترفیزیکی به‌طور مستقیم آشکار نشده است.",
+          "اندازه‌گیری جرم و چرخش سیاه‌چاله به مدل و داده مشاهده‌ای نیاز دارد.",
+          "وجود یک نامزد سیاه‌چاله باید با چند خط شواهد بررسی شود.",
+          "تصاویر هنری از سیاه‌چاله‌ها نمایش واقعی عکس‌برداری‌شده نیستند.",
+          "سیاه‌چاله‌ها نقش مهمی در اخترفیزیک ستاره‌ای و تحول کهکشان‌ها دارند.",
+          "مشاهدۀ آن‌ها ترکیبی از تلسکوپ‌ها، آشکارسازهای موج و مدل‌های نظری است.",
+          "افق رویداد با مرز فیزیکی یک سطح جامد فرق دارد و تعریف آن به ساختار فضا-زمان وابسته است.",
+          "جرم، چرخش و بار الکتریکی در توصیف نظری سیاه‌چاله نقش دارند، هرچند بار اخترفیزیکی معمولاً ناچیز فرض می‌شود."
+        ],
+        "en": [
+          "A black hole is a region of spacetime from which no path can escape to a distant observer beyond its event horizon.",
+          "A black hole is not a solid object with an ordinary surface.",
+          "The event horizon is a boundary beyond which even light cannot return outward.",
+          "In a simple non-rotating model, the Schwarzschild radius sets the size of the event horizon.",
+          "This radius is proportional to the black hole's mass.",
+          "Black holes can form through the collapse of the cores of some massive stars.",
+          "Supermassive black holes exist at the centers of many galaxies.",
+          "Stellar-mass black holes commonly arise from the evolution of massive stars.",
+          "Intermediate-mass black holes are also subjects of research and observation.",
+          "Gravity near a black hole can strongly bend the paths of light and matter.",
+          "Gravitational lensing can alter images of background objects.",
+          "Matter near a black hole may gather in a hot, luminous accretion disk.",
+          "Heat in an accretion disk can produce high-energy radiation.",
+          "Some accretion systems may have fast jets directed near their poles.",
+          "Jets do not emerge from inside the event horizon; they are associated with surrounding matter and magnetic-field processes.",
+          "Black holes are usually identified through their effects on nearby stars, gas, and light.",
+          "The motion of stars around an invisible mass can indicate a compact object.",
+          "X-ray emission from hot surrounding gas is one possible sign of a black hole.",
+          "Detection of gravitational waves from black-hole mergers provides an independent way to study them.",
+          "The Event Horizon Telescope reconstructed an image of the bright region around a black-hole shadow.",
+          "That image is not a direct photograph of the event horizon or a black-hole surface.",
+          "Black holes do not all have the same mass or size.",
+          "A more massive black hole can have a larger event horizon.",
+          "Gravitational attraction depends on distance from a mass and its mass distribution.",
+          "Far away, a black hole's gravitational field affects orbital motion similarly to another object of equal mass.",
+          "A black hole is not a cosmic vacuum cleaner that inevitably swallows every distant object.",
+          "An object can orbit a black hole if it follows an appropriate stable orbit.",
+          "Tidal forces result from differences in gravity across an extended object.",
+          "Near some black holes, differences in tidal forces can be extreme.",
+          "Descriptions of time and light differ for distant observers and observers falling inward.",
+          "General relativity is the main framework for describing strong gravity near black holes.",
+          "Black holes raise questions about the relationship among gravity, quantum physics, and information.",
+          "Hawking radiation is a theoretical prediction and has not been directly detected from astrophysical black holes.",
+          "Estimating black-hole mass and spin requires models and observational data.",
+          "A black-hole candidate should be evaluated using multiple lines of evidence.",
+          "Artist illustrations of black holes are not actual astronomical photographs.",
+          "Black holes are important in stellar astrophysics and galaxy evolution.",
+          "Their study combines telescopes, gravitational-wave detectors, and theoretical models.",
+          "An event horizon differs from the physical boundary of a solid surface and is defined by spacetime structure.",
+          "Mass, spin, and electric charge enter theoretical descriptions of black holes, although astrophysical charge is usually assumed to be negligible."
+        ]
+      },
+      "example": {
+        "fa": "ستاره‌ای که به دور یک جرم نامرئی مرکزی می‌گردد، می‌تواند وجود یک سیاه‌چاله را نشان دهد؛ جرم مرکزی از حرکت مداری ستاره‌ها برآورد می‌شود.",
+        "en": "A star orbiting an invisible central object can reveal a possible black hole; the central mass can be estimated from the stars’ orbital motion."
+      },
+      "learningObjectives": {
+        "fa": [
+          "افق رویداد را تعریف کن.",
+          "تفاوت سیاه‌چاله جرم‌ستاره‌ای و کلان‌جرم چیست؟",
+          "سه روش مشاهده غیرمستقیم سیاه‌چاله را نام ببر.",
+          "چرا سیاه‌چاله را نباید جاروبرقی کیهانی دانست؟",
+          "تابش هاوکینگ از نظر شواهد رصدی چه جایگاهی دارد؟"
+        ],
+        "en": [
+          "Define the event horizon.",
+          "Distinguish stellar-mass and supermassive black holes.",
+          "Name three indirect methods for observing black holes.",
+          "Why should a black hole not be described as a cosmic vacuum cleaner?",
+          "What is the observational status of Hawking radiation?"
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا تصویر تلسکوپ افق رویداد عکس سطح سیاه‌چاله نیست؟",
+          "دیسک برافزایشی چگونه تابش تولید می‌کند؟",
+          "امواج گرانشی چه اطلاعاتی درباره ادغام سیاه‌چاله‌ها می‌دهند؟",
+          "نیروهای کشندی چگونه ایجاد می‌شوند؟"
+        ],
+        "en": [
+          "Why is an Event Horizon Telescope image not a photograph of a black-hole surface?",
+          "How can an accretion disk produce radiation?",
+          "What information can gravitational waves provide about black-hole mergers?",
+          "How do tidal forces arise?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی سیاه‌چاله‌ها",
+          "en": "Concept Map: Black Holes"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی دوزبانه درباره سیاه‌چاله‌ها.",
+          "en": "A conceptual diagram introducing Black Holes."
+        },
+        "caption": {
+          "fa": "این نمودار فقط رابطه‌های اصلی سیاه‌چاله‌ها را خلاصه می‌کند و جایگزین توضیح کامل مقاله نیست.",
+          "en": "This diagram summarizes selected relationships in Black Holes; it is not a substitute for the full article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNvbmNlcHQgTWFwOiBCbGFjayBIb2xlczwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE4IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+VGhpcyBkaWFncmFtIHN1bW1hcml6ZXMgc2VsZWN0ZWQgcmVsYXRpb25zaGlwcyBpbiBCbGFjayBIb2xlczsgaXQgaXMgbm90IGEgc3Vic3RpdHV0ZSBmb3IgdGhlIGZ1bGwgYXJ0aWNsZS48L3RleHQ+PHJlY3QgeD0iMjguMCIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzgxOGNmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTguMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiM4MThjZjgiLz48dGV4dCB4PSI1OC4wIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjE8L3RleHQ+PHRleHQgeD0iMTE1LjIiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+RXZlbnQgSG9yaXpvbjwvdGV4dD48cGF0aCBkPSJNMjA0LjQgMjA5IEgyMTYuNCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjIyMC40IiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjODE4Y2Y4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIyNTAuNCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiM4MThjZjgiLz48dGV4dCB4PSIyNTAuNCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4yPC90ZXh0Pjx0ZXh0IHg9IjMwNy42IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkdyYXZpdHk8L3RleHQ+PHBhdGggZD0iTTM5Ni44IDIwOSBINDA4LjggbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI0MTIuOCIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzgxOGNmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNDQyLjgiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjODE4Y2Y4Ii8+PHRleHQgeD0iNDQyLjgiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI1MDAuMCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5BY2NyZXRpb248L3RleHQ+PHBhdGggZD0iTTU4OS4yIDIwOSBINjAxLjIgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI2MDUuMiIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzgxOGNmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNjM1LjIiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjODE4Y2Y4Ii8+PHRleHQgeD0iNjM1LjIiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI2OTIuNCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5HcmF2aXRhdGlvbmFsIExlbnNpbmc8L3RleHQ+PHBhdGggZD0iTTc4MS42IDIwOSBINzkzLjYgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI3OTcuNiIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzgxOGNmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iODI3LjYiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjODE4Y2Y4Ii8+PHRleHQgeD0iODI3LjYiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NTwvdGV4dD48dGV4dCB4PSI4ODQuOCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5HcmF2aXRhdGlvbmFsIFdhdmVzPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIzNDAiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5TdHVkeU1hdGUg4oCiIENvbmNlcHR1YWwgbGVhcm5pbmcgZGlhZ3JhbTwvdGV4dD48L3N2Zz4=",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-astronomy-2e",
+        "nasa-black-holes",
+        "nasa-universe"
+      ]
+    },
+    {
+      "id": "milky-way",
+      "title": {
+        "fa": "کهکشان راه شیری",
+        "en": "The Milky Way"
+      },
+      "description": {
+        "fa": "ساختار، جایگاه خورشید، جمعیت ستاره‌ای و شواهد مربوط به مرکز کهکشان راه شیری را معرفی می‌کند.",
+        "en": "Introduces the structure of the Milky Way, the Sun’s location, stellar populations, and evidence about its center."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "راه شیری کهکشانی بزرگ از ستارگان، گاز، غبار و ماده تاریک است.",
+          "راه شیری در رده کهکشان‌های مارپیچی میله‌ای قرار می‌گیرد.",
+          "قرص کهکشان شامل بخش زیادی از ستارگان، گاز و غبار آن است.",
+          "بازوهای مارپیچی ناحیه‌هایی از قرص‌اند که الگوی افزایش چگالی و شکل‌گیری ستاره دارند.",
+          "برآمدگی مرکزی ناحیه متراکم‌تری در اطراف مرکز کهکشان است.",
+          "میله مرکزی از ستارگان تشکیل شده و به ساختار مارپیچی پیوند دارد.",
+          "هاله کهکشانی پیرامون قرص و برآمدگی گسترده شده است.",
+          "هاله شامل جمعیت‌هایی از ستاره‌ها و مقدار زیادی ماده تاریک است.",
+          "خورشید در مرکز راه شیری قرار ندارد.",
+          "منظومه شمسی در قرص کهکشان و در ناحیه‌ای از بازوی محلی یا خار شکارچی قرار دارد.",
+          "خورشید همراه منظومه شمسی به دور مرکز کهکشان حرکت می‌کند.",
+          "یک گردش کامل خورشید پیرامون مرکز کهکشان صدها میلیون سال طول می‌کشد.",
+          "این مدت گاهی سال کهکشانی نامیده می‌شود.",
+          "مرکز کهکشان در صورت فلکی کمان دیده می‌شود.",
+          "غبار میان‌ستاره‌ای نور مرئی بسیاری از نواحی پشت صفحه کهکشان را می‌پوشاند.",
+          "رصد در فروسرخ و امواج رادیویی به بررسی بخش‌های پنهان کمک می‌کند.",
+          "ستاره‌ها در راه شیری از نظر سن، جرم و ترکیب شیمیایی متفاوت‌اند.",
+          "ستاره‌های جوان‌تر و غنی‌تر از عناصر سنگین‌تر در قرص نازک فراوان‌اند.",
+          "برخی ستاره‌های پیرتر در هاله و برآمدگی دیده می‌شوند.",
+          "خوشه‌های کروی مجموعه‌هایی فشرده از ستاره‌های پیرند که اغلب در هاله قرار دارند.",
+          "گاز و غبار میان‌ستاره‌ای مواد اولیه برای شکل‌گیری ستاره‌های تازه‌اند.",
+          "نواحی زایش ستاره در ابرهای مولکولی سرد و متراکم دیده می‌شوند.",
+          "انفجارهای ابرنواختری مواد را در محیط میان‌ستاره‌ای پخش می‌کنند.",
+          "مرکز کهکشان یک منبع رادیویی فشرده به نام کمان A ستاره دارد.",
+          "شواهد حرکت ستاره‌های نزدیک مرکز از وجود سیاه‌چاله کلان‌جرم حمایت می‌کنند.",
+          "نام سیاه‌چاله مرکزی راه شیری کمان A ستاره است.",
+          "جرم این سیاه‌چاله از مدار ستارگان نزدیک به آن برآورد شده است.",
+          "منحنی چرخش کهکشان رابطه سرعت گردش ستاره‌ها و گاز با فاصله از مرکز را نشان می‌دهد.",
+          "رفتار چرخش در نواحی بیرونی یکی از شواهد مهم برای ماده تاریک است.",
+          "ماده تاریک نور را مانند ماده معمولی گسیل یا جذب نمی‌کند، اما گرانش دارد.",
+          "جرم کل راه شیری از جرم ستارگان قابل مشاهده بیشتر است.",
+          "قطر و جرم کهکشان به روش تعریف مرز و مدل اندازه‌گیری وابسته‌اند.",
+          "فاصله خورشید تا مرکز کهکشان با روش‌های هندسی و رصدی برآورد شده است.",
+          "تلسکوپ گایا موقعیت و حرکت شمار بزرگی از ستارگان راه شیری را اندازه‌گیری می‌کند.",
+          "نقشه‌برداری سه‌بعدی ساختار و تاریخچه کهکشان را روشن‌تر می‌کند.",
+          "راه شیری با کهکشان‌های گروه محلی از نظر گرانشی در ارتباط است.",
+          "آینده راه شیری تحت تأثیر تعامل گرانشی با آندرومدا و دیگر همسایگان قرار می‌گیرد.",
+          "تصویرهای هنری از نمای بیرونی راه شیری بر اساس داده‌های غیرمستقیم ساخته می‌شوند؛ ما از درون قرص آن را می‌بینیم.",
+          "بخش بزرگی از تاریخ راه شیری از جمعیت‌های ستاره‌ای، ترکیب شیمیایی و حرکت آن‌ها بازسازی می‌شود.",
+          "نقشه‌برداری دقیق نیازمند تصحیح غبار، فاصله و محدودیت نمونه‌برداری است."
+        ],
+        "en": [
+          "The Milky Way is a large galaxy made of stars, gas, dust, and dark matter.",
+          "The Milky Way is classified as a barred spiral galaxy.",
+          "The galactic disk contains much of its stars, gas, and dust.",
+          "Spiral arms are disk regions with patterns of enhanced density and star formation.",
+          "The central bulge is a denser region around the galaxy's center.",
+          "A central bar of stars is connected to the spiral structure.",
+          "The galactic halo extends around the disk and bulge.",
+          "The halo includes populations of stars and a large amount of dark matter.",
+          "The Sun is not located at the center of the Milky Way.",
+          "The Solar System lies in the disk, in a region called the Local Arm or Orion Spur.",
+          "The Sun and Solar System move around the galactic center.",
+          "One complete solar orbit around the galactic center takes hundreds of millions of years.",
+          "This period is sometimes called a galactic year.",
+          "The galactic center appears in the direction of the constellation Sagittarius.",
+          "Interstellar dust blocks visible light from many regions behind the galactic plane.",
+          "Infrared and radio observations help investigate obscured regions.",
+          "Stars in the Milky Way differ in age, mass, and chemical composition.",
+          "Younger stars richer in heavy elements are common in the thin disk.",
+          "Some older stars are found in the halo and bulge.",
+          "Globular clusters are dense groups of old stars, often located in the halo.",
+          "Interstellar gas and dust provide raw material for new stars.",
+          "Star-forming regions occur in cold, dense molecular clouds.",
+          "Supernova explosions spread material through the interstellar medium.",
+          "The galactic center contains a compact radio source called Sagittarius A*.",
+          "The motions of stars near the center support the existence of a supermassive black hole.",
+          "The Milky Way's central black hole is named Sagittarius A*.",
+          "Its mass has been estimated from the orbits of nearby stars.",
+          "A galaxy's rotation curve shows how the orbital speed of stars and gas changes with distance from the center.",
+          "Outer-galaxy rotation behavior is important evidence for dark matter.",
+          "Dark matter does not emit or absorb light like ordinary matter, but it has gravity.",
+          "The total mass of the Milky Way exceeds the mass of its visible stars.",
+          "The galaxy's diameter and mass depend on how its boundary is defined and modeled.",
+          "The distance from the Sun to the galactic center is estimated with geometric and observational methods.",
+          "The Gaia mission measures positions and motions of large numbers of Milky Way stars.",
+          "Three-dimensional mapping makes the galaxy's structure and history clearer.",
+          "The Milky Way is gravitationally associated with galaxies in the Local Group.",
+          "The future of the Milky Way is influenced by gravitational interaction with Andromeda and other neighbors.",
+          "Artist views of the Milky Way's exterior are based on indirect data; we observe it from inside the disk.",
+          "Much of the Milky Way’s history is reconstructed from stellar populations, chemical composition, and motion.",
+          "Accurate mapping requires corrections for dust, distance, and sampling limitations."
+        ]
+      },
+      "example": {
+        "fa": "از زمین، نمای بیرونی راه شیری را نمی‌بینیم؛ اخترشناسان شکل مارپیچی آن را از حرکت ستاره‌ها، گاز، غبار و داده‌های رصدی بازسازی می‌کنند.",
+        "en": "From Earth, we cannot see the Milky Way from the outside; astronomers reconstruct its spiral structure using stars, gas, dust, and observational data."
+      },
+      "learningObjectives": {
+        "fa": [
+          "ساختار اصلی راه شیری را نام ببر.",
+          "خورشید در کدام بخش کهکشان قرار دارد؟",
+          "چرا رصد فروسرخ و رادیویی برای بررسی مرکز کهکشان مهم است؟",
+          "چه شواهدی از وجود سیاه‌چاله کمان A ستاره حمایت می‌کند؟",
+          "منحنی چرخش چه ارتباطی با ماده تاریک دارد؟"
+        ],
+        "en": [
+          "Name the main structures of the Milky Way.",
+          "Where is the Sun located within the galaxy?",
+          "Why are infrared and radio observations important for studying the galactic center?",
+          "What evidence supports the black hole Sagittarius A*?",
+          "How is a rotation curve related to dark matter?"
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا تصویر بیرونی راه شیری معمولاً هنری است؟",
+          "سال کهکشانی به چه معناست؟",
+          "خوشه کروی چه ویژگی‌ای دارد؟",
+          "ماده تاریک چگونه از راه گرانش مطالعه می‌شود؟"
+        ],
+        "en": [
+          "Why is an exterior view of the Milky Way usually an artistic reconstruction?",
+          "What does a galactic year mean?",
+          "What characterizes a globular cluster?",
+          "How is dark matter studied through gravity?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی کهکشان راه شیری",
+          "en": "Concept Map: The Milky Way"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی دوزبانه درباره کهکشان راه شیری.",
+          "en": "A conceptual diagram introducing The Milky Way."
+        },
+        "caption": {
+          "fa": "این نمودار فقط رابطه‌های اصلی کهکشان راه شیری را خلاصه می‌کند و جایگزین توضیح کامل مقاله نیست.",
+          "en": "This diagram summarizes selected relationships in The Milky Way; it is not a substitute for the full article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNvbmNlcHQgTWFwOiBUaGUgTWlsa3kgV2F5PC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIxMTIiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5UaGlzIGRpYWdyYW0gc3VtbWFyaXplcyBzZWxlY3RlZCByZWxhdGlvbnNoaXBzIGluIFRoZSBNaWxreSBXYXk7IGl0IGlzIG5vdCBhIHN1YnN0aXR1dGUgZm9yIHRoZSBmdWxsIGFydGljbGUuPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiM4MThjZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjU4LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjODE4Y2Y4Ii8+PHRleHQgeD0iNTguMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjExNS4yIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkRpc2s8L3RleHQ+PHBhdGggZD0iTTIwNC40IDIwOSBIMjE2LjQgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSIyMjAuNCIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzgxOGNmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iMjUwLjQiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjODE4Y2Y4Ii8+PHRleHQgeD0iMjUwLjQiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MjwvdGV4dD48dGV4dCB4PSIzMDcuNiIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5TcGlyYWwgQXJtPC90ZXh0PjxwYXRoIGQ9Ik0zOTYuOCAyMDkgSDQwOC44IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNDEyLjgiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiM4MThjZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjQ0Mi44IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzgxOGNmOCIvPjx0ZXh0IHg9IjQ0Mi44IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjM8L3RleHQ+PHRleHQgeD0iNTAwLjAiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+SGFsbzwvdGV4dD48cGF0aCBkPSJNNTg5LjIgMjA5IEg2MDEuMiBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjYwNS4yIiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjODE4Y2Y4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI2MzUuMiIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiM4MThjZjgiLz48dGV4dCB4PSI2MzUuMiIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij40PC90ZXh0Pjx0ZXh0IHg9IjY5Mi40IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlNhZ2l0dGFyaXVzIEEqPC90ZXh0PjxwYXRoIGQ9Ik03ODEuNiAyMDkgSDc5My42IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzk3LjYiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiM4MThjZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjgyNy42IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzgxOGNmOCIvPjx0ZXh0IHg9IjgyNy42IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjU8L3RleHQ+PHRleHQgeD0iODg0LjgiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+RGFyayBNYXR0ZXI8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjM0MCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSDigKIgQ29uY2VwdHVhbCBsZWFybmluZyBkaWFncmFtPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-astronomy-2e",
+        "nasa-universe",
+        "esa-space-science"
+      ]
+    },
+    {
+      "id": "galaxies-universe",
+      "title": {
+        "fa": "کهکشان‌ها و انبساط جهان",
+        "en": "Galaxies and the Expanding Universe"
+      },
+      "description": {
+        "fa": "انواع کهکشان، ساختار بزرگ‌مقیاس کیهان، انتقال به سرخ و شواهد انبساط جهان را به زبان علمی مقدماتی توضیح می‌دهد.",
+        "en": "Explains galaxy types, large-scale cosmic structure, redshift, and evidence for the expansion of the universe at an introductory scientific level."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "کهکشان سامانه‌ای گرانشی از ستارگان، گاز، غبار و ماده تاریک است.",
+          "کهکشان‌ها از نظر شکل به رده‌هایی مانند مارپیچی، بیضوی و نامنظم تقسیم می‌شوند.",
+          "کهکشان مارپیچی دارای قرص و ساختار بازوهای مارپیچی است.",
+          "کهکشان بیضوی معمولاً ساختاری نرم‌تر و جمعیت ستاره‌ای پیرتری دارد.",
+          "کهکشان نامنظم شکل هندسی مشخصی مانند مارپیچ یا بیضوی ندارد.",
+          "کهکشان‌ها می‌توانند از نظر اندازه و جرم تفاوت بسیار زیادی داشته باشند.",
+          "برخی کهکشان‌ها در خوشه‌ها و گروه‌های گرانشی کنار هم قرار می‌گیرند.",
+          "گروه محلی مجموعه‌ای از کهکشان‌هاست که راه شیری و آندرومدا از اعضای بزرگ آن‌اند.",
+          "در مقیاس بزرگ، کهکشان‌ها در رشته‌ها، دیواره‌ها و حفره‌های کیهانی توزیع شده‌اند.",
+          "این الگوی گسترده گاهی تار کیهانی نامیده می‌شود.",
+          "نور کهکشان‌های دور برای رسیدن به ما زمان زیادی طی می‌کند.",
+          "بنابراین رصد کهکشان دوردست اطلاعاتی از دوره‌های گذشته جهان فراهم می‌کند.",
+          "طیف کهکشان می‌تواند خطوط جذب و گسیل مربوط به اتم‌ها و مولکول‌ها داشته باشد.",
+          "انتقال به سرخ طیفی به سوی طول موج‌های بلندتر جابه‌جا می‌شود.",
+          "برای بسیاری از کهکشان‌های دور، انتقال به سرخ کیهان‌شناختی با انبساط فضا مرتبط است.",
+          "رابطه میان فاصله و سرعت دورشدن ظاهری کهکشان‌ها در مقیاس کیهانی توصیف می‌شود.",
+          "ثابت هابل-لومتر آهنگ کنونی انبساط را در مدل استاندارد پارامتردهی می‌کند.",
+          "اندازه‌گیری مقدار ثابت هابل با روش‌های مستقل هنوز موضوع پژوهش فعال است.",
+          "انبساط جهان به معنی پخش‌شدن کهکشان‌ها در فضای خالی از پیش موجود به یک مرکز نیست.",
+          "در مدل همگن کیهان‌شناختی، خود مقیاس فضا با زمان تغییر می‌کند.",
+          "کهکشان‌های نزدیک ممکن است به دلیل گرانش محلی به سوی هم حرکت کنند.",
+          "انبساط کیهانی در مقیاس‌های بزرگ بر دینامیک محلی گرانشی غلبه می‌کند.",
+          "تابش زمینه کیهانی ریزموج تابشی باقیمانده از جهان آغازین داغ است.",
+          "نوسان‌های کوچک این تابش سرنخ‌هایی درباره ترکیب و تحول جهان فراهم می‌کنند.",
+          "مدل مهبانگ داغ تحول جهان را از حالت بسیار داغ و چگال توصیف می‌کند.",
+          "این مدل به معنی انفجار ماده از یک نقطه در فضای خالی معمولی نیست.",
+          "سن جهان در مدل استاندارد با ترکیب داده‌های کیهانی برآورد می‌شود.",
+          "ماده تاریک از اثرهای گرانشی و ساختارهای بزرگ‌مقیاس استنباط می‌شود.",
+          "انرژی تاریک نامی برای مؤلفه‌ای است که در مدل استاندارد با شتاب انبساط مرتبط است.",
+          "ماهیت بنیادی ماده تاریک و انرژی تاریک هنوز به‌طور کامل شناخته نشده است.",
+          "ابرنواخترهای نوع Ia در اندازه‌گیری فاصله‌های کیهانی به عنوان شمع استاندارد به کار می‌روند.",
+          "نوسان‌های آکوستیکی باریونی یکی دیگر از ابزارهای سنجش فاصله و تاریخ انبساط‌اند.",
+          "لنز گرانشی به جرم میان منبع و ناظر حساس است و می‌تواند نقشه جرم بسازد.",
+          "برخورد کهکشان‌ها می‌تواند شکل، گاز و نرخ شکل‌گیری ستاره را تغییر دهد.",
+          "ادغام کهکشان‌ها در تحول ساختار کیهانی نقش دارد.",
+          "تصویرهای تلسکوپی به طول موج و ابزار رصد وابسته‌اند و هرکدام بخشی از پدیده را آشکار می‌کنند.",
+          "مدل کیهان باید هم‌زمان با چند نوع داده رصدی سنجیده شود.",
+          "علم کیهان‌شناسی میان مشاهدات، مدل‌های ریاضی و عدم قطعیت اندازه‌گیری پیوند برقرار می‌کند.",
+          "انتقال به سرخ می‌تواند علت‌های دیگری مانند حرکت نسبی منبع نیز داشته باشد؛ تفسیر آن به مقیاس و زمینه نیاز دارد.",
+          "مدل استاندارد کیهان‌شناسی چارچوبی موفق است، اما پارامترها و مؤلفه‌های آن همچنان با داده‌های تازه آزموده می‌شوند."
+        ],
+        "en": [
+          "A galaxy is a gravitational system of stars, gas, dust, and dark matter.",
+          "Galaxies are classified into types such as spiral, elliptical, and irregular.",
+          "A spiral galaxy has a disk and a spiral-arm structure.",
+          "An elliptical galaxy usually has a smoother structure and an older stellar population.",
+          "An irregular galaxy lacks a clear spiral or elliptical geometric form.",
+          "Galaxies vary enormously in size and mass.",
+          "Some galaxies are grouped together in gravitational groups and clusters.",
+          "The Local Group contains the Milky Way and Andromeda as two of its largest members.",
+          "On large scales, galaxies are distributed in filaments, walls, and cosmic voids.",
+          "This large-scale pattern is sometimes called the cosmic web.",
+          "Light from distant galaxies takes a long time to reach us.",
+          "Observing distant galaxies therefore provides information about earlier cosmic times.",
+          "A galaxy spectrum can contain absorption and emission lines from atoms and molecules.",
+          "Redshift is a shift of spectral features toward longer wavelengths.",
+          "For many distant galaxies, cosmological redshift is associated with the expansion of space.",
+          "The relationship between distance and apparent recession speed is described on cosmic scales.",
+          "The Hubble-Lemaître constant parameterizes the current expansion rate in the standard model.",
+          "Independent measurements of the Hubble constant remain an active research topic.",
+          "Cosmic expansion does not mean galaxies are moving from a central point into pre-existing empty space.",
+          "In a homogeneous cosmological model, the scale of space itself changes with time.",
+          "Nearby galaxies may move toward one another because of local gravity.",
+          "On sufficiently large scales, cosmic expansion dominates over local gravitational dynamics.",
+          "The cosmic microwave background is leftover radiation from the hot early universe.",
+          "Small fluctuations in this radiation provide clues about cosmic composition and evolution.",
+          "The hot Big Bang model describes the universe evolving from a very hot and dense state.",
+          "The model does not describe an ordinary explosion of matter from one point into empty space.",
+          "The age of the universe is estimated by combining data within the standard model.",
+          "Dark matter is inferred from gravitational effects and large-scale structures.",
+          "Dark energy is the name for a component associated with accelerated expansion in the standard model.",
+          "The fundamental nature of dark matter and dark energy is not yet fully understood.",
+          "Type Ia supernovae are used as standard candles in measuring cosmic distances.",
+          "Baryon acoustic oscillations provide another tool for measuring distance and expansion history.",
+          "Gravitational lensing is sensitive to mass between a source and an observer and can map mass distributions.",
+          "Galaxy collisions can change shape, gas, and star-formation rates.",
+          "Galaxy mergers play a role in the evolution of cosmic structure.",
+          "Telescope images depend on wavelength and instrument, and each reveals part of a phenomenon.",
+          "A cosmological model should be tested against several kinds of observational data.",
+          "Cosmology connects observations, mathematical models, and measurement uncertainty.",
+          "Redshift can also have causes such as relative source motion; interpretation depends on scale and context.",
+          "The standard cosmological model is successful, but its parameters and components continue to be tested with new data."
+        ]
+      },
+      "example": {
+        "fa": "وقتی نور یک کهکشان دور به طول موج بلندتر انتقال یافته باشد، اخترشناسان با بررسی طیف آن می‌توانند انتقال به سرخ را اندازه بگیرند و آن را در چارچوب مدل انبساط جهان تفسیر کنند.",
+        "en": "When light from a distant galaxy is shifted to longer wavelengths, astronomers can measure its redshift from the spectrum and interpret it within an expanding-universe model."
+      },
+      "learningObjectives": {
+        "fa": [
+          "سه شکل رایج کهکشان را معرفی کن.",
+          "انتقال به سرخ کیهان‌شناختی را توضیح بده.",
+          "تابش زمینه کیهانی چه اطلاعاتی فراهم می‌کند؟",
+          "چرا انبساط جهان را نباید انفجار از یک مرکز دانست؟",
+          "نقش ابرنواختر نوع Ia و لنز گرانشی را بیان کن."
+        ],
+        "en": [
+          "Identify three common galaxy shapes.",
+          "Explain cosmological redshift.",
+          "What information does the cosmic microwave background provide?",
+          "Why should cosmic expansion not be described as an explosion from a central point?",
+          "Describe the roles of Type Ia supernovae and gravitational lensing."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "تار کیهانی چیست؟",
+          "چرا کهکشان‌های دور را در گذشته می‌بینیم؟",
+          "تفاوت ماده تاریک و انرژی تاریک در مدل کیهان‌شناختی چیست؟",
+          "چرا چند روش مستقل برای سنجش انبساط لازم است؟"
+        ],
+        "en": [
+          "What is the cosmic web?",
+          "Why do we see distant galaxies as they were in the past?",
+          "How do dark matter and dark energy differ in cosmological models?",
+          "Why are multiple independent methods needed to measure expansion?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی کهکشان‌ها و انبساط جهان",
+          "en": "Concept Map: Galaxies and the Expanding Universe"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی دوزبانه درباره کهکشان‌ها و انبساط جهان.",
+          "en": "A conceptual diagram introducing Galaxies and the Expanding Universe."
+        },
+        "caption": {
+          "fa": "این نمودار فقط رابطه‌های اصلی کهکشان‌ها و انبساط جهان را خلاصه می‌کند و جایگزین توضیح کامل مقاله نیست.",
+          "en": "This diagram summarizes selected relationships in Galaxies and the Expanding Universe; it is not a substitute for the full article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNvbmNlcHQgTWFwOiBHYWxheGllcyBhbmQgdGhlIEV4cGFuZGluZyBVbml2ZXJzZTwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE4IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+VGhpcyBkaWFncmFtIHN1bW1hcml6ZXMgc2VsZWN0ZWQgcmVsYXRpb25zaGlwcyBpbiBHYWxheGllcyBhbmQgdGhlIEV4cGFuZGluZyBVbml2ZXJzZTsgaXQgaXMgbm90IGEgc3Vic3RpdHV0ZSBmb3IgdGhlIGZ1bGwgYXJ0aWNsZS48L3RleHQ+PHJlY3QgeD0iMjguMCIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzgxOGNmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTguMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiM4MThjZjgiLz48dGV4dCB4PSI1OC4wIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjE8L3RleHQ+PHRleHQgeD0iMTE1LjIiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+R2FsYXh5PC90ZXh0PjxwYXRoIGQ9Ik0yMDQuNCAyMDkgSDIxNi40IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjIwLjQiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiM4MThjZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjI1MC40IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzgxOGNmOCIvPjx0ZXh0IHg9IjI1MC40IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzA3LjYiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+UmVkc2hpZnQ8L3RleHQ+PHBhdGggZD0iTTM5Ni44IDIwOSBINDA4LjggbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI0MTIuOCIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzgxOGNmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNDQyLjgiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjODE4Y2Y4Ii8+PHRleHQgeD0iNDQyLjgiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI1MDAuMCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5CYWNrZ3JvdW5kIFJhZGlhdGlvbjwvdGV4dD48cGF0aCBkPSJNNTg5LjIgMjA5IEg2MDEuMiBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjYwNS4yIiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjODE4Y2Y4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI2MzUuMiIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiM4MThjZjgiLz48dGV4dCB4PSI2MzUuMiIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij40PC90ZXh0Pjx0ZXh0IHg9IjY5Mi40IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkRhcmsgTWF0dGVyPC90ZXh0PjxwYXRoIGQ9Ik03ODEuNiAyMDkgSDc5My42IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzk3LjYiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiM4MThjZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjgyNy42IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzgxOGNmOCIvPjx0ZXh0IHg9IjgyNy42IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjU8L3RleHQ+PHRleHQgeD0iODg0LjgiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+RXhwYW5zaW9uPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIzNDAiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5TdHVkeU1hdGUg4oCiIENvbmNlcHR1YWwgbGVhcm5pbmcgZGlhZ3JhbTwvdGV4dD48L3N2Zz4=",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-astronomy-2e",
+        "nasa-universe",
+        "esa-space-science"
+      ]
+    },
+    {
+      "id": "gravity-orbits",
+      "title": {
+        "fa": "گرانش و مدارها",
+        "en": "Gravity and Orbits"
+      },
+      "description": {
+        "fa": "قانون گرانش، حرکت مداری، قوانین کپلر و نقش انرژی و تکانه زاویه‌ای را در حرکت اجرام آسمانی توضیح می‌دهد.",
+        "en": "Explains gravitation, orbital motion, Kepler’s laws, and the roles of energy and angular momentum in celestial motion."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "گرانش برهم‌کنش جاذبه‌ای میان اجسام دارای جرم و در نسبیت عام میان انرژی و فضا-زمان است.",
+          "در تقریب نیوتنی، اندازۀ نیروی گرانش با حاصل‌ضرب جرم‌ها متناسب است.",
+          "نیروی گرانش با مربع فاصله میان مرکز جرم‌ها نسبت وارون دارد.",
+          "جهت نیروی گرانش در راستای خط اتصال مرکز دو جرم است.",
+          "قانون گرانش نیوتن برای بسیاری از حرکت‌های منظومه شمسی تقریب بسیار خوبی است.",
+          "نسبیت عام گرانش را به صورت خمیدگی فضا-زمان در حضور جرم و انرژی توصیف می‌کند.",
+          "در میدان‌های ضعیف و سرعت‌های کم، پیش‌بینی نیوتنی تقریب مناسبی از نسبیت عام است.",
+          "مدار مسیر حرکت یک جسم تحت اثر گرانش یا نیروهای دیگر است.",
+          "مدارهای بسته دو جسمی در گرانش نیوتنی شکل بیضی دارند.",
+          "قانون اول کپلر می‌گوید مدار سیاره بیضی است و خورشید در یکی از کانون‌ها قرار دارد.",
+          "قانون دوم کپلر بیان می‌کند خط واصل سیاره و خورشید در زمان‌های برابر مساحت‌های برابر جاروب می‌کند.",
+          "این قانون با پایستگی تکانه زاویه‌ای ارتباط دارد.",
+          "قانون سوم کپلر رابطه میان دوره مداری و اندازه مدار را بیان می‌کند.",
+          "برای اجرامی که به دور یک جرم مرکزی می‌گردند، مربع دوره با مکعب نیم‌محور بزرگ متناسب است.",
+          "سرعت مداری در مدار بیضی ثابت نیست.",
+          "جسم در حضیض مداری سریع‌تر و در اوج مداری آهسته‌تر حرکت می‌کند.",
+          "سرعت گریز حداقل سرعت ایده‌آل برای رهایی از گرانش در مدل ساده است.",
+          "سرعت گریز به جرم جسم مرکزی و فاصله از مرکز آن وابسته است.",
+          "ماهواره‌ها برای ماندن در مدار باید سرعت جانبی مناسب داشته باشند.",
+          "مدار پایین زمین برای بسیاری از ماهواره‌های مشاهده و ارتباط استفاده می‌شود.",
+          "مدار زمین‌آهنگ دوره‌ای برابر با چرخش زمین دارد.",
+          "مدار زمین‌ثابت حالت خاصی از مدار زمین‌آهنگ در صفحه استوای زمین است.",
+          "مدارهای قطبی مسیرهایی دارند که از نزدیکی قطب‌های زمین عبور می‌کنند.",
+          "ماهواره‌های سنجش از دور می‌توانند در مدارهایی قرار گیرند که پوشش سطح زمین را تکرار کنند.",
+          "نیروی گرانش میان جسم و زمین باعث می‌شود ماهواره در سقوط آزاد پیوسته پیرامون زمین باشد.",
+          "مدار پایدار به سرعت، ارتفاع و ویژگی‌های میدان گرانشی وابسته است.",
+          "مقاومت جو در مدارهای پایین می‌تواند انرژی مداری ماهواره را کاهش دهد.",
+          "اثر کشندی از تفاوت نیروی گرانش در دو سوی جسم ناشی می‌شود.",
+          "نیروهای کشندی می‌توانند قفل‌شدگی کشندی برخی قمرها را توضیح دهند.",
+          "ماه با اثر کشندی بر زمین، در جزر و مد اقیانوس‌ها نقش دارد.",
+          "نقاط لاگرانژ در چارچوب چرخان دو جرم بزرگ، تعادل نسبی برای جسم کوچک فراهم می‌کنند.",
+          "مدارهای واقعی می‌توانند تحت تأثیر چند جرم، فشار تابشی و برخوردهای کوچک تغییر کنند.",
+          "اختلال مداری انحراف از مدار ایده‌آل دو جسمی است.",
+          "اندازه‌گیری مدار به داده‌های موقعیت و زمان دقیق نیاز دارد.",
+          "مدل مداری برای پیش‌بینی مسیر فضاپیما و زمان‌بندی مشاهدات استفاده می‌شود.",
+          "گرانش در کنار سرعت اولیه، مسیر و شکل مدار را تعیین می‌کند.",
+          "تغییر سرعت فضاپیما می‌تواند انرژی و شکل مدار آن را تغییر دهد.",
+          "فهم مدارها برای ماهواره، اکتشاف فضایی و شناخت سامانه‌های سیاره‌ای ضروری است.",
+          "انرژی مداری ویژه برای تشخیص مدار بسته، سهموی یا گریز اهمیت دارد.",
+          "مدارهای ماهواره‌ای برای پیش‌بینی دقیق باید اغتشاش‌های گرانشی و اثر جو را در نظر بگیرند."
+        ],
+        "en": [
+          "Gravity is an attractive interaction between masses and, in general relativity, between energy and spacetime.",
+          "In the Newtonian approximation, gravitational force is proportional to the product of the masses.",
+          "The force varies inversely with the square of the distance between the centers of mass.",
+          "The gravitational force acts along the line connecting the centers of the two bodies.",
+          "Newton's law of gravitation is an excellent approximation for many Solar System motions.",
+          "General relativity describes gravity as curvature of spacetime in the presence of mass and energy.",
+          "In weak fields and at low speeds, Newtonian predictions closely approximate general relativity.",
+          "An orbit is the path of an object under gravity or other forces.",
+          "Bound two-body orbits under Newtonian gravity are ellipses.",
+          "Kepler's first law states that a planet's orbit is an ellipse with the Sun at one focus.",
+          "Kepler's second law states that the line from a planet to the Sun sweeps equal areas in equal times.",
+          "This law is connected to conservation of angular momentum.",
+          "Kepler's third law relates orbital period to orbital size.",
+          "For objects orbiting a central mass, the square of the period is proportional to the cube of the semimajor axis.",
+          "Orbital speed is not constant along an elliptical orbit.",
+          "An object moves faster near periapsis and slower near apoapsis.",
+          "Escape speed is the ideal minimum speed required to escape gravity in a simplified model.",
+          "Escape speed depends on the central body's mass and distance from its center.",
+          "Satellites need appropriate sideways velocity to remain in orbit.",
+          "Low Earth orbit is used by many observation and communication satellites.",
+          "A geosynchronous orbit has a period equal to Earth's rotation period.",
+          "A geostationary orbit is a special geosynchronous orbit in Earth's equatorial plane.",
+          "Polar orbits pass over or near Earth's polar regions.",
+          "Remote-sensing satellites can use orbits that repeatedly cover Earth's surface.",
+          "Gravity between an object and Earth keeps a satellite in continuous free fall around the planet.",
+          "A stable orbit depends on velocity, altitude, and the gravitational field.",
+          "Atmospheric drag in low orbits can reduce a satellite's orbital energy.",
+          "Tidal effects arise from differences in gravitational force across an object.",
+          "Tidal forces can explain tidal locking of some moons.",
+          "The Moon's tidal influence contributes to ocean tides on Earth.",
+          "Lagrange points provide relative equilibrium positions for a small object in a rotating frame of two large bodies.",
+          "Real orbits can change under the influence of multiple bodies, radiation pressure, and small impacts.",
+          "Orbital perturbation is a deviation from an ideal two-body orbit.",
+          "Orbit determination requires accurate position and timing data.",
+          "Orbital models are used to predict spacecraft paths and schedule observations.",
+          "Gravity, together with initial velocity, determines the path and shape of an orbit.",
+          "Changing a spacecraft's velocity can change its orbital energy and shape.",
+          "Understanding orbits is essential for satellites, space exploration, and planetary-system science.",
+          "Specific orbital energy helps distinguish bound, parabolic, and escaping trajectories.",
+          "Accurate satellite-orbit prediction must account for gravitational perturbations and atmospheric effects."
+        ]
+      },
+      "example": {
+        "fa": "یک ماهواره در مدار دایره‌ای با سرعت جانبی مناسب حرکت می‌کند؛ گرانش آن را پیوسته به سوی زمین می‌کشد، اما سرعت افقی باعث می‌شود سطح زمین را از دست بدهد و در مدار بماند.",
+        "en": "A satellite in a circular orbit has suitable sideways speed; gravity continuously pulls it toward Earth, while its horizontal motion makes it keep missing the surface."
+      },
+      "learningObjectives": {
+        "fa": [
+          "قانون گرانش نیوتن را به زبان مفهومی توضیح بده.",
+          "سه قانون کپلر را نام ببر.",
+          "تفاوت حضیض و اوج مداری چیست؟",
+          "مدار زمین‌ثابت را از مدار زمین‌آهنگ متمایز کن.",
+          "نقش تکانه زاویه‌ای و اثر کشندی را شرح بده."
+        ],
+        "en": [
+          "Explain Newton’s law of gravitation conceptually.",
+          "Name Kepler’s three laws.",
+          "What is the difference between periapsis and apoapsis?",
+          "Distinguish geostationary from geosynchronous orbits.",
+          "Describe angular momentum and tidal effects."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا سرعت ماهواره در مدار بیضی ثابت نیست؟",
+          "سرعت گریز به چه عواملی بستگی دارد؟",
+          "چرا ماهواره در مدار را می‌توان در سقوط آزاد دانست؟",
+          "اختلال مداری چیست؟"
+        ],
+        "en": [
+          "Why is a satellite’s speed not constant in an elliptical orbit?",
+          "Which factors determine escape speed?",
+          "Why can an orbiting satellite be described as being in free fall?",
+          "What is an orbital perturbation?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی گرانش و مدارها",
+          "en": "Concept Map: Gravity and Orbits"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی دوزبانه درباره گرانش و مدارها.",
+          "en": "A conceptual diagram introducing Gravity and Orbits."
+        },
+        "caption": {
+          "fa": "این نمودار فقط رابطه‌های اصلی گرانش و مدارها را خلاصه می‌کند و جایگزین توضیح کامل مقاله نیست.",
+          "en": "This diagram summarizes selected relationships in Gravity and Orbits; it is not a substitute for the full article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNvbmNlcHQgTWFwOiBHcmF2aXR5IGFuZCBPcmJpdHM8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjExMiIgZm9udC1zaXplPSIxOCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlRoaXMgZGlhZ3JhbSBzdW1tYXJpemVzIHNlbGVjdGVkIHJlbGF0aW9uc2hpcHMgaW4gR3Jhdml0eSBhbmQgT3JiaXRzOyBpdCBpcyBub3QgYSBzdWJzdGl0dXRlIGZvciB0aGUgZnVsbCBhcnRpY2xlLjwvdGV4dD48cmVjdCB4PSIyOC4wIiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjODE4Y2Y4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1OC4wIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzgxOGNmOCIvPjx0ZXh0IHg9IjU4LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MTwvdGV4dD48dGV4dCB4PSIxMTUuMiIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5HcmF2aXR5PC90ZXh0PjxwYXRoIGQ9Ik0yMDQuNCAyMDkgSDIxNi40IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjIwLjQiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiM4MThjZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjI1MC40IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzgxOGNmOCIvPjx0ZXh0IHg9IjI1MC40IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzA3LjYiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+T3JiaXQ8L3RleHQ+PHBhdGggZD0iTTM5Ni44IDIwOSBINDA4LjggbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI0MTIuOCIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzgxOGNmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNDQyLjgiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjODE4Y2Y4Ii8+PHRleHQgeD0iNDQyLjgiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI1MDAuMCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5QZXJpYXBzaXM8L3RleHQ+PHBhdGggZD0iTTU4OS4yIDIwOSBINjAxLjIgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI2MDUuMiIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzgxOGNmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNjM1LjIiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjODE4Y2Y4Ii8+PHRleHQgeD0iNjM1LjIiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI2OTIuNCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5Bbmd1bGFyIE1vbWVudHVtPC90ZXh0PjxwYXRoIGQ9Ik03ODEuNiAyMDkgSDc5My42IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzk3LjYiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiM4MThjZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjgyNy42IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzgxOGNmOCIvPjx0ZXh0IHg9IjgyNy42IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjU8L3RleHQ+PHRleHQgeD0iODg0LjgiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+U2F0ZWxsaXRlPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIzNDAiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5TdHVkeU1hdGUg4oCiIENvbmNlcHR1YWwgbGVhcm5pbmcgZGlhZ3JhbTwvdGV4dD48L3N2Zz4=",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-astronomy-2e",
+        "nasa-solar-system-exploration"
+      ]
+    },
+    {
+      "id": "space-exploration",
+      "title": {
+        "fa": "اکتشاف فضا",
+        "en": "Space Exploration"
+      },
+      "description": {
+        "fa": "هدف‌ها، فناوری‌ها، مأموریت‌های رباتیک و انسانی، مشاهده از فضا و مسئولیت‌های علمی و محیطی اکتشاف فضایی را معرفی می‌کند.",
+        "en": "Introduces the goals, technologies, robotic and crewed missions, space-based observation, and scientific and environmental responsibilities of exploration."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "اکتشاف فضا مطالعه و بررسی محیط بیرون از زمین با ابزارهای زمینی، فضاپیماها و مأموریت‌های علمی است.",
+          "هدف اکتشاف می‌تواند شناخت منظومه شمسی، ستارگان، زمین یا شرایط پیدایش حیات باشد.",
+          "رصدخانه‌های زمینی و فضایی مکمل یکدیگرند.",
+          "جو زمین برخی طول موج‌ها را جذب می‌کند و بر رصد زمینی اثر می‌گذارد.",
+          "تلسکوپ فضایی می‌تواند بعضی طول موج‌ها را بدون جذب جوی بررسی کند.",
+          "ماهواره‌های علمی داده‌هایی درباره آب‌وهوا، زمین، خورشید و کیهان جمع‌آوری می‌کنند.",
+          "فضاپیمای رباتیک می‌تواند بدون حضور انسان به مقصدهای دور سفر کند.",
+          "مدارگرد از فاصله معین جرم آسمانی را بررسی می‌کند.",
+          "فرودگر روی سطح جرم آسمانی قرار می‌گیرد و داده محلی جمع‌آوری می‌کند.",
+          "کاوشگر متحرک می‌تواند در سطح مقصد حرکت کند و نمونه‌ها یا ویژگی‌ها را بررسی کند.",
+          "مأموریت بازگشت نمونه مواد را برای مطالعه دقیق‌تر به زمین می‌آورد.",
+          "مأموریت انسانی نیازمند پشتیبانی حیات، حفاظت در برابر پرتو و مدیریت خطر است.",
+          "جاذبه کم و محیط بسته می‌توانند بر بدن و عملکرد انسان در فضا اثر بگذارند.",
+          "طراحی مأموریت باید مدت سفر، ارتباط، انرژی و نیازهای عملیاتی را در نظر بگیرد.",
+          "موشک با پرتاب جرم و ایجاد نیروی پیشران، فضاپیما را به مسیر موردنظر می‌رساند.",
+          "پیشران شیمیایی در بسیاری از پرتاب‌ها نیروی زیاد در مدت کوتاه فراهم می‌کند.",
+          "پیشران الکتریکی می‌تواند بازده مصرف پیشرانه بالاتری داشته باشد، اما معمولاً رانش آن کمتر است.",
+          "مرحله‌بندی موشک با جداکردن مخزن و سازه مصرف‌شده، جرم حمل‌شونده را کاهش می‌دهد.",
+          "مانور مداری با تغییر کنترل‌شدۀ سرعت، مسیر فضاپیما را تنظیم می‌کند.",
+          "پنجره پرتاب به هندسه مدار مقصد و موقعیت اجرام وابسته است.",
+          "کمک گرانشی می‌تواند با عبور برنامه‌ریزی‌شده از کنار یک جرم، انرژی مداری فضاپیما را تغییر دهد.",
+          "ابزار علمی مأموریت بر اساس پرسش پژوهشی و شرایط محیط مقصد انتخاب می‌شود.",
+          "طیف‌سنجی ترکیب شیمیایی و ویژگی‌های مواد را از راه برهم‌کنش نور بررسی می‌کند.",
+          "تصویربرداری می‌تواند زمین‌شناسی، جو و ویژگی‌های سطح را آشکار کند.",
+          "رادار در برخی شرایط امکان بررسی سطح یا زیرسطح را فراهم می‌کند.",
+          "داده‌های مأموریت باید کالیبره، پردازش و همراه با عدم قطعیت منتشر شوند.",
+          "مقایسه نتایج چند ابزار می‌تواند تفسیر علمی را قابل اعتمادتر کند.",
+          "ارتباط از راه دور به آنتن، توان، زمان‌بندی و محدودیت سرعت نور وابسته است.",
+          "تأخیر ارتباطی با افزایش فاصله افزایش می‌یابد.",
+          "فضاپیما باید در برابر شرایط دما، خلأ، پرتو و گردوغبار مقاوم باشد.",
+          "آلودگی زیستی میان زمین و مقصدهای سیاره‌ای می‌تواند بر پژوهش حیات اثر بگذارد.",
+          "حفاظت سیاره‌ای برای کاهش آلودگی رو به جلو و بازگشتی طراحی می‌شود.",
+          "زباله فضایی می‌تواند خطر برخورد برای ماهواره‌ها و فضاپیماها ایجاد کند.",
+          "پایش مدار و طراحی پایان مأموریت در کاهش زباله فضایی اهمیت دارد.",
+          "همکاری بین‌المللی در استانداردها، داده‌ها و مأموریت‌های بزرگ نقش دارد.",
+          "دسترسی به داده‌های علمی و انتشار روش‌ها به تکرار و ارزیابی پژوهش کمک می‌کند.",
+          "اکتشاف فضایی کاربردهای فناوری در ارتباطات، مشاهده زمین و علم مواد نیز ایجاد می‌کند.",
+          "هزینه، اولویت‌های علمی، ایمنی و پیامدهای محیطی باید در تصمیم مأموریت بررسی شوند.",
+          "اکتشاف مسئولانه فضا به شواهد، همکاری و مراقبت از محیط‌های علمی نیاز دارد.",
+          "پنل خورشیدی در بسیاری از مدارها منبع برق است، اما فاصله از خورشید و سایه‌افتادگی بر توان دریافتی اثر دارند."
+        ],
+        "en": [
+          "Space exploration studies environments beyond Earth using ground-based instruments, spacecraft, and scientific missions.",
+          "Exploration goals may include understanding the Solar System, stars, Earth, or conditions for the origin of life.",
+          "Ground-based and space-based observatories complement each other.",
+          "Earth's atmosphere absorbs some wavelengths and affects ground-based observations.",
+          "A space telescope can study some wavelengths without atmospheric absorption.",
+          "Scientific satellites collect data about weather, Earth, the Sun, and the universe.",
+          "A robotic spacecraft can travel to distant destinations without a human crew.",
+          "An orbiter studies a celestial body from a selected distance.",
+          "A lander reaches a body's surface and collects local measurements.",
+          "A rover can move across a destination's surface to investigate samples and features.",
+          "A sample-return mission brings material to Earth for more detailed study.",
+          "Crewed missions require life support, radiation protection, and risk management.",
+          "Reduced gravity and a confined environment can affect human bodies and performance in space.",
+          "Mission design must consider travel time, communication, energy, and operational needs.",
+          "A rocket launches mass and produces thrust to place a spacecraft on its intended path.",
+          "Chemical propulsion provides high thrust over short periods in many launches.",
+          "Electric propulsion can use propellant more efficiently, but usually produces lower thrust.",
+          "Rocket staging reduces carried mass by discarding used tanks and structures.",
+          "Orbital maneuvers adjust a spacecraft's path through controlled changes in velocity.",
+          "Launch windows depend on destination geometry and the positions of celestial bodies.",
+          "A gravity assist can change a spacecraft's orbital energy during a planned flyby.",
+          "Scientific instruments are selected according to research questions and destination conditions.",
+          "Spectroscopy studies chemical composition and material properties through interactions with light.",
+          "Imaging can reveal geology, atmospheres, and surface features.",
+          "Radar can investigate surfaces or subsurfaces under some conditions.",
+          "Mission data must be calibrated, processed, and published with uncertainty information.",
+          "Comparing results from several instruments can make scientific interpretations more reliable.",
+          "Long-distance communication depends on antennas, power, timing, and the speed of light.",
+          "Communication delay increases with distance.",
+          "A spacecraft must withstand temperature extremes, vacuum, radiation, and dust.",
+          "Biological contamination between Earth and planetary destinations can affect life-search research.",
+          "Planetary protection is designed to reduce forward and backward contamination.",
+          "Space debris can create collision risks for satellites and spacecraft.",
+          "Orbital monitoring and end-of-mission design are important for debris reduction.",
+          "International cooperation contributes to standards, data, and major missions.",
+          "Access to scientific data and publication of methods support replication and evaluation.",
+          "Space exploration also produces technologies for communications, Earth observation, and materials science.",
+          "Cost, scientific priorities, safety, and environmental effects must be considered in mission decisions.",
+          "Responsible exploration requires evidence, cooperation, and care for scientific environments.",
+          "Solar arrays provide electrical power in many missions, but distance from the Sun and eclipses affect available energy."
+        ]
+      },
+      "example": {
+        "fa": "یک مدارگرد مریخ می‌تواند با تصویربرداری و طیف‌سنجی سطح سیاره را از بالا بررسی کند؛ یک مریخ‌نورد همان منطقه را با ابزارهای نزدیک به سطح مطالعه می‌کند.",
+        "en": "A Mars orbiter can study the planet from above using imaging and spectroscopy; a rover investigates a local area with instruments close to the surface."
+      },
+      "learningObjectives": {
+        "fa": [
+          "تفاوت مدارگرد، فرودگر و مریخ‌نورد را توضیح بده.",
+          "چرا رصدخانه فضایی برخی مزیت‌ها نسبت به رصدخانه زمینی دارد؟",
+          "کمک گرانشی و مانور مداری را تعریف کن.",
+          "حفاظت سیاره‌ای چه هدفی دارد؟",
+          "دو راه برای کاهش خطر زباله فضایی نام ببر."
+        ],
+        "en": [
+          "Explain the differences among an orbiter, lander, and rover.",
+          "Why can a space observatory have advantages over a ground observatory?",
+          "Define a gravity assist and an orbital maneuver.",
+          "What is the purpose of planetary protection?",
+          "Name two ways to reduce risks from space debris."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا پیشران الکتریکی با وجود بازده بالا برای هر مأموریت مناسب نیست؟",
+          "تأخیر ارتباطی با فاصله چه تغییری می‌کند؟",
+          "چرا داده مأموریت باید همراه با عدم قطعیت منتشر شود؟",
+          "زباله فضایی چه خطری برای مأموریت‌ها دارد؟"
+        ],
+        "en": [
+          "Why is electric propulsion not suitable for every mission despite its efficiency?",
+          "How does communication delay change with distance?",
+          "Why should mission data be published with uncertainty information?",
+          "What risk does space debris pose to missions?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی اکتشاف فضا",
+          "en": "Concept Map: Space Exploration"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی دوزبانه درباره اکتشاف فضا.",
+          "en": "A conceptual diagram introducing Space Exploration."
+        },
+        "caption": {
+          "fa": "این نمودار فقط رابطه‌های اصلی اکتشاف فضا را خلاصه می‌کند و جایگزین توضیح کامل مقاله نیست.",
+          "en": "This diagram summarizes selected relationships in Space Exploration; it is not a substitute for the full article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNvbmNlcHQgTWFwOiBTcGFjZSBFeHBsb3JhdGlvbjwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE4IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+VGhpcyBkaWFncmFtIHN1bW1hcml6ZXMgc2VsZWN0ZWQgcmVsYXRpb25zaGlwcyBpbiBTcGFjZSBFeHBsb3JhdGlvbjsgaXQgaXMgbm90IGEgc3Vic3RpdHV0ZSBmb3IgdGhlIGZ1bGwgYXJ0aWNsZS48L3RleHQ+PHJlY3QgeD0iMjguMCIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzgxOGNmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTguMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiM4MThjZjgiLz48dGV4dCB4PSI1OC4wIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjE8L3RleHQ+PHRleHQgeD0iMTE1LjIiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+T3JiaXRlcjwvdGV4dD48cGF0aCBkPSJNMjA0LjQgMjA5IEgyMTYuNCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjIyMC40IiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjODE4Y2Y4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIyNTAuNCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiM4MThjZjgiLz48dGV4dCB4PSIyNTAuNCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4yPC90ZXh0Pjx0ZXh0IHg9IjMwNy42IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkxhbmRlcjwvdGV4dD48cGF0aCBkPSJNMzk2LjggMjA5IEg0MDguOCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjQxMi44IiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjODE4Y2Y4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI0NDIuOCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiM4MThjZjgiLz48dGV4dCB4PSI0NDIuOCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4zPC90ZXh0Pjx0ZXh0IHg9IjUwMC4wIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlByb3B1bHNpb248L3RleHQ+PHBhdGggZD0iTTU4OS4yIDIwOSBINjAxLjIgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI2MDUuMiIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzgxOGNmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNjM1LjIiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjODE4Y2Y4Ii8+PHRleHQgeD0iNjM1LjIiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI2OTIuNCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5TcGVjdHJvc2NvcHk8L3RleHQ+PHBhdGggZD0iTTc4MS42IDIwOSBINzkzLjYgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI3OTcuNiIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzgxOGNmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iODI3LjYiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjODE4Y2Y4Ii8+PHRleHQgeD0iODI3LjYiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NTwvdGV4dD48dGV4dCB4PSI4ODQuOCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5QbGFuZXRhcnkgUHJvdGVjdGlvbjwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMzQwIiBmb250LXNpemU9IjE2IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIOKAoiBDb25jZXB0dWFsIGxlYXJuaW5nIGRpYWdyYW08L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "openstax-astronomy-2e",
+        "nasa-solar-system-exploration",
+        "nasa-universe",
+        "esa-space-science"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "openstax-astronomy-2e",
+      "authors": "Andrew Fraknoi, David Morrison, and Sidney C. Wolff",
+      "year": 2022,
+      "title": "Astronomy 2e",
+      "type": "Open textbook",
+      "publisher": "OpenStax, Rice University",
+      "url": "https://openstax.org/details/books/astronomy-2e",
+      "supports": [
+        "solar system",
+        "planet formation",
+        "stars",
+        "black holes",
+        "Milky Way",
+        "galaxies",
+        "gravity",
+        "space exploration"
+      ]
+    },
+    {
+      "id": "nasa-solar-system-exploration",
+      "authors": "National Aeronautics and Space Administration",
+      "year": 2026,
+      "title": "Solar System Exploration",
+      "type": "Science reference",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/solar-system/",
+      "supports": [
+        "solar system scale",
+        "planets",
+        "planet formation",
+        "orbits",
+        "space exploration"
+      ]
+    },
+    {
+      "id": "nasa-universe",
+      "authors": "National Aeronautics and Space Administration",
+      "year": 2026,
+      "title": "Explore the Universe",
+      "type": "Science reference",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/universe/",
+      "supports": [
+        "stars",
+        "black holes",
+        "Milky Way",
+        "galaxies",
+        "cosmic expansion"
+      ]
+    },
+    {
+      "id": "nasa-black-holes",
+      "authors": "National Aeronautics and Space Administration",
+      "year": 2025,
+      "title": "Black Holes",
+      "type": "Science explainer",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/universe/black-holes/",
+      "supports": [
+        "event horizon",
+        "accretion disks",
+        "black hole observations",
+        "gravity"
+      ]
+    },
+    {
+      "id": "nasa-exoplanets",
+      "authors": "National Aeronautics and Space Administration",
+      "year": 2026,
+      "title": "Exoplanet Exploration",
+      "type": "Science reference",
+      "publisher": "NASA",
+      "url": "https://science.nasa.gov/exoplanets/",
+      "supports": [
+        "planet formation",
+        "exoplanets",
+        "planetary systems",
+        "astronomical observation"
+      ]
+    },
+    {
+      "id": "esa-space-science",
+      "authors": "European Space Agency",
+      "year": 2025,
+      "title": "Space Science",
+      "type": "Science reference",
+      "publisher": "ESA",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science",
+      "supports": [
+        "astronomical observations",
+        "galaxies",
+        "stars",
+        "space missions"
+      ]
+    }
+  ],
+  "editorialNotes": {
+    "fa": [
+      "این فایل دسته ششم دانشنامه عمومی و مطابق شناسه‌های رسمی astronomy-space و هشت موضوع نقشه راه تدوین شده است.",
+      "هر مقاله دقیقاً ۴۰ واحد محتوایی فارسی و ۴۰ واحد انگلیسی دارد.",
+      "مفاهیم نجومی با تکیه بر منابع آموزشی معتبر و داده‌های علمی عمومی توضیح داده شده‌اند.",
+      "در مقاله سیاه‌چاله میان افق رویداد، دیسک برافزایشی و روش‌های مشاهده غیرمستقیم تمایز گذاشته شده است.",
+      "در مقاله انبساط جهان، انتقال به سرخ، تابش زمینه کیهانی و تفاوت ماده تاریک و انرژی تاریک به‌صورت مقدماتی توضیح داده شده‌اند.",
+      "نمودارهای SVG در هر مقاله جاسازی شده‌اند و فایل تصویری جداگانه لازم نیست."
+    ],
+    "en": [
+      "This is the sixth general encyclopedia category and follows the official astronomy-space identifier and eight roadmap topic IDs.",
+      "Each article contains exactly 40 Persian and 40 English content units.",
+      "Astronomy concepts are explained using established educational references and publicly available scientific knowledge.",
+      "The black-hole article distinguishes the event horizon, accretion disk, and indirect observational methods.",
+      "The expansion article introduces redshift, the cosmic microwave background, and the difference between dark matter and dark energy.",
+      "SVG diagrams are embedded in each article, so separate image files are not needed."
+    ]
+  }
+}

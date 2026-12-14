@@ -1,0 +1,1383 @@
+{
+  "schemaVersion": "1.0.0",
+  "packId": "computing-engineering-v1",
+  "categoryId": "computing-engineering",
+  "category": {
+    "title": {
+      "fa": "رایانه، مهندسی و فناوری",
+      "en": "Computing, Engineering & Technology"
+    },
+    "description": {
+      "fa": "مفاهیم بنیادی الگوریتم، برنامه‌نویسی، ساختار داده، شبکه، هوش مصنوعی، امنیت سایبری و طراحی مهندسی.",
+      "en": "Foundational ideas in algorithms, programming, data structures, networks, AI, cybersecurity, and engineering design."
+    },
+    "icon": "💻"
+  },
+  "editorialStandard": {
+    "contentLanguages": [
+      "fa",
+      "en"
+    ],
+    "unitsPerArticlePerLanguage": 40,
+    "articlePurpose": {
+      "fa": "آشنایی میان‌رشته‌ای و ساختن بنیان مفهومی؛ نه جایگزین آموزش تخصصی.",
+      "en": "Interdisciplinary orientation and conceptual foundations; not a substitute for specialist instruction."
+    },
+    "contentPrinciples": [
+      "evidence-informed",
+      "original-paraphrase",
+      "conceptual-accuracy",
+      "limitations-explicit",
+      "bilingual-equivalence"
+    ]
+  },
+  "articles": [
+    {
+      "id": "algorithms-complexity",
+      "title": {
+        "fa": "الگوریتم‌ها و پیچیدگی",
+        "en": "Algorithms and Complexity"
+      },
+      "description": {
+        "fa": "تعریف الگوریتم، نمایش گام‌های محاسباتی، درستی و سنجش منابع موردنیاز با رشد اندازه ورودی را معرفی می‌کند.",
+        "en": "Introduces algorithms, computational steps, correctness, and the analysis of resources as input size grows."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "الگوریتم دنباله‌ای مشخص از گام‌ها برای حل یک مسئله یا انجام محاسبه است.",
+          "ورودی، خروجی و شرایط مسئله باید پیش از طراحی الگوریتم روشن شوند.",
+          "هر گام الگوریتم باید تا حد امکان دقیق، قابل اجرا و بدون ابهام باشد.",
+          "الگوریتم مناسب باید برای ورودی‌های مجاز به نتیجه مورد انتظار برسد.",
+          "درستی الگوریتم یعنی بتوان نشان داد خروجی آن با تعریف مسئله سازگار است.",
+          "مثال نقض می‌تواند ادعای نادرست درباره الگوریتم را آشکار کند.",
+          "شبه‌کد راهی زبانی و مستقل از زبان برنامه‌نویسی برای توصیف گام‌هاست.",
+          "نمودار جریان نیز مسیر تصمیم و اجرای مراحل را به شکل دیداری نشان می‌دهد.",
+          "جست‌وجوی خطی عناصر را یکی‌یکی بررسی می‌کند تا مقدار موردنظر پیدا شود یا فهرست تمام شود.",
+          "جست‌وجوی دودویی در داده مرتب، هر بار بخشی از فضای جست‌وجو را حذف می‌کند.",
+          "الگوریتم مرتب‌سازی ترتیب عناصر را بر اساس یک معیار مشخص تغییر می‌دهد.",
+          "مرتب‌سازی انتخابی، در هر مرحله کوچک‌ترین عنصر باقی‌مانده را انتخاب می‌کند.",
+          "مرتب‌سازی ادغامی مسئله را به بخش‌های کوچک‌تر تقسیم و نتایج مرتب را ادغام می‌کند.",
+          "روش تقسیم‌و‌حل مسئله را به زیرمسئله‌های کوچک‌تر و قابل ترکیب تبدیل می‌کند.",
+          "بازگشت زمانی رخ می‌دهد که یک رویه در تعریف یا اجرای خود به نسخه کوچک‌تر مسئله رجوع کند.",
+          "شرط پایه در الگوریتم بازگشتی از ادامه بی‌پایان فراخوانی‌ها جلوگیری می‌کند.",
+          "تحلیل پیچیدگی رشد منابع موردنیاز را با افزایش اندازه ورودی بررسی می‌کند.",
+          "زمان اجرا تعداد عملیات یا مدت محاسبه را به‌صورت وابسته به ورودی توصیف می‌کند.",
+          "پیچیدگی فضایی مقدار حافظه اضافی موردنیاز الگوریتم را بررسی می‌کند.",
+          "نماد O بزرگ کران مجانبی بالایی برای رشد تابع هزینه ارائه می‌کند.",
+          "نماد امگا کران مجانبی پایینی و تتا کران مجانبی دقیق را در معنای ریاضی بیان می‌کنند.",
+          "پیچیدگی خطی معمولاً با افزایش متناسب اندازه ورودی رشد می‌کند.",
+          "پیچیدگی لگاریتمی در بسیاری از روش‌های کاهش مکرر فضای مسئله دیده می‌شود.",
+          "پیچیدگی درجه دوم ممکن است در برخی الگوریتم‌های دارای دو حلقه وابسته پدید آید.",
+          "پیچیدگی نمایی با افزایش ورودی بسیار سریع رشد می‌کند و برای ورودی بزرگ دشوار می‌شود.",
+          "تحلیل مجانبی ثابت‌های کوچک و جزئیات سخت‌افزار را معمولاً نادیده می‌گیرد.",
+          "دو الگوریتم با مرتبه یکسان ممکن است در عمل زمان متفاوتی داشته باشند.",
+          "ورودی واقعی، توزیع داده و کیفیت پیاده‌سازی بر سرعت اثر می‌گذارند.",
+          "بهترین، میانگین و بدترین حالت رفتار الگوریتم را در شرایط مختلف توصیف می‌کنند.",
+          "ساختار داده مناسب می‌تواند هزینه جست‌وجو، درج یا حذف را تغییر دهد.",
+          "الگوریتم حریصانه در هر گام انتخاب محلی انجام می‌دهد و همیشه جواب بهینه نمی‌دهد.",
+          "برنامه‌ریزی پویا زیرمسئله‌های تکراری را ذخیره می‌کند تا محاسبه دوباره کاهش یابد.",
+          "الگوریتم‌های تقریبی برای برخی مسائل دشوار، پاسخ نزدیک بهینه ارائه می‌کنند.",
+          "فضای مسئله باید همراه با محدودیت‌های زمان و حافظه در نظر گرفته شود.",
+          "آزمون با داده‌های مرزی، تصادفی و بزرگ می‌تواند خطاهای پنهان را آشکار کند.",
+          "اندازه‌گیری تجربی باید روی محیط و داده‌های مشخص انجام و شرایط آن ثبت شود.",
+          "بهینه‌سازی زودهنگام بدون اندازه‌گیری ممکن است کد را پیچیده و دشوارتر کند.",
+          "انتخاب الگوریتم باید با نیاز مسئله، مقیاس داده و معیار کیفیت هماهنگ باشد.",
+          "درک الگوریتم‌ها پایه برنامه‌نویسی، هوش مصنوعی و علوم داده را تشکیل می‌دهد.",
+          "در الگوریتم‌های تصادفی، تحلیل باید نقش انتخاب تصادفی و توزیع ورودی را در نظر بگیرد."
+        ],
+        "en": [
+          "An algorithm is a specified sequence of steps for solving a problem or carrying out a computation.",
+          "The input, output, and conditions of a problem should be clear before an algorithm is designed.",
+          "Each algorithmic step should be as precise, executable, and unambiguous as possible.",
+          "A suitable algorithm should produce the expected result for every valid input.",
+          "Algorithm correctness means showing that its output satisfies the problem definition.",
+          "A counterexample can reveal an incorrect claim about an algorithm.",
+          "Pseudocode is a language-independent way to describe computational steps.",
+          "A flowchart visually represents the paths of decisions and operations.",
+          "Linear search checks items one by one until a target is found or the list ends.",
+          "Binary search repeatedly removes part of the search space in ordered data.",
+          "A sorting algorithm rearranges elements according to a defined criterion.",
+          "Selection sort chooses the smallest remaining element at each step.",
+          "Merge sort divides a problem into smaller parts and combines sorted results.",
+          "Divide and conquer transforms a problem into smaller subproblems that can be combined.",
+          "Recursion occurs when a procedure refers to a smaller version of itself.",
+          "A base case prevents recursive calls from continuing indefinitely.",
+          "Complexity analysis studies how resource requirements grow as input size increases.",
+          "Time complexity describes computational work or running time as a function of input size.",
+          "Space complexity examines the additional memory required by an algorithm.",
+          "Big O notation gives an asymptotic upper bound on a cost function's growth.",
+          "Omega gives an asymptotic lower bound, while Theta describes a tight asymptotic bound.",
+          "Linear complexity often grows in proportion to input size.",
+          "Logarithmic complexity appears in many methods that repeatedly reduce a problem's search space.",
+          "Quadratic complexity may appear in algorithms with two dependent nested loops.",
+          "Exponential complexity grows very rapidly and becomes difficult for large inputs.",
+          "Asymptotic analysis usually abstracts away small constants and hardware details.",
+          "Two algorithms with the same asymptotic order may perform differently in practice.",
+          "Real input, data distribution, and implementation quality influence speed.",
+          "Best, average, and worst cases describe algorithm behavior under different conditions.",
+          "A suitable data structure can change the cost of searching, inserting, or deleting.",
+          "A greedy algorithm makes a local choice at each step and does not always find an optimum.",
+          "Dynamic programming stores repeated subproblem results to reduce recomputation.",
+          "Approximation algorithms provide near-optimal answers for some difficult problems.",
+          "Problem size must be considered together with time and memory constraints.",
+          "Tests with boundary, random, and large inputs can expose hidden errors.",
+          "Empirical measurements should be made in a stated environment with documented data.",
+          "Premature optimization without measurement can make code more complex and harder to maintain.",
+          "Algorithm selection should match the problem, data scale, and quality requirements.",
+          "Understanding algorithms is foundational to programming, artificial intelligence, and data science.",
+          "For randomized algorithms, analysis should account for random choices and the input distribution."
+        ]
+      },
+      "example": {
+        "fa": "برای جست‌وجوی نام در فهرست مرتب، جست‌وجوی دودویی با هر گام تقریباً نیمی از بازه را کنار می‌گذارد؛ این رفتار منشأ رشد لگاریتمی آن است.",
+        "en": "To find a name in a sorted list, binary search removes about half the remaining interval at each step; this produces logarithmic growth."
+      },
+      "learningObjectives": {
+        "fa": [
+          "الگوریتم و شبه‌کد را تعریف کن.",
+          "تفاوت جست‌وجوی خطی و دودویی را توضیح بده.",
+          "پیچیدگی زمانی و فضایی را از هم متمایز کن.",
+          "معنای نمادهای O، Ω و Θ را بیان کن.",
+          "دو روش برای آزمایش درستی و کارایی الگوریتم نام ببر."
+        ],
+        "en": [
+          "Define an algorithm and pseudocode.",
+          "Explain the difference between linear and binary search.",
+          "Distinguish time complexity from space complexity.",
+          "State the meanings of O, Ω, and Θ notation.",
+          "Name two methods for testing algorithm correctness and efficiency."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا ورودی جست‌وجوی دودویی باید مرتب باشد؟",
+          "چرا تحلیل مجانبی همه تفاوت‌های عملکرد واقعی را نشان نمی‌دهد؟",
+          "شرط پایه در بازگشت چه نقشی دارد؟",
+          "چرا اندازه‌گیری باید همراه با ثبت محیط آزمون باشد؟"
+        ],
+        "en": [
+          "Why must the input to binary search be sorted?",
+          "Why does asymptotic analysis not capture every practical performance difference?",
+          "What role does a base case play in recursion?",
+          "Why should measurements document the test environment?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی الگوریتم‌ها و پیچیدگی",
+          "en": "Concept Map: Algorithms and Complexity"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی دوزبانه درباره الگوریتم‌ها و پیچیدگی.",
+          "en": "A conceptual diagram introducing Algorithms and Complexity."
+        },
+        "caption": {
+          "fa": "این نمودار فقط رابطه‌های اصلی الگوریتم‌ها و پیچیدگی را خلاصه می‌کند و جایگزین توضیح کامل مقاله نیست.",
+          "en": "This diagram summarizes selected relationships in Algorithms and Complexity; it is not a substitute for the full article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNvbmNlcHQgTWFwOiBBbGdvcml0aG1zIGFuZCBDb21wbGV4aXR5PC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIxMTIiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5UaGlzIGRpYWdyYW0gc3VtbWFyaXplcyBzZWxlY3RlZCByZWxhdGlvbnNoaXBzIGluIEFsZ29yaXRobXMgYW5kIENvbXBsZXhpdHk7IGl0IGlzIG5vdCBhIHN1YnN0aXR1dGUgZm9yIHRoZSBmdWxsIGFydGljbGUuPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjU4LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNTguMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjExNS4yIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPklucHV0PC90ZXh0PjxwYXRoIGQ9Ik0yMDQuNCAyMDkgSDIxNi40IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjIwLjQiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjI1MC40IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjI1MC40IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzA3LjYiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+U3RlcDwvdGV4dD48cGF0aCBkPSJNMzk2LjggMjA5IEg0MDguOCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjQxMi44IiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI0NDIuOCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI0NDIuOCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4zPC90ZXh0Pjx0ZXh0IHg9IjUwMC4wIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkNvcnJlY3RuZXNzPC90ZXh0PjxwYXRoIGQ9Ik01ODkuMiAyMDkgSDYwMS4yIG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNjA1LjIiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjYzNS4yIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjYzNS4yIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjQ8L3RleHQ+PHRleHQgeD0iNjkyLjQiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+Q29tcGxleGl0eTwvdGV4dD48cGF0aCBkPSJNNzgxLjYgMjA5IEg3OTMuNiBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc5Ny42IiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI4MjcuNiIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI4MjcuNiIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij41PC90ZXh0Pjx0ZXh0IHg9Ijg4NC44IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPk9wdGltaXphdGlvbjwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMzQwIiBmb250LXNpemU9IjE2IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIOKAoiBDb25jZXB0dWFsIGxlYXJuaW5nIGRpYWdyYW08L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "cs2023-curriculum",
+        "opendsa-textbook"
+      ]
+    },
+    {
+      "id": "programming-fundamentals",
+      "title": {
+        "fa": "مبانی برنامه‌نویسی",
+        "en": "Programming Fundamentals"
+      },
+      "description": {
+        "fa": "مفاهیم اصلی تبدیل دستورهای روشن به برنامه قابل اجرا، شامل داده، متغیر، کنترل جریان، تابع، خطایابی و آزمون را معرفی می‌کند.",
+        "en": "Introduces the core ideas of turning precise instructions into executable programs, including data, variables, control flow, functions, debugging, and testing."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "برنامه‌نویسی فرایند بیان دستورهای دقیق برای اجرای یک کار توسط رایانه است.",
+          "برنامه باید مسئله‌ای روشن را با ورودی‌ها و خروجی‌های مشخص هدف قرار دهد.",
+          "زبان برنامه‌نویسی مجموعه‌ای از قواعد نوشتاری و معنایی برای بیان محاسبه است.",
+          "نحو قواعد ساخت جمله‌های معتبر در زبان برنامه‌نویسی را مشخص می‌کند.",
+          "معناشناسی توضیح می‌دهد که دستور معتبر چه کاری انجام می‌دهد.",
+          "متغیر نامی برای ارجاع به داده یا مقداری است که برنامه نگهداری می‌کند.",
+          "نوع داده محدودیت‌ها و عملیات مجاز برای یک مقدار را مشخص می‌کند.",
+          "عدد صحیح، عدد اعشاری، رشته و مقدار منطقی از نوع‌های رایج داده‌اند.",
+          "ثابت مقداری است که در بخش مشخصی از برنامه نباید تغییر کند.",
+          "عبارت‌ها با ترکیب مقدارها، متغیرها و عملگرها نتیجه‌ای تولید می‌کنند.",
+          "عملگرهای حسابی، مقایسه‌ای و منطقی در ساخت محاسبات و شرط‌ها استفاده می‌شوند.",
+          "دستور انتساب مقدار یا نتیجه را به یک نام متصل می‌کند.",
+          "ساختار شرطی مسیر اجرای برنامه را بر اساس برقرار بودن یک شرط انتخاب می‌کند.",
+          "حلقه اجرای یک بخش از برنامه را تا رسیدن به شرط توقف تکرار می‌کند.",
+          "حلقه باید شرط پایان روشن داشته باشد تا اجرای ناخواسته بی‌پایان ایجاد نشود.",
+          "تابع بخش نام‌گذاری‌شده و قابل استفاده دوباره از کد است.",
+          "پارامترها اطلاعات ورودی تابع و مقدار بازگشتی نتیجه آن هستند.",
+          "تقسیم برنامه به توابع کوچک‌تر فهم، آزمون و نگهداری را آسان می‌کند.",
+          "دامنه متغیر مشخص می‌کند نام آن در کدام بخش برنامه قابل دسترسی است.",
+          "ساختار ماژولار بخش‌های مرتبط برنامه را در فایل‌ها یا واحدهای جداگانه سازمان می‌دهد.",
+          "ورودی برنامه می‌تواند از کاربر، فایل یا منبع داده دریافت شود.",
+          "خروجی برنامه می‌تواند روی صفحه نمایش، در فایل یا از طریق ارتباط شبکه ارائه شود.",
+          "اعتبارسنجی ورودی از ورود داده نامعتبر یا ناسازگار جلوگیری می‌کند.",
+          "استثنا سازوکاری برای مدیریت برخی وضعیت‌های غیرعادی هنگام اجراست.",
+          "خطای نحوی باعث می‌شود برنامه با قواعد زبان سازگار نباشد.",
+          "خطای زمان اجرا هنگام اجرای دستورها و در شرایط خاص رخ می‌دهد.",
+          "خطای منطقی زمانی رخ می‌دهد که برنامه اجرا شود اما نتیجه نادرست تولید کند.",
+          "خطایابی فرایند یافتن علت خطا و اصلاح آن است.",
+          "پیام خطا و ردگیری پشته می‌توانند نشانه‌هایی برای پیدا کردن محل مشکل باشند.",
+          "آزمون واحد رفتار یک بخش کوچک مانند تابع را بررسی می‌کند.",
+          "آزمون یکپارچه تعامل چند بخش را ارزیابی می‌کند.",
+          "آزمون مرزی مقدارهای کوچک، بزرگ، خالی یا نامعمول را بررسی می‌کند.",
+          "کنترل نسخه تغییرات کد را ثبت می‌کند و امکان بازگشت و همکاری را می‌دهد.",
+          "نام‌گذاری روشن و قالب‌بندی منظم، خوانایی برنامه را افزایش می‌دهد.",
+          "مستندسازی کوتاه باید دلیل تصمیم‌های مهم و نحوۀ استفاده از برنامه را توضیح دهد.",
+          "کد قابل نگهداری معمولاً ساده، ماژولار و دارای آزمون‌های مناسب است.",
+          "امنیت و حریم خصوصی باید از مراحل طراحی برنامه در نظر گرفته شوند.",
+          "برنامه‌نویسی به حل مسئله، تجزیه کار و اصلاح تدریجی نیاز دارد.",
+          "مهارت برنامه‌نویسی با ساخت پروژه، بازبینی خطا و یادگیری مفاهیم پایه رشد می‌کند.",
+          "بازبینی کد توسط فرد دیگر می‌تواند خطاهای منطقی و ابهام در طراحی را پیش از انتشار آشکار کند."
+        ],
+        "en": [
+          "Programming is the process of expressing precise instructions for a computer to perform a task.",
+          "A program should address a clearly defined problem with specified inputs and outputs.",
+          "A programming language provides syntactic and semantic rules for expressing computation.",
+          "Syntax defines the rules for forming valid statements in a programming language.",
+          "Semantics explains what a valid statement does.",
+          "A variable is a name used to refer to data or a value maintained by a program.",
+          "A data type defines constraints and permitted operations for a value.",
+          "Integers, floating-point numbers, strings, and Boolean values are common data types.",
+          "A constant is a value that should not change within a specified part of a program.",
+          "Expressions combine values, variables, and operators to produce results.",
+          "Arithmetic, comparison, and logical operators are used in calculations and conditions.",
+          "An assignment statement associates a value or result with a name.",
+          "A conditional structure selects a program path based on whether a condition is true.",
+          "A loop repeats part of a program until a stopping condition is met.",
+          "A loop needs a clear termination condition to avoid unintended infinite execution.",
+          "A function is a named and reusable section of code.",
+          "Parameters provide information to a function, and a return value provides its result.",
+          "Dividing a program into smaller functions improves understanding, testing, and maintenance.",
+          "Variable scope determines where a name can be accessed in a program.",
+          "Modular structure organizes related parts into separate files or units.",
+          "A program can receive input from a user, file, or data source.",
+          "Program output can appear on a screen, in a file, or through network communication.",
+          "Input validation helps prevent invalid or inconsistent data from entering a program.",
+          "An exception is a mechanism for handling some unusual conditions during execution.",
+          "A syntax error means that code does not follow the language's grammar.",
+          "A runtime error occurs while instructions are being executed under particular conditions.",
+          "A logic error occurs when a program runs but produces an incorrect result.",
+          "Debugging is the process of identifying the cause of an error and correcting it.",
+          "Error messages and stack traces can provide clues about where a problem occurred.",
+          "A unit test examines the behavior of a small component such as a function.",
+          "An integration test evaluates interactions among multiple components.",
+          "Boundary tests examine empty, small, large, or unusual values.",
+          "Version control records code changes and supports collaboration and recovery.",
+          "Clear naming and consistent formatting improve program readability.",
+          "Concise documentation should explain important design decisions and how to use a program.",
+          "Maintainable code is usually simple, modular, and supported by appropriate tests.",
+          "Security and privacy should be considered from the design stages of a program.",
+          "Programming requires problem solving, task decomposition, and iterative refinement.",
+          "Programming skill grows through projects, debugging, and learning foundational concepts.",
+          "Code review by another person can reveal logic errors and design ambiguity before release."
+        ]
+      },
+      "example": {
+        "fa": "یک برنامه ساده برای محاسبه میانگین باید ابتدا تعداد و مقدار داده‌ها را اعتبارسنجی کند، سپس مجموع را بر تعداد تقسیم کند و حالت فهرست خالی را جداگانه مدیریت کند.",
+        "en": "A simple average-calculation program should validate the number and values of data items, divide the sum by the count, and handle an empty list separately."
+      },
+      "learningObjectives": {
+        "fa": [
+          "نحو و معناشناسی زبان برنامه‌نویسی را تعریف کن.",
+          "متغیر، نوع داده و ثابت را از هم متمایز کن.",
+          "نقش شرط، حلقه و تابع را توضیح بده.",
+          "سه نوع خطای برنامه‌نویسی را مقایسه کن.",
+          "تفاوت آزمون واحد و آزمون یکپارچه را بیان کن."
+        ],
+        "en": [
+          "Define syntax and semantics in a programming language.",
+          "Distinguish variables, data types, and constants.",
+          "Explain the roles of conditionals, loops, and functions.",
+          "Compare three types of programming errors.",
+          "Distinguish unit tests from integration tests."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا اعتبارسنجی ورودی مهم است؟",
+          "چگونه ماژولارکردن برنامه نگهداری را آسان‌تر می‌کند؟",
+          "خطای منطقی چه تفاوتی با خطای نحوی دارد؟",
+          "کنترل نسخه چه کمکی به یک پروژه گروهی می‌کند؟"
+        ],
+        "en": [
+          "Why is input validation important?",
+          "How does modular design make maintenance easier?",
+          "How does a logic error differ from a syntax error?",
+          "How can version control support a team project?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی مبانی برنامه‌نویسی",
+          "en": "Concept Map: Programming Fundamentals"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی دوزبانه درباره مبانی برنامه‌نویسی.",
+          "en": "A conceptual diagram introducing Programming Fundamentals."
+        },
+        "caption": {
+          "fa": "این نمودار فقط رابطه‌های اصلی مبانی برنامه‌نویسی را خلاصه می‌کند و جایگزین توضیح کامل مقاله نیست.",
+          "en": "This diagram summarizes selected relationships in Programming Fundamentals; it is not a substitute for the full article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNvbmNlcHQgTWFwOiBQcm9ncmFtbWluZyBGdW5kYW1lbnRhbHM8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjExMiIgZm9udC1zaXplPSIxOCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlRoaXMgZGlhZ3JhbSBzdW1tYXJpemVzIHNlbGVjdGVkIHJlbGF0aW9uc2hpcHMgaW4gUHJvZ3JhbW1pbmcgRnVuZGFtZW50YWxzOyBpdCBpcyBub3QgYSBzdWJzdGl0dXRlIGZvciB0aGUgZnVsbCBhcnRpY2xlLjwvdGV4dD48cmVjdCB4PSIyOC4wIiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1OC4wIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjU4LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MTwvdGV4dD48dGV4dCB4PSIxMTUuMiIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5EYXRhPC90ZXh0PjxwYXRoIGQ9Ik0yMDQuNCAyMDkgSDIxNi40IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjIwLjQiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjI1MC40IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjI1MC40IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzA3LjYiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+VmFyaWFibGU8L3RleHQ+PHBhdGggZD0iTTM5Ni44IDIwOSBINDA4LjggbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI0MTIuOCIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNDQyLjgiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNDQyLjgiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI1MDAuMCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5Db25kaXRpb248L3RleHQ+PHBhdGggZD0iTTU4OS4yIDIwOSBINjAxLjIgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI2MDUuMiIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNjM1LjIiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNjM1LjIiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI2OTIuNCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5GdW5jdGlvbjwvdGV4dD48cGF0aCBkPSJNNzgxLjYgMjA5IEg3OTMuNiBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc5Ny42IiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI4MjcuNiIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI4MjcuNiIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij41PC90ZXh0Pjx0ZXh0IHg9Ijg4NC44IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlRlc3Rpbmc8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjM0MCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSDigKIgQ29uY2VwdHVhbCBsZWFybmluZyBkaWFncmFtPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "cs2023-curriculum",
+        "python-tutorial"
+      ]
+    },
+    {
+      "id": "data-structures",
+      "title": {
+        "fa": "ساختارهای داده",
+        "en": "Data Structures"
+      },
+      "description": {
+        "fa": "روش‌های سازمان‌دهی و نگهداری داده را بررسی می‌کند و رابطۀ انتخاب ساختار با سرعت و حافظه را توضیح می‌دهد.",
+        "en": "Examines methods for organizing and storing data and explains how structure choice affects time and memory."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "ساختار داده روشی برای سازمان‌دهی داده‌ها به شکلی است که عملیات موردنیاز کارآمد انجام شوند.",
+          "انتخاب ساختار به نوع مسئله، اندازه داده و الگوی دسترسی بستگی دارد.",
+          "آرایه مجموعه‌ای از عناصر با جایگاه‌های شماره‌گذاری‌شده است.",
+          "در آرایه‌های معمول، دسترسی مستقیم به عنصر با شاخص انجام می‌شود.",
+          "درج یا حذف میان عناصر آرایه ممکن است به جابه‌جایی چندین عنصر نیاز داشته باشد.",
+          "فهرست پیوندی از گره‌هایی تشکیل می‌شود که هر گره به گره بعدی اشاره می‌کند.",
+          "فهرست پیوندی یک‌طرفه مسیر حرکت مستقیم را فراهم می‌کند.",
+          "فهرست دوطرفه پیوندهایی برای حرکت به جلو و عقب دارد.",
+          "پشته ساختاری با قاعده آخرین ورودی، نخستین خروجی است.",
+          "عملیات اصلی پشته معمولاً افزودن، برداشتن و مشاهده عنصر بالای پشته است.",
+          "صف ساختاری با قاعده نخستین ورودی، نخستین خروجی است.",
+          "صف در صف‌بندی کارها و مدیریت درخواست‌های منتظر کاربرد دارد.",
+          "صف اولویت‌دار عنصر بعدی را بر اساس اولویت تعیین‌شده برمی‌گزیند.",
+          "جدول درهم‌سازی کلیدی را به جایگاه ذخیره داده نگاشت می‌کند.",
+          "تابع درهم‌سازی باید توزیع مناسبی از کلیدها فراهم کند.",
+          "برخورد زمانی رخ می‌دهد که چند کلید به یک جایگاه نگاشت شوند.",
+          "روش‌هایی مانند زنجیره‌سازی یا نشانی‌دهی باز برای مدیریت برخورد به کار می‌روند.",
+          "درخت ساختاری سلسله‌مراتبی از گره‌ها و پیوندهای والد و فرزند است.",
+          "درخت دودویی در هر گره حداکثر دو فرزند دارد.",
+          "درخت جست‌وجوی دودویی رابطه مرتبۀ کلیدها را برای جست‌وجو به کار می‌گیرد.",
+          "متعادل‌بودن درخت می‌تواند ارتفاع و هزینه برخی عملیات را کنترل کند.",
+          "درخت پوشای کمینه و درخت تصمیم نمونه‌هایی از کاربردهای متنوع درخت‌اند.",
+          "گراف از رأس‌ها و یال‌هایی تشکیل می‌شود که رابطه میان موجودیت‌ها را نشان می‌دهند.",
+          "گراف می‌تواند جهت‌دار یا بدون جهت و وزن‌دار یا بدون وزن باشد.",
+          "فهرست مجاورت همسایه‌های هر رأس را نگهداری می‌کند.",
+          "ماتریس مجاورت وجود یا وزن یال میان دو رأس را در آرایه‌ای دوبعدی ثبت می‌کند.",
+          "پیمایش عمقی و پیمایش سطحی دو روش مهم برای جست‌وجو در گراف هستند.",
+          "ساختار داده مجموعه به نگهداری اعضای یکتا و عملیات مجموعه‌ای کمک می‌کند.",
+          "رشته دنباله‌ای از نویسه‌هاست و عملیات آن به شیوه ذخیره‌سازی وابسته است.",
+          "ساختارهای داده انتزاعی رفتار مورد انتظار را بدون الزام به یک پیاده‌سازی مشخص تعریف می‌کنند.",
+          "یک پشته می‌تواند با آرایه یا فهرست پیوندی پیاده‌سازی شود.",
+          "هزینه عملیات باید همراه با محدودیت‌های حافظه و الگوی استفاده بررسی شود.",
+          "ساختار مناسب برای جست‌وجوی سریع ممکن است هزینه درج بیشتری داشته باشد.",
+          "ذخیره‌سازی متراکم آرایه‌ها می‌تواند استفاده از حافظه و رفتار نهانگاه را بهبود دهد.",
+          "ساختارهای پویا هنگام تغییر تعداد عناصر انعطاف بیشتری فراهم می‌کنند.",
+          "داده‌های واقعی ممکن است نیازمند ترکیب چند ساختار داده باشند.",
+          "انتخاب ساختار نباید فقط بر اساس نام یا محبوبیت آن انجام شود.",
+          "آزمون عملکرد با اندازه و توزیع داده واقعی به انتخاب بهتر کمک می‌کند.",
+          "درک ساختارهای داده پایه طراحی نرم‌افزار و الگوریتم‌های مقیاس‌پذیر است.",
+          "در انتخاب ساختار داده، الگوی غالب عملیات مانند خواندن مکرر یا درج فراوان اهمیت زیادی دارد."
+        ],
+        "en": [
+          "A data structure organizes data so that required operations can be performed effectively.",
+          "The choice depends on the problem, data size, and access pattern.",
+          "An array is a collection of elements stored at indexed positions.",
+          "In common arrays, an element can be accessed directly by its index.",
+          "Inserting or removing an item in the middle of an array may require shifting many elements.",
+          "A linked list consists of nodes in which each node refers to another node.",
+          "A singly linked list supports forward traversal.",
+          "A doubly linked list contains links that support movement forward and backward.",
+          "A stack follows the last-in, first-out rule.",
+          "Common stack operations include pushing, popping, and inspecting the top element.",
+          "A queue follows the first-in, first-out rule.",
+          "Queues are useful for scheduling tasks and managing waiting requests.",
+          "A priority queue selects the next item according to an assigned priority.",
+          "A hash table maps a key to a storage location.",
+          "A hash function should distribute keys appropriately across available positions.",
+          "A collision occurs when multiple keys map to the same location.",
+          "Methods such as chaining and open addressing can handle collisions.",
+          "A tree is a hierarchical structure of nodes and parent-child links.",
+          "A binary tree has at most two children at each node.",
+          "A binary search tree uses key ordering to support search.",
+          "Balancing a tree can control its height and the cost of some operations.",
+          "Minimum spanning trees and decision trees illustrate diverse uses of trees.",
+          "A graph consists of vertices and edges that represent relationships among entities.",
+          "A graph can be directed or undirected, weighted or unweighted.",
+          "An adjacency list stores the neighbors of each vertex.",
+          "An adjacency matrix records the existence or weight of edges in a two-dimensional array.",
+          "Depth-first and breadth-first traversal are two major graph-search methods.",
+          "A set structure helps store unique members and perform set operations.",
+          "A string is a sequence of characters, and its operations depend on its representation.",
+          "Abstract data types define expected behavior without requiring a particular implementation.",
+          "A stack can be implemented with either an array or a linked list.",
+          "Operation costs should be considered together with memory limits and usage patterns.",
+          "A structure that supports fast search may make insertion more expensive.",
+          "Dense array storage can improve memory use and cache behavior.",
+          "Dynamic structures provide flexibility when the number of elements changes.",
+          "Real applications may require combinations of several data structures.",
+          "A structure should not be chosen only because of its name or popularity.",
+          "Performance tests with realistic data sizes and distributions support better choices.",
+          "Understanding data structures is foundational to software design and scalable algorithms.",
+          "When selecting a data structure, the dominant operation pattern, such as frequent reads or inserts, matters greatly."
+        ]
+      },
+      "example": {
+        "fa": "برای بازگردانی گام‌های قبلی در یک ویرایشگر متن، پشته مناسب است؛ آخرین تغییر ثبت‌شده باید نخستین تغییری باشد که بازگردانی می‌شود.",
+        "en": "A stack is suitable for undo operations in a text editor; the most recent recorded change is the first one to be reversed."
+      },
+      "learningObjectives": {
+        "fa": [
+          "ساختار داده را تعریف کن و معیارهای انتخاب آن را نام ببر.",
+          "تفاوت آرایه و فهرست پیوندی را توضیح بده.",
+          "قاعده پشته و صف را مقایسه کن.",
+          "برخورد در جدول درهم‌سازی چیست؟",
+          "تفاوت فهرست و ماتریس مجاورت را بیان کن."
+        ],
+        "en": [
+          "Define a data structure and identify criteria for choosing one.",
+          "Explain the difference between arrays and linked lists.",
+          "Compare the rules of stacks and queues.",
+          "What is a collision in a hash table?",
+          "Distinguish adjacency lists from adjacency matrices."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا درج در وسط آرایه می‌تواند پرهزینه باشد؟",
+          "درخت متعادل چه مزیتی دارد؟",
+          "چه زمانی صف اولویت‌دار مفید است؟",
+          "چرا ساختار داده باید با الگوی دسترسی هماهنگ باشد؟"
+        ],
+        "en": [
+          "Why can insertion in the middle of an array be costly?",
+          "What advantage does a balanced tree provide?",
+          "When is a priority queue useful?",
+          "Why should a data structure match the access pattern?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی ساختارهای داده",
+          "en": "Concept Map: Data Structures"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی دوزبانه درباره ساختارهای داده.",
+          "en": "A conceptual diagram introducing Data Structures."
+        },
+        "caption": {
+          "fa": "این نمودار فقط رابطه‌های اصلی ساختارهای داده را خلاصه می‌کند و جایگزین توضیح کامل مقاله نیست.",
+          "en": "This diagram summarizes selected relationships in Data Structures; it is not a substitute for the full article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNvbmNlcHQgTWFwOiBEYXRhIFN0cnVjdHVyZXM8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjExMiIgZm9udC1zaXplPSIxOCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlRoaXMgZGlhZ3JhbSBzdW1tYXJpemVzIHNlbGVjdGVkIHJlbGF0aW9uc2hpcHMgaW4gRGF0YSBTdHJ1Y3R1cmVzOyBpdCBpcyBub3QgYSBzdWJzdGl0dXRlIGZvciB0aGUgZnVsbCBhcnRpY2xlLjwvdGV4dD48cmVjdCB4PSIyOC4wIiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1OC4wIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjU4LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MTwvdGV4dD48dGV4dCB4PSIxMTUuMiIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5BcnJheTwvdGV4dD48cGF0aCBkPSJNMjA0LjQgMjA5IEgyMTYuNCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjIyMC40IiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIyNTAuNCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSIyNTAuNCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4yPC90ZXh0Pjx0ZXh0IHg9IjMwNy42IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlN0YWNrPC90ZXh0PjxwYXRoIGQ9Ik0zOTYuOCAyMDkgSDQwOC44IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNDEyLjgiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjQ0Mi44IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjQ0Mi44IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjM8L3RleHQ+PHRleHQgeD0iNTAwLjAiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+UXVldWU8L3RleHQ+PHBhdGggZD0iTTU4OS4yIDIwOSBINjAxLjIgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI2MDUuMiIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNjM1LjIiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNjM1LjIiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI2OTIuNCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5UcmVlPC90ZXh0PjxwYXRoIGQ9Ik03ODEuNiAyMDkgSDc5My42IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzk3LjYiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjgyNy42IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjgyNy42IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjU8L3RleHQ+PHRleHQgeD0iODg0LjgiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+R3JhcGg8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjM0MCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSDigKIgQ29uY2VwdHVhbCBsZWFybmluZyBkaWFncmFtPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "cs2023-curriculum",
+        "opendsa-textbook"
+      ]
+    },
+    {
+      "id": "computer-networks",
+      "title": {
+        "fa": "شبکه‌های کامپیوتری",
+        "en": "Computer Networks"
+      },
+      "description": {
+        "fa": "اصول اتصال دستگاه‌ها، انتقال بسته‌ها، پروتکل‌ها و معماری اینترنت را از دیدی مفهومی و ایمن معرفی می‌کند.",
+        "en": "Introduces device connectivity, packet delivery, protocols, and Internet architecture from a conceptual and safety-aware perspective."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "شبکۀ رایانه‌ای مجموعه‌ای از دستگاه‌های متصل برای تبادل داده و اشتراک منابع است.",
+          "دستگاه‌های شبکه می‌توانند رایانه، تلفن، سرور، حسگر یا تجهیزات واسط باشند.",
+          "پیوند شبکه می‌تواند سیمی، بی‌سیم یا ترکیبی از این دو باشد.",
+          "شبکه محلی معمولاً دستگاه‌های یک خانه، مدرسه یا سازمان را به هم متصل می‌کند.",
+          "شبکه گسترده ارتباط میان شبکه‌هایی را در فاصله‌های جغرافیایی بیشتر فراهم می‌کند.",
+          "اینترنت شبکه‌ای از شبکه‌هاست که از مجموعه‌ای از استانداردها و پروتکل‌ها استفاده می‌کند.",
+          "پروتکل مجموعه قواعد مشترک برای قالب، ترتیب و معنای پیام‌هاست.",
+          "ارتباط داده در بسیاری از شبکه‌ها به بسته‌های کوچک تقسیم می‌شود.",
+          "هر بسته اطلاعات کنترلی لازم برای هدایت و بازسازی داده را نیز حمل می‌کند.",
+          "مسیریاب بسته‌ها را میان شبکه‌های مختلف هدایت می‌کند.",
+          "سوئیچ در شبکه محلی فریم‌ها را میان دستگاه‌های متصل جابه‌جا می‌کند.",
+          "نشانی IP برای شناسایی منطقی یک رابط در شبکه استفاده می‌شود.",
+          "IPv4 و IPv6 دو نسخۀ اصلی پروتکل اینترنت هستند.",
+          "نام دامنه به کاربر امکان می‌دهد از نام قابل خواندن به جای نشانی عددی استفاده کند.",
+          "سامانه DNS نام دامنه را به اطلاعات نشانی و رکوردهای مرتبط تبدیل می‌کند.",
+          "مدل لایه‌ای وظایف پیچیده شبکه را به بخش‌های مرتبط تقسیم می‌کند.",
+          "مدل TCP/IP خانواده‌ای از پروتکل‌ها را در لایه‌های کاربرد، انتقال، اینترنت و دسترسی شبکه سازمان می‌دهد.",
+          "پروتکل TCP انتقال قابل اطمینان و مرتب داده را در بسیاری از کاربردها فراهم می‌کند.",
+          "پروتکل UDP سربار کمتری دارد و تحویل یا ترتیب بسته‌ها را به همان شیوه تضمین نمی‌کند.",
+          "HTTP برای انتقال منابع وب میان کارخواه و سرور استفاده می‌شود.",
+          "HTTPS ارتباط HTTP را با امنیت لایۀ انتقال محافظت می‌کند.",
+          "رمزنگاری می‌تواند محرمانگی و تمامیت داده را در مسیر ارتباط پشتیبانی کند.",
+          "پهنای باند ظرفیت نظری انتقال داده در یک بازۀ زمانی است.",
+          "تأخیر مدت زمان رسیدن داده یا پاسخ میان نقاط ارتباطی را توصیف می‌کند.",
+          "ازدحام شبکه زمانی رخ می‌دهد که تقاضا از ظرفیت مسیر بیشتر شود.",
+          "بسته‌گم‌شدگی می‌تواند کیفیت تماس زنده یا انتقال داده را کاهش دهد.",
+          "شبکۀ بی‌سیم از امواج رادیویی استفاده می‌کند و به محیط و تداخل حساس است.",
+          "نقاط دسترسی امکان اتصال بی‌سیم دستگاه‌ها به بخش‌های دیگر شبکه را فراهم می‌کنند.",
+          "دیوار آتش بر اساس سیاست‌های تعریف‌شده بخشی از ترافیک را مجاز یا مسدود می‌کند.",
+          "امنیت شبکه به به‌روزرسانی، تنظیم مناسب و پایش مستمر نیاز دارد.",
+          "رمز عبور قوی و احراز هویت چندمرحله‌ای می‌توانند از حساب‌ها محافظت کنند.",
+          "اطلاعات حساس نباید از طریق شبکه‌های ناشناس بدون حفاظت مناسب ارسال شوند.",
+          "گواهی دیجیتال در برخی ارتباط‌های امن برای احراز هویت سرور به کار می‌رود.",
+          "شبکه همتا‌به‌همتا می‌تواند منابع را میان چند دستگاه توزیع کند.",
+          "شبکه تحویل محتوا نسخه‌های منابع را در نقاط نزدیک‌تر به کاربران نگهداری می‌کند.",
+          "قابلیت اطمینان شبکه به افزونگی، نگهداری و مدیریت خطا وابسته است.",
+          "مقیاس‌پذیری یعنی شبکه با رشد تعداد کاربر و حجم داده قابل توسعه بماند.",
+          "طراحی شبکه باید هزینه، عملکرد، امنیت، دسترس‌پذیری و حریم خصوصی را هم‌زمان در نظر بگیرد.",
+          "درک لایه‌ها و پروتکل‌ها به تشخیص مفهومی مشکلات اتصال کمک می‌کند.",
+          "نشانی سخت‌افزاری و نشانی IP در لایه‌ها و وظایف متفاوت شبکه استفاده می‌شوند."
+        ],
+        "en": [
+          "A computer network is a set of connected devices that exchange data and share resources.",
+          "Network devices can include computers, phones, servers, sensors, and intermediary equipment.",
+          "A network link may be wired, wireless, or a combination of both.",
+          "A local area network commonly connects devices in a home, school, or organization.",
+          "A wide area network connects networks across larger geographic distances.",
+          "The Internet is a network of networks that uses shared standards and protocols.",
+          "A protocol is a common set of rules for the format, order, and meaning of messages.",
+          "Data communication in many networks is divided into smaller packets.",
+          "Each packet carries control information needed for routing and data reconstruction.",
+          "A router forwards packets between different networks.",
+          "A switch forwards frames among devices connected within a local network.",
+          "An IP address is used to identify a network interface logically.",
+          "IPv4 and IPv6 are the two major versions of the Internet Protocol.",
+          "A domain name lets people use readable names instead of numerical addresses.",
+          "The DNS system translates domain names into address information and related records.",
+          "A layered model divides complex network tasks into related functions.",
+          "The TCP/IP model organizes protocols into application, transport, Internet, and network-access layers.",
+          "TCP provides reliable and ordered data delivery for many applications.",
+          "UDP has lower overhead and does not guarantee delivery or ordering in the same way.",
+          "HTTP is used to transfer web resources between clients and servers.",
+          "HTTPS protects HTTP communication using transport-layer security.",
+          "Encryption can support data confidentiality and integrity during communication.",
+          "Bandwidth is the capacity for data transfer over a period of time.",
+          "Latency describes the time required for data or a response to travel between endpoints.",
+          "Network congestion occurs when demand exceeds the capacity of a path.",
+          "Packet loss can reduce the quality of live communication or data transfer.",
+          "Wireless networking uses radio waves and is sensitive to environment and interference.",
+          "Access points allow wireless devices to connect to other parts of a network.",
+          "A firewall permits or blocks some traffic according to defined policies.",
+          "Network security requires updates, appropriate configuration, and ongoing monitoring.",
+          "Strong passwords and multifactor authentication can help protect accounts.",
+          "Sensitive information should not be sent over unfamiliar networks without appropriate protection.",
+          "Digital certificates are used in some secure connections to authenticate servers.",
+          "Peer-to-peer networks can distribute resources among multiple devices.",
+          "Content delivery networks store copies of resources closer to users.",
+          "Network reliability depends on redundancy, maintenance, and fault management.",
+          "Scalability means a network can expand as the number of users and volume of data grow.",
+          "Network design must consider cost, performance, security, availability, and privacy together.",
+          "Understanding layers and protocols helps explain connection problems conceptually.",
+          "Hardware addresses and IP addresses serve different purposes at different network layers."
+        ]
+      },
+      "example": {
+        "fa": "هنگام بازکردن یک وب‌سایت، مرورگر از DNS برای یافتن نشانی سرویس استفاده می‌کند و سپس با پروتکل‌های وب به سرور درخواست می‌فرستد؛ HTTPS ارتباط را رمزگذاری می‌کند.",
+        "en": "When opening a website, a browser uses DNS to locate the service and then sends a request to the server using web protocols; HTTPS encrypts the connection."
+      },
+      "learningObjectives": {
+        "fa": [
+          "شبکه محلی و گسترده را مقایسه کن.",
+          "نقش مسیریاب، سوئیچ و DNS را توضیح بده.",
+          "تفاوت TCP و UDP را بیان کن.",
+          "پهنای باند و تأخیر را از هم متمایز کن.",
+          "سه اصل پایه برای محافظت از حساب و ارتباط شبکه‌ای نام ببر."
+        ],
+        "en": [
+          "Compare local and wide area networks.",
+          "Explain the roles of a router, switch, and DNS.",
+          "Describe the difference between TCP and UDP.",
+          "Distinguish bandwidth from latency.",
+          "Name three basic principles for protecting accounts and network communication."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا اینترنت را شبکه‌ای از شبکه‌ها می‌نامند؟",
+          "بسته داده چه اطلاعاتی علاوه بر محتوای اصلی حمل می‌کند؟",
+          "HTTPS چه چیزی را نسبت به HTTP اضافه می‌کند؟",
+          "چرا شبکه بی‌سیم می‌تواند تحت تأثیر تداخل قرار گیرد؟"
+        ],
+        "en": [
+          "Why is the Internet called a network of networks?",
+          "What information does a data packet carry besides its payload?",
+          "What does HTTPS add compared with HTTP?",
+          "Why can wireless networks be affected by interference?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی شبکه‌های کامپیوتری",
+          "en": "Concept Map: Computer Networks"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی دوزبانه درباره شبکه‌های کامپیوتری.",
+          "en": "A conceptual diagram introducing Computer Networks."
+        },
+        "caption": {
+          "fa": "این نمودار فقط رابطه‌های اصلی شبکه‌های کامپیوتری را خلاصه می‌کند و جایگزین توضیح کامل مقاله نیست.",
+          "en": "This diagram summarizes selected relationships in Computer Networks; it is not a substitute for the full article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNvbmNlcHQgTWFwOiBDb21wdXRlciBOZXR3b3JrczwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE4IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+VGhpcyBkaWFncmFtIHN1bW1hcml6ZXMgc2VsZWN0ZWQgcmVsYXRpb25zaGlwcyBpbiBDb21wdXRlciBOZXR3b3JrczsgaXQgaXMgbm90IGEgc3Vic3RpdHV0ZSBmb3IgdGhlIGZ1bGwgYXJ0aWNsZS48L3RleHQ+PHJlY3QgeD0iMjguMCIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTguMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI1OC4wIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjE8L3RleHQ+PHRleHQgeD0iMTE1LjIiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+RGV2aWNlPC90ZXh0PjxwYXRoIGQ9Ik0yMDQuNCAyMDkgSDIxNi40IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjIwLjQiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjI1MC40IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjI1MC40IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzA3LjYiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+UGFja2V0PC90ZXh0PjxwYXRoIGQ9Ik0zOTYuOCAyMDkgSDQwOC44IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNDEyLjgiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjQ0Mi44IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjQ0Mi44IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjM8L3RleHQ+PHRleHQgeD0iNTAwLjAiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+UHJvdG9jb2w8L3RleHQ+PHBhdGggZD0iTTU4OS4yIDIwOSBINjAxLjIgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI2MDUuMiIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNjM1LjIiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNjM1LjIiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI2OTIuNCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5Sb3V0aW5nPC90ZXh0PjxwYXRoIGQ9Ik03ODEuNiAyMDkgSDc5My42IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzk3LjYiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjgyNy42IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjgyNy42IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjU8L3RleHQ+PHRleHQgeD0iODg0LjgiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+RW5jcnlwdGlvbjwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMzQwIiBmb250LXNpemU9IjE2IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+U3R1ZHlNYXRlIOKAoiBDb25jZXB0dWFsIGxlYXJuaW5nIGRpYWdyYW08L3RleHQ+PC9zdmc+",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "cs2023-curriculum",
+        "internet-society-internet",
+        "nist-csf-2"
+      ]
+    },
+    {
+      "id": "ai-fundamentals",
+      "title": {
+        "fa": "مبانی هوش مصنوعی",
+        "en": "Artificial Intelligence Fundamentals"
+      },
+      "description": {
+        "fa": "مفاهیم اصلی هوش مصنوعی، بازنمایی دانش، جست‌وجو، یادگیری، ارزیابی و محدودیت‌های سامانه‌های هوشمند را معرفی می‌کند.",
+        "en": "Introduces core ideas in artificial intelligence, knowledge representation, search, learning, evaluation, and limitations of intelligent systems."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "هوش مصنوعی حوزه‌ای از علوم رایانه است که سامانه‌های انجام‌دهندۀ وظایف نیازمند توانایی‌های هوشمند را مطالعه می‌کند.",
+          "تعریف هوش مصنوعی در دوره‌های مختلف و میان پژوهشگران می‌تواند دامنه‌های متفاوتی داشته باشد.",
+          "برخی سامانه‌ها بر قواعد صریح و بازنمایی نمادین دانش تکیه می‌کنند.",
+          "سامانه‌های نمادین می‌توانند واقعیت‌ها، رابطه‌ها و قواعد را به شکل ساخت‌یافته نمایش دهند.",
+          "استنتاج ماشینی با استفاده از قواعد و داده‌های موجود نتیجه‌های تازه تولید می‌کند.",
+          "جست‌وجو روشی برای بررسی حالت‌ها و یافتن مسیر رسیدن به هدف است.",
+          "تابع ارزیابی می‌تواند گزینه‌های جست‌وجو را با توجه به هدف رتبه‌بندی کند.",
+          "عامل هوشمند محیط را دریافت می‌کند و بر اساس هدف یا سیاست خود عمل می‌کند.",
+          "عامل ممکن است از حسگر برای دریافت اطلاعات و از عملگر برای اثرگذاری بر محیط استفاده کند.",
+          "محیط‌های مسئله از نظر کامل یا ناقص‌بودن اطلاعات تفاوت دارند.",
+          "تصمیم‌گیری در محیط نامطمئن به مدل‌سازی احتمال و پیامد نیاز دارد.",
+          "یادگیری ماشین زیرحوزه‌ای است که در آن سامانه از داده برای بهبود عملکرد استفاده می‌کند.",
+          "سامانه‌های مبتنی بر دانش و سامانه‌های یادگیرنده می‌توانند با هم ترکیب شوند.",
+          "پردازش زبان طبیعی به تحلیل یا تولید زبان انسانی توسط رایانه مربوط است.",
+          "بینایی رایانه‌ای اطلاعات تصویری را برای تشخیص، اندازه‌گیری یا تفسیر پردازش می‌کند.",
+          "رباتیک ادراک، برنامه‌ریزی و کنترل حرکت را در سامانه فیزیکی ترکیب می‌کند.",
+          "سامانه توصیه‌گر می‌تواند گزینه‌ها را با توجه به الگوها و ترجیح‌های کاربر پیشنهاد دهد.",
+          "هوش مصنوعی مولد بر اساس الگوهای آموخته‌شده، محتوای تازه تولید می‌کند.",
+          "خروجی روان یا قانع‌کننده الزاماً درست یا مبتنی بر واقعیت نیست.",
+          "سامانه هوش مصنوعی ممکن است داده یا زمینه ناقص را به شکلی نادرست تکمیل کند.",
+          "داده آموزش بر نوع الگوهایی که سامانه می‌آموزد اثر مستقیم دارد.",
+          "سوگیری داده می‌تواند به عملکرد نابرابر برای گروه‌ها یا موقعیت‌های متفاوت بینجامد.",
+          "ارزیابی باید با معیار متناسب با کاربرد و پیامد خطا انجام شود.",
+          "دقت کلی به‌تنهایی برای سنجش سامانه‌های پرخطر کافی نیست.",
+          "شفافیت یعنی بتوان درباره هدف، داده، محدودیت و رفتار سامانه اطلاعات قابل فهم ارائه کرد.",
+          "توضیح‌پذیری به فهم دلیل یا عوامل مؤثر بر یک خروجی کمک می‌کند.",
+          "حریم خصوصی در گردآوری، ذخیره و پردازش داده‌های شخصی اهمیت دارد.",
+          "امنیت سامانه شامل حفاظت از داده و جلوگیری از دستکاری یا استفاده نامناسب است.",
+          "نظارت انسانی در کاربردهای مهم می‌تواند مسئولیت و امکان بازبینی را حفظ کند.",
+          "مسئولیت‌پذیری مشخص می‌کند چه فرد یا سازمانی پاسخگوی طراحی و استفاده از سامانه است.",
+          "مدل ممکن است خارج از داده‌ها و شرایط آموزش با کاهش عملکرد روبه‌رو شود.",
+          "تغییر محیط یا الگوی داده می‌تواند نیاز به پایش و ارزیابی مجدد ایجاد کند.",
+          "هوش مصنوعی جایگزین خودکار قضاوت انسانی یا تخصص حرفه‌ای نیست.",
+          "کاربرد آموزشی باید منبع، صحت و محدودیت پاسخ را بررسی کند.",
+          "استفاده مسئولانه شامل احترام به حریم خصوصی، حق مؤلف و مقررات است.",
+          "سامانه‌های هوشمند می‌توانند در علم، سلامت، حمل‌ونقل و آموزش کاربرد داشته باشند.",
+          "هر کاربرد باید منافع، هزینه‌ها، خطرها و افراد متأثر را بررسی کند.",
+          "فهم مبانی هوش مصنوعی به ارزیابی انتقادی فناوری کمک می‌کند.",
+          "مدل زبانی ممکن است جمله‌ای دستوری بسازد که از نظر واقعی نادرست باشد؛ راستی‌آزمایی مستقل ضروری است.",
+          "کاربر باید هنگام استفاده آموزشی، پاسخ تولیدشده را با منبع معتبر و هدف تکلیف مقایسه کند."
+        ],
+        "en": [
+          "Artificial intelligence is a field of computer science that studies systems performing tasks associated with intelligent abilities.",
+          "Definitions of artificial intelligence vary across periods and research communities.",
+          "Some systems rely on explicit rules and symbolic representations of knowledge.",
+          "Symbolic systems can represent facts, relationships, and rules in structured forms.",
+          "Machine inference uses available rules and data to derive new conclusions.",
+          "Search is a method for exploring states and finding a path toward a goal.",
+          "An evaluation function can rank search options according to a goal.",
+          "An intelligent agent perceives an environment and acts according to a goal or policy.",
+          "An agent may use sensors to gather information and actuators to affect its environment.",
+          "Problem environments differ in how complete or incomplete their information is.",
+          "Decision-making in uncertain environments requires models of probability and outcomes.",
+          "Machine learning is a subfield in which systems use data to improve performance.",
+          "Knowledge-based and learning-based systems can be combined.",
+          "Natural language processing concerns the analysis or generation of human language by computers.",
+          "Computer vision processes visual information for recognition, measurement, or interpretation.",
+          "Robotics combines perception, planning, and movement control in physical systems.",
+          "A recommender system may suggest options based on patterns and user preferences.",
+          "Generative AI produces new content based on patterns learned from data.",
+          "A fluent or persuasive output is not necessarily correct or factual.",
+          "An AI system may incorrectly fill gaps in incomplete data or context.",
+          "Training data directly influence the patterns a system learns.",
+          "Data bias can lead to unequal performance across groups or situations.",
+          "Evaluation should use measures suited to the application and the consequences of errors.",
+          "Overall accuracy alone is insufficient for evaluating high-impact systems.",
+          "Transparency means providing understandable information about a system's purpose, data, limits, and behavior.",
+          "Explainability helps people understand reasons or factors that influence an output.",
+          "Privacy matters when personal data are collected, stored, and processed.",
+          "System security includes protecting data and preventing manipulation or misuse.",
+          "Human oversight in important applications can preserve accountability and review.",
+          "Accountability identifies which people or organizations answer for design and use.",
+          "A model may perform worse outside the data and conditions used for training.",
+          "Changes in the environment or data patterns can require monitoring and reevaluation.",
+          "Artificial intelligence is not an automatic substitute for human judgment or professional expertise.",
+          "Educational use should include checking sources, accuracy, and response limitations.",
+          "Responsible use includes respecting privacy, copyright, and applicable rules.",
+          "Intelligent systems can be used in science, health, transportation, and education.",
+          "Each application should examine benefits, costs, risks, and affected people.",
+          "Understanding AI foundations supports critical evaluation of technology.",
+          "A language model can produce a grammatically polished statement that is factually wrong; independent verification is essential.",
+          "For educational use, users should compare generated answers with reliable sources and the task objective."
+        ]
+      },
+      "example": {
+        "fa": "یک سامانه توصیه‌گر فیلم می‌تواند از امتیازها و الگوهای انتخاب قبلی استفاده کند؛ اما پیشنهادهای آن ممکن است تنوع سلیقه را محدود کند یا سوگیری داده را بازتاب دهد.",
+        "en": "A film recommender may use ratings and prior choice patterns, but its suggestions can narrow variety or reflect biases in the data."
+      },
+      "learningObjectives": {
+        "fa": [
+          "هوش مصنوعی را به‌عنوان یک حوزه تعریف کن.",
+          "تفاوت سامانه نمادین و یادگیری‌محور را توضیح بده.",
+          "نقش داده در عملکرد سامانه‌های هوشمند را شرح بده.",
+          "شفافیت، توضیح‌پذیری و پاسخ‌گویی را از هم متمایز کن.",
+          "سه محدودیت مهم خروجی هوش مصنوعی مولد را نام ببر."
+        ],
+        "en": [
+          "Define artificial intelligence as a field.",
+          "Explain the difference between symbolic and learning-based systems.",
+          "Describe the role of data in intelligent-system performance.",
+          "Distinguish transparency, explainability, and accountability.",
+          "Name three important limitations of generative AI outputs."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا خروجی روان هوش مصنوعی لزوماً درست نیست؟",
+          "سوگیری داده چگونه بر خروجی اثر می‌گذارد؟",
+          "چرا ارزیابی باید متناسب با کاربرد باشد؟",
+          "نظارت انسانی در کاربردهای مهم چه نقشی دارد؟"
+        ],
+        "en": [
+          "Why is a fluent AI output not necessarily correct?",
+          "How can data bias influence system outputs?",
+          "Why should evaluation be tailored to the application?",
+          "What role does human oversight play in important applications?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی مبانی هوش مصنوعی",
+          "en": "Concept Map: Artificial Intelligence Fundamentals"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی دوزبانه درباره مبانی هوش مصنوعی.",
+          "en": "A conceptual diagram introducing Artificial Intelligence Fundamentals."
+        },
+        "caption": {
+          "fa": "این نمودار فقط رابطه‌های اصلی مبانی هوش مصنوعی را خلاصه می‌کند و جایگزین توضیح کامل مقاله نیست.",
+          "en": "This diagram summarizes selected relationships in Artificial Intelligence Fundamentals; it is not a substitute for the full article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNvbmNlcHQgTWFwOiBBcnRpZmljaWFsIEludGVsbGlnZW5jZSBGdW5kYW1lbnRhbHM8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjExMiIgZm9udC1zaXplPSIxOCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlRoaXMgZGlhZ3JhbSBzdW1tYXJpemVzIHNlbGVjdGVkIHJlbGF0aW9uc2hpcHMgaW4gQXJ0aWZpY2lhbCBJbnRlbGxpZ2VuY2UgRnVuZGFtZW50YWxzOyBpdCBpcyBub3QgYSBzdWJzdGl0dXRlIGZvciB0aGUgZnVsbCBhcnRpY2xlLjwvdGV4dD48cmVjdCB4PSIyOC4wIiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI1OC4wIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjU4LjAiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MTwvdGV4dD48dGV4dCB4PSIxMTUuMiIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5BZ2VudDwvdGV4dD48cGF0aCBkPSJNMjA0LjQgMjA5IEgyMTYuNCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjIyMC40IiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIyNTAuNCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSIyNTAuNCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4yPC90ZXh0Pjx0ZXh0IHg9IjMwNy42IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkRhdGE8L3RleHQ+PHBhdGggZD0iTTM5Ni44IDIwOSBINDA4LjggbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI0MTIuOCIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNDQyLjgiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNDQyLjgiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI1MDAuMCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5TZWFyY2g8L3RleHQ+PHBhdGggZD0iTTU4OS4yIDIwOSBINjAxLjIgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI2MDUuMiIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNjM1LjIiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNjM1LjIiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI2OTIuNCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5MZWFybmluZzwvdGV4dD48cGF0aCBkPSJNNzgxLjYgMjA5IEg3OTMuNiBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc5Ny42IiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI4MjcuNiIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI4MjcuNiIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij41PC90ZXh0Pjx0ZXh0IHg9Ijg4NC44IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkFjY291bnRhYmlsaXR5PC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIzNDAiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5TdHVkeU1hdGUg4oCiIENvbmNlcHR1YWwgbGVhcm5pbmcgZGlhZ3JhbTwvdGV4dD48L3N2Zz4=",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "cs2023-curriculum",
+        "nist-ai-rmf"
+      ]
+    },
+    {
+      "id": "machine-learning",
+      "title": {
+        "fa": "یادگیری ماشین",
+        "en": "Machine Learning"
+      },
+      "description": {
+        "fa": "روش‌های یادگیری الگو از داده، انواع آموزش، ارزیابی مدل، بیش‌برازش، سوگیری و محدودیت تعمیم را توضیح می‌دهد.",
+        "en": "Explains learning patterns from data, learning paradigms, model evaluation, overfitting, bias, and limits of generalization."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "یادگیری ماشین به روش‌هایی می‌پردازد که در آن‌ها مدل از داده الگو می‌آموزد.",
+          "مدل نمایش ریاضی یا محاسباتی رابطه‌های آموخته‌شده از داده است.",
+          "ویژگی متغیری است که برای توصیف نمونه و پیش‌بینی به کار می‌رود.",
+          "برچسب پاسخ یا دسته‌ای است که در برخی روش‌های نظارت‌شده برای نمونه‌ها معلوم است.",
+          "یادگیری نظارت‌شده از نمونه‌های دارای ورودی و برچسب استفاده می‌کند.",
+          "مسئله طبقه‌بندی خروجی را در دسته‌های گسسته قرار می‌دهد.",
+          "مسئله رگرسیون مقدار عددی پیوسته را پیش‌بینی می‌کند.",
+          "یادگیری بدون نظارت به دنبال ساختار یا الگو در داده‌های بدون برچسب هدف است.",
+          "خوشه‌بندی نمونه‌های مشابه را در گروه‌هایی سازمان می‌دهد.",
+          "کاهش بُعد نمایش داده را با تعداد ویژگی کمتر خلاصه می‌کند.",
+          "یادگیری تقویتی از تعامل عامل با محیط و بازخورد پاداش استفاده می‌کند.",
+          "سیاست راهبردی است که عامل برای انتخاب عمل به کار می‌گیرد.",
+          "پاداش باید با هدف واقعی مسئله هم‌راستا تعریف شود.",
+          "داده آموزش برای تنظیم پارامترهای مدل استفاده می‌شود.",
+          "داده اعتبارسنجی به انتخاب مدل و تنظیم ابرپارامترها کمک می‌کند.",
+          "داده آزمون برای برآورد عملکرد روی داده‌های استفاده‌نشده نگه داشته می‌شود.",
+          "تقسیم داده باید از نشت اطلاعات میان مجموعه‌ها جلوگیری کند.",
+          "نشت داده زمانی رخ می‌دهد که اطلاعات نامجاز از آزمون وارد آموزش یا انتخاب مدل شود.",
+          "بیش‌برازش یعنی مدل جزئیات و نویز داده آموزش را بیش از حد یاد بگیرد.",
+          "مدل بیش‌برازش‌شده ممکن است روی داده آموزش خوب و روی داده جدید ضعیف عمل کند.",
+          "کم‌برازش زمانی رخ می‌دهد که مدل حتی الگوهای اصلی داده را به‌خوبی نمی‌آموزد.",
+          "منظم‌سازی و ساده‌ترکردن مدل می‌تواند در برخی شرایط بیش‌برازش را کاهش دهد.",
+          "اعتبارسنجی متقاطع عملکرد مدل را روی چند تقسیم داده بررسی می‌کند.",
+          "معیار دقت سهم پیش‌بینی‌های درست در طبقه‌بندی است.",
+          "بازخوانی نشان می‌دهد چه سهمی از موارد مثبت واقعی شناسایی شده‌اند.",
+          "امتیاز F1 میان دقت مثبت و بازخوانی تعادل ایجاد می‌کند.",
+          "ماتریس درهم‌ریختگی نوع خطاها و پاسخ‌های درست را نشان می‌دهد.",
+          "در مسئله‌های نامتوازن، دقت کلی می‌تواند گمراه‌کننده باشد.",
+          "معیار باید با هزینه خطا برای کاربرد موردنظر هماهنگ شود.",
+          "داده‌های تاریخی ممکن است سوگیری‌های اجتماعی یا سازمانی را بازتاب دهند.",
+          "عملکرد مدل باید برای گروه‌ها و شرایط مختلف بررسی شود.",
+          "توضیح‌پذیری می‌تواند به بررسی ویژگی‌های مؤثر بر پیش‌بینی کمک کند.",
+          "مدل‌های پیچیده همیشه بهبود معناداری نسبت به روش ساده‌تر ندارند.",
+          "تعمیم یعنی عملکرد مناسب مدل روی نمونه‌هایی که در آموزش دیده نشده‌اند.",
+          "تغییر توزیع داده می‌تواند عملکرد مدل را در گذر زمان کاهش دهد.",
+          "پایش پس از استقرار برای تشخیص تغییر داده و خطاهای تازه اهمیت دارد.",
+          "مستندسازی منشأ داده، محدودیت‌ها و معیارها تکرارپذیری را افزایش می‌دهد.",
+          "یادگیری ماشین ابزار قدرتمندی است، اما کیفیت آن به داده و طراحی ارزیابی وابسته است.",
+          "انتخاب ویژگی‌ها باید پیش از ارزیابی نهایی تعریف شود تا اطلاعات آزمون ناخواسته وارد فرایند نشود.",
+          "مدل مستقرشده باید در طول زمان از نظر کیفیت داده، عملکرد و پیامدهای ناخواسته پایش شود."
+        ],
+        "en": [
+          "Machine learning studies methods by which models learn patterns from data.",
+          "A model is a mathematical or computational representation of relationships learned from data.",
+          "A feature is a variable used to describe an example and support prediction.",
+          "A label is a known answer or category for examples in some supervised methods.",
+          "Supervised learning uses examples with inputs and associated labels.",
+          "A classification task assigns outputs to discrete categories.",
+          "A regression task predicts a continuous numerical value.",
+          "Unsupervised learning seeks structure or patterns in data without target labels.",
+          "Clustering organizes similar examples into groups.",
+          "Dimensionality reduction summarizes data using fewer features.",
+          "Reinforcement learning uses an agent's interaction with an environment and reward feedback.",
+          "A policy is the strategy an agent uses to select actions.",
+          "A reward should align with the real objective of the problem.",
+          "Training data are used to adjust a model's parameters.",
+          "Validation data help select models and tune hyperparameters.",
+          "Test data are held out to estimate performance on unused examples.",
+          "Data splitting should prevent information leakage between sets.",
+          "Data leakage occurs when information that should be unavailable enters training or model selection.",
+          "Overfitting occurs when a model learns training details and noise too closely.",
+          "An overfitted model may perform well on training data and poorly on new data.",
+          "Underfitting occurs when a model fails to learn even the main patterns.",
+          "Regularization and simpler models can reduce overfitting in some settings.",
+          "Cross-validation evaluates a model across multiple data splits.",
+          "Accuracy is the share of correct predictions in classification.",
+          "Recall measures the share of actual positive cases that are identified.",
+          "The F1 score balances precision and recall.",
+          "A confusion matrix displays types of correct and incorrect classifications.",
+          "With imbalanced data, overall accuracy can be misleading.",
+          "A metric should match the cost of errors in the intended application.",
+          "Historical data may reflect social or organizational biases.",
+          "Model performance should be examined across different groups and conditions.",
+          "Explainability can help investigate which features influence a prediction.",
+          "Complex models do not always provide meaningful improvement over simpler methods.",
+          "Generalization is the ability to perform well on examples not seen during training.",
+          "A change in data distribution can reduce model performance over time.",
+          "Post-deployment monitoring helps detect data changes and emerging errors.",
+          "Documenting data sources, limitations, and metrics improves reproducibility.",
+          "Machine learning is a powerful tool, but quality depends on data and evaluation design.",
+          "Feature selection should be defined without allowing test information to leak into the process.",
+          "A deployed model should be monitored over time for data quality, performance, and unintended consequences."
+        ]
+      },
+      "example": {
+        "fa": "در طبقه‌بندی پیام‌های ایمیل، مجموعه‌ای جداگانه از داده‌ها برای آزمون نگه داشته می‌شود تا عملکرد مدل روی پیام‌هایی که هنگام آموزش ندیده است برآورد شود.",
+        "en": "In email classification, a separate test set is held out to estimate how the model performs on messages it did not see during training."
+      },
+      "learningObjectives": {
+        "fa": [
+          "یادگیری نظارت‌شده، بدون نظارت و تقویتی را مقایسه کن.",
+          "تفاوت طبقه‌بندی و رگرسیون چیست؟",
+          "بیش‌برازش و کم‌برازش را توضیح بده.",
+          "نشت داده چه خطری برای ارزیابی مدل دارد؟",
+          "چه زمانی دقت کلی معیار مناسبی نیست؟"
+        ],
+        "en": [
+          "Compare supervised, unsupervised, and reinforcement learning.",
+          "What is the difference between classification and regression?",
+          "Explain overfitting and underfitting.",
+          "Why is data leakage dangerous for model evaluation?",
+          "When can overall accuracy be an unsuitable metric?"
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا مجموعه آزمون باید از آموزش جدا بماند؟",
+          "ماتریس درهم‌ریختگی چه اطلاعاتی ارائه می‌کند؟",
+          "تغییر توزیع داده چگونه بر مدل اثر می‌گذارد؟",
+          "چرا معیار ارزیابی باید با پیامد خطا هماهنگ باشد؟"
+        ],
+        "en": [
+          "Why should the test set remain separate from training?",
+          "What information does a confusion matrix provide?",
+          "How can data-distribution shift affect a model?",
+          "Why should an evaluation metric reflect the consequences of errors?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی یادگیری ماشین",
+          "en": "Concept Map: Machine Learning"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی دوزبانه درباره یادگیری ماشین.",
+          "en": "A conceptual diagram introducing Machine Learning."
+        },
+        "caption": {
+          "fa": "این نمودار فقط رابطه‌های اصلی یادگیری ماشین را خلاصه می‌کند و جایگزین توضیح کامل مقاله نیست.",
+          "en": "This diagram summarizes selected relationships in Machine Learning; it is not a substitute for the full article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNvbmNlcHQgTWFwOiBNYWNoaW5lIExlYXJuaW5nPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIxMTIiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5UaGlzIGRpYWdyYW0gc3VtbWFyaXplcyBzZWxlY3RlZCByZWxhdGlvbnNoaXBzIGluIE1hY2hpbmUgTGVhcm5pbmc7IGl0IGlzIG5vdCBhIHN1YnN0aXR1dGUgZm9yIHRoZSBmdWxsIGFydGljbGUuPC90ZXh0PjxyZWN0IHg9IjI4LjAiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjU4LjAiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNTguMCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4xPC90ZXh0Pjx0ZXh0IHg9IjExNS4yIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkZlYXR1cmU8L3RleHQ+PHBhdGggZD0iTTIwNC40IDIwOSBIMjE2LjQgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSIyMjAuNCIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iMjUwLjQiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iMjUwLjQiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MjwvdGV4dD48dGV4dCB4PSIzMDcuNiIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5MYWJlbDwvdGV4dD48cGF0aCBkPSJNMzk2LjggMjA5IEg0MDguOCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjQxMi44IiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI0NDIuOCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI0NDIuOCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4zPC90ZXh0Pjx0ZXh0IHg9IjUwMC4wIiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPlRyYWluaW5nPC90ZXh0PjxwYXRoIGQ9Ik01ODkuMiAyMDkgSDYwMS4yIG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNjA1LjIiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjYzNS4yIiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjYzNS4yIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjQ8L3RleHQ+PHRleHQgeD0iNjkyLjQiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+VmFsaWRhdGlvbjwvdGV4dD48cGF0aCBkPSJNNzgxLjYgMjA5IEg3OTMuNiBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9Ijc5Ny42IiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSI4MjcuNiIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI4MjcuNiIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij41PC90ZXh0Pjx0ZXh0IHg9Ijg4NC44IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkdlbmVyYWxpemF0aW9uPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIzNDAiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5TdHVkeU1hdGUg4oCiIENvbmNlcHR1YWwgbGVhcm5pbmcgZGlhZ3JhbTwvdGV4dD48L3N2Zz4=",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "cs2023-curriculum",
+        "nist-ai-rmf"
+      ]
+    },
+    {
+      "id": "cybersecurity-basics",
+      "title": {
+        "fa": "مبانی امنیت سایبری",
+        "en": "Cybersecurity Basics"
+      },
+      "description": {
+        "fa": "اصول دفاعی حفاظت از دستگاه، حساب، داده و حریم خصوصی را با تمرکز بر پیشگیری، تشخیص و بازیابی معرفی می‌کند.",
+        "en": "Introduces defensive principles for protecting devices, accounts, data, and privacy, emphasizing prevention, detection, and recovery."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "امنیت سایبری مجموعه اقدام‌هایی برای حفاظت از سامانه‌ها، شبکه‌ها و داده‌هاست.",
+          "هدف امنیت فقط جلوگیری از حمله نیست؛ حفظ محرمانگی، تمامیت و دسترس‌پذیری نیز مهم است.",
+          "محرمانگی یعنی اطلاعات فقط در اختیار افراد یا سامانه‌های مجاز قرار گیرد.",
+          "تمامیت یعنی داده بدون تغییر یا دستکاری غیرمجاز باقی بماند.",
+          "دسترس‌پذیری یعنی منابع در زمان نیاز برای کاربران مجاز قابل استفاده باشند.",
+          "ارزیابی خطر با شناسایی دارایی‌ها، تهدیدها، آسیب‌پذیری‌ها و پیامدها آغاز می‌شود.",
+          "دارایی می‌تواند حساب، دستگاه، فایل، داده شخصی یا خدمت آنلاین باشد.",
+          "تهدید عاملی است که ممکن است به دارایی آسیب برساند.",
+          "آسیب‌پذیری ضعف قابل سوءاستفاده در طراحی، پیکربندی یا رفتار کاربر است.",
+          "کاهش خطر بر پیشگیری، تشخیص و آمادگی برای بازیابی تکیه دارد.",
+          "احراز هویت بررسی می‌کند کاربر یا دستگاه همان هویت ادعاشده است یا نه.",
+          "مجوزدهی مشخص می‌کند هویت تأییدشده به چه منابعی دسترسی دارد.",
+          "رمز عبور طولانی و یکتا برای هر حساب خطر استفاده مجدد از رمز را کاهش می‌دهد.",
+          "مدیر رمز عبور می‌تواند به ساخت و نگهداری رمزهای یکتا کمک کند.",
+          "احراز هویت چندمرحله‌ای لایه دیگری افزون بر رمز عبور فراهم می‌کند.",
+          "کدهای یک‌بارمصرف و کلیدهای امنیتی نمونه‌هایی از عوامل تکمیلی‌اند.",
+          "پیام فریبنده ممکن است کاربر را به کلیک، افشای اطلاعات یا نصب محتوای ناخواسته ترغیب کند.",
+          "فیشینگ تلاش فریبکارانه برای به‌دست‌آوردن اطلاعات یا واداشتن فرد به اقدام ناامن است.",
+          "نشانی فرستنده، درخواست غیرمعمول و پیوند نامتعارف باید با دقت بررسی شوند.",
+          "درخواست فوری برای ارسال رمز یا کد ورود نشانه‌ای هشداردهنده است.",
+          "پیوند مشکوک را نباید برای بررسی باز کرد؛ بهتر است از مسیر رسمی وارد حساب شد.",
+          "به‌روزرسانی نرم‌افزار می‌تواند اصلاحیه‌های امنیتی و رفع خطاها را فراهم کند.",
+          "نصب برنامه از منابع معتبر خطر دریافت نرم‌افزار دستکاری‌شده را کاهش می‌دهد.",
+          "مجوزهای برنامه باید با نیاز واقعی آن متناسب باشند.",
+          "قفل صفحه و رمزگذاری دستگاه به حفاظت از داده ذخیره‌شده کمک می‌کنند.",
+          "پشتیبان‌گیری منظم امکان بازیابی اطلاعات پس از خرابی یا حذف ناخواسته را فراهم می‌کند.",
+          "نسخه پشتیبان باید جدا از دستگاه اصلی و در محل امن نگهداری شود.",
+          "بازیابی نسخه پشتیبان باید گاه‌به‌گاه آزمایش شود.",
+          "شبکه عمومی ممکن است نظارت یا تنظیمات امنیتی قابل اتکایی نداشته باشد.",
+          "برای کار حساس، استفاده از ارتباط رمزگذاری‌شده و شبکه مورد اعتماد مهم است.",
+          "اطلاعات شخصی فقط به اندازه نیاز و با رضایت مناسب باید به اشتراک گذاشته شود.",
+          "تنظیمات حریم خصوصی در برنامه‌ها و شبکه‌های اجتماعی باید مرور شوند.",
+          "در صورت رخداد امنیتی، تغییر رمز از دستگاه امن و اطلاع به مسئول مناسب می‌تواند لازم باشد.",
+          "گزارش سریع پیام مشکوک به مدرسه، خانواده یا پشتیبانی رسمی می‌تواند به حفاظت دیگران کمک کند.",
+          "پاسخ به رخداد شامل شناسایی، مهار، بازیابی و یادگیری از حادثه است.",
+          "سازمان‌ها باید نقش‌ها، سیاست‌ها و روش گزارش‌دهی روشن داشته باشند.",
+          "چارچوب NIST امنیت را به مدیریت پیوسته خطر و حاکمیت سازمانی پیوند می‌دهد.",
+          "امنیت صددرصدی تضمین‌پذیر نیست و به مراقبت و بازبینی مداوم نیاز دارد.",
+          "سواد امنیتی ترکیبی از فناوری، رفتار مسئولانه و تشخیص اطلاعات معتبر است.",
+          "بهتر است به‌جای پاسخ‌دادن به درخواست ورود از طریق پیام، کاربر نشانی رسمی خدمت را مستقلاً وارد کند."
+        ],
+        "en": [
+          "Cybersecurity is the set of practices used to protect systems, networks, and data.",
+          "Security is not only about preventing attacks; confidentiality, integrity, and availability also matter.",
+          "Confidentiality means that information is available only to authorized people or systems.",
+          "Integrity means that data remain free from unauthorized changes or manipulation.",
+          "Availability means that resources can be used by authorized users when needed.",
+          "Risk assessment begins by identifying assets, threats, vulnerabilities, and potential impacts.",
+          "An asset can be an account, device, file, personal data, or online service.",
+          "A threat is something that may cause harm to an asset.",
+          "A vulnerability is a weakness in design, configuration, or user behavior that could be exploited.",
+          "Risk reduction relies on prevention, detection, and readiness for recovery.",
+          "Authentication checks whether a user or device is who or what it claims to be.",
+          "Authorization determines which resources an authenticated identity may access.",
+          "A long, unique password for each account reduces the risk of password reuse.",
+          "A password manager can help create and maintain unique passwords.",
+          "Multifactor authentication adds another layer beyond a password.",
+          "One-time codes and security keys are examples of additional factors.",
+          "A deceptive message may encourage a user to click, disclose information, or install unwanted content.",
+          "Phishing is a deceptive attempt to obtain information or make someone take an unsafe action.",
+          "Sender details, unusual requests, and unexpected links should be checked carefully.",
+          "Urgent requests for passwords or login codes are warning signs.",
+          "Do not open a suspicious link to investigate it; use the official route to access an account.",
+          "Software updates can provide security patches and bug fixes.",
+          "Installing applications from trusted sources reduces the risk of tampered software.",
+          "Application permissions should match the app's actual needs.",
+          "A screen lock and device encryption help protect stored data.",
+          "Regular backups make it possible to recover information after damage or accidental deletion.",
+          "A backup copy should be kept separate from the primary device in a safe location.",
+          "Backup restoration should be tested from time to time.",
+          "A public network may not have trustworthy monitoring or security settings.",
+          "For sensitive work, encrypted communication and a trusted network are important.",
+          "Personal information should be shared only as needed and with appropriate consent.",
+          "Privacy settings in applications and social platforms should be reviewed.",
+          "After a security incident, changing passwords from a safe device and informing the appropriate support team may be necessary.",
+          "Promptly reporting a suspicious message to a school, family member, or official support channel can help protect others.",
+          "Incident response includes identifying, containing, recovering, and learning from an event.",
+          "Organizations need clear roles, policies, and reporting procedures.",
+          "The NIST framework connects cybersecurity with continuous risk management and governance.",
+          "Perfect security cannot be guaranteed; ongoing care and review are necessary.",
+          "Security literacy combines technology, responsible behavior, and the ability to identify trustworthy information.",
+          "Rather than responding to a sign-in request in a message, a user should independently enter the service’s official address."
+        ]
+      },
+      "example": {
+        "fa": "اگر پیامی با لحن اضطراری درخواست رمز یا کد ورود کند، کاربر باید از کلیک روی پیوند خودداری کند و از برنامه یا نشانی رسمی، وضعیت حساب را بررسی کند.",
+        "en": "If an urgent message asks for a password or login code, the user should avoid the link and check the account through the official app or address."
+      },
+      "learningObjectives": {
+        "fa": [
+          "سه اصل محرمانگی، تمامیت و دسترس‌پذیری را توضیح بده.",
+          "تفاوت احراز هویت و مجوزدهی چیست؟",
+          "فیشینگ را تعریف و سه نشانه هشداردهنده آن را نام ببر.",
+          "چرا نسخه پشتیبان باید جداگانه نگهداری و آزمایش شود؟",
+          "پس از مشاهده پیام مشکوک چه اقدام دفاعی مناسبی می‌توان انجام داد؟"
+        ],
+        "en": [
+          "Explain confidentiality, integrity, and availability.",
+          "What is the difference between authentication and authorization?",
+          "Define phishing and identify three warning signs.",
+          "Why should backups be stored separately and tested?",
+          "What defensive action is appropriate after receiving a suspicious message?"
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا رمز عبور تکراری خطر را افزایش می‌دهد؟",
+          "احراز هویت چندمرحله‌ای چه مزیتی دارد؟",
+          "مجوزهای برنامه چه ارتباطی با حریم خصوصی دارند؟",
+          "مراحل کلی پاسخ به رخداد امنیتی چیست؟"
+        ],
+        "en": [
+          "Why does password reuse increase risk?",
+          "What benefit does multifactor authentication provide?",
+          "How are application permissions related to privacy?",
+          "What are the general phases of incident response?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی مبانی امنیت سایبری",
+          "en": "Concept Map: Cybersecurity Basics"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی دوزبانه درباره مبانی امنیت سایبری.",
+          "en": "A conceptual diagram introducing Cybersecurity Basics."
+        },
+        "caption": {
+          "fa": "این نمودار فقط رابطه‌های اصلی مبانی امنیت سایبری را خلاصه می‌کند و جایگزین توضیح کامل مقاله نیست.",
+          "en": "This diagram summarizes selected relationships in Cybersecurity Basics; it is not a substitute for the full article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNvbmNlcHQgTWFwOiBDeWJlcnNlY3VyaXR5IEJhc2ljczwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE4IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+VGhpcyBkaWFncmFtIHN1bW1hcml6ZXMgc2VsZWN0ZWQgcmVsYXRpb25zaGlwcyBpbiBDeWJlcnNlY3VyaXR5IEJhc2ljczsgaXQgaXMgbm90IGEgc3Vic3RpdHV0ZSBmb3IgdGhlIGZ1bGwgYXJ0aWNsZS48L3RleHQ+PHJlY3QgeD0iMjguMCIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTguMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI1OC4wIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjE8L3RleHQ+PHRleHQgeD0iMTE1LjIiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+Q29uZmlkZW50aWFsaXR5PC90ZXh0PjxwYXRoIGQ9Ik0yMDQuNCAyMDkgSDIxNi40IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iMjIwLjQiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjI1MC40IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjI1MC40IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjI8L3RleHQ+PHRleHQgeD0iMzA3LjYiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+SW50ZWdyaXR5PC90ZXh0PjxwYXRoIGQ9Ik0zOTYuOCAyMDkgSDQwOC44IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNDEyLjgiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjQ0Mi44IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjQ0Mi44IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjM8L3RleHQ+PHRleHQgeD0iNTAwLjAiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+QXV0aGVudGljYXRpb248L3RleHQ+PHBhdGggZD0iTTU4OS4yIDIwOSBINjAxLjIgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI2MDUuMiIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNjM1LjIiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNjM1LjIiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI2OTIuNCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5CYWNrdXA8L3RleHQ+PHBhdGggZD0iTTc4MS42IDIwOSBINzkzLjYgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI3OTcuNiIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iODI3LjYiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iODI3LjYiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NTwvdGV4dD48dGV4dCB4PSI4ODQuOCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5SZXBvcnQ8L3RleHQ+PHRleHQgeD0iNTAiIHk9IjM0MCIgZm9udC1zaXplPSIxNiIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZpbGw9IiNhOGMyZGMiPlN0dWR5TWF0ZSDigKIgQ29uY2VwdHVhbCBsZWFybmluZyBkaWFncmFtPC90ZXh0Pjwvc3ZnPg==",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "nist-csf-2",
+        "cs2023-curriculum"
+      ]
+    },
+    {
+      "id": "engineering-design",
+      "title": {
+        "fa": "فرایند طراحی مهندسی",
+        "en": "Engineering Design Process"
+      },
+      "description": {
+        "fa": "روش نظام‌مند تعریف مسئله، تعیین محدودیت‌ها، تولید ایده، ساخت نمونه، آزمون و بهبود راه‌حل را بررسی می‌کند.",
+        "en": "Examines a systematic process for defining a problem, setting constraints, generating ideas, prototyping, testing, and improving solutions."
+      },
+      "level": "Intermediate",
+      "content": {
+        "fa": [
+          "طراحی مهندسی فرایندی نظام‌مند برای ساخت راه‌حل متناسب با یک نیاز یا مسئله است.",
+          "مهندسان با مسئله‌های واقعی روبه‌رو می‌شوند که معمولاً چند پاسخ ممکن دارند.",
+          "تعریف مسئله باید نیاز کاربر یا جامعه را روشن و قابل بررسی بیان کند.",
+          "ذی‌نفعان افرادی هستند که از راه‌حل اثر می‌پذیرند یا در آن نقش دارند.",
+          "نیازمندی‌ها توضیح می‌دهند راه‌حل باید چه کارهایی انجام دهد.",
+          "معیارهای موفقیت امکان سنجش کیفیت راه‌حل را فراهم می‌کنند.",
+          "محدودیت‌ها مرزهایی مانند هزینه، زمان، اندازه، مواد، ایمنی و مقررات هستند.",
+          "تحقیق اولیه به شناخت مسئله و راه‌حل‌های موجود کمک می‌کند.",
+          "ایده‌پردازی چند گزینه ممکن را پیش از انتخاب نهایی تولید می‌کند.",
+          "در این مرحله، ثبت ایده‌های متنوع می‌تواند از قفل‌شدن زودهنگام بر یک طرح جلوگیری کند.",
+          "مقایسه گزینه‌ها باید بر اساس معیارها و محدودیت‌های مشخص انجام شود.",
+          "مدل مفهومی نشان می‌دهد اجزا چگونه قرار است با هم کار کنند.",
+          "نمونه اولیه نسخه‌ای ساده برای بررسی ایده یا ویژگی خاصی از طرح است.",
+          "نمونه اولیه می‌تواند کاغذی، دیجیتال، فیزیکی یا شبیه‌سازی‌شده باشد.",
+          "ساخت نمونه برای یادگیری و آزمون است و لزوماً محصول نهایی نیست.",
+          "آزمون باید معیارهای موفقیت و شرایط آن را از پیش مشخص کند.",
+          "اندازه‌گیری معتبر به ابزار مناسب و روش تکرارپذیر نیاز دارد.",
+          "نتایج آزمون ممکن است نشان دهند فرض اولیه نیاز به اصلاح دارد.",
+          "تکرار چرخه طراحی، آزمون و بهبود بخشی طبیعی از فرایند مهندسی است.",
+          "تحلیل علت ریشه‌ای تلاش می‌کند دلیل واقعی یک مشکل را از نشانه آن جدا کند.",
+          "ایمنی باید از آغاز طراحی در نظر گرفته شود، نه فقط در پایان.",
+          "تحلیل خطر به شناسایی پیامدهای احتمالی خطا و راه‌های کاهش آن کمک می‌کند.",
+          "دسترسی‌پذیری طراحی یعنی افراد با توانایی‌ها و شرایط متفاوت بتوانند از راه‌حل استفاده کنند.",
+          "پایداری به مصرف منابع، طول عمر، تعمیرپذیری و پیامدهای محیطی توجه دارد.",
+          "چرخه عمر محصول از استخراج مواد تا تولید، استفاده و پایان عمر را شامل می‌شود.",
+          "طراحی ماژولار می‌تواند تعمیر و ارتقای محصول را آسان‌تر کند.",
+          "سازگاری و استانداردها ارتباط اجزا و ایمنی استفاده را بهبود می‌دهند.",
+          "طراحی باید با مقررات و الزامات حرفه‌ای مرتبط هماهنگ باشد.",
+          "هزینه کل مالکیت می‌تواند از قیمت اولیه فراتر برود و تعمیر و نگهداری را نیز شامل شود.",
+          "طراحی میان‌رشته‌ای از دانش ریاضی، علوم، رایانه و علوم انسانی بهره می‌گیرد.",
+          "ارتباط روشن در تیم مهندسی مانع از برداشت‌های متفاوت از نیازمندی‌ها می‌شود.",
+          "مستندسازی تصمیم‌ها امکان بررسی و بازتولید مراحل را فراهم می‌کند.",
+          "مدل‌سازی رایانه‌ای می‌تواند برخی حالت‌ها را پیش از ساخت واقعی بررسی کند.",
+          "شبیه‌سازی به فرض‌ها وابسته است و جایگزین همۀ آزمون‌های واقعی نیست.",
+          "داده آزمون باید با توجه به عدم قطعیت ابزار و شرایط تفسیر شود.",
+          "بازخورد کاربران می‌تواند نیازهای نادیده‌گرفته‌شده را آشکار کند.",
+          "راه‌حل بهینه معمولاً توازنی میان معیارهای گاه متعارض ایجاد می‌کند.",
+          "نتیجه طراحی باید از نظر عملکرد، ایمنی، قابلیت استفاده و پیامدها ارزیابی شود.",
+          "فرایند مهندسی یک مسیر تکرارشونده و مستند برای حل مسئولانه مسئله است.",
+          "پس از انتخاب طرح، نگهداری و تعمیرپذیری باید در کنار عملکرد اولیه ارزیابی شوند."
+        ],
+        "en": [
+          "Engineering design is a systematic process for creating a solution that fits a need or problem.",
+          "Engineers address real-world problems that usually have more than one possible answer.",
+          "A problem statement should express a user or community need clearly and testably.",
+          "Stakeholders are people who are affected by or involved in a solution.",
+          "Requirements describe what a solution must do.",
+          "Success criteria make it possible to evaluate the quality of a solution.",
+          "Constraints are boundaries such as cost, time, size, materials, safety, and regulations.",
+          "Background research helps clarify the problem and identify existing solutions.",
+          "Ideation generates several possible options before a final choice is made.",
+          "Recording diverse ideas at this stage can prevent premature commitment to one design.",
+          "Options should be compared using explicit criteria and constraints.",
+          "A conceptual model shows how components are intended to work together.",
+          "A prototype is a simplified version used to investigate an idea or design feature.",
+          "A prototype may be paper-based, digital, physical, or simulated.",
+          "Prototyping is for learning and testing and does not have to be a final product.",
+          "A test should define success criteria and conditions in advance.",
+          "Reliable measurement requires appropriate tools and repeatable methods.",
+          "Test results may show that an initial assumption needs revision.",
+          "Iteration through design, testing, and improvement is a normal part of engineering.",
+          "Root-cause analysis tries to distinguish the real reason for a problem from its symptoms.",
+          "Safety should be considered from the beginning of design, not only at the end.",
+          "Hazard analysis helps identify possible consequences of failure and ways to reduce them.",
+          "Accessible design enables people with different abilities and circumstances to use a solution.",
+          "Sustainability considers resource use, service life, repairability, and environmental effects.",
+          "A product life cycle includes material extraction, production, use, and end of life.",
+          "Modular design can make repair and upgrades easier.",
+          "Compatibility and standards improve component interaction and safe use.",
+          "Design should comply with relevant regulations and professional requirements.",
+          "Total cost of ownership can extend beyond purchase price to include maintenance and repair.",
+          "Interdisciplinary design draws on mathematics, science, computing, and the humanities.",
+          "Clear communication in an engineering team prevents different interpretations of requirements.",
+          "Documenting decisions makes the process reviewable and repeatable.",
+          "Computer modeling can examine some conditions before physical construction.",
+          "Simulation depends on assumptions and cannot replace every real-world test.",
+          "Test data should be interpreted with measurement uncertainty and conditions in mind.",
+          "User feedback can reveal needs that were previously overlooked.",
+          "A strong design often balances criteria that may conflict with one another.",
+          "The result should be evaluated for performance, safety, usability, and consequences.",
+          "Engineering design is an iterative and documented process for responsible problem solving.",
+          "After choosing a design, maintainability and repairability should be evaluated alongside initial performance."
+        ]
+      },
+      "example": {
+        "fa": "برای طراحی یک پل کوچک، تیم ابتدا نیاز و محدودیت دهانه را مشخص می‌کند، چند طرح را مقایسه می‌کند، نمونه می‌سازد و ظرفیت آن را با معیار ایمنی از پیش تعیین‌شده می‌سنجد.",
+        "en": "When designing a small bridge, a team first defines the need and span constraints, compares concepts, builds a prototype, and tests its capacity against pre-set safety criteria."
+      },
+      "learningObjectives": {
+        "fa": [
+          "نیازمندی، معیار موفقیت و محدودیت را از هم متمایز کن.",
+          "هدف ساخت نمونه اولیه چیست؟",
+          "چرا ایمنی باید از ابتدای طراحی بررسی شود؟",
+          "نقش تکرار و بازخورد را در طراحی توضیح بده.",
+          "سه عامل پایداری در چرخه عمر محصول نام ببر."
+        ],
+        "en": [
+          "Distinguish requirements, success criteria, and constraints.",
+          "What is the purpose of prototyping?",
+          "Why should safety be considered from the start of design?",
+          "Explain the roles of iteration and feedback in design.",
+          "Name three sustainability factors in a product life cycle."
+        ]
+      },
+      "reviewQuestions": {
+        "fa": [
+          "چرا یک مسئله مهندسی ممکن است چند راه‌حل معتبر داشته باشد؟",
+          "تفاوت نشانه و علت ریشه‌ای چیست؟",
+          "چرا شبیه‌سازی جایگزین تمام آزمون‌های واقعی نیست؟",
+          "چگونه دسترس‌پذیری بر طراحی اثر می‌گذارد؟"
+        ],
+        "en": [
+          "Why can an engineering problem have multiple valid solutions?",
+          "How does a symptom differ from a root cause?",
+          "Why can simulation not replace all real-world testing?",
+          "How does accessibility influence design?"
+        ]
+      },
+      "visual": {
+        "title": {
+          "fa": "نقشه مفهومی فرایند طراحی مهندسی",
+          "en": "Concept Map: Engineering Design Process"
+        },
+        "alt": {
+          "fa": "نمودار مفهومی دوزبانه درباره فرایند طراحی مهندسی.",
+          "en": "A conceptual diagram introducing Engineering Design Process."
+        },
+        "caption": {
+          "fa": "این نمودار فقط رابطه‌های اصلی فرایند طراحی مهندسی را خلاصه می‌کند و جایگزین توضیح کامل مقاله نیست.",
+          "en": "This diagram summarizes selected relationships in Engineering Design Process; it is not a substitute for the full article."
+        },
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjM5MCIgdmlld0JveD0iMCAwIDEwMDAgMzkwIj48cmVjdCB3aWR0aD0iMTAwMCIgaGVpZ2h0PSIzOTAiIHJ4PSIyNiIgZmlsbD0iIzA3MTQyNiIvPjx0ZXh0IHg9IjUwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC1mYW1pbHk9IkFyaWFsLHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmOGZhZmMiPkNvbmNlcHQgTWFwOiBFbmdpbmVlcmluZyBEZXNpZ24gUHJvY2VzczwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMTEyIiBmb250LXNpemU9IjE4IiBmb250LWZhbWlseT0iQXJpYWwsc2Fucy1zZXJpZiIgZmlsbD0iI2E4YzJkYyI+VGhpcyBkaWFncmFtIHN1bW1hcml6ZXMgc2VsZWN0ZWQgcmVsYXRpb25zaGlwcyBpbiBFbmdpbmVlcmluZyBEZXNpZ24gUHJvY2VzczsgaXQgaXMgbm90IGEgc3Vic3RpdHV0ZSBmb3IgdGhlIGZ1bGwgYXJ0aWNsZS48L3RleHQ+PHJlY3QgeD0iMjguMCIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNTguMCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSI1OC4wIiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjE8L3RleHQ+PHRleHQgeD0iMTE1LjIiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+TmVlZDwvdGV4dD48cGF0aCBkPSJNMjA0LjQgMjA5IEgyMTYuNCBtLTkgLTggbDkgOCBsLTkgOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTRhM2I4IiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjIyMC40IiB5PSIxNTAiIHdpZHRoPSIxNzQuNCIgaGVpZ2h0PSIxMTgiIHJ4PSIxOCIgZmlsbD0iIzEzMjk0MyIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjMiLz48Y2lyY2xlIGN4PSIyNTAuNCIgY3k9IjE4MCIgcj0iMTYiIGZpbGw9IiMzOGJkZjgiLz48dGV4dCB4PSIyNTAuNCIgeT0iMTg2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjE2IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMDcxNDI2Ij4yPC90ZXh0Pjx0ZXh0IHg9IjMwNy42IiB5PSIyMjUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI2NTAiIGZpbGw9IiNmOGZhZmMiPkNvbnN0cmFpbnQ8L3RleHQ+PHBhdGggZD0iTTM5Ni44IDIwOSBINDA4LjggbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI0MTIuOCIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNDQyLjgiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNDQyLjgiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+MzwvdGV4dD48dGV4dCB4PSI1MDAuMCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5Qcm90b3R5cGU8L3RleHQ+PHBhdGggZD0iTTU4OS4yIDIwOSBINjAxLjIgbS05IC04IGw5IDggbC05IDgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk0YTNiOCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cmVjdCB4PSI2MDUuMiIgeT0iMTUwIiB3aWR0aD0iMTc0LjQiIGhlaWdodD0iMTE4IiByeD0iMTgiIGZpbGw9IiMxMzI5NDMiIHN0cm9rZT0iIzM4YmRmOCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iNjM1LjIiIGN5PSIxODAiIHI9IjE2IiBmaWxsPSIjMzhiZGY4Ii8+PHRleHQgeD0iNjM1LjIiIHk9IjE4NiIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxNiIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzA3MTQyNiI+NDwvdGV4dD48dGV4dCB4PSI2OTIuNCIgeT0iMjI1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNjUwIiBmaWxsPSIjZjhmYWZjIj5UZXN0PC90ZXh0PjxwYXRoIGQ9Ik03ODEuNiAyMDkgSDc5My42IG0tOSAtOCBsOSA4IGwtOSA4IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHJlY3QgeD0iNzk3LjYiIHk9IjE1MCIgd2lkdGg9IjE3NC40IiBoZWlnaHQ9IjExOCIgcng9IjE4IiBmaWxsPSIjMTMyOTQzIiBzdHJva2U9IiMzOGJkZjgiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjgyNy42IiBjeT0iMTgwIiByPSIxNiIgZmlsbD0iIzM4YmRmOCIvPjx0ZXh0IHg9IjgyNy42IiB5PSIxODYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMwNzE0MjYiPjU8L3RleHQ+PHRleHQgeD0iODg0LjgiIHk9IjIyNSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjY1MCIgZmlsbD0iI2Y4ZmFmYyI+SXRlcmF0aW9uPC90ZXh0Pjx0ZXh0IHg9IjUwIiB5PSIzNDAiIGZvbnQtc2l6ZT0iMTYiIGZvbnQtZmFtaWx5PSJBcmlhbCxzYW5zLXNlcmlmIiBmaWxsPSIjYThjMmRjIj5TdHVkeU1hdGUg4oCiIENvbmNlcHR1YWwgbGVhcm5pbmcgZGlhZ3JhbTwvdGV4dD48L3N2Zz4=",
+        "type": "image/svg+xml"
+      },
+      "referenceIds": [
+        "cs2023-curriculum",
+        "teachengineering-design"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "cs2023-curriculum",
+      "authors": "ACM, IEEE Computer Society, and AAAI",
+      "year": 2023,
+      "title": "Computer Science Curricula 2023",
+      "type": "Curriculum report",
+      "publisher": "ACM / IEEE-CS / AAAI",
+      "url": "https://csed.acm.org/",
+      "supports": [
+        "algorithms",
+        "programming",
+        "data structures",
+        "computer networks",
+        "artificial intelligence",
+        "computer science foundations"
+      ]
+    },
+    {
+      "id": "python-tutorial",
+      "authors": "Python Software Foundation",
+      "year": 2026,
+      "title": "The Python Tutorial",
+      "type": "Official documentation",
+      "publisher": "Python Software Foundation",
+      "url": "https://docs.python.org/3/tutorial/",
+      "supports": [
+        "programming fundamentals",
+        "syntax",
+        "control flow",
+        "functions",
+        "data structures"
+      ]
+    },
+    {
+      "id": "opendsa-textbook",
+      "authors": "Virginia Tech OpenDSA Project",
+      "year": 2025,
+      "title": "OpenDSA: Data Structures and Algorithms Modules",
+      "type": "Open educational resource",
+      "publisher": "Virginia Tech",
+      "url": "https://opendsa-server.cs.vt.edu/",
+      "supports": [
+        "algorithms",
+        "complexity",
+        "data structures",
+        "trees",
+        "graphs"
+      ]
+    },
+    {
+      "id": "nist-csf-2",
+      "authors": "National Institute of Standards and Technology",
+      "year": 2024,
+      "title": "The NIST Cybersecurity Framework (CSF) 2.0",
+      "type": "Cybersecurity framework",
+      "publisher": "NIST",
+      "url": "https://www.nist.gov/cyberframework",
+      "supports": [
+        "cybersecurity",
+        "risk management",
+        "security governance",
+        "protection and recovery"
+      ]
+    },
+    {
+      "id": "nist-ai-rmf",
+      "authors": "National Institute of Standards and Technology",
+      "year": 2023,
+      "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+      "type": "Risk management framework",
+      "publisher": "NIST",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+      "supports": [
+        "AI fundamentals",
+        "machine learning risks",
+        "trustworthiness",
+        "evaluation"
+      ]
+    },
+    {
+      "id": "internet-society-internet",
+      "authors": "Internet Society",
+      "year": 2024,
+      "title": "How the Internet Works",
+      "type": "Educational resource",
+      "publisher": "Internet Society",
+      "url": "https://www.internetsociety.org/internet/how-it-works/",
+      "supports": [
+        "computer networks",
+        "Internet architecture",
+        "protocols",
+        "network governance"
+      ]
+    },
+    {
+      "id": "teachengineering-design",
+      "authors": "TeachEngineering Digital Library",
+      "year": 2025,
+      "title": "Engineering Design Process",
+      "type": "Educational resource",
+      "publisher": "University of Colorado Boulder and partner institutions",
+      "url": "https://www.teachengineering.org/",
+      "supports": [
+        "engineering design",
+        "prototyping",
+        "testing",
+        "constraints",
+        "iteration"
+      ]
+    }
+  ],
+  "editorialNotes": {
+    "fa": [
+      "این فایل دسته پنجم دانشنامه عمومی و مطابق شناسه‌های رسمی computing-engineering و هشت موضوع نقشه راه تدوین شده است.",
+      "هر مقاله دقیقاً ۴۰ واحد محتوایی فارسی و ۴۰ واحد انگلیسی دارد.",
+      "مطالب رایانه و مهندسی بر مفاهیم بنیادی، سواد فناوری، طراحی مسئولانه و ارزیابی انتقادی تمرکز دارند.",
+      "مقاله امنیت سایبری صرفاً اصول دفاعی، حفاظت از حساب و داده، حریم خصوصی و گزارش‌دهی مسئولانه را پوشش می‌دهد.",
+      "مقاله هوش مصنوعی و یادگیری ماشین محدودیت داده، سوگیری، ارزیابی و نظارت انسانی را نیز توضیح می‌دهند.",
+      "نمودارهای SVG داخل JSON جاسازی شده‌اند و نیاز به فایل تصویری مستقل نیست."
+    ],
+    "en": [
+      "This is the fifth general encyclopedia category and follows the official computing-engineering identifier and eight roadmap topic IDs.",
+      "Each article contains exactly 40 Persian and 40 English content units.",
+      "Computing and engineering material focuses on foundational concepts, technology literacy, responsible design, and critical evaluation.",
+      "The cybersecurity article covers defensive protection of accounts and data, privacy, and responsible reporting only.",
+      "The artificial-intelligence and machine-learning articles address data limits, bias, evaluation, and human oversight.",
+      "SVG diagrams are embedded in the JSON, so separate image files are unnecessary."
+    ]
+  }
+}
