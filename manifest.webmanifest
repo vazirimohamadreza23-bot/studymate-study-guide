@@ -1,0 +1,32 @@
+{
+  "id": "/studymate-study-guide/",
+  "name": "StudyMate — Learn Smarter",
+  "short_name": "StudyMate",
+  "description": "A free bilingual learning space with study methods, ten learning domains, a 96-topic encyclopedia, English Academy and learning tools.",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "/studymate-study-guide/?source=pwa",
+  "scope": "/studymate-study-guide/",
+  "display": "standalone",
+  "background_color": "#080d1b",
+  "theme_color": "#080d1b",
+  "categories": [
+    "education",
+    "productivity"
+  ],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/studymate-study-guide/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/studymate-study-guide/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
